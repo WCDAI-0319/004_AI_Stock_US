@@ -24,7 +24,9 @@ blocker: RAW_ETF_OHLCV_NOT_ADMITTED
 research_executed: false
 backtest_executed: false
 research_2026_used: false
-ci: NOT_RUN
+ci: PASS
+ci_sha: 37802df5a3595b233c9085e715dcca0537e977d3
+ci_run_id: 42076797115
 
 C_AIStock_11 已在指定執行緒受理並核對發布的 INPUT。前輪已結案，發布基底 a20203a613584615b5e7c1b917c9c6e198b940a5 保有前輪 INPUT 和 STATE。
 
