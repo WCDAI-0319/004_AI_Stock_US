@@ -21,3 +21,10 @@ completion_sha: null
 - 一套推薦的首批基線與剩餘必要決策。
 
 未啟動回測、2026、紙上帳戶、排程、CI 或實單。策略結果 UNKNOWN。
+
+## 本次 checkpoint 證據
+
+- 唯讀核定的 003 commit `d0b340ba0e6d505ac77706b27320b7a3839781c6`；本機缺物件，經正常 `git fetch` 指定 SHA 後讀取三份指定文件，未改原 checkout。
+- [REPORT](REPORT.md) 保存策略差異、來源連結、交割制度時序及基線建議。使用官方 SEC／NYSE／IRS、ETF 發行人與供應者文件；未下載或驗收全市場資料，無新帳戶及回測。
+- 004 的 `SPEC`／`LATEST_MODEL` 修正美股交割時序；INPUT blob 保持 `36e7bfac56112261afbef161aef8bb73856e4ccb`。2017–2025 策略績效及 2026 效益均 UNKNOWN。
+- 治理本地 4 項合成測試與 `tools/governance.py` 通過；GitHub Actions [4164294 run](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42059463002) 為該提交成功，不代表本報告 commit 的 CI。2026 原始資料尚未取得／封存，manifest 宣告檢查不等於資料內容隔離認證。
