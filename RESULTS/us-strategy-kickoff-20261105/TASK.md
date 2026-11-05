@@ -1,17 +1,19 @@
 # us-strategy-kickoff-20261105
 
-status: PUBLISHED_NOT_ADMITTED
-writer_stopped: true
-native_codex_started: false
-accepted_input_blob_sha: null
-native_thread_id: null
+status: RUNNING
+writer: C_AIStock_11
+writer_stopped: false
+native_codex_started: true
+accepted_input_blob_sha: 36e7bfac56112261afbef161aef8bb73856e4ccb
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+accepted_at: 2026-11-05T15:54:38Z
 completion_sha: null
 
 ## 已發布目標
 沿 CENTRAL/CODEX_INPUT.md 完成 003 策略移植差異、004 核心＋衛星對照、2017–2025 資料／成本／制度可行性與首批基線計畫。既有 004 SPEC 不重設，2026 不使用。
 
 ## 執行狀態
-目前只發布給 004 專屬 Codex 的工單。沒有原生受理、來源調查、研究計算或測試完成證據；原生執行緒尚待首次受理綁定。首次受理者在此記 accepted INPUT blob、真實 thread、讀寫範圍、復用來源及 RUNNING；共享資料與未來帳戶由同一主要 Writer 負責。
+使用者指定本 Codex 接手。固定 INPUT blob 與本次原生執行緒如上；只在 004 工作區寫入，003 規格作唯讀參考。此受理記錄本身不代表來源調查、研究或回測完成。
 
 ## Checkpoint 交付
 - REPORT.md：策略/資料/執行差異及交互矩陣。
