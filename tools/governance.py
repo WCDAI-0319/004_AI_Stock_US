@@ -54,7 +54,10 @@ def main():
         manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
         validate_manifest(manifest)
         state = fields(ROOT / 'CENTRAL/CODEX_JOB_STATE.md')
-        task_path = ROOT / 'RESULTS/us-strategy-kickoff-20261105/TASK.md'
+        task_id = state.get('task_id')
+        if not isinstance(task_id, str) or not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]*', task_id):
+            raise ValueError('invalid task ID')
+        task_path = ROOT / 'RESULTS' / task_id / 'TASK.md'
         task = fields(task_path)
         heading = task_path.read_text(encoding='utf-8').splitlines()[0]
         if not heading.startswith('# '):

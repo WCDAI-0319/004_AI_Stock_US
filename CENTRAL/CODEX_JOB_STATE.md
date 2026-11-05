@@ -1,30 +1,25 @@
 # Codex Job State
 
-task_id: us-strategy-kickoff-20261105
-status: COMPLETE
-publication_status: PUBLISHED_REMOTE_MATCH
+task_id: us-cost-data-baseline-20261106
+status: PUBLISHED_NOT_ADMITTED
+publication_status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
-writer: C_AIStock_11
+writer: null
 writer_stopped: true
-native_codex_started: true
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-accepted_input_blob_sha: 36e7bfac56112261afbef161aef8bb73856e4ccb
-accepted_at: 2026-11-05T15:54:38Z
+native_codex_started: false
+native_thread_id: null
+accepted_input_blob_sha: null
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 36e7bfac56112261afbef161aef8bb73856e4ccb
-task_path: RESULTS/us-strategy-kickoff-20261105/TASK.md
-report_path: RESULTS/us-strategy-kickoff-20261105/REPORT.md
+input_blob_sha: 9939f62519d9bf5ba1d1cf3396feb78de77c8e0e
+task_path: RESULTS/us-cost-data-baseline-20261106/TASK.md
+report_path: RESULTS/us-cost-data-baseline-20261106/REPORT.md
 recommended_main_work_class: L3
-recommended_main_model: gpt-6.1-sol
-recommended_main_effort: high
-observed_main_model: gpt-6.1-terra
-observed_main_effort: UNKNOWN
-completion_sha: 170748edb37e9afc8d443c92301912b32a9bbea3
-research_executed: true
+completion_sha: null
+research_executed: false
 backtest_executed: false
 research_2026_used: false
 ci: NOT_RUN
 
-原任務階段 0 文件 checkpoint 完成，Writer 已停止；來源證據及未驗收資料缺口見同 TASK／REPORT。沒有回測、2026 驗證或實單。治理 CI 的結果另計，不作研究完成證據。
+工單已發布。接手時記本次真實受理、原生執行緒及接受的 INPUT。前任務 us-strategy-kickoff-20261105 已結案，完成成果為 170748edb37e9afc8d443c92301912b32a9bbea3，歷史 INPUT／STATE 可由發布基底 b01c27438e57c0fba62d9d4cf9b2d9b7d227a61a 讀取。
