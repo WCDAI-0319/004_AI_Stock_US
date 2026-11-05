@@ -1,21 +1,24 @@
 # Codex Job State
 
 task_id: us-cost-data-baseline-20261106
-status: PUBLISHED_NOT_ADMITTED
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
-writer: null
-writer_stopped: true
-native_codex_started: false
-native_thread_id: null
-accepted_input_blob_sha: null
+writer: C_AIStock_11
+writer_stopped: false
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+accepted_input_blob_sha: 9939f62519d9bf5ba1d1cf3396feb78de77c8e0e
+accepted_at: 2026-11-05T16:38:01Z
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 9939f62519d9bf5ba1d1cf3396feb78de77c8e0e
 task_path: RESULTS/us-cost-data-baseline-20261106/TASK.md
 report_path: RESULTS/us-cost-data-baseline-20261106/REPORT.md
 recommended_main_work_class: L3
+observed_main_model: gpt-6.1-sol
+observed_main_effort: UNKNOWN
 completion_sha: null
 research_executed: false
 backtest_executed: false
