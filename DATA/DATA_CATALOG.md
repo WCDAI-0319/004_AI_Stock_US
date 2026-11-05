@@ -8,3 +8,5 @@
 | 用戶券商持倉截圖 | 2026-11-05 提供 | 不入 Git | 僅作主題線索 |
 
 實際資料放 `DATA/local/`；每個新輸入須另存來源、授權、日期、欄位語義與 SHA manifest。`SOURCE_MANIFEST.json` 現為空清單，不能被解讀為資料已驗收。
+
+2017–2025 監管費率文件可查 [Section 31](SEC_SECTION31_2017_2025.csv)。QQQ／SPY 已做發行人文件抽查與限期日線探查，尚無已准入的原始日線或權益資料。來源及 HTTP 回執見 [R1 報告](../RESULTS/us-cost-data-baseline-20261106/REPORT.md#r1-小切片與准入)。

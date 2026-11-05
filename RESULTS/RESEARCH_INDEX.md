@@ -1,3 +1,4 @@
 # 研究成果索引
 
-目前無任務報告、回測帳戶、績效或 2026 驗證。首個正式任務發布後才在 `RESULTS/<task-id>/` 建唯一 `TASK.md`、`REPORT.md`、KPI、逐日帳與驗收證據；本檔只加鏈結，不複寫報告。
+- [階段 0 策略差異與基線建議](us-strategy-kickoff-20261105/REPORT.md)
+- [富邦費用、ETF 來源驗收與合成帳務](us-cost-data-baseline-20261106/REPORT.md)

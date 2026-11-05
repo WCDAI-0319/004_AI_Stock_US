@@ -1,3 +1,3 @@
 # 計算碼
 
-此處尚無可執行研究入口。按 `MODEL/LATEST_MODEL.md` 的 PIT → 選股／訊號 → Controller → Planner → 共同成交／帳務 → 連續帳戶順序建立，並先讓合成資料通過 `tests/` 的因果及守恆檢查。原 003 的台股程式僅供介面參考，不複製為 004 的已驗證引擎。
+[`cash_ledger.py`](cash_ledger.py) 是 USD 合成帳務元件。輸入為已知成交與費用、清算日曆、可選的客戶現金日及權益事件。整股成交當天變動經濟股數與應收付，現金按入帳日撥轉。用 `python -m unittest discover -s tests -v` 驗證。真實資料介接、下單、完整事件處理與回測入口待建。
