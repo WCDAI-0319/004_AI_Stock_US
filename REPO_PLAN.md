@@ -1,12 +1,12 @@
 # 004_AI_Stock_US repo plan
 
-版本：2026-11-05；狀態：規劃，待研究入口與來源驗收。工作目錄：`C:\Users\User\Desktop\OPEN_AI\AI 選股_US`。遠端：`WCDAI-0319/004_AI_Stock_US`，初期保持 private；不把私人持倉或帳號公開。
+版本：2026-11-05；狀態：文件骨架已建立，研究入口與來源待驗收。工作目錄：`C:\Users\User\Desktop\OPEN_AI\AI 選股_US`。遠端：`WCDAI-0319/004_AI_Stock_US`，初期保持 private；不把私人持倉或帳號公開。
 
 ## 1. 承接 003 的職責，不複製它的身分
 
 003 的 `CENTRAL/SPEC.md` 與 `ROADMAP.md` 定目標及次序；`WORKSPACE_POLICY.md` 定寫入、Git 和證據保存；`DISPATCH_CONTRACT.md` 將固定 INPUT、STATE、唯一 TASK、原 Writer 受理及完成分開；`MODEL/LATEST_MODEL.md` 管 Controller／Planner／共同帳務及版本；`DATA` 管來源、PIT 與 manifest；`RESULTS/<task-id>` 保存報告、驗收及負結果。004 沿這套單一權責分工，任務 ID、工作者、計算結果與授權全從零建立。003 和台股資料一律唯讀參考。
 
-擬建目錄：
+已建目錄與預定的下一個交付：
 
 | 路徑 | 唯一職責 | 第一個可驗交付 |
 |---|---|---|
@@ -19,7 +19,7 @@
 | `HISTORY/` | 必要冷封存索引 | 只在實際需要時建立，不複製每輪報告 |
 | `DATA/local/` | Git 忽略的原始資料、私人帳戶、快取、輸出及憑證指標 | 本機與 Git 邊界檢查 |
 
-`SKILLS/`、路由模型與派工工具只在第二個真實工作流需要時增設；不先複製 003 的全部工具。若正式派工，發布前固定 INPUT 與起始 STATE，單一主要 Writer／同一計算帳本；受理、原生執行、檔案保存、測試、CI、研究驗收逐層記錄。回執或 `done` 不等於回測或策略驗收。
+`SKILLS/`、`tools/` 已有目錄與說明；具體技能、路由模型及派工工具待真實需求與授權再加。`CENTRAL/CODEX_INPUT.md` 與 `CODEX_JOB_STATE.md` 明記 NOT_PUBLISHED，沒有任務 ID／Writer／原生執行回執。若正式派工，先固定 INPUT 與起始 STATE，單一主要 Writer／同一計算帳本；受理、原生執行、檔案保存、測試、CI、研究驗收逐層記錄。回執或 `done` 不等於回測或策略驗收。
 
 ## 2. 美股必須重新定義的介面
 
