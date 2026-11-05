@@ -1,8 +1,15 @@
 {
   "schema": "ai_stock_us.skill_routing.v1",
-  "status": "NOT_CONFIGURED",
+  "status": "MANUAL_PROCEDURES_CONFIGURED",
   "project": "004_AI_Stock_US",
   "automatic_routing_enabled": false,
   "available_project_skills": [],
-  "note": "Create and validate a US-specific procedure before adding it to routing. No 003 skill or tool is implicitly available."
+  "procedures": {
+    "planning": "SKILLS/PROCEDURES.md#任務與規劃",
+    "data": "SKILLS/PROCEDURES.md#資料",
+    "research": "SKILLS/PROCEDURES.md#研究",
+    "validation": "SKILLS/PROCEDURES.md#驗證與交付",
+    "retention": "SKILLS/PROCEDURES.md#保存"
+  },
+  "note": "Procedures are manually selected instructions, not registered skills or automatic dispatch."
 }

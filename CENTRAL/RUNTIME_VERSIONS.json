@@ -1,8 +1,9 @@
 {
   "schema": "ai_stock_us.runtime_versions.v1",
-  "status": "NOT_MEASURED",
-  "python": null,
-  "numpy": null,
-  "pandas": null,
-  "requirements_file": null
+  "status": "LOCAL_OBSERVED_2026-11-05",
+  "python": "3.12.10",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "requirements_file": null,
+  "note": "Observed locally, not a dependency lock or evidence of GitHub CI. Governance checks use Python standard library."
 }

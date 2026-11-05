@@ -1,8 +1,10 @@
 {
   "schema": "ai_stock_us.runtime_levels.v1",
-  "status": "NOT_CONFIGURED",
+  "status": "ADVISORY_CONFIGURED",
   "project": "004_AI_Stock_US",
   "automatic_routing_enabled": false,
-  "profiles": {},
-  "note": "No project-wide model or effort assignment has been accepted. A task-specific requested configuration is not observed execution."
+  "profiles": {
+    "kickoff_l3": {"model": "gpt-6.1-sol", "effort": "high", "scope": "us-strategy-kickoff-20261105"}
+  },
+  "note": "Requested configuration only; host availability and observed model must be verified separately. Other tasks require their own scope and classification."
 }

@@ -15,11 +15,11 @@
 | [DATA](DATA/DATA_CATALOG.md) | 來源、PIT、manifest 和本機資料邊界 |
 | [CODE](CODE/README.md) | 日後的唯一研究執行入口與工作副本 |
 | [RESULTS](RESULTS/RESEARCH_INDEX.md) | 每個研究任務的報告與證據索引 |
-| [SKILLS](SKILLS/README.md) | 專案專用程序；尚未建立技能 |
-| [tests](tests/README.md) | 合成與帳務檢查；尚未有測試 |
-| [tools](tools/README.md) | 專案檢查／派工工具；尚未有工具 |
+| [SKILLS](SKILLS/README.md) | 人工工作程序；尚未註冊自動技能 |
+| [tests](tests/README.md) | 合成治理測試；帳務檢查尚未建立 |
+| [tools](tools/README.md) | 治理檢查工具；不派工 |
 | [HISTORY](HISTORY/README.md) | 必要冷封存；目前沒有歷史成果 |
-| [.github](.github/README.md) | 後續 CI；目前沒有 workflow |
+| [.github](.github/README.md) | 合成治理 CI workflow；結果須另查 |
 
 先讀 `AGENTS.md` → `CENTRAL/CURRENT_STATUS.md` → `CENTRAL/SPEC.md` → `CENTRAL/ROADMAP.md`。具體建置順序見 [repo plan](REPO_PLAN.md)，研究順序見 [roadmap](RESEARCH_ROADMAP.md)。
 

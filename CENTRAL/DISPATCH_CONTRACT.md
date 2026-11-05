@@ -16,4 +16,4 @@
 
 明確區分：發布、原生受理、實質計算、成果檔、測試、CI、研究結論與正式策略定版。任何一層 UNKNOWN 不能被後一層敘述填補。CI 若未跑記 `NOT_RUN`；資料查詢受阻記來源、時間、錯誤和受影響欄位，不把缺失填零。任務完成或中止時，STATE 和原 TASK 一起記最終狀態、Writer 是否停止及可核對的成果 SHA；未達目標保留負結果，不改名成成功。
 
-004 的工作類別／模型自動路由目前 [NOT_CONFIGURED](AI_RUNTIME_LEVELS.json)，專案技能路由也 [NOT_CONFIGURED](SKILL_ROUTING_POLICY.json)。任務文件中的建議配置不能取代宿主實際觀測；不得從其他專案的配置或 receipt 推導本案授權。
+004 的 kickoff 建議配置見 [AI_RUNTIME_LEVELS](AI_RUNTIME_LEVELS.json)；工作程序的人工選擇見 [SKILL_ROUTING_POLICY](SKILL_ROUTING_POLICY.json)。兩者都不自動派工。任務文件中的建議配置不能取代宿主實際觀測；不得從其他專案的配置或 receipt 推導本案授權。

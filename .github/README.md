@@ -1,3 +1,3 @@
 # GitHub workflows
 
-對應 003 的 `.github/` 放置位置。現無可執行研究程式，因此沒有 CI workflow 或 PASS 證據。待 `tests/` 和資料封存 guard 可執行後，才加入只使用合成及 2017–2025 研究資料的 CI；2026 不進 CI。
+`workflows/checks.yml` 僅執行合成治理測試與已追蹤 manifest／任務身份檢查，不下載原始行情。實際 workflow 結果須另查，未執行不稱 PASS；沒有實際資料內容洩漏防護的認證。

@@ -1,3 +1,3 @@
 # 工具
 
-目前沒有派工或資料工具。待第一個真實資料及研究工作流確定後再加最小可驗入口；工具輸出 packet 或 `done` 不代表宿主原生執行。
+`python tools/governance.py` 檢查研究 manifest 宣告的日期範圍、kickoff TASK 與 STATE 的身份、已發布 INPUT 的 Git blob。檢查結果不代表原始資料已封存、資料內容沒有洩漏，亦不代表宿主原生執行。本工具不派工。
