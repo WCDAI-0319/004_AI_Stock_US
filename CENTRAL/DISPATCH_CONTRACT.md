@@ -1,7 +1,19 @@
-# 固定任務與執行證據
+# 004 任務發布與執行規範
 
-目前沒有正式派工。發布新研究任務時，先定唯一 task ID、scope、Writer、固定 INPUT 與初始 STATE，建立同一 `RESULTS/<task-id>/TASK.md`；發布後不原地改寫已接受的 INPUT。接手時記實際接受的 INPUT blob SHA 與原生執行回執，同一修改範圍只有一位主要 Writer、同一共享資料／回測只有一位計算者。
+## 發布
 
-發布、受理、原生執行、成果保存、測試、CI、研究驗收分開記證據。`done`、帳號可用、訊息送達、報告文字或 hash 均不能替代原生執行與研究核帳。UNKNOWN／失敗保留精確回執，不盲重送。完成／停止更新原 STATE 和 TASK，保留來源與驗收 SHA；下一任務不能從舊任務 ID 推出授權。
+任務發布前定唯一 `task_id`、可讀／可寫範圍、目標、驗收、資料限制、主要 Writer 與輸出位置。發布物為 `CODEX_INPUT.md`、初始 `CODEX_JOB_STATE.md` 和 `RESULTS/<task-id>/TASK.md`；三者使用同一身份。已發布 INPUT 保持固定，後來的要求先核原任務狀態，不能原地把新目標寫成原授權。只有前任務真實停止或明確取消，才能發布相衝突的新任務。
 
-003 的 `CODEX_INPUT`、`CODEX_JOB_STATE`、Writer 和 TASK 不屬於 004；其治理內容是參考，不能當本 repo 的既存派工。
+目前 `us-strategy-kickoff-20261105` 的真實狀態以現行 STATE 和同 TASK 為準；本文件修訂不改其發布、受理或完成欄位。沒有宿主回執便不能把 `PUBLISHED_NOT_ADMITTED` 升為 RUNNING。
+
+## 接手與共享工作
+
+首次受理者核本 repo HEAD、INPUT blob、STATE 與 TASK，再保存接受時的 INPUT SHA、實際執行緒、Writer 身份與時間。發布者的建議模型／effort、工具準備輸出或訊息送達都不是有效模型或原生工作證據。同一寫入範圍一位主要 Writer；共享回測面板和連續帳戶一位計算者。額外唯讀檢查需有清楚的交付範圍與回收驗證，不能改原任務權限。
+
+實際開始後，在同 TASK 保存來源身份、假說、必要帳戶、完成條件、計算與核帳結果。普通 checkpoint 留同 TASK，無需為每個步驟新建任務。外部報告是待核輸入；主 Writer 須重查檔案、計算與來源，才能採納。
+
+## 證據與停止
+
+明確區分：發布、原生受理、實質計算、成果檔、測試、CI、研究結論與正式策略定版。任何一層 UNKNOWN 不能被後一層敘述填補。CI 若未跑記 `NOT_RUN`；資料查詢受阻記來源、時間、錯誤和受影響欄位，不把缺失填零。任務完成或中止時，STATE 和原 TASK 一起記最終狀態、Writer 是否停止及可核對的成果 SHA；未達目標保留負結果，不改名成成功。
+
+004 的工作類別／模型自動路由目前 [NOT_CONFIGURED](AI_RUNTIME_LEVELS.json)，專案技能路由也 [NOT_CONFIGURED](SKILL_ROUTING_POLICY.json)。任務文件中的建議配置不能取代宿主實際觀測；不得從其他專案的配置或 receipt 推導本案授權。

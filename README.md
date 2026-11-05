@@ -22,3 +22,5 @@
 | [.github](.github/README.md) | 後續 CI；目前沒有 workflow |
 
 先讀 `AGENTS.md` → `CENTRAL/CURRENT_STATUS.md` → `CENTRAL/SPEC.md` → `CENTRAL/ROADMAP.md`。具體建置順序見 [repo plan](REPO_PLAN.md)，研究順序見 [roadmap](RESEARCH_ROADMAP.md)。
+
+004 的完整治理入口與目前缺口見 [治理地圖](CENTRAL/GOVERNANCE_MAP.md)。

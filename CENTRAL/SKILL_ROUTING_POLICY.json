@@ -1,0 +1,8 @@
+{
+  "schema": "ai_stock_us.skill_routing.v1",
+  "status": "NOT_CONFIGURED",
+  "project": "004_AI_Stock_US",
+  "automatic_routing_enabled": false,
+  "available_project_skills": [],
+  "note": "Create and validate a US-specific procedure before adding it to routing. No 003 skill or tool is implicitly available."
+}

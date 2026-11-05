@@ -1,0 +1,8 @@
+{
+  "schema": "ai_stock_us.runtime_versions.v1",
+  "status": "NOT_MEASURED",
+  "python": null,
+  "numpy": null,
+  "pandas": null,
+  "requirements_file": null
+}

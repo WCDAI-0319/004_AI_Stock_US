@@ -19,7 +19,7 @@
 | `HISTORY/` | 必要冷封存索引 | 只在實際需要時建立，不複製每輪報告 |
 | `DATA/local/` | Git 忽略的原始資料、私人帳戶、快取、輸出及憑證指標 | 本機與 Git 邊界檢查 |
 
-`SKILLS/`、`tools/` 已有目錄與說明；具體技能、路由模型及派工工具待真實需求與授權再加。`CENTRAL/CODEX_INPUT.md` 與 `CODEX_JOB_STATE.md` 明記 NOT_PUBLISHED，沒有任務 ID／Writer／原生執行回執。若正式派工，先固定 INPUT 與起始 STATE，單一主要 Writer／同一計算帳本；受理、原生執行、檔案保存、測試、CI、研究驗收逐層記錄。回執或 `done` 不等於回測或策略驗收。
+`SKILLS/`、`tools/` 已有目錄與說明；具體技能與工具尚未建立。004 的路由與執行環境設定檔已建立，但明示 `NOT_CONFIGURED`／`NOT_MEASURED`，不冒用 003 設定。現有 kickoff 的 [INPUT](CENTRAL/CODEX_INPUT.md) 與 [STATE](CENTRAL/CODEX_JOB_STATE.md) 已由另一工作流發布，目前 `PUBLISHED_NOT_ADMITTED`、無原生執行回執。受理、原生執行、檔案保存、測試、CI、研究驗收逐層記錄；回執或 `done` 不等於回測或策略驗收。
 
 ## 2. 美股必須重新定義的介面
 
