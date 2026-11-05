@@ -1,5 +1,7 @@
 # 主線與順序
 
-唯一詳細研究路線為 [RESEARCH_ROADMAP](../RESEARCH_ROADMAP.md)：0 口徑與封存 → 1 PIT 資料 → 2 共同帳務與基準 → 3 核心＋衛星基線 → 4 單機制 → 5 整合 → 6 穩健性／FREEZE → 7 一次性 2026 解封。此檔只提供目前主線位置，避免兩份 roadmap 漂移。
+唯一詳細研究路線為 [RESEARCH_ROADMAP](../RESEARCH_ROADMAP.md)，已於2026-11-06列R0–R8的目標、交付與驗收。已確認本金USD100,000。
 
-目前停在階段 0；未啟動歷史回測。後續每一批的輸入身份、候選、帳戶、結果及採否記同一任務的 TASK，成果放 RESULTS。
+目前：啟動文件checkpoint完成，R0成本模型與R1資料尚未驗收。費用查核見[US_TRADING_COSTS](../DATA/US_TRADING_COSTS.md)，10bps總摩擦不再是正式預設。原CODEX_INPUT保持既有已完成任務原文；本次更新是使用者的口徑決定與roadmap，尚非新Codex受理。
+
+後續順序：成本/資料 → 共同帳務及QQQ/SPY → A移植/B配置基線 → 單機制 → 交互 → 穩健性/FREEZE → 2026一次評價 → 另定執行觀察。2026未解封，無回測績效。
