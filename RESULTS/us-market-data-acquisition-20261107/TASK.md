@@ -1,13 +1,15 @@
 # us-market-data-acquisition-20261107
 
 task_id: us-market-data-acquisition-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_REMOTE_MATCH
 executor: C_AIStock_11
 writer: C_AIStock_11
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 39951e4df4a5d683c2eb8adeee5c630e574ffdb3
+accepted_at: 2026-11-06T17:27:28Z
 completion_sha: null
 predecessor: us-free-universe-research-20261106 (BLOCKED; writer_stopped=true)
 repo: WCDAI-0319/004_AI_Stock_US
