@@ -4,3 +4,4 @@
 - [富邦費用、ETF 來源驗收與合成帳務](us-cost-data-baseline-20261106/REPORT.md)
 - [免費美股全市場資料驗收](us-free-universe-research-20261106/REPORT.md)
 - [美股全市場歷史資料取得與准入](us-market-data-acquisition-20261107/REPORT.md)
+- [免費歷史日線與 QQQ／SPY 代理基準](us-free-ohlcv-proxy-and-universe-20261107/REPORT.md)

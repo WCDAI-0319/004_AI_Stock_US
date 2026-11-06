@@ -1,13 +1,13 @@
 # us-free-ohlcv-proxy-and-universe-20261107
 
 task_id: us-free-ohlcv-proxy-and-universe-20261107
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 predecessor: us-market-data-acquisition-20261107 (BLOCKED, writer_stopped=true)
@@ -18,6 +18,17 @@ accepted_input_blob_sha: 886fb6ace9fba610a6470f9e972cd542c6650ef1
 accepted_at: 2026-11-06T18:40:55Z
 observed_configuration: UNKNOWN
 completion_sha: null
+report_blob_sha: cdf577b6f55d6fcf018e1d25cb10a1ff39fce007
+stopped_at: 2026-11-06T18:49:10Z
+data_evaluation_executed: true
+proxy_stage: PASS
+research_executed: true
+backtest_executed: true
+backtest_scope: KIBOT_INTERNAL_EVALUATION_PROXY
+formal_performance_admitted: false
+blocker: FREE_FORMAL_OHLCV_AND_FULL_PIT_IDENTITY_NOT_AVAILABLE
+research_2026_used: false
+ci: NOT_RUN
 
 ## 新的使用者授權及終點
 
@@ -46,3 +57,7 @@ completion_sha: null
 - 上層統一在此 AI 選股主對話討論。不得更動原 BLOCKED TASK/REPORT、003 Library 及他 Repo。若沒原生宿主工具，保持 PREPARED_PENDING_NATIVE_ACCEPTANCE，**不可把 GitHub 發布冒充 Codex 已啟動**。
 
 受理證據為指定原 Codex 聊天本輪原生執行。發布端 STATE 尚指前案 BLOCKED，該狀態在 Git bbe5cbe 保存，新工單的 STATE 依本輪實際受理建立。原 Writer 執行同範圍全部工作。
+
+## 實際結果
+
+[報告](REPORT.md) 記錄 12,786 筆下載、兩檔各 10 年的代理日線覆蓋、兩個退市樣本及六個擴大來源的驗收。QQQ／SPY 以相同 USD 100,000 和費用假設實跑 10 組，逐日核帳 22,620 筆。數值與回執保存於忽略區，正式全市場資料仍待本人免費憑證或另有授權的來源。

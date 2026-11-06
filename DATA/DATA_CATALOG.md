@@ -16,3 +16,5 @@
 [Kibot 訪客日線評估](../RESULTS/us-free-universe-research-20261106/REPORT.md) 已核兩檔 2016–2025 的逐年交易日覆蓋，並核兩個退市案例與一個代號變更案例。行情原件僅供本機評估，未准入研究 manifest。QQQ 2020-09-21 與 SPY 2021-12-17 已核發行人分配事件。
 
 [本輪資料取得](../RESULTS/us-market-data-acquisition-20261107/REPORT.md) 將 SPY 2016–2025 與 QQQ 2020–2025 的發行人稅前配息列入 manifest。Kibot 與 AlgoSeek 日線、CTA 公開名錄和 SEC 時鐘目前作本機驗證。
+
+[免費日線續查](../RESULTS/us-free-ohlcv-proxy-and-universe-20261107/REPORT.md) 新驗 VTI、IWM、QQQM、SGOV 及兩個退市切片。QQQ／SPY 日線用於固定買入持有的本機代理回測。完整 OHLCV、全市場歷史身分與可交易場地未正式准入。

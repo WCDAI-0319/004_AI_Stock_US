@@ -1,5 +1,9 @@
 # 目前狀態
 
+2026-11-07，[免費歷史日線與 QQQ／SPY 代理基準](../RESULTS/us-free-ohlcv-proxy-and-universe-20261107/REPORT.md) 已跑 2017–2025 固定買入持有情境，共 10 組、各 2,262 日。擴大取樣取得 6 檔 ETF 和 2 檔退市股票的評估日線。正式行情、全市場當時可交易名單及策略選優仍待驗，2026 資料尚待封存。 [工單狀態](CODEX_JOB_STATE.md)
+
+## 先前里程碑
+
 2026-11-06，使用者已確認富邦美股複委託及 USD 100,000。啟動設計已交付，見 [kickoff 報告](../RESULTS/us-strategy-kickoff-20261105/REPORT.md)。
 
 [富邦費用、ETF 來源與合成帳務報告](../RESULTS/us-cost-data-baseline-20261106/REPORT.md) 已交付。SEC 費率表、富邦公開情境及合成帳務已驗，停在真實輸入決策點：歷史 QQQ／SPY 原始日線尚未准入，個人實收與歷史執行費用仍待核。基準績效 UNKNOWN。實際任務狀態見 [STATE](CODEX_JOB_STATE.md)。
