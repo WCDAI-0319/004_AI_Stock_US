@@ -12,3 +12,5 @@
 2017–2025 監管費率文件可查 [Section 31](SEC_SECTION31_2017_2025.csv)。QQQ／SPY 已做發行人文件抽查與限期日線探查，尚無已准入的原始日線或權益資料。來源及 HTTP 回執見 [R1 報告](../RESULTS/us-cost-data-baseline-20261106/REPORT.md#r1-小切片與准入)。
 
 2025-09-18 至 09-23 的 QQQ／SPY 四日交易日曆與指定配息已核為抽樣證據。日線、富邦實收及全期權益事件仍未驗收。見[行情驗收報告](../RESULTS/us-etf-data-admission-20261106/REPORT.md)。
+
+[Kibot 訪客日線評估](../RESULTS/us-free-universe-research-20261106/REPORT.md) 已核兩檔 2016–2025 的逐年交易日覆蓋，並核兩個退市案例與一個代號變更案例。行情原件僅供本機評估，未准入研究 manifest。QQQ 2020-09-21 與 SPY 2021-12-17 已核發行人分配事件。
