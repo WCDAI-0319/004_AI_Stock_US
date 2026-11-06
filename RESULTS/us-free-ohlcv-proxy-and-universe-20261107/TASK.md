@@ -1,19 +1,22 @@
 # us-free-ohlcv-proxy-and-universe-20261107
 
 task_id: us-free-ohlcv-proxy-and-universe-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
-native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+writer_stopped: false
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 predecessor: us-market-data-acquisition-20261107 (BLOCKED, writer_stopped=true)
 report_path: RESULTS/us-free-ohlcv-proxy-and-universe-20261107/REPORT.md
 work_class: L3
 requested_main_profile: SOL_HIGH
+accepted_input_blob_sha: 886fb6ace9fba610a6470f9e972cd542c6650ef1
+accepted_at: 2026-11-06T18:40:55Z
+observed_configuration: UNKNOWN
 completion_sha: null
 
 ## 新的使用者授權及終點
@@ -41,3 +44,5 @@ completion_sha: null
 - 取得 2017–2025 真正可用之免費 proxy 後**立即做 QQQ/SPY 或相容的有限 universe 日線資料輸入及 $100,000 同成本基線可行性檢查**（允許 benchmark 模型的 proxy result，以免卡在 full PIT）並繼續廣搜 all-stocks/ETFs。先完成獨立可作的工作，不把當下發現的 partial result 立即視作整件 COMPLETE。
 - 最後在本 TASK、REPORT、STATE 保存實驗、免費來源的最佳組合與**無法合法免費取得的確定界線**；只有真正因獨立資料權限／登入 user action 缺口才 BLOCKED，不能無限循環重查相同失敗 URL。若全部來源都不可用，列至少三個已實際核過的新來源、網路/權利/範圍精確失敗原因、下一個具體免費方案，而非僅「需要資料」。
 - 上層統一在此 AI 選股主對話討論。不得更動原 BLOCKED TASK/REPORT、003 Library 及他 Repo。若沒原生宿主工具，保持 PREPARED_PENDING_NATIVE_ACCEPTANCE，**不可把 GitHub 發布冒充 Codex 已啟動**。
+
+受理證據為指定原 Codex 聊天本輪原生執行。發布端 STATE 尚指前案 BLOCKED，該狀態在 Git bbe5cbe 保存，新工單的 STATE 依本輪實際受理建立。原 Writer 執行同範圍全部工作。
