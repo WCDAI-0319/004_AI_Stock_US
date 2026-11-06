@@ -25,7 +25,9 @@ recommended_main_work_class: L3
 research_executed: false
 backtest_executed: false
 research_2026_used: false
-ci: NOT_RUN
+ci: PASS
+ci_sha: 384dcb684e86a87c72ef9d15e5d8625e708dbaf8
+ci_run_id: 42158559887
 
 C_AIStock_11 已於指定 Codex 聊天核對並受理已發布 INPUT。前任務 us-etf-data-admission-20261106 為 BLOCKED 且 Writer 已停止；其已受理 INPUT 與成果留存 Git 歷史。詳細任務見 INPUT 與 TASK。
 
