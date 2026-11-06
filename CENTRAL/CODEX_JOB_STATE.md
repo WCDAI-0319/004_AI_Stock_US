@@ -24,7 +24,9 @@ report_path: RESULTS/us-market-data-acquisition-20261107/REPORT.md
 recommended_main_work_class: L3
 research_executed: false
 backtest_executed: false
-ci: NOT_RUN
+ci: PASS
+ci_sha: 8c6168a9dfb0f35ce11aa407c772ff0b79fbbfca
+ci_run_id: 42263542618
 
 C_AIStock_11 已在指定對話原生受理。使用者授權合法取得資料（不含付款、侵權、繞過認證、憑證分享、實盤），結果與決策回到本 AI 選股對話。
 
