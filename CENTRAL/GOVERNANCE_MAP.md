@@ -15,6 +15,6 @@
 | 資料授權、PIT、來源身份 | [DATA_CATALOG](../DATA/DATA_CATALOG.md)、[PROJECT_DATA_TRUST_POLICY](../DATA/PROJECT_DATA_TRUST_POLICY.md)、[SOURCE_MANIFEST](../DATA/SOURCE_MANIFEST.json) | 研究來源未驗收 |
 | 2026 封存與解封 | [2026_SEAL_POLICY](../DATA/2026_SEAL_POLICY.md) | 政策已定；資料封存尚未完成 |
 | 模型版本與研究結果 | [LATEST_MODEL](../MODEL/LATEST_MODEL.md)、[RESEARCH_INDEX](../RESULTS/RESEARCH_INDEX.md) | 無定版模型或回測 |
-| 工具、檢查、CI | [tools](../tools/README.md)、[tests](../tests/README.md)、[.github](../.github/README.md) | 基本治理檢查與合成測試已建立；CI 執行狀態另核 |
+| 工具、檢查、CI | [tools](../tools/README.md)、[routing_guard](../tools/routing_guard.py)、[tests](../tests/README.md)、[.github](../.github/README.md) | 新增唯讀 reuse/spawn 前置判斷及合成回歸；原生宿主自動啟動尚未接線；CI 另核 |
 
 這是責任與規則映射，不是宿主的執行證據。沒有 native agent 清單、followup/spawn 與 completion 回執前，不能宣稱 Agent 重用效果已通過驗收。現行 INPUT/STATE/TASK 的原生受理與進度不因本次治理修訂更動。
