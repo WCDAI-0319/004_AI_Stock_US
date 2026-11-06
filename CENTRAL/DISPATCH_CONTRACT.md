@@ -4,7 +4,7 @@
 
 任務發布前定唯一 `task_id`、可讀／可寫範圍、目標、驗收、資料限制、主要 Writer 與輸出位置。發布物為 `CODEX_INPUT.md`、初始 `CODEX_JOB_STATE.md` 和 `RESULTS/<task-id>/TASK.md`；三者使用同一身份。已發布 INPUT 保持固定，後來的要求先核原任務狀態，不能原地把新目標寫成原授權。只有前任務真實停止或明確取消，才能發布相衝突的新任務。
 
-目前 `us-strategy-kickoff-20261105` 的真實狀態以現行 STATE 和同 TASK 為準；本文件修訂不改其發布、受理或完成欄位。沒有宿主回執便不能把 `PUBLISHED_NOT_ADMITTED` 升為 RUNNING。
+目前任務身分與真實狀態只以現行 STATE 和同 TASK 為準（含正在執行的 `us-market-data-acquisition-20261107`）；本治理修訂不追認、不改寫其已接受的 INPUT、runtime 快照或原生受理紀錄。沒有宿主回執便不能把 `PUBLISHED_NOT_ADMITTED` 升為 RUNNING。
 
 ## 接手與共享工作
 
@@ -16,4 +16,19 @@
 
 明確區分：發布、原生受理、實質計算、成果檔、測試、CI、研究結論與正式策略定版。任何一層 UNKNOWN 不能被後一層敘述填補。CI 若未跑記 `NOT_RUN`；資料查詢受阻記來源、時間、錯誤和受影響欄位，不把缺失填零。任務完成或中止時，STATE 和原 TASK 一起記最終狀態、Writer 是否停止及可核對的成果 SHA；未達目標保留負結果，不改名成成功。
 
-004 的 kickoff 建議配置見 [AI_RUNTIME_LEVELS](AI_RUNTIME_LEVELS.json)；工作程序的人工選擇見 [SKILL_ROUTING_POLICY](SKILL_ROUTING_POLICY.json)。兩者都不自動派工。任務文件中的建議配置不能取代宿主實際觀測；不得從其他專案的配置或 receipt 推導本案授權。
+## AI Routing、Agent 重用與原生回執（新工單必行）
+
+[AI_RUNTIME_LEVELS](AI_RUNTIME_LEVELS.json) 是唯一工作等級／模型請求配置來源，L1–L5 按明示 `work_class` 分級、L4/L5 需具體理由，L6 Astra/xhigh 封印，必須逐 task/subtask/scope 由使用者明確批准；[SKILL_ROUTING_POLICY](SKILL_ROUTING_POLICY.json) 只選程序，不得改模型等級。主 Agent 的已接受配置不因子任務升級。無 work_class 或衝突時先補分類／FAIL CLOSED。已受理工單沿當時配置快照續行，不由新 JSON 熱切換。
+
+1. 先讀當前 TASK、已完成證據及手上可用 Agent（主 Agent、既有子 Agent／原 Codex thread），用一份小表決定哪些可複用，無須為單步工作建立新任務或 Agent。切工先查依賴、共享讀檔及相同寫入範圍，同 scope 只允許一名 Writer／帳務計算者；同級小工作合包。
+2. **重用優先**：查 Agent 的真實 ID、宿主 idle/completed、前工作已保存、上下文與 repo read/write scope、原接受的完整 requested_configuration（profile/model/reasoning）及 mapping snapshot。全部相容者先用宿主 `followup_task` 重用；只有真無適任者、配置不能調整、並行工作或隔離必要時才允許 `spawn_agent`。單憑「同 L 等級」或 profile 名稱，不視為相容。跨 003/004 不自動共享 Writer／權限。
+3. 新 spawn 前同 TASK 記 `reuse_decision`（列已核 Agent、狀態與相容結果）、`spawn_reason`、task/subtask、工作範圍、完整 requested 配置及成本／重讀考量。宿主 Agent 清單不可查、狀態 UNKNOWN 或配置無法證明時標 `BLOCKED_NATIVE` 或交人工查證，**不得盲目 spawn**。不強制單等級只有一個 Agent；真正獨立工作可以並行。
+4. `followup_task`／`spawn_agent` 必須是宿主真實可用工具，由主 Agent 提供原生 tool、完整 arguments、實際 ID、receipt、thread／時間及完成事件的證據。文件發布、packet、Git commit、CI PASS、建議模型、同名 Agent 均不代表已受理、執行或觀測到模型。沒有原生工具則記 `BLOCKED_NATIVE`，不可假稱工作已下派。
+5. 原生完成事件與內容驗證分開：回收者核 sender、task/subtask、完成內容、保存位置、測試及採納／拒絕理由。重複事件不得當作新工作成果；失敗及 UNKNOWN 不改 ID 繞過重試限制。request／observed model 和 tokens 只依實際回執填寫，否則 UNKNOWN。
+6. 004 目前 **routing 政策已定義，automatic_routing_enabled 仍為 false**，因宿主 adapter 尚未完成原生驗收。此旗標不免除新工單的分類、重用決策與回執責任，也不能宣稱自動派工已部署。舊工單已接受的配置和真實狀態保持不變。
+
+**職責／討論集中**：004 主 Agent/Codex 負責執行與證據；跨專案的重大取捨與新權限由 AI 選股本主對話集中討論及派工。無付款、帳號、密鑰、權限、服務或 LIVE 的隱含授權，不沿用 003 的原生 receipt 或任務身分。
+
+## 故障與最小恢復
+
+原生接受／回執未確定時，先用相同 task／thread 唯讀核對，不能重派一個同級 Agent 來「修」不確定性。真正停止後新工單須另立身份，保存前案 BLOCKED／STOPPED 歷史；已跑中的原生工單不因治理文件修改被重置。先修能獨立交付的差異；有實質權限／合法來源阻擋則帶證據回主對話，不能無限輪詢或重送。
