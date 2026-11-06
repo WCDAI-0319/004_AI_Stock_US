@@ -28,7 +28,9 @@ backtest_scope: KIBOT_INTERNAL_EVALUATION_PROXY
 formal_performance_admitted: false
 blocker: FREE_FORMAL_OHLCV_AND_FULL_PIT_IDENTITY_NOT_AVAILABLE
 research_2026_used: false
-ci: NOT_RUN
+ci: PASS
+ci_sha: 1fe49bce54d92dd39b7c988847072e037433edfb
+ci_run_id: 42274220947
 
 ## 新的使用者授權及終點
 
@@ -61,3 +63,5 @@ ci: NOT_RUN
 ## 實際結果
 
 [報告](REPORT.md) 記錄 12,786 筆下載、兩檔各 10 年的代理日線覆蓋、兩個退市樣本及六個擴大來源的驗收。QQQ／SPY 以相同 USD 100,000 和費用假設實跑 10 組，逐日核帳 22,620 筆。數值與回執保存於忽略區，正式全市場資料仍待本人免費憑證或另有授權的來源。
+
+本機 19 項測試及治理檢查通過，原始日線八檔 SHA-256 和重跑結果皆與回執一致。成果提交的 [GitHub Actions](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42274220947) 通過，CI 不讀本機受限制行情。

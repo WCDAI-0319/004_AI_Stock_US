@@ -30,7 +30,9 @@ backtest_scope: KIBOT_INTERNAL_EVALUATION_PROXY
 formal_performance_admitted: false
 blocker: FREE_FORMAL_OHLCV_AND_FULL_PIT_IDENTITY_NOT_AVAILABLE
 research_2026_used: false
-ci: NOT_RUN
+ci: PASS
+ci_sha: 1fe49bce54d92dd39b7c988847072e037433edfb
+ci_run_id: 42274220947
 
 由 C_AIStock_11 在已發布的指定 Codex 聊天受理。前案 us-market-data-acquisition-20261107 的 BLOCKED 狀態留存於 Git bbe5cbe，原 TASK、REPORT 與 CI 維持原證據。
 
