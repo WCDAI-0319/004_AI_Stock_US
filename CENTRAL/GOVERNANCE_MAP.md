@@ -12,7 +12,7 @@
 | 模型與工作類別 | [AI_RUNTIME_LEVELS](AI_RUNTIME_LEVELS.json) | L1–L6 規則已補；既有接受快照不熱切換；宿主自動 routing 仍未驗 |
 | 程序選擇／重用 | [SKILL_ROUTING_POLICY](SKILL_ROUTING_POLICY.json)、[SKILLS](../SKILLS/PROCEDURES.md) | 明示類別、重用優先、spawn 留證；仍非自動註冊技能 |
 | 執行環境版本 | [RUNTIME_VERSIONS](RUNTIME_VERSIONS.json) | 2026-11-05 本地已觀測，非依賴鎖或 CI 結果 |
-| 資料授權、PIT、來源身份 | [DATA_CATALOG](../DATA/DATA_CATALOG.md)、[PROJECT_DATA_TRUST_POLICY](../DATA/PROJECT_DATA_TRUST_POLICY.md)、[SOURCE_MANIFEST](../DATA/SOURCE_MANIFEST.json) | 研究來源未驗收 |
+| 資料授權、PIT、來源身份及三級驗收 | [DATA_CATALOG](../DATA/DATA_CATALOG.md)、[PROJECT_DATA_TRUST_POLICY](../DATA/PROJECT_DATA_TRUST_POLICY.md)、[SOURCE_MANIFEST](../DATA/SOURCE_MANIFEST.json) | 探索允許具名代理與缺口；定版檢驗材料性；LIVE 獨立驗，來源正式准入依證據 |
 | 2026 封存與解封 | [2026_SEAL_POLICY](../DATA/2026_SEAL_POLICY.md) | 政策已定；資料封存尚未完成 |
 | 模型版本與研究結果 | [LATEST_MODEL](../MODEL/LATEST_MODEL.md)、[RESEARCH_INDEX](../RESULTS/RESEARCH_INDEX.md) | 無定版模型或回測 |
 | 工具、檢查、CI | [tools](../tools/README.md)、[routing_guard](../tools/routing_guard.py)、[tests](../tests/README.md)、[.github](../.github/README.md) | 新增唯讀 reuse/spawn 前置判斷及合成回歸；原生宿主自動啟動尚未接線；CI 另核 |
