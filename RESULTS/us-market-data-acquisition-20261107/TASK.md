@@ -1,16 +1,20 @@
 # us-market-data-acquisition-20261107
 
 task_id: us-market-data-acquisition-20261107
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_REMOTE_MATCH
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 accepted_input_blob_sha: 39951e4df4a5d683c2eb8adeee5c630e574ffdb3
 accepted_at: 2026-11-06T17:27:28Z
 completion_sha: null
+report_blob_sha: f17105b923866969e916f060ccc46ecbb5961a83
+stopped_at: 2026-11-06T17:38:29Z
+data_evaluation_executed: true
+blocker: AUTHORIZED_FULL_OHLCV_AND_PIT_SECURITY_MASTER_UNAVAILABLE
 predecessor: us-free-universe-research-20261106 (BLOCKED; writer_stopped=true)
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
@@ -30,3 +34,5 @@ branch: main
 
 ## Deliverable / acceptance
 RESULTS/us-market-data-acquisition-20261107/REPORT.md：來源候選對照表、至少一個已實測資料載點與原始切片的可驗證證據（若全部失敗列逐源錯誤）、覆蓋/權利/缺漏交叉矩陣、合格/代理/拒用分級、最小可實行全市場方案及估算缺口。DATA manifest 與測試、Git commit/CI 分列；最終同步 STATE 和 TASK、回報供本主對話討論。禁止只回「需要數據」。停止僅在確實無合法可獲來源或需使用者金錢/登入批准時。
+
+已實測公開 CTA、AlgoSeek、Kibot、SEC 與發行人來源。SPY 40 筆及 QQQ 25 筆稅前配息正式准入；全期 OHLCV、全市場歷史證券主檔未准入。依同任務 REPORT.md 接續。

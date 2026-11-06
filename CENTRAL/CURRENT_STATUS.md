@@ -7,3 +7,5 @@
 [續接行情驗收與基準工單](../RESULTS/us-etf-data-admission-20261106/TASK.md) 已由 C_AIStock_11 受理並停在第一關。已核 2025 年四個交易日與 QQQ／SPY 發行人配息，尚缺八筆合法未調整日線。2017 起始端、全期及富邦基準待資料驗收。見[本輪查核報告](../RESULTS/us-etf-data-admission-20261106/REPORT.md)。
 
 [免費全市場資料查核](../RESULTS/us-free-universe-research-20261106/REPORT.md) 已取得並核對 QQQ／SPY 的 2016–2025 評估日線，每檔 2,514 筆交易日無缺。八筆收盤均與獨立申報值不同，正式價量與全市場 PIT 名單仍未准入。富邦基準待跑，2026 尚未完成封存。
+
+[美股歷史資料取得與准入](../RESULTS/us-market-data-acquisition-20261107/REPORT.md) 已取得新的 CTA 歷史驗證來源、AlgoSeek 教材日線及 SEC 歷史申報時鐘。SPY 40 筆與 QQQ 25 筆配息元件入 manifest。全期可成交行情、全市場歷史名單及富邦基準仍待完成。

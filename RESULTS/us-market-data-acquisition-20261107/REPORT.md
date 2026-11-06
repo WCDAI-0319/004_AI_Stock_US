@@ -1,0 +1,41 @@
+# 004 美股歷史資料取得與准入
+
+本輪取得三種可重現的成果：正式准入 SPY／QQQ 的發行人配息元件，取得 CTA 公開歷史證券與日結樣本，以及取得 AlgoSeek 教材的 2017–2021 S&P 500 日線用作隔離驗證。市場價量與全市場當時可投資名單仍未准入，富邦 USD 100,000 基準未執行。原工單 `us-market-data-acquisition-20261107`、Writer `C_AIStock_11` 與已發布 INPUT 維持同一身分。
+
+## 可正式使用的發行人配息
+
+| 標的 | 依除息日範圍 | 筆數 | 本機正規化 SHA-256 |
+|---|---|---:|---|
+| SPY | 2016-03-18 至 2025-12-19 | 40，每年 4 筆 | `3a5599025393b5e4e81feddffef0c8b082c841df5b5c8e6bc3a562a2f09553fd` |
+| QQQ | 2020-03-23 至 2025-12-22 | 25，2023 年 5 筆，其餘每年 4 筆 | `656b5b14e980817505ca5197d111d067904acfb38bf9016d22563db0982adde6` |
+
+SPY 以 State Street 歷史表 `dividend` 中的 ticker／CUSIP `SPY/78462F103` 過濾。QQQ 使用 Invesco 2020 至 2025 六個 1099 工作簿的 `Primary ICI Report`，由 `QQQ/46090E103` 綁定，第 G/H/I/J 欄分別是名冊、除息、發行人付款和每股總額。QQQ 浮點表示按發行人每股五位小數正規化。檢查兩檔除息日在已核交易日曆、同檔無重複、金額大於零且除息 ≤ 名冊 ≤ 付款。另核既有 QQQ 2025-09-22 及 SPY 2021-12-17 金額。兩檔的來源 URL、取得 UTC、來源與本機 CSV SHA-256 均記在 [manifest](../../DATA/SOURCE_MANIFEST.json)。原始與衍生資料留本機忽略區。[State Street 工作簿](https://www.ssga.com/library-content/products/fund-data/etfs/us/spdr-etf-historical-distributions.xlsx) · [Invesco 稅務資料](https://www.invesco.com/us/en/accounts/tax-center/etf-tax-center.html)
+
+SPY 2025-12-19 除息、發行人 2026-01-30 付款，須按 2025 年權利分列年末應收。券商實收日、淨額及稅另取證。QQQ 尚缺 2017–2019 逐次配息原件，2016 暖機尚缺同等證據。已找到 QQQ 2018-06-04 更換 CUSIP 的發行人公告及早期公開說明書；配息規則和年度總額不能替代逐筆。2025-12-19 結構轉換也應保留獨立事件，避免把同一標的誤作退市重掛。[QQQ 2018 變更申報](https://www.sec.gov/Archives/edgar/data/1067839/000119312518179684/d593862d497.htm) · [QQQ 2017–2019 公開說明書](https://www.sec.gov/Archives/edgar/data/1067839/000119312520018563/d835635d485bpos.htm) · [Invesco 2025 結構轉換](https://www.invesco.com/qqq-etf/en/market-outlook/whats-new-about-qqq.html)
+
+## 行情、身份與財報的實測
+
+| 來源與權限 | 實測 | 分級及缺口 |
+|---|---|---|
+| CTA Tape A/B 官方匿名名錄 | 2025-09-18、19、22、23 HTTP 200，分別 6,698、6,697、6,700、6,707 資料列。SPY 在四檔均有，QQQ 在四檔均無。2025-12-31 另驗 200，2016-01-04 同類名錄 404。 | 官方欄位驗證。覆蓋 Tape A/B。名錄沒有 OHLCV，不能以每列當作可交易普通股或 ETF。正式批次留存和研究適用權待確認。[CTA 名錄](https://www.ctaplan.com/symbol-file) |
+| CTA Tape A/B 官方匿名日結 | 2016-01-04 HTTP 200，完整回應 12,778,038 bytes，SHA-256 `0e05f3a8a1e5421e5e91978b55542e39211249551dd692c6e140f77c271470b5`。2022 與 2025 另有日期回 200，較大回應僅做部分讀取。 | 公開驗證來源。分合併及參與市場，日結有多版本，合併摘要無開盤，成交量可能隨盤後版本更新。未取得 Tape C 同等免費歷史來源。[CTA 日結](https://www.ctaplan.com/files) · [CTS 規格](https://www.ctaplan.com/publicdocs/ctaplan/notifications/trader-update/cts%20output%20spec%20v%2076a_042215.pdf) · [Tape C](https://utpplan.com/) |
+| AlgoSeek 教材日線，免帳戶 | HTTP 200，2017-01-03 至 2021-12-31，635,703 列、1,259 個日期、638 個代號、629 個證券 ID，`date + sec_id` 重複 0。QQQ／SPY 0 筆。 | 教材下載有具名授權，AlgoSeek 保有權利，成果引用必須署名。僅隔離資料驗證。全期少 2022–2025 的 1,003 個交易日及 2016 暖機，另缺全市場 ETF、歷史可投資名單及下市事件。[教材授權與資料](https://github.com/stefan-jansen/machine-learning-for-trading/blob/91c903e71c1d0f1b9015f18551fadbb60bcad132/data/README.md#attribution) |
+| Kibot 訪客日線 | 新取 RUSS、CTRU、MTNB、META、METV 樣本，另實測 RUSL 無資料。原始未調整參數與回應 SHA 在本機回執。 | 本機評估代理。訪客權限與日線末筆定義見前案，缺席行情不得視為無交易。以穩定證券身分及有效日期解代號衝突。[訪客使用說明](https://www.kibot.com/api/api-overview.html) · [價格口徑](https://www.kibot.com/quality/data-comparison.html) |
+| NYSE Arca ETF 日結和證券主檔 | 唯讀實測日結 2019-10-07、08 各回 200。FLSA 分別 1 股、2 股，另有 82／83 筆總量欄空白。2024-12-02、03 的證券主檔各有 11,152／11,158 列。 | 官方範例。日結無開盤，且可用範例是兩日。流動性及缺值測試應保持 1 股、2 股及空白的差別。原檔僅在記憶體查核。[NYSE Arca 日結範例](https://ftp.nyse.com/Reference%20Data%20Samples/NYSE%20ARCA%20EOD%20ETF%20REPORT/) · [NYSE 證券主檔範例](https://ftp.nyse.com/Reference%20Data%20Samples/NYSE%20GROUP%20SECURITY%20MASTER/) |
+| Cboe DataShop Equity EOD Summary | 2016 範例 HTTP 200，753 bytes，SHA-256 `23ff4e0bdc0394b3c46c19360a1e954faa46c6beea79853009d691f61c153fed`，主檔 1 筆 2016-06-01，附檔 16 筆 2020-02-19，均無 QQQ／SPY。 | 評估樣本。正式產品自 2010 年提供合併正常時段價量，需另授權。樣本用途受網站條款約束。[Cboe 產品](https://datashop.cboe.com/equity-eod-summary) · [條款](https://www.cboe.com/terms) |
+| SEC 公開財報和申報 API | SEC 2017 Q1、2025 Q3 財報 ZIP 與 2022 Q4 master.idx 直接 HTTP 403。獨立官方 `data.sec.gov/submissions` HTTP 200，按 accession 驗到 AAPL 10-Q 及 META、TWTR、SIVB 8-K 共四筆。 | 官方申報時鐘已驗，財報批次和完整 PIT 面板仍缺。接受時間和申報日期、首次公開時間須分列。AAPL 2017-08-02 16:31:28 美東才接受，不能進當日盤前；TWTR 接受與 filing date 也不同。[SEC API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) · [AAPL 原申報](https://www.sec.gov/Archives/edgar/data/320193/000032019317000009/0000320193-17-000009-index.html) |
+
+CTA 2025-09-19、22、23 的 SPY 合併收盤與原工單獨立申報值相符，09-18 不符。09-18 差額恰等於 SPY 隔日稅前股利 USD 1.831114，支持除息參考價假說，仍須解碼當日日結版本才能確認原因。09-18 日結原件 HTTP 200、37,280,342 bytes，SHA-256 為 `a04280c52f6172e5ab02a564e750f055eb5171ba5cdbe525b02922002de4b416`。用舊檔 `Con_EOD` 文字標記未命中 SPY，這一筆暫無完成解碼。不得把這個欄位一律當原始收盤或事後反推整段價位。四個名錄檔全檔雜湊保存在本機回執。09-18 為 `6a94ffae4e28a9731c7c883ff74d2c48b23fa6aa22777d2cf9317cdb88c31782`，09-19 為 `88126f1bae10a9c2c1399b72bc0a841e93b02a92a75771dab9c87190bf1ce063`。[欄位規格](https://www.ctaplan.com/publicdocs/ctaplan/CTA_Symbol_File_Specification.pdf) · [前輪獨立收盤](../us-free-universe-research-20261106/REPORT.md#第一關兩檔日線與獨立收盤)
+
+AlgoSeek 本機檔 SHA-256 `137d6ebf613a8f6892dd271aebfe70af6a881f3c2439fb8c7bd79a3a67580688`，於 2026-11-06 17:32:34 UTC 取得。用 DuckDB 掃描五年，44,490 列缺價格或 O/C 落在 H/L 之外，約 7.0%。個別檢查 11 列價欄空白，42,345 列開盤出界，2,268 列收盤出界，類別有重疊。6 列成交量空白或非正值。AAPL 拆股前後尺度相容於未調整價格，但全檔價格構造及成交時段仍未驗。15 個代號對應多個證券 ID，24 個證券 ID 曾對應多個代號，驗證必須以 `date + sec_id` 及事件為主。以本機覆核指定固定版本，可重現 1,259 個日期與各列檢查。[固定版 Parquet](https://raw.githubusercontent.com/stefan-jansen/machine-learning-for-trading/91c903e71c1d0f1b9015f18551fadbb60bcad132/data/equities/market/sp500/daily_bars.parquet)
+
+Kibot RUSS 2020-03-23 至 27 為 5 筆，最後交易日與發行人公告相符。CTRU 2022-07-21 至 26 為 4 筆。其停止交易、贖回及法律下市分別是 07-27、07-29、08-15。RUSL 的 2022-03-07 至 21 查詢 HTTP 200，內容為 `405 Data Not Found`，而發行人公告 03-11 正常交易結束後才停止交易。因此三個有事件證據的下市 ETF 中兩個可取、一個無資料。MTNB 2024-08-26 至 09-05 有 5 筆，缺席區間與停牌、反向拆股後復牌相容。META 和 METV 在 2022-01-26 至 02-03 各有 7 筆相同日期，價量 0 筆完全相同。Roundhill 原用 META，01-31 改 METV，Meta Platforms 股票 06-09 才由 FB 改 META。這段不可只按 ticker 或以最新名稱回填。[RUSS 公告](https://www.direxion.com/uploads/Direxion-Changes-Objectives-Of-Ten-Leveraged-Funds-To-Address-Extreme-Market-Conditions.pdf) · [RUSL 公告](https://www.direxion.com/uploads/RUSL-to-Eliminate-Exposure-Through-March-18-2022.pdf) · [CTRU 下市決定](https://www.sec.gov/Archives/edgar/data/1579982/000141783522000059/delistingdetermination.txt) · [MTNB 申報](https://www.sec.gov/Archives/edgar/data/1582554/000164117225006696/formars.pdf) · [Roundhill 公告](https://www.sec.gov/Archives/edgar/data/1683471/000089418922000256/meta497etickerchange.htm) · [Meta 公告](https://www.sec.gov/Archives/edgar/data/1326801/000132680122000070/may312022-exhibit991.htm)
+
+本機 `DATA/local/us-market-data-acquisition-20261107/` 有 `receipts.json`、`identity-receipts.json`、`fundamental-and-distribution-receipts.json`、`qqq-issuer-receipts.json`、`cta-evaluation-receipts.json`、`algoseek-receipt.json`。每個回執記 URL、UTC、HTTP 與可得的 SHA-256。可對回執公開 URL 使用 `curl.exe --fail --location --output <local_file> <url>`，再用 `Get-FileHash -Algorithm SHA256 <local_file>` 查身份。Kibot URL 按其訪客文件附公開訪客參數；CTA 名錄的檔名為 `CTA.Symbol.File.YYYYMMDD.csv`，EOD 為 `CTA.Summary.EODSUM.YYYYMMDD.csv`。來源原件與本機驗收資料皆未提交 Git。
+
+## 接續全市場的最小組合
+
+1. **本機基準先行**。以已授權 Tiingo Starter 或 Alpaca Basic 歷史 SIP 取得 QQQ/SPY 的 2016–2025 原始日線。先對照已核的收盤、CTA 日結版本、交易時段和量的口徑，並補 QQQ 2017–2019 逐筆配息及拆股記錄。Tiingo Starter 官方列 USD 0、每月 500 個不同代號，需 token，適合先取兩檔。全數通過後按已定富邦公開牌告、USD 100,000、券商未知項目分列後跑基準。[Tiingo 方案](https://www.tiingo.com/pricing) · [Tiingo 日線](https://www.tiingo.com/documentation/end-of-day) · [Alpaca 歷史 SIP](https://docs.alpaca.markets/us/docs/market-data-faq#historical-data)
+2. **全市場價量與身份一起驗**。若同意雲端研究，QuantConnect Free 有歷史日線及 Security Master，可先驗兩檔及上述低流動性、換碼、退市案例。原始行情限平台內用，允許輸出策略程式和績效摘要，仍要核對各年 ETF 覆蓋和富邦帳務。如需行情在本機，需具合法本機留存權的 A/B/C 日線與逐日主檔。Alpha Vantage 歷史 LISTING_STATUS 是免費需 token 的分母候選，仍須驗各交易所、退市及證券 ID。SEC accession 時鐘及交易所／發行人公司行動用作獨立驗證。以逐年每所、每類別的可投資證券日作分母。現階段分母未知，不能由 638 個樣本代號推估全市場覆蓋。[QuantConnect 免費方案](https://www.quantconnect.com/docs/v2/cloud-platform/organizations/tier-features) · [Security Master](https://www.quantconnect.com/data/quantconnect-us-equity-security-master) · [平台條款](https://www.quantconnect.com/terms/) · [Alpha Vantage 名單](https://www.alphavantage.co/documentation/#listing-status) · [NYSE Daily TAQ 授權來源](https://www.nyse.com/market-data/historical)
+
+正式 manifest 僅新增兩組發行人稅前配息資料。正式 OHLCV、全市場名單、全期公司行動和富邦帳務仍缺。2026 價量未下載或投入研究，未封存。搜尋摘要偶帶當期資訊，沒有進計算。無正式績效或策略定版。本輪停止在取得有授權的日線與歷史名單入口，C_AIStock_11 可沿同工單續驗。
