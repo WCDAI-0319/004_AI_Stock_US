@@ -1,21 +1,25 @@
-# 004 美股全市場歷史資料取得與准入
+# 004 免費美股＋ETF 歷史行情取得｜延續同一 Codex
 
-task_id: us-market-data-acquisition-20261107
+task_id: us-free-ohlcv-proxy-and-universe-20261107
 repo: WCDAI-0319/004_AI_Stock_US
+branch: main
 target_branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
 publication_status: PUBLISHED_NOT_ADMITTED
 native_codex_started: false
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-task_path: RESULTS/us-market-data-acquisition-20261107/TASK.md
-report_path: RESULTS/us-market-data-acquisition-20261107/REPORT.md
+task_path: RESULTS/us-free-ohlcv-proxy-and-universe-20261107/TASK.md
+report_path: RESULTS/us-free-ohlcv-proxy-and-universe-20261107/REPORT.md
+work_class: L3
 recommended_main_work_class: L3
+requested_main_profile: SOL_HIGH
+predecessor_task_id: us-market-data-acquisition-20261107
 
-使用者已批准：由同一個 004 Codex 執行者自主尋找並取得合法可用的資料，所有決策、重大取捨及成果回到 AI 選股本主對話討論；原 Codex 對話沿用，不另開平行 Writer。前案 us-free-universe-research-20261106 已 BLOCKED 且 writer_stopped=true，保留原 TASK/REPORT/commit/CI，不篡改原受理與結果。
+使用者再次授權 C_AIStock_11 於**原 Codex 會話**持續尋找免費且合法、可實際下載的美股與 ETF 歷史行情，2016 暖機，2017–2025 研究；可下載及保存免費資料於本 Repo DATA/local，不得購買、付款、繞權限、隨意註冊或傳出憑證。前一工單 us-market-data-acquisition-20261107 已 BLOCKED/writer_stopped=true，沿其報告與合法已取得來源繼續，不篡改舊 INPUT/STATE/TASK/CI 歷史。
 
-優先目標是尋找、實測、下載及組合合法的美股＋ETF 歷史資料載點，不是再為 QQQ/SPY 8 筆價差原地停滯。2016 暖機、2017–2025 研究、2026 僅封存。先讀本 INPUT、現 STATE、同 TASK、DATA 政策與前案來源研究，核對 Git HEAD 和單 Writer 身分，記原生受理。執行細節、驗收、權限界線見 TASK。可以並行最多兩個不寫同檔的唯讀資料源查核，主 Writer 決策及整合；資料仍只在 DATA/local 忽略區，不上傳原始供應商資料。
+**重要修正：先有可以跑的代理資料，再追求正式完整全市場**。單一免費來源無法覆蓋全部退市、Ticker identity、PIT 或 2017–2025 股息，不能使可獨立執行的合法狹義 OHLCV 歷史研究停擺；但不能把代理偽稱完整或正式策略績效。須實際試下載、核許可、日期和列數/hash，不只列候選。先核 Stooq 個人使用資料、GitHub Johnbrick123/sp500-data、Hugging Face AmirTrader/YahooFinance、Tiingo $0 免費限制，再補其他新來源；新候選的上游 Yahoo/Tiingo 授權必查，不可只信 MIT 元資料。QuantConnect Free 雲端研究與資料下載非同一能力，完整付費資料及最近一年免費樣本不算解決 2017–2025 的方案。
 
-找到資料即完成合法授權、原始 OHLCV／收盤／成交量與當時名單、退市換碼、權益／PIT 的分級核對；正式不通過可建立隔離研究代理但不能冒充正式績效。可合法實際下載切片即存證並續行適用的 QQQ/SPY 基準前置；通過後自主向 R2/R3 推進。富邦複委託／USD100,000 不變。
+找到可合法研究的資料即進行必要的 QQQ/SPY／較小 universe 日線讀取與 USD100,000 富邦費用情境 proxy baseline，不受完整美股主檔的 Gate 限制；同時繼續蒐集合法免費的所有股票與 ETF 歷史 / delisted / PIT / corporate actions，直到可取得或有可核實的限制。正式採納仍嚴格，2026 不參與調參。本任務具體工作、准入分級、免費禁令及回報見同 TASK。
 
-不授權付款、訂閱、冒用身分、繞過認證/限制、侵害條款、洩漏金鑰及實際交易；若確有必要的授權取捨，將具體候選與成本交回本主對話。完成或阻擋時同步 STATE/TASK，回報實際來源、測試、成果與 CI，不要只回進度文字。
+在原 native Codex 會話受理前，GitHub 只有 PUBLISHED_NOT_ADMITTED，native_started=false。所有實際結果回本 AI 選股主對話；沒有原生回執不可宣稱已啟動、完成或下載。
