@@ -1,8 +1,10 @@
 {
-  "schema": "ai_stock_us.skill_routing.v1",
-  "status": "MANUAL_PROCEDURES_CONFIGURED",
-  "project": "004_AI_Stock_US",
+  "schema": "ai_stock_us.skill_routing.v2",
+  "schema_version": 2,
+  "owner": "CENTRAL/SKILL_ROUTING_POLICY.json",
+  "runtime_owner": "CENTRAL/AI_RUNTIME_LEVELS.json",
   "automatic_routing_enabled": false,
+  "routing_policy_enabled": true,
   "available_project_skills": [],
   "procedures": {
     "planning": "SKILLS/PROCEDURES.md#任務與規劃",
@@ -11,5 +13,29 @@
     "validation": "SKILLS/PROCEDURES.md#驗證與交付",
     "retention": "SKILLS/PROCEDURES.md#保存"
   },
-  "note": "Procedures are manually selected instructions, not registered skills or automatic dispatch."
+  "task_procedures": {
+    "organize": ["planning","retention"],
+    "data_check": ["planning","data","validation"],
+    "research": ["planning","data","research","validation"],
+    "optimize": ["planning","research","validation"],
+    "code": ["planning","validation"],
+    "validate": ["validation"],
+    "release": ["validation","retention"],
+    "cleanup": ["retention"]
+  },
+  "agent_reuse": {
+    "policy": "reuse_first",
+    "decision_order": ["check_existing_agents","verify_idle_or_completed","verify_prior_result_saved","verify_context_and_read_write_scope","compare_exact_requested_configuration_and_mapping","followup_if_compatible","spawn_only_if_no_compatible_reusable_agent"],
+    "spawn_requires": ["reuse_decision","spawn_reason","requested_profile","model","reasoning","scope","native_receipt"],
+    "unknown_state": "BLOCKED_NATIVE_OR_MANUAL_INSPECTION_NO_BLIND_SPAWN"
+  },
+  "jev": {
+    "role": "optional_advisory_only",
+    "max_attempts": 1,
+    "timeout_seconds": 15,
+    "fallback": "deterministic_work_class_mapping",
+    "may_change_authority": false,
+    "may_enable_sealed_profiles": false
+  },
+  "note": "Procedure mapping and reuse policy are mandatory for new 004 work. Actual automatic host dispatch, registered skills and model observations remain unverified/disabled until real native adapter and receipts exist. Reuse 003 concepts, not its task identities or permissions."
 }
