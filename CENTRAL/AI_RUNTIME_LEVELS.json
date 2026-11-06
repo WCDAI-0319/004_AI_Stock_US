@@ -1,10 +1,29 @@
 {
-  "schema": "ai_stock_us.runtime_levels.v1",
-  "status": "ADVISORY_CONFIGURED",
+  "schema": "ai_stock_us.runtime_levels.v2",
+  "schema_version": 2,
+  "owner": "CENTRAL/AI_RUNTIME_LEVELS.json",
   "project": "004_AI_Stock_US",
   "automatic_routing_enabled": false,
+  "routing_policy_enabled": true,
+  "runtime_host_adapter_verified": false,
   "profiles": {
-    "kickoff_l3": {"model": "gpt-6.1-sol", "effort": "high", "scope": "us-strategy-kickoff-20261105"}
+    "LUNA_MEDIUM": {"model":"gpt-6-luna","reasoning":"medium","automatic_eligible":true},
+    "TERRA_MEDIUM": {"model":"gpt-6.1-terra","reasoning":"medium","automatic_eligible":true},
+    "SOL_HIGH": {"model":"gpt-6.1-sol","reasoning":"high","automatic_eligible":true},
+    "SOL_XHIGH": {"model":"gpt-6.1-sol","reasoning":"xhigh","automatic_eligible":true},
+    "SOL_MAX": {"model":"gpt-6.1-sol","reasoning":"max","automatic_eligible":true},
+    "ASTRA_XHIGH": {"model":"gpt-6-astra","reasoning":"xhigh","automatic_eligible":false,"sealed":true}
   },
-  "note": "Requested configuration only; host availability and observed model must be verified separately. Other tasks require their own scope and classification."
+  "work_classes": {
+    "L1": {"profile":"LUNA_MEDIUM","description":"fixed extraction, literal comparison and formatting"},
+    "L2": {"profile":"TERRA_MEDIUM","description":"bounded approved implementation, tests and fixed-method analysis"},
+    "L3": {"profile":"SOL_HIGH","description":"data/PIT/accounting/research integration and material execution"},
+    "L4": {"profile":"SOL_XHIGH","description":"located complex technical debug after ordinary methods fail","reason_required":true},
+    "L5": {"profile":"SOL_MAX","description":"unclear direction, new design, conflicting evidence or major tradeoff","reason_required":true},
+    "L6": {"profile":"ASTRA_XHIGH","description":"sealed; exact user-approved task, scope, mapping and cost required","reason_required":true,"user_approval_required":true}
+  },
+  "classification": "One explicit work_class selects one profile; task kind selects procedure only. Missing/conflicting class fails closed. No profile change is inferred from an existing agent label.",
+  "reused_accepted_config": "Previously accepted runtime snapshots and requested configuration remain immutable; never upgrade or reinterpret in-flight tasks.",
+  "host_truth": "Eligible/requested does not establish host availability, invocation, or observed model. Actual spawn/followup requires native tool evidence. L6 never automatic.",
+  "legacy_kickoff": {"profile":"SOL_HIGH","scope":"us-strategy-kickoff-20261105","note":"Historical intent, not proof of observed runtime"}
 }
