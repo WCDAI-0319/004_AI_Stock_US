@@ -73,3 +73,11 @@ GROUP BY market, instrument_class;
 ```
 
 已核 SQLite 完整性、外鍵、四天同日對照、候選比對及日期截止。22 項本機測試與治理檢查通過。工作狀態與 CI 見 [同工單](TASK.md)。
+
+## 全期授權入口
+
+Massive 股票 Advanced 的公開方案提供 20 年以上歷史行情。以 All Tickers 的歷史日期名錄與同日未調整市場摘要分別抓取，再對照本案的 CTA、NYSE 與 Nasdaq 紀錄。Massive 的歷史名錄反映有效日期，較早期證券分類、上市交易所或 FIGI 可能有空值，且目前的歷史資料會修訂。價格、證券分類、停復牌與公司行動需分別驗收。個人方案資料使用及本機留存依實際權利，方案授權終止後須按供應商條款處理資料。 [方案](https://massive.com/pricing) · [歷史名錄](https://massive.com/knowledge-base/article/does-massive-have-a-downloadable-security-master) · [日線摘要](https://massive.com/docs/rest/stocks/aggregates/daily-market-summary) · [資料條款](https://massive.com/legal/market-data-terms-of-service)
+
+已建 `python -m tools.probe_massive_history`，覆蓋 2016 暖機、2017 起始、AAPL 拆股、FB／META 改碼、SBNY 停退市與 2025 端點。入口先查實際行情授權，再抓取歷史名錄的全部頁面。保存來源回執及逐日期缺欄統計於 Git 忽略的本機資料夾，拒絕 2026 日期與第三方分頁網址。模擬回應驗證了未調整口徑、跨頁計數、缺列保留與日期截止。
+
+實機瀏覽器轉至 Massive 註冊頁，未發現可用的已登入授權。本機未配置 Massive／Polygon 憑證，2017-01-03 的匿名行情請求回 HTTP 401。歷史資料須由有效帳戶與方案開通，完成後才能實測來源口徑與全期覆蓋。既有 004 證據庫繼續用作交叉核對。

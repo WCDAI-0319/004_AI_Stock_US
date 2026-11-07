@@ -18,7 +18,7 @@ report_path: RESULTS/us-complete-market-data-20261107/REPORT.md
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 completion_sha: null
-report_blob_sha: bc61be92714a42c5e7ad03b348a1611f6edce7ef
+report_blob_sha: 094d07accf6d88a7a6a65beff2ce20599ad61f47
 checkpoint_at: 2026-11-07T05:58:09Z
 full_universe_research_ready: false
 formal_blocker: FULL_PERIOD_PIT_LISTINGS_AND_AUTHORIZED_RAW_SIP_OHLCV_UNAVAILABLE
@@ -30,6 +30,8 @@ checkpoint_sha: 92dde03235fb39077f06841b4d02f7cb2473873c
 ## 本輪檢查點
 
 原 C_AIStock_11 受理並完成來源實測及本機可重播證據庫。按原任務保留未達標狀態。已驗 391,199 筆名錄觀測、76,736 筆 CTA 摘要、78 則 UTP 交易狀態，及 734 檔既有缺列的 DoltHub 正量候選。候選行情未准入。全期盤前名錄、穩定識別與生命週期，以及可合法取得且能獨立核對的 A/B/C 未調整日線仍待補。相容新來源到位後沿原工單續接。詳見 [報告](REPORT.md)。
+
+本輪沿原工單核對 Massive 的全期資料規格及使用條款，並完成實機樣本驗收入口。瀏覽器導至註冊，本機無憑證，2017 歷史價量回 HTTP 401。先由有效帳戶開通全期權利，之後用此入口實測並接續全市場驗收。
 
 ## 使用者最終目標（唯一驗收）
 
