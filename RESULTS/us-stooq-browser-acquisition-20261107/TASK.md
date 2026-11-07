@@ -1,7 +1,7 @@
 # us-stooq-browser-acquisition-20261107
 
 task_id: us-stooq-browser-acquisition-20261107
-status: BLOCKED_USER_ACTION
+status: COMPLETE
 publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
@@ -13,20 +13,22 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 accepted_input_blob_sha: 5638799e3033c9103a9e8bcf2b97fae7d9bf28c3
 accepted_at: 2026-11-07T03:04:56Z
 input_blob_sha: 5638799e3033c9103a9e8bcf2b97fae7d9bf28c3
-stage: WAITING_USER_CAPTCHA
+stage: ARCHIVE_VALIDATED
 native_ui_available: true
-stooq_bulk_downloaded: false
+stooq_bulk_downloaded: true
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 completion_sha: null
-report_blob_sha: 3f390cf071cd9f179882abfa4cbd60e86cee692b
-blocker: CAPTCHA_USER_ACTION_REQUIRED
-browser_handoff_preserved: true
-browser_tab_id: 1761416987
-ci: PASS
-ci_sha: f84b3aa2a5be667d8bca988921903b716ea9d30c
-ci_run_id: 42332455668
+report_blob_sha: 5d4aff561f3210cc6c17b950eb49656f3bb2f3db
+stopped_at: 2026-11-07T03:47:11Z
+archive_sha256: cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8
+validated_daily_rows: 16297831
+formal_data_admitted: false
+formal_blocker: UNADJUSTED_PRICES_AND_FULL_PIT_UNIVERSE_NOT_VERIFIED
+research_2026_used: false
+browser_tab_id: 1
+ci: NOT_RUN
 predecessor: us-stooq-bulk-free-20261107 (BLOCKED; writer_stopped=true)
 report_path: RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md
 
@@ -54,4 +56,6 @@ report_path: RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md
 
 ## 本輪原生執行
 
-已開啟 Edge 官網並點美股日線 ASCII 598 MB 下載入口，實際停在圖形驗證碼。分頁已保留並請使用者本人輸入。尚無 Stooq ZIP，回覆完成後沿原工單接續。詳見[報告](REPORT.md)。
+驗證碼交接時，使用者回覆「我授權你處理 我不在電腦前」。原 Writer 依此授權接手當時的 Stooq 官方表單，使用者原先本人輸入的安排由本次授權更新。原 INPUT 與工單身分保留，初次交接的事實存於 Git e9405a2。
+
+已下載 627,243,934 bytes，原件只留本機。13,368 個資料檔完成 CRC 檢查，掃描 2016–2025 共 16,297,831 筆。已確認調整價與退市覆蓋限制，成果與驗收範圍見[報告](REPORT.md)。

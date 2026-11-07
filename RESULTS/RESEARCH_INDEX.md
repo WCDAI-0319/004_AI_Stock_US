@@ -6,4 +6,4 @@
 - [美股全市場歷史資料取得與准入](us-market-data-acquisition-20261107/REPORT.md)
 - [免費歷史日線與 QQQ／SPY 代理基準](us-free-ohlcv-proxy-and-universe-20261107/REPORT.md)
 - [Stooq 美股日線整包與免費替代資料](us-stooq-bulk-free-20261107/REPORT.md)
-- [Stooq 官方瀏覽器下載接手](us-stooq-browser-acquisition-20261107/REPORT.md)
+- [Stooq 美股日線下載與歷史覆蓋驗收](us-stooq-browser-acquisition-20261107/REPORT.md)

@@ -1,6 +1,6 @@
 # 目前狀態
 
-2026-11-07，[Stooq 官方瀏覽器下載](../RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md) 已在 Edge 開到驗證碼並保留分頁，待使用者本人輸入後沿原工單驗收 ZIP。 [目前工單](CODEX_JOB_STATE.md)
+2026-11-07，已從官網下載並核驗 Stooq 美股日線 ZIP。2016–2025 共 16,297,831 筆，可用於本機探索。正式行情仍需未調整價量、完整歷史證券身分及權益。 [Stooq 下載與覆蓋報告](../RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md) · [目前工單](CODEX_JOB_STATE.md)
 
 2026-11-07，[Stooq 美股日線整包與免費替代資料](../RESULTS/us-stooq-bulk-free-20261107/REPORT.md) 已確認官方免費個人下載需真人圖形驗證碼。另取得並驗證 2022H2 四檔 464 筆日線。全市場歷史行情與逐日證券主檔待驗。 [工單狀態](CODEX_JOB_STATE.md)
 

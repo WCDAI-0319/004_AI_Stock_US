@@ -1,7 +1,7 @@
 # Codex Job State
 
 task_id: us-stooq-browser-acquisition-20261107
-status: BLOCKED_USER_ACTION
+status: COMPLETE
 publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
@@ -22,18 +22,20 @@ requested_main_profile: SOL_HIGH
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
-report_blob_sha: 3f390cf071cd9f179882abfa4cbd60e86cee692b
-blocker: CAPTCHA_USER_ACTION_REQUIRED
-stooq_bulk_downloaded: false
-download_executed: false
+report_blob_sha: 5d4aff561f3210cc6c17b950eb49656f3bb2f3db
+stopped_at: 2026-11-07T03:47:11Z
+stooq_bulk_downloaded: true
+download_executed: true
+archive_sha256: cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8
+validated_daily_rows: 16297831
+formal_data_admitted: false
+formal_blocker: UNADJUSTED_PRICES_AND_FULL_PIT_UNIVERSE_NOT_VERIFIED
+research_2026_used: false
 native_ui_available: true
-stage: WAITING_USER_CAPTCHA
-browser: Edge
-browser_tab_id: 1761416987
-browser_handoff_preserved: true
-ci: PASS
-ci_sha: f84b3aa2a5be667d8bca988921903b716ea9d30c
-ci_run_id: 42332455668
+stage: ARCHIVE_VALIDATED
+browser: ChatGPT in-app browser
+browser_tab_id: 1
+ci: NOT_RUN
 
 predecessor_task_id: us-stooq-bulk-free-20261107
 predecessor_status: BLOCKED
@@ -44,4 +46,4 @@ predecessor_ci: PASS
 predecessor_ci_sha: 4a7e200821f4573ec525684eba157562e5b9f760
 predecessor_ci_run_id: 42320042163
 
-原 004 Codex 本輪原生受理，已核宿主對話 ID 與固定 INPUT。實際使用 cua.createBrowserTab 和 click 開啟 Edge 官網美股日線 598 MB 下載入口，已留存同頁等待使用者本人輸入驗證碼。尚無 Stooq ZIP。原 Writer、工單及對話續接。
+使用者在原對話授權接手驗證後，已經官網正常表單與下載連結取得 Stooq ZIP。本機原件 CRC、SHA-256 與歷史資料結構已核，正式研究資料限制另見報告。原驗證碼接手 checkpoint 保存在 Git e9405a2。
