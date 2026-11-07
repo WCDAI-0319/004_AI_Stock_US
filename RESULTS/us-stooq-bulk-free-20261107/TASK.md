@@ -26,7 +26,9 @@ sample_daily_rows_validated: 464
 full_market_pit_admitted: false
 backtest_executed: false
 research_2026_used: false
-ci: NOT_RUN
+ci: PASS
+ci_sha: 4a7e200821f4573ec525684eba157562e5b9f760
+ci_run_id: 42320042163
 predecessor: us-free-ohlcv-proxy-and-universe-20261107 (BLOCKED; writer_stopped=true)
 
 ## Goal
@@ -56,3 +58,5 @@ predecessor: us-free-ohlcv-proxy-and-universe-20261107 (BLOCKED; writer_stopped=
 ## 實際結果
 
 [同工單報告](REPORT.md) 記錄 Stooq 官方入口、個人使用條件和實際 CAPTCHA。另已下載免費的 HistoricalData.net 2022H2 樣本並核對 464 筆日線，實測 IEX 兩個歷史檔可回檔頭，核對 SEC 季度清冊及其本機 HTTP 403。下一個人工動作是到 Stooq 官方頁下載 U.S. → Daily → ASCII ZIP，完成後通知原對話。
+
+本機樣本核對重跑結果一致。19 項測試、治理檢查及成果提交的 [GitHub Actions](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42320042163) 通過。CI 不讀本機受限原件。

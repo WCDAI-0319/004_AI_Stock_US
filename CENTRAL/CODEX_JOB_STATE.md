@@ -31,7 +31,9 @@ sample_daily_rows_validated: 464
 full_market_pit_admitted: false
 backtest_executed: false
 research_2026_used: false
-ci: NOT_RUN
+ci: PASS
+ci_sha: 4a7e200821f4573ec525684eba157562e5b9f760
+ci_run_id: 42320042163
 
 Previous completed phase: us-free-ohlcv-proxy-and-universe-20261107 status BLOCKED, writer_stopped true; its original INPUT identity and evidence are retained in Git history and the original TASK / REPORT. Previous evidence commit 1fe49bce54d92dd39b7c988847072e037433edfb, CI PASS run 42274220947.
 
