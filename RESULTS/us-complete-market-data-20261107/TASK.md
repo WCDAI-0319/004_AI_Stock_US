@@ -22,7 +22,10 @@ report_blob_sha: bc61be92714a42c5e7ad03b348a1611f6edce7ef
 checkpoint_at: 2026-11-07T05:58:09Z
 full_universe_research_ready: false
 formal_blocker: FULL_PERIOD_PIT_LISTINGS_AND_AUTHORIZED_RAW_SIP_OHLCV_UNAVAILABLE
-ci: PENDING
+ci: PASS
+ci_sha: 92dde03235fb39077f06841b4d02f7cb2473873c
+ci_run_id: 42344924827
+checkpoint_sha: 92dde03235fb39077f06841b4d02f7cb2473873c
 
 ## 本輪檢查點
 

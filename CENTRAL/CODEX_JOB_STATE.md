@@ -30,7 +30,10 @@ validated_new_data: false
 source_evidence_verified: true
 evidence_database_built: true
 formal_blocker: FULL_PERIOD_PIT_LISTINGS_AND_AUTHORIZED_RAW_SIP_OHLCV_UNAVAILABLE
-ci: PENDING
+ci: PASS
+ci_sha: 92dde03235fb39077f06841b4d02f7cb2473873c
+ci_run_id: 42344924827
+checkpoint_sha: 92dde03235fb39077f06841b4d02f7cb2473873c
 
 predecessor_task_id: us-pit-universe-gap-reconciliation-20261107
 predecessor_status: COMPLETE
