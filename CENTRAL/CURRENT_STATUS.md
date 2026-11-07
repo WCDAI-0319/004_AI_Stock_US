@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-07 最新使用者澄清：**004不再以自主挑選全部主題品質股為主，而由使用者決定／核准ETF和個股清單；004主責用歷史相似市場狀態研究每日買入、加減碼、賣出、再進場及部位配置。** 新任務 [歷史交易時機研究](../RESULTS/us-curated-universe-trading-research-20261107/TASK.md) 已發布，**尚未原生Codex受理、未執行真回測**；原 `us-theme-quality-data-ready-20261107` 在尚未原生受理時由使用者澄清改為SUPERSEDED。原價量和歷史來源證據保留，可就選定小池先做真研究，不再等完整美股日線。 [現行工單狀態](CODEX_JOB_STATE.md)
+
 2026-11-07，使用者已核准 004 資料研究範圍改為**半導體、AI、電力、資料中心、GLP-1、抗癌、太空相關 ETF 與當時基本面優良頭部個股**，完全免費。新工單 `us-theme-quality-data-ready-20261107` 已發布但**尚未原生受理**，資料尚未達研究就緒；舊全市場缺口和 BLOCKED 回執保留作歷史。新成功門檻為 `DATA_READY_TO_START_THEME_QUALITY_RESEARCH`，不再要求補齊全美股所有股票。 [新工單](../RESULTS/us-theme-quality-data-ready-20261107/TASK.md) · [工單狀態](CODEX_JOB_STATE.md)
 
 2026-11-07，按新階段驗收條件優先檢查 Alpaca 與免費單一來源。Twelve Data 試用回傳 AAPL 全期 2,514 筆，但退市股試用未開放。正式全期價量和逐日歷史名單未驗收，尚無實際選股排序。 [開研驗收報告](../RESULTS/us-research-data-ready-20261107/REPORT.md)
