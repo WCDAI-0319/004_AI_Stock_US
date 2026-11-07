@@ -1,15 +1,17 @@
 # us-stooq-bulk-free-20261107
 
 task_id: us-stooq-bulk-free-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
-native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+writer_stopped: false
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+accepted_input_blob_sha: 570b0bba1b883386f9203e62c0265bc053579497
+accepted_at: 2026-11-07T00:37:06Z
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
