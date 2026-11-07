@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-07，使用者 GO 決定先落實「歷史個股/ETF ↔ 產業」資料對照，再建立半年更新 Top5 類別、季度更新30-Slot候選；配額 10/8/6/4/2。已新發布 [PIT 類股與30 Slots工單](../RESULTS/us-pit-sector-30slot-20261107/TASK.md) 並更新 [STATE](CODEX_JOB_STATE.md)，**尚未Codex原生受理、未批量重建SEC PIT或產生36份候選表**。前輪24組固定小名單回測已作探索檢查點保留，不視為此任務完成。第一關核 SEC filing-time SIC + 歷史 ticker/CIK股別 + ETF分開分類與缺漏。2016暖機、2017-2025研究、2026封存、零付費。
+
 2026-11-07，原 C_AIStock_11 已完成使用者小名單的首輪歷史交易時機研究。24 組 2017–2025 連續帳戶已驗。高波動時轉週頻或日頻在首輪均落後月度動能，固定等權配置領先。詳細限制見 [研究報告](../RESULTS/us-curated-universe-trading-research-20261107/REPORT.md)。模型尚未採納，2026 未進入研究。
 
 2026-11-07 已實證 **SEC 歷史 filing-time SIC 對照來源**：2017/2020/2023/2025 分別核 NVDA 與 LLY 的 8 筆 SEC 10-K 歷史 SIC，程式可從季度 Financial Statement ZIP 的 SUB 表依接受時間建立 CIK↔SIC 觀測；離線合成回歸測試通過。**尚未取得 SEC 官方大 ZIP、未算全市場覆蓋率，未解決歷史 ticker/ETF 主檔**，不能直接啟動 Top5。程式與逐筆 SEC 來源證據見 [SIC 實證](../RESULTS/us-sec-sic-pit-pilot-20261107/REPORT.md)。此研究不代表原 Codex 主工單已啟動。
