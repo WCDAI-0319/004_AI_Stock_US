@@ -7,8 +7,8 @@ native_codex_started: true
 accepted_input_blob_sha: 9eb7cd9846fd3cecf81fa413ea06eb5f34da5967
 native_turn_started_at: 2026-11-07T09:13:51Z
 accepted_at: 2026-11-07T09:25:20Z
-report_blob_sha: 3044d4a5a46bfbf994c99ea8d2e529acf5f15940
-checkpoint_at: 2026-11-07T11:09:08Z
+report_blob_sha: 648547bc8d5e8776bb28d488255485f0a967ae63
+checkpoint_at: 2026-11-07T12:19:03Z
 full_universe_research_ready: false
 formal_blocker: FREE_PRIMARY_OHLCV_NOT_ADMITTED_AND_DAILY_PIT_UNIVERSE_INCOMPLETE
 writer: C_AIStock_11
@@ -45,3 +45,5 @@ Alpaca 無現有登入或授權憑證，匿名 2016 SIP 回 401。Twelve Data �
 完整驗收、免費帳戶／身份保護、資料來源與替代停止條件見 [同工單續辦文件](CONTINUATION_20261107.md)。沿用本 task id、原 native thread、唯一 Writer 與既有 INPUT，不建新主單、不重下載 Stooq、不復活逐檔拼補。
 
 原 C_AIStock_11 已在本對話實作續辦的來源核對、瀏覽器查驗和驗收程式。QuantConnect 工作台未登入，真實雲端執行仍待免費帳戶登入。Twelve Data 的退市目錄覆蓋與 SEC MIDAS 的限制同時記入報告，未升為正式來源。原受理欄位及唯一驗收門檻維持。
+
+已另完成固定小名單的探索性日線訊號驗證。詳見同工單報告。全市場驗收仍為 BLOCKED。

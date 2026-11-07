@@ -25,8 +25,8 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 success_gate: DATA_READY_TO_START_US_RESEARCH
 completion_sha: null
-report_blob_sha: 3044d4a5a46bfbf994c99ea8d2e529acf5f15940
-checkpoint_at: 2026-11-07T11:09:08Z
+report_blob_sha: 648547bc8d5e8776bb28d488255485f0a967ae63
+checkpoint_at: 2026-11-07T12:19:03Z
 full_universe_research_ready: false
 validated_new_data: false
 formal_blocker: FREE_PRIMARY_OHLCV_NOT_ADMITTED_AND_DAILY_PIT_UNIVERSE_INCOMPLETE
@@ -42,3 +42,5 @@ predecessor_report_blob_sha: e5fc0ce19d3b6903ab924a99921728cef76c5a71
 續查已核 Twelve Data 退市目錄的 Basic 標示、缺列與註冊條件。實際退市前價量仍待正式免費憑證及留存權核對。SEC MIDAS 未能作逐日上市資格主檔。
 
 依同工單續辦優先驗證 QuantConnect 免費雲端。實機工作台需登入，四年歷史股票池查核程式已備妥，雲端執行仍待驗證。
+
+已另完成固定小名單的探索性日線訊號驗證。詳見同工單報告。全市場驗收仍為 BLOCKED。
