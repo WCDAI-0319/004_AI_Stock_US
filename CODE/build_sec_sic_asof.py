@@ -7,6 +7,7 @@ import argparse
 import csv
 import io
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 from zipfile import ZipFile
@@ -14,6 +15,14 @@ from zipfile import ZipFile
 FORMS = {'10-K', '10-K/A', '10-Q', '10-Q/A', '20-F', '20-F/A', '40-F', '40-F/A'}
 FIELDS = ('cik', 'company_name', 'sic', 'accepted_at_et', 'filing_date', 'form',
           'accession', 'source_zip', 'edgar_filing_url', 'pit_status')
+
+
+def parse_accepted(value):
+    # The SEC ZIP emits fractional seconds (often ".0"). Preserve precision
+    # for as-of comparisons and keep the source timezone convention (ET).
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}(?:\.\d{1,6})?", value):
+        raise ValueError(f"Invalid SEC accepted timestamp: {value}")
+    return datetime.fromisoformat(value)
 
 
 def parse_zip(path):
@@ -30,10 +39,7 @@ def parse_zip(path):
                 if row['form'] not in FORMS:
                     continue
                 accepted = row['accepted'].strip()
-                try:
-                    dt = datetime.strptime(accepted, '%Y-%m-%d %H:%M:%S')
-                except ValueError:
-                    raise ValueError(f'Invalid SEC accepted timestamp: {accepted}')
+                dt = parse_accepted(accepted)
                 cik = row['cik'].strip().zfill(10)
                 sic = row['sic'].strip()
                 if sic and (not sic.isdigit() or len(sic) > 4):
@@ -51,11 +57,11 @@ def parse_zip(path):
 
 def extract(paths, cutoff):
     # Include only filings accepted at or before the cutoff, never after.
-    d = datetime.strptime(cutoff, '%Y-%m-%d %H:%M:%S')
+    d = parse_accepted(cutoff)
     distinct = {}
     for p in paths:
         for row in parse_zip(p):
-            if datetime.strptime(row['accepted_at_et'], '%Y-%m-%d %H:%M:%S') <= d:
+            if parse_accepted(row['accepted_at_et']) <= d:
                 key = row['accession']
                 if key in distinct and distinct[key] != row:
                     raise ValueError(f'Conflicting duplicate accession: {key}')
@@ -64,10 +70,10 @@ def extract(paths, cutoff):
 
 
 def asof(observations, asof_et):
-    t = datetime.strptime(asof_et, '%Y-%m-%d %H:%M:%S')
+    t = parse_accepted(asof_et)
     current = {}
     for r in observations:
-        if datetime.strptime(r['accepted_at_et'], '%Y-%m-%d %H:%M:%S') <= t:
+        if parse_accepted(r['accepted_at_et']) <= t:
             current[r['cik']] = r
     return sorted(current.values(), key=lambda r: r['cik'])
 

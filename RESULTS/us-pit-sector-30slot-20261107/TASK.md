@@ -1,14 +1,14 @@
-# 004 歷史類股映射 × Top 5 產業 × 30 Slots 候選池
+# us-pit-sector-30slot-20261107
 
 task_id: us-pit-sector-30slot-20261107
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RESEARCH_CHECKPOINT
+publication_status: NATIVE_ACCEPTED
 writer: C_AIStock_11
 executor: C_AIStock_11
 writer_stopped: true
-native_codex_started: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 work_class: L3
 requested_main_profile: SOL_HIGH
@@ -19,6 +19,13 @@ task_path: RESULTS/us-pit-sector-30slot-20261107/TASK.md
 report_path: RESULTS/us-pit-sector-30slot-20261107/REPORT.md
 success_gate: PIT_TOP5_30SLOT_CANDIDATE_TABLES_READY
 completion_sha: null
+accepted_input_blob_sha: 76f669ab816f822efda937b54e91ab083d01f13c
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1b65c-09d3-7920-a151-105352310c67
+native_turn_started_at: 2026-11-07T14:14:07Z
+checkpoint_at: 2026-11-07T14:30:41Z
+report_blob_sha: c6522c4a9d49554a06c27a1eab9aea5fc4718b97
+formal_blocker: PIT_UNIVERSE_SOURCE_GAP
 data_budget: NT$0
 
 ## 確定的使用者目標與 001 教訓
@@ -67,3 +74,5 @@ data_budget: NT$0
 ## 權限
 
 已獲使用者Go授權研究與常規免費合法資料處理/下載及004 Repo程式編輯/測試/commit/push；不允許付費/信用卡/入金/真人KYC代填、不允許繞網站限制、洩漏private或受限源、外部正式下單、007/002/003 repo寫入、引用2026當作研究期、假稱策略已定版/自動LIVE。執行結束須`結果／下一步／接球人`，附Remote HEAD/原始來源與缺失；不得把GitHub派工當Codex原生開始。
+
+原 Writer 已完成四個實際截面的第一關試驗，詳見 [報告](REPORT.md)。正式 36 季尚缺資料。

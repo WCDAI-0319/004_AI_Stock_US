@@ -1,0 +1,5 @@
+research_asof,snapshot_source,snapshot_rows,classified_common_or_ads_venue_denominator,common_or_ads_unique_issuer_link,common_or_ads_issuer_sic_candidates,cta_unclassified_issuer_sic_candidates,ambiguous_ticker_cik,etf_directory_flags_or_codes,formal_universe_denominator,independent_etf_sample_rows
+2017-09-12,NASDAQ_DIRECTORY_WAYBACK,3249,2496,1990,1909,,5,331,UNKNOWN,1
+2020-01-30,NASDAQ_ITCH_OPENING_DIRECTORY,8915,4929,3588,3318,,13,2206,UNKNOWN,1
+2023-03-13,CTA_POSITIVE_VOLUME,5343,,,,1678,5,,UNKNOWN,1
+2025-11-28,NASDAQ_ITCH_OPENING_DIRECTORY,12076,5474,3630,3160,,9,4735,UNKNOWN,2

@@ -1,0 +1,123 @@
+{
+  "source_files": {
+    "2016q4.zip": {
+      "bytes": 79400707,
+      "sha256": "b8a9550c386ea95eefcc95fc3b3c19f2b1428c0a7f46d5d547a671c3f9284e26"
+    },
+    "2017q1.zip": {
+      "bytes": 92433981,
+      "sha256": "ffb6989983c4c9f87e2f39166b20e4a21f024f0fe1adccc199e08da5fc94a915"
+    },
+    "2019q4.zip": {
+      "bytes": 98753299,
+      "sha256": "1f997c123b6d2fe892eeca0a5f12687e718ab5ae031f148b4a5d82f2689daec3"
+    },
+    "2020q1.zip": {
+      "bytes": 96584608,
+      "sha256": "48ed9834c66d565c21130d087eae941b25770e2d7cc8351d17652612289fcd67"
+    },
+    "2022q4.zip": {
+      "bytes": 111091525,
+      "sha256": "83bdc7a9545479eb64d118688c888ba8e7554ebc774f3ab8a8b0cc1decb87f28"
+    },
+    "2023q1.zip": {
+      "bytes": 113974946,
+      "sha256": "479638c1be4088fa2ae42d2947468913eaff5ad0f093c412ba4340af8a8f791e"
+    },
+    "2025q1.zip": {
+      "bytes": 127765057,
+      "sha256": "4386e7057cc216b6fc729d8f957998acb831d29be7b16f6d8ed0f6b1ab74eba5"
+    },
+    "2017q2_form345.zip": {
+      "bytes": 10633369,
+      "sha256": "071c75391305e5e5f01db18fd5c954da3800164a15fdad8b1161098fecd63786"
+    },
+    "2017q3_form345.zip": {
+      "bytes": 7972500,
+      "sha256": "ca64bbc6a5a728c80e9532d91028b5a19bd8f8f8d179344e30e9eb361bb1bd18"
+    },
+    "2019q4_form345.zip": {
+      "bytes": 8416016,
+      "sha256": "df28aa75bf703f0c202c59d94046e84e8e082a97a49965a4b66149d3184e540c"
+    },
+    "2020q1_form345.zip": {
+      "bytes": 13886112,
+      "sha256": "3c3bc3fefa4dbe32cb68f052ac4ea32cae16099bb2b104a0bd8d242465e004a8"
+    },
+    "2022q4_form345.zip": {
+      "bytes": 8400983,
+      "sha256": "6c6a909bd2eaaa0a24ccf5f0071b404670c115845d2939bc592bf3ce420dcdb9"
+    },
+    "2023q1_form345.zip": {
+      "bytes": 13882049,
+      "sha256": "0b476188f52a0862e71886eb31a81f6345fc6616403b52188484aef0438cfcfb"
+    },
+    "2025q3_form345.zip": {
+      "bytes": 7956025,
+      "sha256": "9c57f272b7230500771f661bc1fe181527ed6b76a6f45d23a910c7fc7e9fcfa4"
+    },
+    "2025q4_form345.zip": {
+      "bytes": 8309708,
+      "sha256": "6af26a68f5834eab96dff2c568530d9213638d3e6c9d1256e4f6c9f8af1d2d28"
+    },
+    "historical-directory-snapshots.csv": {
+      "bytes": 4864325,
+      "sha256": "360bdc48a1123a20cba81d59ade4c77da907e65b364a9231e605505509afc907"
+    },
+    "cta-eod-20230313.csv": {
+      "bytes": 34344158,
+      "sha256": "e042a795905389c643bac3d01989858fdcf3028015a166ab59cc106c48dce3d3"
+    }
+  },
+  "sec_sic_zip_statistics": {
+    "2016q4.zip": {
+      "selected_filing_rows": 6546,
+      "unique_ciks": 6151,
+      "missing_sic_rows": 1,
+      "ciks_with_multiple_nonblank_sics": 0
+    },
+    "2017q1.zip": {
+      "selected_filing_rows": 6059,
+      "unique_ciks": 5680,
+      "missing_sic_rows": 5,
+      "ciks_with_multiple_nonblank_sics": 0
+    },
+    "2019q4.zip": {
+      "selected_filing_rows": 6010,
+      "unique_ciks": 5670,
+      "missing_sic_rows": 1,
+      "ciks_with_multiple_nonblank_sics": 2
+    },
+    "2020q1.zip": {
+      "selected_filing_rows": 5624,
+      "unique_ciks": 5347,
+      "missing_sic_rows": 1,
+      "ciks_with_multiple_nonblank_sics": 0
+    },
+    "2022q4.zip": {
+      "selected_filing_rows": 6868,
+      "unique_ciks": 6488,
+      "missing_sic_rows": 50,
+      "ciks_with_multiple_nonblank_sics": 0
+    },
+    "2023q1.zip": {
+      "selected_filing_rows": 6360,
+      "unique_ciks": 6089,
+      "missing_sic_rows": 63,
+      "ciks_with_multiple_nonblank_sics": 0
+    },
+    "2025q1.zip": {
+      "selected_filing_rows": 5759,
+      "unique_ciks": 5523,
+      "missing_sic_rows": 166,
+      "ciks_with_multiple_nonblank_sics": 2
+    }
+  },
+  "sec_filing_rows": 43226,
+  "sec_distinct_ciks": 10599,
+  "sic_missing_rows": 287,
+  "outputs": {
+    "COVERAGE.csv": "3a42eb624a5647c0bb731191ad38c9c9b215e0bbe1ead53887564cbdee0a0175",
+    "CANDIDATE_ELIGIBILITY_AUDIT.csv": "0c68130db12b5699d6f426cb2973ddee989e222145ad13f9f7d29827d44f63b1"
+  }
+}
