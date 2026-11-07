@@ -37,3 +37,9 @@ success_gate: DATA_READY_TO_START_US_RESEARCH
 ## 本輪結果
 
 Alpaca 無現有登入或授權憑證，匿名 2016 SIP 回 401。Twelve Data 試用的 AAPL 有全期 2,514 筆，SIVB 回 401。四個年份已對照現有官方截面與樣本事件。正式單一行情來源、逐日名單與真實排序均未驗收。詳見 [報告](REPORT.md)。
+
+## 2026-11-07 使用者 Go next：同工單續辦指令（非已執行）
+
+最新使用者授權原 C_AIStock_11 繼續同一任務、不逐動詢問 GO。**優先以 QuantConnect 免費雲端回測與研究資源，驗證 1998 起防倖存者偏差的 AlgoSeek 美股日線、逐日 Coarse Universe、公司行動與穩定證券身分。** 免費雲端可行時，不應堅持本機付費整包才能開始研究。仍須另外驗證 ETF／ADR 是否能由同平台免費資料合法覆蓋、2017/2020/2023/2025 真歷史排序，否則不得宣稱 DATA_READY。前案狀態 BLOCKED/Writer stopped 是真實歷史快照；本段只是新的 continuation 請求，**原生受理前不得標 RUNNING**。
+
+完整驗收、免費帳戶／身份保護、資料來源與替代停止條件見 [同工單續辦文件](CONTINUATION_20261107.md)。沿用本 task id、原 native thread、唯一 Writer 與既有 INPUT，不建新主單、不重下載 Stooq、不復活逐檔拼補。
