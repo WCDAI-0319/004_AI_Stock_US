@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-07，使用者已核准 004 資料研究範圍改為**半導體、AI、電力、資料中心、GLP-1、抗癌、太空相關 ETF 與當時基本面優良頭部個股**，完全免費。新工單 `us-theme-quality-data-ready-20261107` 已發布但**尚未原生受理**，資料尚未達研究就緒；舊全市場缺口和 BLOCKED 回執保留作歷史。新成功門檻為 `DATA_READY_TO_START_THEME_QUALITY_RESEARCH`，不再要求補齊全美股所有股票。 [新工單](../RESULTS/us-theme-quality-data-ready-20261107/TASK.md) · [工單狀態](CODEX_JOB_STATE.md)
+
 2026-11-07，按新階段驗收條件優先檢查 Alpaca 與免費單一來源。Twelve Data 試用回傳 AAPL 全期 2,514 筆，但退市股試用未開放。正式全期價量和逐日歷史名單未驗收，尚無實際選股排序。 [開研驗收報告](../RESULTS/us-research-data-ready-20261107/REPORT.md)
 
 2026-11-07，已建立美股歷史資料的本機證據庫，包含 391,199 筆名錄觀測、76,736 筆 CTA 摘要及 UTP 停復牌樣本。734 檔既有缺列找到免費正量候選。全市場選股仍待可核逐日名單與具授權的未調整日線。 [建置報告](../RESULTS/us-complete-market-data-20261107/REPORT.md) · [目前工單](CODEX_JOB_STATE.md)
