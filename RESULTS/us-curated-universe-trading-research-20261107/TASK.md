@@ -1,20 +1,26 @@
-# 004 由使用者決定標的，歷史研究優化每日買賣時機與部位
+# us-curated-universe-trading-research-20261107
 
 task_id: us-curated-universe-trading-research-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RESEARCH_CHECKPOINT
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
 writer_stopped: true
-native_codex_started: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 work_class: L3
 requested_main_profile: SOL_HIGH
 predecessor: us-theme-quality-data-ready-20261107 (SUPERSEDED_BEFORE_NATIVE_ACCEPTANCE; native_codex_started=false)
 report_path: RESULTS/us-curated-universe-trading-research-20261107/REPORT.md
 completion_sha: null
+accepted_input_blob_sha: 4647e13c3d657fe552a1b03de6bfc8e5ace7c627
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1b644-691f-7ec3-898a-cdaacb501f28
+native_turn_started_at: 2026-11-07T13:48:19Z
+checkpoint_at: 2026-11-07T13:56:17Z
+report_blob_sha: ca179fccbb1a2045b86adb450b9d61d2e8ad2ad8
 success_gate: HISTORICAL_TIMING_RESEARCH_DELIVERED
 budget_for_market_data: NT$0
 
@@ -47,3 +53,5 @@ budget_for_market_data: NT$0
 ## 自主權／分工
 
 使用者已 GO 授權在 004 Repo 範圍內使用免費合法歷史來源、原有本機ZIP、瀏覽器正常下載、原有測試框架，**自行把研究做到第一個完整歷史交易結果與比較**，不每一步詢問新GO，不因缺單一非關鍵ETF而停止。原 C_AIStock_11 一位正式 Writer/帳務計算者；可至多2名適任且真正存在的唯讀helper分拆「標的價格與權益」及「策略方法／避免資料洩漏」，不得共享寫入。只有涉及新的付費/信用卡、真人身份/KYC、實際下單、不可逆權限/策略正式定版等才需額外批准。不許改002／003 Repo、泄露受限原始價量、繞登入、用2026選參或假稱雲端CI/模型實際運行。
+
+原 Writer 已執行首批歷史回測並保存 [研究報告](REPORT.md)。本輪為探索性檢查點，未採納模型或解封 2026。

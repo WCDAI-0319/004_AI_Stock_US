@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-07，原 C_AIStock_11 已完成使用者小名單的首輪歷史交易時機研究。24 組 2017–2025 連續帳戶已驗。高波動時轉週頻或日頻在首輪均落後月度動能，固定等權配置領先。詳細限制見 [研究報告](../RESULTS/us-curated-universe-trading-research-20261107/REPORT.md)。模型尚未採納，2026 未進入研究。
+
 2026-11-07 已實證 **SEC 歷史 filing-time SIC 對照來源**：2017/2020/2023/2025 分別核 NVDA 與 LLY 的 8 筆 SEC 10-K 歷史 SIC，程式可從季度 Financial Statement ZIP 的 SUB 表依接受時間建立 CIK↔SIC 觀測；離線合成回歸測試通過。**尚未取得 SEC 官方大 ZIP、未算全市場覆蓋率，未解決歷史 ticker/ETF 主檔**，不能直接啟動 Top5。程式與逐筆 SEC 來源證據見 [SIC 實證](../RESULTS/us-sec-sic-pit-pilot-20261107/REPORT.md)。此研究不代表原 Codex 主工單已啟動。
 
 2026-11-07 最新使用者澄清：**004不再以自主挑選全部主題品質股為主，而由使用者決定／核准ETF和個股清單；004主責用歷史相似市場狀態研究每日買入、加減碼、賣出、再進場及部位配置。** 新任務 [歷史交易時機研究](../RESULTS/us-curated-universe-trading-research-20261107/TASK.md) 已發布，**尚未原生Codex受理、未執行真回測**；原 `us-theme-quality-data-ready-20261107` 在尚未原生受理時由使用者澄清改為SUPERSEDED。原價量和歷史來源證據保留，可就選定小池先做真研究，不再等完整美股日線。 [現行工單狀態](CODEX_JOB_STATE.md)
