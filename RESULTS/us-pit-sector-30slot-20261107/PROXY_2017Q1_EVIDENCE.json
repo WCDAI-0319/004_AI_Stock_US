@@ -1,0 +1,84 @@
+{
+  "classification": "DATED_LARGE_CAP_SECTOR_FUND_PROXY_ONLY",
+  "information_cutoff_et": "2016-12-30 16:00:00",
+  "decision_date": "2017-01-03",
+  "holdings_observed_date": "2016-09-30",
+  "holdings_publication_et": "2016-12-06 17:15:00 ET",
+  "pre_cutoff_sources_sha256": {
+    "cta-eod-20161230.csv": "a9859a1c7aeb2d11a99acbb7ebae95cfaa6e29d62bf91c380edb68ea059d54b4",
+    "nasdaq-wayback-20161030140644.txt": "2fb59794cbd680dea3669a7ac9b50567a7f434a8c71d8f72716c6b1034f119a3",
+    "sector-fund-holdings.txt": "22b017969f60b102ef839d5c708127aeb3e3f5dfc138cc54833064723260f312",
+    "2016q4.zip": "b8a9550c386ea95eefcc95fc3b3c19f2b1428c0a7f46d5d547a671c3f9284e26",
+    "d_us_txt.zip": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "2016q3_form345.zip": "5a25d3c6cb874875904b2be0059bb4784e4da28b315af30b15568fd250bd0dde",
+    "2016q4_form345.zip": "3fd9daf61e256a9463958dc57f90eb9885c9d9f00e98a2d437346d78991252bd",
+    "2017q1_form345.zip": "e3c135d06aeb13ccb7554e4b89cd4ade40faf9d0d39c8c6a7010b3f3260e5371"
+  },
+  "outputs_sha256": {
+    "PROXY_2017Q1_CANDIDATE_AUDIT.csv": "24ed02a34114bc0739f3b0738f94504edd567e494e6937a0d9444031b1e537d2",
+    "PROXY_2017Q1_CATEGORY_COVERAGE.csv": "f17527013d4a2382d715d5d6628f9fe24b1cab24a269b0f4d2d3cab19a325035",
+    "PROXY_2017Q1_PRICE_BREADTH_SLOTS.csv": "928c876445292a78f9ddefe77c852d3e2c29094d029b333b2847aff7a5260ab0",
+    "PROXY_2017Q1_SLOTS.csv": "da0cd28c66d7803d8a88fefaa6c6b9e3162fffbad6fb1258f8410ec7f9a8ced7"
+  },
+  "local_full_manifest_sha256": "3174034f0e78464e8cc4d21d501833671db8404acca5eee371ca76ca96217371",
+  "same_day_post_selection_checks_sha256": {
+    "20170103-active.csv": "d2253cc2c7fdddb270e744d3c16b739e32780a0697a09341c5920afdca4f9169",
+    "cta-eod-20170103.csv": "e852cb734a31545878c90c7b170cca9706199a6fb2ac93a5f71f4f9fd7b08faa"
+  },
+  "audited_holdings": 503,
+  "proxy_stock_eligible": 189,
+  "issuer_status": {
+    "CTA_PRE_CUTOFF_POSITIVE": 300,
+    "AMBIGUOUS_OR_UNMATCHED_NAME": 86,
+    "SHARE_CLASS_NOT_CONFIRMED": 16,
+    "NASDAQ_OCT_DIRECTORY_PROXY": 95,
+    "NO_PRE_CUTOFF_MARKET_EVIDENCE": 3,
+    "AMBIGUOUS_TICKER_CIK": 3
+  },
+  "main_top5": [
+    "XLK",
+    "XLI",
+    "XLV",
+    "XLU",
+    "XLB"
+  ],
+  "price_breadth_top5": [
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLB",
+    "XLY"
+  ],
+  "main_coverage_floor_comparison": {
+    "0.4": [
+      "XLF",
+      "XLK",
+      "XLI",
+      "XLY",
+      "XLE",
+      "XLB",
+      "XLU",
+      "XLV",
+      "XLP"
+    ],
+    "0.5": [
+      "XLK",
+      "XLI",
+      "XLV",
+      "XLU",
+      "XLB"
+    ],
+    "0.6": [
+      "XLI",
+      "XLU",
+      "XLV"
+    ]
+  },
+  "main_slots": 30,
+  "price_breadth_slots": 30,
+  "common_slots": 16,
+  "main_cta_after_the_fact_matches": 20,
+  "main_alpha_after_the_fact_matches": 30,
+  "main_raw_price_threshold_rows": 20,
+  "formal_universe_denominator": "UNKNOWN"
+}

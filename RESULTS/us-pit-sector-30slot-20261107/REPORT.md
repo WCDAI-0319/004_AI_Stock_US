@@ -41,3 +41,21 @@ python -m tools.audit_pit_industry DATA/local/us-pit-sector-30slot-20261107 DATA
 ```
 
 目前仍缺可驗證的 36 個季度截面、歷史股別與上市有效區間、ETF 逐期分類與重疊，以及產業財務成長／廣度分母。沒有產出正式 Top 5、30 席或更新頻率績效結論。下一步由原 C_AIStock_11 先擴充已確認可下載的 SEC 連續季度和歷史代號資料，再補季度交易所名單及 ETF 分類。先核對 2017 年首季的可用母體，通過後才計算排名。
+
+## 2017 年第一季代理名單與 30 席重播
+
+**首季 30 席代理試算已產出。** 名單只涵蓋 2016 年 9 月底 Select Sector SPDR 已披露的美國大盤股部位。該申報於 2016-12-06 17:15 ET 受理，逐檔採當時基金類別，不以今日 GICS 或主題回填。十類共 503 筆，XLFS 和 XLF 的披露名單相同，只保留 XLF。另核 SPY 2016 年 9 月底持股已於 11-28 公開，作資料來源對照。兩份都是 9 月底快照，未涵蓋後續全部調整。 [產業基金申報索引](https://www.sec.gov/Archives/edgar/data/1064641/000119312516786454/0001193125-16-786454-index.html) · [產業基金持股](https://www.sec.gov/Archives/edgar/data/1064641/000119312516786454/d235287dncsr.htm) · [SPY 申報](https://www.sec.gov/Archives/edgar/data/884394/000119312516777823/0001193125-16-777823-index.htm)
+
+- 用 2016-12-30 收盤為資料截止，重播 2017-01-03。原件持股名稱與此前 SEC 3／4／5 公司名稱及代號作唯一對照。只具申報日期的來源排除 12-30 當日列。300 筆有截止日 CTA 正量，95 筆只接到 2016-10-28 Nasdaq 目錄代理。股別不明、同名異 CIK、上市證據不足各列原因。FB 以當時舊代號辨識，缺同碼連續行情時排除，沒有用 META 補入。 [SEC Form 345](https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets) · [CTA 日終資料](https://www.ctaplan.com/files) · [Nasdaq FB 改碼公告](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2022-125)
+- 產業 40% 採產業 ETF 的 6／12 個月相對 SPY 強度均值，使用 2016 首日及 6 月末至 12 月末的調整價；35% 採同一 SEC 申報、相同 US GAAP 標籤的 2016Q3 單季營收年增中位數；25% 採成分股站上 200 日均線比例。各項取截面百分位。主規格要求營收與廣度各覆蓋至少 50% 的披露成分；另算 65% 相對強度／35% 廣度。可比單季財報缺漏保留空值，XLRE 無全期連續價格，未列入兩組排行。 [SEC 財報資料](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets)
+- 個股以正淨利及可比營收為品質門檻，按同一相對強度排序。收盤價門檻 USD 5，20 日平均成交額門檻 USD 1,000 萬。成交額為調整收盤乘來源成交量的代理，30 席中 20 檔用 CTA 原始末價核股價門檻，10 檔用 Stooq 調整收盤代理。產業 ETF 與個股競爭同一配額，兩版 30 席最後均由個股取得。跨產業 ETF 不佔席。同公司只保留唯一，無合格者留空。
+- 主規格順序 **XLK／XLI／XLV／XLU／XLB**。價格與廣度順序 **XLF／XLI／XLK／XLB／XLY**。兩份各填 30 席且各有 30 個不同 CIK，共通 16 檔。若將主規格最低覆蓋從 50% 提到 60%，只剩三類可評；降到 40% 則金融升為第一。覆蓋率直接影響結論，首季代理結果不足以決定正式產業配置。
+- 事後以 2017-01-03 名單核對，主組 30 檔均見於 Alpha Vantage 代理名單，20 檔見於當日 CTA 正量資料。這兩項從未參與排序。缺 2017 年開盤前精確的 Nasdaq 掛牌資料，當日完整狀態與股別區間仍不能認證。
+
+[首季證據](PROXY_2017Q1_EVIDENCE.json)保存來源及輸出雜湊。完整逐檔資料及兩版席位留在本機 `DATA/local/us-pit-sector-30slot-20261107/q1-2017/`。其中 `sector-fund-holdings.txt` 取官方申報普通股表的十類持股名稱，合併兩筆換行名稱並核筆數。重播入口如下。
+
+```powershell
+python -m tools.replay_sector_q1_2017 DATA/local/us-pit-sector-30slot-20261107/q1-2017 DATA/local/us-pit-sector-30slot-20261107/2016q4.zip DATA/local/us-stooq-browser-acquisition-20261107/d_us_txt.zip DATA/local/us-pit-sector-30slot-20261107/q1-2017
+```
+
+正式 36 季驗收維持 `PIT_UNIVERSE_SOURCE_GAP`。下一步由原 C_AIStock_11 先用另一個季度檢查同一套申報持股重播是否可延伸，再分開補精確市場身分及證券存續區間。2026 未讀取或使用。
