@@ -23,8 +23,8 @@ requested_main_profile: SOL_HIGH
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
-report_blob_sha: 134ed35db262031783ba568be54c9d84cd472a58
-checkpoint_at: 2026-11-07T05:58:09Z
+report_blob_sha: e5fc0ce19d3b6903ab924a99921728cef76c5a71
+checkpoint_at: 2026-11-07T08:56:23Z
 full_universe_research_ready: false
 validated_new_data: false
 source_evidence_verified: true
@@ -54,3 +54,5 @@ Massive 全期歷史行情驗收入口已備妥。實測匿名行情 HTTP 401，
 按最新免費條件，已實測 EODHD 四檔完整日線、OpenFIGI 六檔身分、Tiingo 代號目錄及 Alpha Vantage 歷史退市樣本。全期研究資料仍待免費來源補齊。
 
 Alpha Vantage 免費金鑰已取得並加密保存在本機。已驗 12 日、15 份回應，存在歷史代號回填與退市前名單缺列。另取得兩天 2023 年 CTA 成交摘要。
+
+已在本機建立 2016–2025 的 SEC 退市申報索引，共 9,051 筆申報。Nasdaq 月量抽核和 FB／META、SIVB、SBNY 事件已記錄。全期逐日可投資名單及未調整綜合價量仍未准入。

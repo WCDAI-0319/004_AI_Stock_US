@@ -18,8 +18,8 @@ report_path: RESULTS/us-complete-market-data-20261107/REPORT.md
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 completion_sha: null
-report_blob_sha: 134ed35db262031783ba568be54c9d84cd472a58
-checkpoint_at: 2026-11-07T05:58:09Z
+report_blob_sha: e5fc0ce19d3b6903ab924a99921728cef76c5a71
+checkpoint_at: 2026-11-07T08:56:23Z
 full_universe_research_ready: false
 formal_blocker: FULL_PERIOD_PIT_LISTINGS_AND_AUTHORIZED_RAW_SIP_OHLCV_UNAVAILABLE
 ci: PASS
@@ -36,6 +36,8 @@ checkpoint_sha: 92dde03235fb39077f06841b4d02f7cb2473873c
 最新指示限用免費來源。已取得 EODHD 四檔共 10,056 筆日線、OpenFIGI 六檔識別對照、Tiingo 目錄及 Alpha Vantage 官方歷史退市樣本。口徑和可用範圍見報告，正式全期資料尚未准入。
 
 已取得免費金鑰並核對 12 個歷史日期。Alpha Vantage 可補候選名單，歷史原代號與退市前股票池仍須由官方來源補證。詳見報告的實測結果。
+
+已建立 SEC 2016–2025 退市申報索引，核對 120 個月、9,051 筆申報。另核對 Nasdaq 四個月的綜合成交量及三檔候選日線。這些補證未能重建全期每日可投資名單，未調整綜合價量仍待合法免費來源。
 
 ## 使用者最終目標（唯一驗收）
 

@@ -116,3 +116,21 @@ OpenFIGI 的 Fiserv 查詢以相同歷史 ISIN 得到同一 share-class FIGI，2
 | 2025-11-28 | 12,398／12,348 | Nasdaq ITCH 目錄 4,962／5,228 |
 
 比對採來源各自的代號範圍，尚未以證券類型、停牌、測試代號或別名調整分母。2022-06-08 及 06-09 的 Alpha Vantage 歷史上市名單都列 META，前一日已漏掉當時使用的 FB。2023-03-09 的上市名單未列 SIVB 或 SBNY 普通股，兩檔當時仍掛牌。2024-03-28 的上市與退市清單也有 402 個文字相同的代號。資料可補歷史候選名單，當日代號與個別身分須以交易所或發行人證據核對。全期股票池和未調整綜合價量仍未驗收。 [Nasdaq FB／META 改碼公告](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2022-125) · [SIVB 停牌與退市申報](https://www.sec.gov/Archives/edgar/data/719739/000119312523073665/d485308d8k.htm) · [Nasdaq SBNY 停牌公告](https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-signature-bank)
+
+### 全期 SEC 退市申報索引
+
+用 SEC EDGAR 全文搜尋逐月抓取 2016–2025 的 Form 25-NSE。120 個月、134 頁均核對來源精確總數、檔案 SHA-256、申報日期及唯一索引鍵。共有 **9,051 筆不同申報編號**，其中 8,945 筆 25-NSE、106 筆修正件 25-NSE/A。2016 暖機期 807 筆，2017–2025 共 8,244 筆。以 `python -m tools.fetch_sec_delisting_index` 重播，本機索引 `official-events/form25-nse-index/filing-index.json` 的 SHA-256 為 `977f17f2b10ba283a096fbdc823f4f0690bf7ae642666847e70a8e3291f089a4`。索引保留申報日、表單及 CIK，正式退市生效日、證券類別、交易限制和最後可成交日須另以申報原件及交易所紀錄核對。 [SEC EDGAR 全文搜尋](https://www.sec.gov/edgar/search/) · [SEC 存取說明](https://www.sec.gov/about/developer-resources)
+
+| 標的 | 可由官方來源確定的日期 | 尚缺證據 |
+|---|---|---|
+| FB／META | 發行人 2022-05-31 公布，Nasdaq 2022-06-03 發公告，Class A 普通股同一 CUSIP 自 2022-06-09 改碼 | 保留歷史日期原代號，Alpha Vantage 的 06-08 代號不能直接套用 |
+| SIVB | 2023-03-10 停牌，03-28 暫停交易，05-02 提交 25-NSE，05-12 開市正式退市 | 需另核停牌前實際價量及退出權益 |
+| SBNY | 2023-03-13 停牌，03-28 暫停交易。Nasdaq 04-28 公告 Form 25 交 FDIC，該銀行公開電子清單 173 筆申報中，按 Form 25 篩選為 0 筆 | 正式生效日及退出權益仍待原件，不能用 SEC 索引空缺或 RSS 占位時間推算 |
+
+[Nasdaq META 公告](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2022-125) · [SIVB 8-K](https://www.sec.gov/Archives/edgar/data/719739/000119312523073665/d485308d8k.htm) · [SIVB 退市決定](https://www.sec.gov/Archives/edgar/data/1354457/000135445723000327/sivbdelistreason.txt) · [Nasdaq 退市公告](https://ir.nasdaq.com/news-releases/news-release-details/delisting-securities-pingtan-marine-enterprise-ltd-srax-inc-svb) · [FDIC 證券申報查詢](https://securitiesfilings.fdicconnect.fdic.gov/)
+
+### Nasdaq 月成交量核對與免費價量缺口
+
+下載 2017-01、2022-06、2023-03、2025-11 的 Nasdaq 上市證券月報，分別核出 3,128、5,761、5,481、5,264 個具數值成交量的代號。用月報的 Consolidated Volume 核對 EODHD 免費日線三檔 AAPL、AMZN、TSLA 加總，12 組有 5 組完全一致。拆股前的量能有尺度差異，TSLA 於 2025-11 也有 198 股差異。月報不含 T+1 調整，且只提供每檔月量，因此只保留作來源口徑核對。Nasdaq 另明載商業或學術用途需要書面許可。固定版本的 DoltHub 四個整月查詢實測皆逾時，沒有用其結果推算覆蓋率。 [Nasdaq 月報與使用條款](https://www.nasdaqtrader.com/trader.aspx?ID=marketsharedaily) · [EODHD 價量口徑](https://eodhd.com/help/methodology)
+
+Alpaca 官方 API 文件列歷史範圍自 2016 年，FAQ 列免費資格可查超過 15 分鐘的歷史 SIP。Paper Only 文件另載該類帳戶的使用權限為 IEX。匿名請求 2017-01-03 未調整 SIP 日線實測 HTTP 401，現有環境沒有可用憑證，尚無法確認實際帳戶能否合法取用及保存 2017–2025 的綜合價量，尤其是退市證券。SEC 退市索引也沒有逐日完整上市資格及上市後歷史證券身分。兩項全期資料缺口均未關閉，未開始策略研究。 [Alpaca 歷史範圍](https://docs.alpaca.markets/us/docs/about-market-data-api) · [SIP FAQ](https://docs.alpaca.markets/us/docs/market-data-faq) · [Paper Only 資料權限](https://docs.alpaca.markets/us/docs/paper-trading)
