@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-07 已實證 **SEC 歷史 filing-time SIC 對照來源**：2017/2020/2023/2025 分別核 NVDA 與 LLY 的 8 筆 SEC 10-K 歷史 SIC，程式可從季度 Financial Statement ZIP 的 SUB 表依接受時間建立 CIK↔SIC 觀測；離線合成回歸測試通過。**尚未取得 SEC 官方大 ZIP、未算全市場覆蓋率，未解決歷史 ticker/ETF 主檔**，不能直接啟動 Top5。程式與逐筆 SEC 來源證據見 [SIC 實證](../RESULTS/us-sec-sic-pit-pilot-20261107/REPORT.md)。此研究不代表原 Codex 主工單已啟動。
+
 2026-11-07 最新使用者澄清：**004不再以自主挑選全部主題品質股為主，而由使用者決定／核准ETF和個股清單；004主責用歷史相似市場狀態研究每日買入、加減碼、賣出、再進場及部位配置。** 新任務 [歷史交易時機研究](../RESULTS/us-curated-universe-trading-research-20261107/TASK.md) 已發布，**尚未原生Codex受理、未執行真回測**；原 `us-theme-quality-data-ready-20261107` 在尚未原生受理時由使用者澄清改為SUPERSEDED。原價量和歷史來源證據保留，可就選定小池先做真研究，不再等完整美股日線。 [現行工單狀態](CODEX_JOB_STATE.md)
 
 2026-11-07，使用者已核准 004 資料研究範圍改為**半導體、AI、電力、資料中心、GLP-1、抗癌、太空相關 ETF 與當時基本面優良頭部個股**，完全免費。新工單 `us-theme-quality-data-ready-20261107` 已發布但**尚未原生受理**，資料尚未達研究就緒；舊全市場缺口和 BLOCKED 回執保留作歷史。新成功門檻為 `DATA_READY_TO_START_THEME_QUALITY_RESEARCH`，不再要求補齊全美股所有股票。 [新工單](../RESULTS/us-theme-quality-data-ready-20261107/TASK.md) · [工單狀態](CODEX_JOB_STATE.md)
