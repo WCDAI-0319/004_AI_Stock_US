@@ -24,7 +24,9 @@ report_blob_sha: 3f390cf071cd9f179882abfa4cbd60e86cee692b
 blocker: CAPTCHA_USER_ACTION_REQUIRED
 browser_handoff_preserved: true
 browser_tab_id: 1761416987
-ci: NOT_RUN
+ci: PASS
+ci_sha: f84b3aa2a5be667d8bca988921903b716ea9d30c
+ci_run_id: 42332455668
 predecessor: us-stooq-bulk-free-20261107 (BLOCKED; writer_stopped=true)
 report_path: RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md
 

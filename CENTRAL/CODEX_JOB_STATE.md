@@ -31,7 +31,9 @@ stage: WAITING_USER_CAPTCHA
 browser: Edge
 browser_tab_id: 1761416987
 browser_handoff_preserved: true
-ci: NOT_RUN
+ci: PASS
+ci_sha: f84b3aa2a5be667d8bca988921903b716ea9d30c
+ci_run_id: 42332455668
 
 predecessor_task_id: us-stooq-bulk-free-20261107
 predecessor_status: BLOCKED
