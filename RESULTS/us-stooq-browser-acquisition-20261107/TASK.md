@@ -19,7 +19,7 @@ stooq_bulk_downloaded: true
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
-completion_sha: null
+completion_sha: 1fd4b1a40c74406589ef1660228f1db4a8c3ac32
 report_blob_sha: 5d4aff561f3210cc6c17b950eb49656f3bb2f3db
 stopped_at: 2026-11-07T03:47:11Z
 archive_sha256: cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8
@@ -28,7 +28,9 @@ formal_data_admitted: false
 formal_blocker: UNADJUSTED_PRICES_AND_FULL_PIT_UNIVERSE_NOT_VERIFIED
 research_2026_used: false
 browser_tab_id: 1
-ci: NOT_RUN
+ci: PASS
+ci_sha: 1fd4b1a40c74406589ef1660228f1db4a8c3ac32
+ci_run_id: 42335573736
 predecessor: us-stooq-bulk-free-20261107 (BLOCKED; writer_stopped=true)
 report_path: RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md
 
@@ -59,3 +61,5 @@ report_path: RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md
 驗證碼交接時，使用者回覆「我授權你處理 我不在電腦前」。原 Writer 依此授權接手當時的 Stooq 官方表單，使用者原先本人輸入的安排由本次授權更新。原 INPUT 與工單身分保留，初次交接的事實存於 Git e9405a2。
 
 已下載 627,243,934 bytes，原件只留本機。13,368 個資料檔完成 CRC 檢查，掃描 2016–2025 共 16,297,831 筆。已確認調整價與退市覆蓋限制，成果與驗收範圍見[報告](REPORT.md)。
+
+本機 19 項測試與治理檢查通過，ZIP 重掃得到相同筆數。成果提交的 [GitHub Actions](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42335573736) 通過，CI 只檢查程式與治理。

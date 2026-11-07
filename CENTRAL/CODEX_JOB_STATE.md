@@ -21,7 +21,7 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
+completion_sha: 1fd4b1a40c74406589ef1660228f1db4a8c3ac32
 report_blob_sha: 5d4aff561f3210cc6c17b950eb49656f3bb2f3db
 stopped_at: 2026-11-07T03:47:11Z
 stooq_bulk_downloaded: true
@@ -35,7 +35,9 @@ native_ui_available: true
 stage: ARCHIVE_VALIDATED
 browser: ChatGPT in-app browser
 browser_tab_id: 1
-ci: NOT_RUN
+ci: PASS
+ci_sha: 1fd4b1a40c74406589ef1660228f1db4a8c3ac32
+ci_run_id: 42335573736
 
 predecessor_task_id: us-stooq-bulk-free-20261107
 predecessor_status: BLOCKED
