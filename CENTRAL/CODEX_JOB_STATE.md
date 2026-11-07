@@ -23,7 +23,7 @@ requested_main_profile: SOL_HIGH
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
-report_blob_sha: 094d07accf6d88a7a6a65beff2ce20599ad61f47
+report_blob_sha: 8cd93ad2fd8d0b0e16095228e624baac0316e816
 checkpoint_at: 2026-11-07T05:58:09Z
 full_universe_research_ready: false
 validated_new_data: false
@@ -50,3 +50,5 @@ existing_stooq_sha256: cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce
 本機已建官方來源證據庫並核對 DoltHub 候選。完整每日股票池、上游行情權利及 Tape C 綜合價量未准入。原 INPUT 與工單維持同一身份，待可驗證來源後原地續接。
 
 Massive 全期歷史行情驗收入口已備妥。實測匿名行情 HTTP 401，待有效帳戶方案與本機授權。
+
+按最新免費條件，已實測 EODHD 四檔完整日線、OpenFIGI 六檔身分、Tiingo 代號目錄及 Alpha Vantage 歷史退市樣本。全期研究資料仍待免費來源補齊。

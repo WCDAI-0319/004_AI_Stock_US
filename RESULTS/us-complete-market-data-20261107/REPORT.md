@@ -81,3 +81,21 @@ Massive 股票 Advanced 的公開方案提供 20 年以上歷史行情。以 All
 已建 `python -m tools.probe_massive_history`，覆蓋 2016 暖機、2017 起始、AAPL 拆股、FB／META 改碼、SBNY 停退市與 2025 端點。入口先查實際行情授權，再抓取歷史名錄的全部頁面。保存來源回執及逐日期缺欄統計於 Git 忽略的本機資料夾，拒絕 2026 日期與第三方分頁網址。模擬回應驗證了未調整口徑、跨頁計數、缺列保留與日期截止。
 
 實機瀏覽器轉至 Massive 註冊頁，未發現可用的已登入授權。本機未配置 Massive／Polygon 憑證，2017-01-03 的匿名行情請求回 HTTP 401。歷史資料須由有效帳戶與方案開通，完成後才能實測來源口徑與全期覆蓋。既有 004 證據庫繼續用作交叉核對。
+
+## 免費來源實測
+
+本次依免費條件查驗。樣本、原始回執及計數保存在 Git 忽略的 `DATA/local/us-complete-market-data-20261107/free-sources/`。日期上限為 2025-12-31，研究未使用供應商回溯調整的收盤欄。
+
+| 來源 | 已實測結果 | 可採用範圍 |
+|---|---|---|
+| EODHD 官方 demo | AAPL、AMZN、TSLA、VTI 各取得 2016–2025 的 2,514 筆日線，共 10,056 筆。日期逐一符合現有交易日代理，OHLC 結構與正量檢查通過 | 四檔價格與交易日的交叉核對。OHLC 為未調整值，成交量已依拆股換算 |
+| OpenFIGI 免金鑰 | 用兩份歷史 NYSE 主檔中的 ISIN 查 6 個標的，6 個均回唯一美國市場對應。包含已退市 SBNY，以及 FISV／FI 的同股別對照 | 有歷史識別碼時可補身分對照。查回的代號依查詢時版本，當日上市名單及歷史代號須由 dated 原件確立 |
+| Tiingo 公開代號清單 | ZIP 解壓及 CRC 通過，109,230 列。按 USD、價格覆蓋起訖及六個主要市場標籤，與 CTA 827 差集重疊 711 個代號 | 可找補源候選。清單含預留代號，起訖是價格資料範圍，且交易所欄可能反映後來轉板。匿名歷史價量實測 HTTP 403 |
+| Alpha Vantage 官方 demo | 文件指定的 2014-07-10 退市查詢回 430 筆，其中股票 424 筆、ETF 6 筆。2017-01-03 的 demo 歷史名單前次實測回空內容 | 歷史名單接口可用於驗證，研究期仍待個人免費金鑰實測。樣本欄位無穩定證券識別碼 |
+| MarketParquet | 2025-12-31 匿名檔案回 HTTP 401 | 免費帳號歷史約一年，價格為拆股調整口徑 |
+
+VTI 和證據庫 14 個 CTA 日期相比，收盤 14 日相符，高低收量全相符 13 日。2025-11-28 的高價相差 USD 0.0001，成交量少 616 股。AAPL 2020-08-28 的 demo 成交量為 187,629,916 股，先前日線抽樣為 46,907,479 股，恰為四倍，符合供應商公布的拆股處理方式。跨拆股比較量能時保留這個欄位差異。 [EODHD 官方 demo](https://eodhd.com/financial-apis/api-for-historical-data-and-volumes) · [價量口徑](https://eodhd.com/help/methodology)
+
+OpenFIGI 的 Fiserv 查詢以相同歷史 ISIN 得到同一 share-class FIGI，2022 和 2024 的實際代號以盤前主檔為準。Nasdaq 的 WIKI 公有領域資料約 3,000 個代號，2018 年停止維護，匿名 API 樣本回 HTTP 403。SEC 13F 可查季度申報資格，2016 Q4 PDF 網頁可讀，但本機下載回 403。該季 PDF 顯示檔案在 2017-01-04 產出，不能作 2017-01-03 的盤前輸入。 [OpenFIGI 規格](https://www.openfigi.com/api/documentation) · [Tiingo 規格](https://www.tiingo.com/documentation/end-of-day) · [Alpha Vantage 名單規格](https://www.alphavantage.co/documentation/#listing-status) · [MarketParquet 免費範圍](https://marketparquet.com/guides/free-historical-stock-data) · [WIKI](https://data.nasdaq.com/databases/WIKIP) · [SEC 季度清單](https://www.sec.gov/rules-regulations/staff-guidance/official-list-section-13f-securities)
+
+免費來源可分別補證券身分、個別歷史日線與成交口徑。2017–2025 逐日上市名單、生命週期與全市場未調整綜合價量仍缺，研究資料尚未准入。
