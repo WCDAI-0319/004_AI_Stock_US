@@ -22,3 +22,5 @@
 [Stooq 與替代整包](../RESULTS/us-stooq-bulk-free-20261107/REPORT.md) 確認 Stooq 免費個人下載需圖形驗證碼。HistoricalData.net 的 2022H2 樣本已取得並核對 464 筆日線，限本機評估。IEX 只涵蓋單一場地，SEC 13(f) 季度清冊可作歷史身分抽樣。
 
 [Stooq 下載與覆蓋驗收](../RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md) 已驗 627 MB 原件、13,368 檔 CRC 及 2016–2025 共 16,297,831 筆。限本機個人探索。抽樣可見歷史調價及退市覆蓋缺口，正式行情清冊尚待補證。
+
+[歷史股票池與 827 筆差集稽核](../RESULTS/us-pit-universe-gap-reconciliation-20261107/REPORT.md) 補入 CTA 日終成交、Nasdaq 名錄歷史截面及六檔 Kibot 免費樣本，原件與回執僅存 `DATA/local/`。逐日上市身分及正式未調整價量仍未准入。

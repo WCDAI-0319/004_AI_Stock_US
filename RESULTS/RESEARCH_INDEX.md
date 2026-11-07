@@ -7,3 +7,4 @@
 - [免費歷史日線與 QQQ／SPY 代理基準](us-free-ohlcv-proxy-and-universe-20261107/REPORT.md)
 - [Stooq 美股日線整包與免費替代資料](us-stooq-bulk-free-20261107/REPORT.md)
 - [Stooq 美股日線下載與歷史覆蓋驗收](us-stooq-browser-acquisition-20261107/REPORT.md)
+- [美股歷史股票池與 827 筆差集稽核](us-pit-universe-gap-reconciliation-20261107/REPORT.md)

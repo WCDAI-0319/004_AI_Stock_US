@@ -1,13 +1,13 @@
 # us-pit-universe-gap-reconciliation-20261107
 
 task_id: us-pit-universe-gap-reconciliation-20261107
-status: RUNNING
+status: COMPLETE
 publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 accepted_input_blob_sha: 973aa92e4f885efd7a1c8f0debd1cb41f9f9230a
@@ -17,7 +17,17 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 predecessor: us-stooq-browser-acquisition-20261107 (COMPLETE; writer_stopped=true)
 completion_sha: null
+report_blob_sha: c8dde93934ce0a4d2e2813d9c3a07795471e1603
+stopped_at: 2026-11-07T04:58:57Z
 report_path: RESULTS/us-pit-universe-gap-reconciliation-20261107/REPORT.md
+ci: PENDING
+
+## 本輪結果
+
+- 827 筆分類合計核對 PASS。763 筆有 CTA 成交、Stooq 精確代號缺同日日線，3 筆已核改碼，2 筆格式候選待核，59 筆 UNKNOWN。
+- 免費找回 3 檔 Stooq 別名日線及 6 檔新增評估樣本。正式 OHLCV 准入 0 檔。
+- 歷史截面共 33,671 筆唯一名錄記錄。7 份新官方或存檔輸入的 SHA-256 已與回執核對，輸出 SHA-256 與報告一致。本機 19 項測試及治理檢查通過。
+- 全市場股票池未准入，判定 `RESTRICTED_UNIVERSE_ONLY`。逐日分母與正式行情仍待補，未進入策略選優。
 
 ## 使用者 GO：先建立可信的每日美股股票池，再研究全市場選股
 
