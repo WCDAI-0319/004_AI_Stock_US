@@ -1,8 +1,8 @@
 # 004 主題×品質 ETF／頭部個股研究資料建置
 
 task_id: us-theme-quality-data-ready-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: SUPERSEDED_BEFORE_NATIVE_ACCEPTANCE
+publication_status: PUBLISHED_SUPERSEDED_NOT_ADMITTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -62,3 +62,7 @@ D. 防前視：先定義當時可被觀察的**主題歸屬與資格**、上市�
 禁止任何付費/信用卡/入金/訂閱、侵犯資料使用條款、洩漏憑證、跨002/003資料寫入、實盤下單、2026用於研究與參數選取、未獲授權模型Freeze/Champion/LIVE。2017–2025回測使用USD100,000連續帳戶、富邦成本待核並保留情境分級；**本工單只負責資料準備與訊號讀取驗收，不直接宣布策略已盈利。**
 
 原本`us-research-data-ready-20261107`的原生接受證據/報告保持為真實歷史，不翻寫、不誤標其BLOCKED。此GitHub發布本身不是Codex啟動，必須等原native thread真受理才更新新STATE/TASK，不能自行造原生RUNNING。
+
+## 2026-11-07 使用者即時需求澄清：此未受理派工已取代
+
+使用者明確澄清：「004 挑股邏輯限縮甚至由我決定，但挑股後的每日買賣決策要由004給出建議；現在可以由歷史資料回推類似情況的買賣策略優化。」所以本TASK的「動態依主題財報找出最佳股票」不是當前主目標。當前驗收改為**由使用者提供/核准的標的集合，研究每日進場、加減碼、賣出、再進場與現金配置的歷史可用規則**。本工單在原生Codex受理前 superseded，沒有執行、測試、資料新取得或模型採納，不得被原生Do job誤接。後續新派工為 `us-curated-universe-trading-research-20261107`。保留此文作歷史，無需清理舊提交。
