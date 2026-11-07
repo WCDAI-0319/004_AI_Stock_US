@@ -3,12 +3,15 @@
 task_id: us-complete-market-data-20261107
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_REMOTE_MATCH
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+accepted_input_blob_sha: 0ff442077bf8c1b47b1ee8d617849dc5e1a6e86a
+accepted_at: 2026-11-07T05:34:39Z
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 predecessor: us-pit-universe-gap-reconciliation-20261107 (COMPLETE; writer_stopped=true)
 report_path: RESULTS/us-complete-market-data-20261107/REPORT.md

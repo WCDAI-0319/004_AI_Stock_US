@@ -1,18 +1,20 @@
 # Codex Job State
 
 task_id: us-complete-market-data-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 0ff442077bf8c1b47b1ee8d617849dc5e1a6e86a
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 0ff442077bf8c1b47b1ee8d617849dc5e1a6e86a
+accepted_at: 2026-11-07T05:34:39Z
 task_path: RESULTS/us-complete-market-data-20261107/TASK.md
 report_path: RESULTS/us-complete-market-data-20261107/REPORT.md
 work_class: L3
@@ -35,4 +37,4 @@ predecessor_ci_sha: 70fbc8b9720d4df33db639d5652e9357a47fde14
 predecessor_ci_run_id: 42340748961
 existing_stooq_sha256: cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8
 
-User goal is one long task: legally and free-of-charge establish the 2017-2025 daily historical US listed equities and ETF research universe with usable as-of identity, OHLCV/volume and lifecycle, backed by coverage evidence, so full-market momentum/volume/MA selection can start. Do not declare complete for partial sources or repeated checkpoints. Original Codex thread is the sole executor; new GitHub dispatch has NOT natively invoked it. No payment, policy circumvention, trading, 2026 research or cross-repo financial data. Preserve predecessor COMPLETE and CI; all new actual results must carry new native receipts and their own validation.
+原 C_AIStock_11 已在指定 Codex 對話原生受理，核對發布 HEAD、INPUT blob、前案完成與停止紀錄、報告 blob 及本機 Stooq 原檔 SHA-256。沿用原 Writer，未重新派工。唯一成功門檻為全市場研究資料就緒。
