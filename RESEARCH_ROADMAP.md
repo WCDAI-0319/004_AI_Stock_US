@@ -47,3 +47,8 @@ R0與R1中不共享寫入的來源查核可並行；R2的合成工程可先行�
 3. 成本：依[費用查核](DATA/US_TRADING_COSTS.md)核富邦帳戶適用方案、歷史日期、客戶傳遞費與執行成本；沒有資料不得編定總bps。敏感度只能標假設，不能替代實際成本驗收。
 
 資料核對來源：[QQQM 產品頁](https://www.invesco.com/us/en/financial-products/etfs/invesco-nasdaq-100-etf.html)、[SpaceX SPCX 上市公告](https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Pricing-of-Initial-Public-Offering/default.aspx)、[NYSE 交易日曆](https://www.nyse.com/trade/hours-calendars)、[SEC T+1 說明](https://www.sec.gov/exams/educationhelpguidesfaqs/t1-faq)。其他標的首次可交易日於階段 1 逐筆驗證。
+
+
+## 2026-11-07 研究池與R1資料任務更新
+
+使用者已核准收斂：主研究以半導體／AI／電力／資料中心／GLP-1／抗癌藥／太空相關ETF及**當年可依公開基本面辨識**的頭部個股為目標，保留ETF核心/防禦與成熟公司/臨床研發公司的不同品質框架。R1的研究資料成功門檻，不再是「所有美股股票的完整PIT母體」，而是**數十檔量級、依當時可得資訊形成的主題＋品質動態候選池**具可驗的價量、歷史財報公開日、上市退市與公司行動、真實排序讀取。參見 [新工單](RESULTS/us-theme-quality-data-ready-20261107/TASK.md)。未納入之大盤股票不強制逐檔補價；需定義候選產生規則及遺漏風險，固定今日受歡迎的贏家名單僅作回溯診斷。2016暖機、2017–2025研究、2026封存與原富邦成本／連續USD100000帳戶不變。R2–R8仍待R1合格資料，不會因本治理段自行啟動策略或LIVE。
