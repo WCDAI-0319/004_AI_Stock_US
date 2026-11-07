@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-07，[Stooq 官方瀏覽器下載](../RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md) 已在 Edge 開到驗證碼並保留分頁，待使用者本人輸入後沿原工單驗收 ZIP。 [目前工單](CODEX_JOB_STATE.md)
+
 2026-11-07，[Stooq 美股日線整包與免費替代資料](../RESULTS/us-stooq-bulk-free-20261107/REPORT.md) 已確認官方免費個人下載需真人圖形驗證碼。另取得並驗證 2022H2 四檔 464 筆日線。全市場歷史行情與逐日證券主檔待驗。 [工單狀態](CODEX_JOB_STATE.md)
 
 2026-11-07，[免費歷史日線與 QQQ／SPY 代理基準](../RESULTS/us-free-ohlcv-proxy-and-universe-20261107/REPORT.md) 已跑 2017–2025 固定買入持有情境，共 10 組、各 2,262 日。擴大取樣取得 6 檔 ETF 和 2 檔退市股票的評估日線。正式行情、全市場當時可交易名單及策略選優仍待驗，2026 資料尚待封存。 [工單狀態](CODEX_JOB_STATE.md)

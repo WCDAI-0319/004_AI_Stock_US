@@ -1,13 +1,13 @@
 # us-stooq-browser-acquisition-20261107
 
 task_id: us-stooq-browser-acquisition-20261107
-status: RUNNING
+status: BLOCKED_USER_ACTION
 publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 accepted_input_blob_sha: 5638799e3033c9103a9e8bcf2b97fae7d9bf28c3
@@ -20,6 +20,11 @@ work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 completion_sha: null
+report_blob_sha: 3f390cf071cd9f179882abfa4cbd60e86cee692b
+blocker: CAPTCHA_USER_ACTION_REQUIRED
+browser_handoff_preserved: true
+browser_tab_id: 1761416987
+ci: NOT_RUN
 predecessor: us-stooq-bulk-free-20261107 (BLOCKED; writer_stopped=true)
 report_path: RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md
 
@@ -44,3 +49,7 @@ report_path: RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md
 2. 原生執行時記實際 UI 工具／點選、官方頁下載結果，或明確 `NATIVE_UI_UNAVAILABLE`／`CAPTCHA_USER_ACTION_REQUIRED`。GitHub 派工本身不等於原生啟動。
 3. 交付 `RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md`、資料檢查程式／必要非敏感 manifest、來源與文件 SHA、正負結果、實際本機測試與精確 CI 回執。只提交研究可公開的流程、摘要及校驗，不提交 Stooq 原始 ZIP、私人 cookie、CAPTCHA 圖／答案或 token。
 4. 成功下載後，不停在「下載成功」而是繼續真實覆蓋率與 PIT/權益缺口評估。若需要真人輸入驗證碼，回報頁面位置與原本 004 Codex 接球方式，等使用者本人完成後同原 task/thread 接續，不必另造同級 Agent。
+
+## 本輪原生執行
+
+已開啟 Edge 官網並點美股日線 ASCII 598 MB 下載入口，實際停在圖形驗證碼。分頁已保留並請使用者本人輸入。尚無 Stooq ZIP，回覆完成後沿原工單接續。詳見[報告](REPORT.md)。

@@ -1,13 +1,13 @@
 # Codex Job State
 
 task_id: us-stooq-browser-acquisition-20261107
-status: RUNNING
+status: BLOCKED_USER_ACTION
 publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,12 +22,15 @@ requested_main_profile: SOL_HIGH
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
+report_blob_sha: 3f390cf071cd9f179882abfa4cbd60e86cee692b
+blocker: CAPTCHA_USER_ACTION_REQUIRED
 stooq_bulk_downloaded: false
 download_executed: false
 native_ui_available: true
 stage: WAITING_USER_CAPTCHA
 browser: Edge
 browser_tab_id: 1761416987
+browser_handoff_preserved: true
 ci: NOT_RUN
 
 predecessor_task_id: us-stooq-bulk-free-20261107
