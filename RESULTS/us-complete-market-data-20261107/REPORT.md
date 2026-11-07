@@ -102,6 +102,17 @@ OpenFIGI 的 Fiserv 查詢以相同歷史 ISIN 得到同一 share-class FIGI，2
 
 ### Alpha Vantage 申請與 2023 年補證
 
-已在電腦開啟免費金鑰申請頁，確認電子郵件與組織欄為必填。本機尚無金鑰，等待確認可用於此服務的聯絡信箱。已備妥 `python -m tools.probe_alpha_listings`，以固定 2017、2024、2025 日期分別抽查上市與退市回應，核對交易所資料、缺列、類別及起訖日期。程式已用原官方 demo 和本機證據庫測試，真實研究期端點仍待金鑰。 [申請表](https://www.alphavantage.co/support/#api-key)
+經使用者同意，已在電腦提交個人研究申請並取得免費金鑰，憑證以 Windows 使用者加密保存在本機。以 `python -m tools.probe_alpha_listings` 取得 12 個歷史日期、15 份上市或退市回應，合計 141,658 列，逐檔核對 SHA-256。樣本包含 2016 暖機、2017–2025 歷史日與更名／退市事件，原件留在本機。 [申請與免費額度](https://www.alphavantage.co/support/#api-key)
 
 另取得 2023-03-13 與 2023-12-29 的官方 CTA 日終成交摘要，分別解析 5,431、5,513 個代號，其中正量 5,343、5,467 個。檔案與 SHA-256 回執保存於 `DATA/local/us-complete-market-data-20261107/free-sources/`，可供日後對照歷史名單。 [CTA 摘要規格](https://www.ctaplan.com/files)
+
+| 日期 | Alpha Vantage 上市名單列數／唯一代號 | 官方樣本的同日精確代號相符 |
+|---|---:|---|
+| 2017-01-03 | 8,328／8,272 | CTA 正量 3,900／4,472 |
+| 2017-09-12 | 8,385／8,325 | Nasdaq 目錄 2,633／3,249 |
+| 2023-03-13 | 10,835／10,775 | CTA 正量 4,811／5,343 |
+| 2023-12-29 | 10,578／10,514 | CTA 正量 5,001／5,467 |
+| 2024-03-28 | 10,617／10,560 | NYSE 主檔 9,257／11,098 |
+| 2025-11-28 | 12,398／12,348 | Nasdaq ITCH 目錄 4,962／5,228 |
+
+比對採來源各自的代號範圍，尚未以證券類型、停牌、測試代號或別名調整分母。2022-06-08 及 06-09 的 Alpha Vantage 歷史上市名單都列 META，前一日已漏掉當時使用的 FB。2023-03-09 的上市名單未列 SIVB 或 SBNY 普通股，兩檔當時仍掛牌。2024-03-28 的上市與退市清單也有 402 個文字相同的代號。資料可補歷史候選名單，當日代號與個別身分須以交易所或發行人證據核對。全期股票池和未調整綜合價量仍未驗收。 [Nasdaq FB／META 改碼公告](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2022-125) · [SIVB 停牌與退市申報](https://www.sec.gov/Archives/edgar/data/719739/000119312523073665/d485308d8k.htm) · [Nasdaq SBNY 停牌公告](https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-signature-bank)

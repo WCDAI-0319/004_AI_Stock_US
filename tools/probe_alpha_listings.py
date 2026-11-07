@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter
+from contextlib import closing
 import csv
 from datetime import datetime, timezone
 from hashlib import sha256
@@ -84,7 +85,9 @@ def fetch_listings(day, state, api_key):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--date", choices=DATES, action="append")
+    parser.add_argument("--date", type=session_day, action="append")
+    parser.add_argument("--state", choices=("active", "delisted"), action="append")
+    args = parser.parse_args()
     api_key = os.getenv("ALPHA_VANTAGE_API_KEY") or os.getenv("ALPHAVANTAGE_API_KEY")
     if not api_key:
         parser.exit(2, "No local Alpha Vantage API credential is configured.\n")
@@ -92,9 +95,9 @@ def main():
     directory = WORK / "alpha-vantage-evaluation" / stamp
     directory.mkdir(parents=True, exist_ok=False)
     db_path = (WORK / "market-evidence.sqlite").resolve().as_uri()
-    with sqlite3.connect(f"{db_path}?mode=ro", uri=True) as db:
+    with closing(sqlite3.connect(f"{db_path}?mode=ro", uri=True)) as db:
         for day in args.date or DATES:
-            for state in ("active", "delisted"):
+            for state in args.state or ("active", "delisted"):
                 label = f"{day}-{state}"
                 try:
                     raw, receipt = fetch_listings(day, state, api_key)
