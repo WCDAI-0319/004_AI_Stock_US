@@ -1,25 +1,21 @@
-# 004 美股歷史全市場研究資料建置｜唯一最終目標
+# 004 美股研究資料建置｜零成本開研驗收
 
-task_id: us-complete-market-data-20261107
+task_id: us-research-data-ready-20261107
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-task_path: RESULTS/us-complete-market-data-20261107/TASK.md
-report_path: RESULTS/us-complete-market-data-20261107/REPORT.md
+task_path: RESULTS/us-research-data-ready-20261107/TASK.md
+report_path: RESULTS/us-research-data-ready-20261107/REPORT.md
 work_class: L3
-recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
-predecessor_task_id: us-pit-universe-gap-reconciliation-20261107
+predecessor_task_id: us-complete-market-data-20261107
+success_gate: DATA_READY_TO_START_US_RESEARCH
 
-使用者明示：不要「教一動、做一動」、不要在有限來源結果每輪重問GO。本次原 004 Codex 的**單一任務唯一成功驗收**為「2017–2025 全美股股票＋ETF 歷史每日可投資股票池、正確身份及可用 OHLCV／成交量已建置，能開始全市場動能、成交量、均線策略研究」。除真正不可跨越外部/使用者授權界線外，原 Writer 在同 TASK 內自己連續調查、合法取得免費資料、修補缺口、建立每日母體/PIT和資料面板、測試與重現，直到通過可驗研究資料准入；不為 827 symbols、一個 ZIP、Tape C截面、某單一來源錯誤或局部測試交付就自行 COMPLETE。內部候選與失敗留同 TASK 增量 checkpoint，可在原會話原生續作，沿用既有適任Agent，唯一Writer，不開平行主要工作。
+唯一成功是資料建立結束，可以開始研究。預算 NT$0，2016 暖機、2017–2025 回測，2026 封存。範圍是 Nasdaq、NYSE 普通股與合格 ADR，以及包含 NYSE Arca 的主要交易所 ETF。依歷史當時可得的股價、成交額及可交易狀態篩選，不使用現今名單回填。初始股價 USD 5 及 20 日平均成交額 USD 1,000 萬，須驗門檻敏感度。
 
-前案 us-pit-universe-gap-reconciliation-20261107 已真正 COMPLETE 且 writer_stopped=true，原 TASK/REPORT/CI/Repo 狀態與 Stooq 本機 ZIP 保留。沿已存 Stooq 16,297,831 rows、CTA A/B 827差集、Nasdaq Tape C部分歷史、退市和別名樣本，而不是重新下載或重掃。需要證券身份與全部交易日可投資名單，並把退市／改碼、IPO、停牌、調整與未調整價格、公司行動及資料來源可得時點建立為可重播資料集；各年/市場/類型的缺口用有分母數字評估，補合法免費來源直到能不依靠倖存者名單做全市場選股。完整進度、schema/manifest、真正測試及單一成功門檻只見同 TASK。
+優先核 Alpaca 和其他真正免費的歷史行情，確認全期覆蓋、退市、價量口徑與合法下載。通過後選單一主要行情來源，搭配可信的歷史證券身分及公司行動，建立可重現的每日股票池和 OHLCV 資料庫。Stooq、Kibot、DoltHub 只保留既有成果，不作新階段逐檔拼補。必須實測 2017、2020、2023、2025 的歷史股票池，涵蓋上市、退市、改碼、普通股及 ETF。從原股票池算出動能、成交量及 20／60／120／252 日均線，輸出實際選股排序。局部來源、免費帳戶或 CI 不構成完成。
 
-此處批准 004 範圍內一切**合法且免費**的正常瀏覽器操作、公開資料下載、API/ZIP/資料庫整合、修補與測試（包含正常網站使用者互動）；只用個人研究合法授權的資料，不得用未授權/上游未允許的資料。原有限制仍在：沒有付款/付費訂閱/信用卡、不能繞過 CAPTCHA、認證、限制或侵犯供應商條款，不洩露個資/金鑰/受限原行情，不動 002/003 的金融資料、不開實際券商交易、不讀取2026資料作研究、不做模型 Freeze/Champion。若唯一可行來源需要超出本授權的金錢或不可合法取得，回報精確不可解的事實，不能捏造 READY。
-
-GitHub 發布只是 PREPARED_PENDING_NATIVE_ACCEPTANCE；本對話目前無直接喚起原 Codex 的工具。由原 C_AIStock_11 的 native thread 實際接受並留下回執，才能將新工單標 RUNNING。不要因啟動缺口再次建新 Agent 或把文件發布當已執行。
+由原 C_AIStock_11 自主執行合法免費的來源查核、正常瀏覽器操作、下載、資料處理、程式修改與測試。不得付費、綁信用卡、入金、繞過限制、違反資料授權、交易或用 2026 行情選參。無符合要求來源時以條款及實測紀錄說明，保留原股票池及上一輪全部資料和成果。

@@ -9,3 +9,4 @@
 - [Stooq 美股日線下載與歷史覆蓋驗收](us-stooq-browser-acquisition-20261107/REPORT.md)
 - [美股歷史股票池與 827 筆差集稽核](us-pit-universe-gap-reconciliation-20261107/REPORT.md)
 - [美股全市場研究資料建置](us-complete-market-data-20261107/REPORT.md)
+- [美股資料開研驗收與零成本單一來源查核](us-research-data-ready-20261107/REPORT.md)
