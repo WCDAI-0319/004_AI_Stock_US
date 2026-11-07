@@ -1,18 +1,19 @@
 # Codex Job State
 
 task_id: us-stooq-browser-acquisition-20261107
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
-native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+writer_stopped: false
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 5638799e3033c9103a9e8bcf2b97fae7d9bf28c3
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 5638799e3033c9103a9e8bcf2b97fae7d9bf28c3
+accepted_at: 2026-11-07T03:04:56Z
 task_path: RESULTS/us-stooq-browser-acquisition-20261107/TASK.md
 report_path: RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md
 work_class: L3
@@ -23,6 +24,10 @@ observed_main_effort: UNKNOWN
 completion_sha: null
 stooq_bulk_downloaded: false
 download_executed: false
+native_ui_available: true
+stage: WAITING_USER_CAPTCHA
+browser: Edge
+browser_tab_id: 1761416987
 ci: NOT_RUN
 
 predecessor_task_id: us-stooq-bulk-free-20261107
@@ -34,4 +39,4 @@ predecessor_ci: PASS
 predecessor_ci_sha: 4a7e200821f4573ec525684eba157562e5b9f760
 predecessor_ci_run_id: 42320042163
 
-User grants normal official browser navigation/clicking and free Stooq ZIP download to original C_AIStock_11. Any human-image CAPTCHA must be completed by user on the official page; no automated solving or bypass. No payment, new credentials, paid plans, cross-repo trading data, 2026 research or LIVE. Existing report and prior terminal history preserved. This new GitHub dispatch has not started the native Codex thread; observed host capability and actual acceptance remain UNKNOWN.
+原 004 Codex 本輪原生受理，已核宿主對話 ID 與固定 INPUT。實際使用 cua.createBrowserTab 和 click 開啟 Edge 官網美股日線 598 MB 下載入口，已留存同頁等待使用者本人輸入驗證碼。尚無 Stooq ZIP。原 Writer、工單及對話續接。
