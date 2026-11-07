@@ -43,3 +43,19 @@ CAT 官方免費 Symbol Master 只公布當前交易日盤前、盤中、盤後�
 ## 尚未執行的最終驗收
 
 全期覆蓋率的正確分母須由逐日有證據的上市、證券類別及可交易狀態形成。仍缺合格來源、連續逐日身分、完整歷史價量及公司行動，無法輸出真實排序。取得資料後，以盤前所知資格和上一完整交易日的未調整收盤判斷股價門檻。20 日平均成交額須使用同一交易範圍的實際成交金額或可對帳的等價欄位。動能和均線用當時可知的公司行動作價格銜接，再以固定的 20／60／120／252 日窗口驗證。門檻敏感度先固定股價 USD 3／5／10 和平均成交額 USD 500 萬／1,000 萬／2,000 萬，九組只作資料讀取與名單敏感度對照。研究參數未定版。2026 行情未讀取。
+
+## 續查 Twelve Data 退市目錄與 SEC MIDAS
+
+Twelve Data 的官方公開 `demo` 可實測 `/stocks` 與 `/etf` 目錄的 `include_delisted=true&show_plan=true`。SIVB、SBNY、TWTR、SPY 及已清算 ETF VFLQ 均有一筆精確代號列且標 Basic。SIVB 的對照請求將 `include_delisted` 設為 `false` 即回空列。舊代號 FB 及已關閉的 ETF CTRU 的相同查詢皆為 HTTP 200、零列。SIVB 和 VFLQ 回應帶交易所和識別欄位，沒有上市、退市或代號有效日期。目錄用於找到待驗標的，日期資格仍需獨立證據，計畫標籤亦需以實際日線回應驗證。兩份本機回執為 `twelve-reference-demo-receipt.json` 與 `twelve-reference-controls-receipt.json`。 [Twelve Data 目錄規格](https://twelvedata.com/docs/markets/market-state) · [VFLQ 清算原件](https://personal1.vanguard.com/pdf/form-8937-us-liquidity-factor-etf.pdf) · [CTRU 關閉公告](https://www.ark-funds.com/articles/etf/q3-2022-commentary-from-arks-cio)
+
+官方 Basic 方案頁明載免費、內部非展示使用、每日 800 額度。仍需確認適用資料的留存期。註冊畫面要求姓名、信箱和密碼，建立帳戶會使服務條款生效。已確認入口，沒有可用帳戶或已授權金鑰。可先由使用者完成 Basic 首次註冊或登入，接續驗 SIVB、SBNY、TWTR、VFLQ、CTRU 退市前的未調整日線、FB／META 歷史別名和本機留存權。 [Basic 方案](https://twelvedata.com/pricing) · [註冊](https://twelvedata.com/register) · [條款與留存](https://twelvedata.com/terms)
+
+SEC MIDAS 提供歷史逐檔每日活動統計。官方樣本按月使用 CRSP 的普通股及 ETP 分類，名單有三至四週延遲，交易觀測從 09:35 開始並排除部分特殊與 IPO 停牌交易。欄位含排名及股數，未列 OHLCV 所需價格及盤前證券資格。2023 Q1 官方 ZIP 的程式請求回 HTTP 403，另經官網正常點擊但未確認本機原件。可用於部分歷史成交覆蓋核對，未能補齊逐日股票池。 [SEC 個別證券統計](https://www.sec.gov/data-research/sec-markets-data/marketstructuredata-security) · [SEC 統計方法](https://www.sec.gov/featured-topics/market-structure-analytics/market-activity-report-methodology)
+
+## 優先驗證 QuantConnect 免費雲端
+
+同工單續辦將 QuantConnect Cloud 列為首選。免費組織官方提供各一個回測與研究節點。AlgoSeek US Equities 文件列 1998 年起的歷史 SIP，涵蓋已下市與仍上市的普通股、ADR、ETF 等。QuantConnect Coarse Universe 官方列免費雲端、每日價格及量和 06:00 ET 的交付時間。行情可用標的、Coarse 回呼成員、盤前可交易資格及證券類別須分別實測。Morningstar 基本面股票池明文排除 ADR 和 ETF，ETF Constituents 是成分股資料。 [免費方案](https://www.quantconnect.com/docs/v2/cloud-platform/organizations/tier-features) · [AlgoSeek 歷史行情](https://www.quantconnect.com/data/algoseek-us-equities) · [Coarse Universe](https://www.quantconnect.com/data/quantconnect-us-coarse-universe-constituents) · [基本面範圍](https://www.quantconnect.com/docs/v2/writing-algorithms/universes/equity/fundamental-universes) · [ETF 成分資料](https://www.quantconnect.com/data/quantconnect-us-etf-constituents)
+
+實機 Algorithm Lab 對當前瀏覽器顯示登入或免費註冊，註冊表單要求姓名、信箱及密碼，也提供 Google 登入。尚無已登入帳戶或現成的 QuantConnect 憑證。未建立雲端專案、未送出雲端計算，故節點實際容量、證券分類、全期完整度及真實排序皆待驗。續作的第一個外部條件是使用者完成一次免費登入或註冊。 [登入入口](https://www.quantconnect.com/login) · [使用條款](https://www.quantconnect.com/terms/)
+
+已備 [雲端驗收程式](../../CODE/quantconnect_universe_probe.py)。登入後在 Free 組織的 Python 專案，以該檔作 `main.py`。在 Project 的 Parameters 依次設定 `audit-year` 為 2017、2020、2023、2025 並使用回測入口。2023 預設涵蓋兩家銀行停牌前後，其他窗口涵蓋 ROKU IPO、QQQM 上市與 Fiserv 轉板。記錄每日觀察與決策時間、穩定 ID 數、指定普通股／ADR／ETF 是否出現、未調整 SPY 日線的結構通過數。程式僅通過本機 Python 語法檢查。四組窗口的結果到位後，再驗同平台的完整股別分類、上市生命週期及 252 日訊號讀取與門檻敏感度。 [建立專案與參數](https://www.quantconnect.com/docs/v2/cloud-platform/projects/getting-started) · [執行雲端回測](https://www.quantconnect.com/docs/v2/cloud-platform/backtesting/getting-started)

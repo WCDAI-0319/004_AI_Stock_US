@@ -25,8 +25,8 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 success_gate: DATA_READY_TO_START_US_RESEARCH
 completion_sha: null
-report_blob_sha: f4732a0a92ca4dde27dc6af3a25f616622cc95d7
-checkpoint_at: 2026-11-07T09:25:20Z
+report_blob_sha: 3044d4a5a46bfbf994c99ea8d2e529acf5f15940
+checkpoint_at: 2026-11-07T11:09:08Z
 full_universe_research_ready: false
 validated_new_data: false
 formal_blocker: FREE_PRIMARY_OHLCV_NOT_ADMITTED_AND_DAILY_PIT_UNIVERSE_INCOMPLETE
@@ -38,3 +38,7 @@ predecessor_input_blob_sha: 0ff442077bf8c1b47b1ee8d617849dc5e1a6e86a
 predecessor_report_blob_sha: e5fc0ce19d3b6903ab924a99921728cef76c5a71
 
 同一 Codex 對話收到並執行使用者新階段指令。已實測免費行情存取及四個歷史年份的參考截面。Alpaca 無可用憑證，Twelve Data 退市覆蓋和免費本機使用未驗證。全期逐日歷史母體與正式行情仍缺，未執行真實排序。
+
+續查已核 Twelve Data 退市目錄的 Basic 標示、缺列與註冊條件。實際退市前價量仍待正式免費憑證及留存權核對。SEC MIDAS 未能作逐日上市資格主檔。
+
+依同工單續辦優先驗證 QuantConnect 免費雲端。實機工作台需登入，四年歷史股票池查核程式已備妥，雲端執行仍待驗證。

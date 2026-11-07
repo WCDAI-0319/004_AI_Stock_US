@@ -7,8 +7,8 @@ native_codex_started: true
 accepted_input_blob_sha: 9eb7cd9846fd3cecf81fa413ea06eb5f34da5967
 native_turn_started_at: 2026-11-07T09:13:51Z
 accepted_at: 2026-11-07T09:25:20Z
-report_blob_sha: f4732a0a92ca4dde27dc6af3a25f616622cc95d7
-checkpoint_at: 2026-11-07T09:25:20Z
+report_blob_sha: 3044d4a5a46bfbf994c99ea8d2e529acf5f15940
+checkpoint_at: 2026-11-07T11:09:08Z
 full_universe_research_ready: false
 formal_blocker: FREE_PRIMARY_OHLCV_NOT_ADMITTED_AND_DAILY_PIT_UNIVERSE_INCOMPLETE
 writer: C_AIStock_11
@@ -43,3 +43,5 @@ Alpaca 無現有登入或授權憑證，匿名 2016 SIP 回 401。Twelve Data �
 最新使用者授權原 C_AIStock_11 繼續同一任務、不逐動詢問 GO。**優先以 QuantConnect 免費雲端回測與研究資源，驗證 1998 起防倖存者偏差的 AlgoSeek 美股日線、逐日 Coarse Universe、公司行動與穩定證券身分。** 免費雲端可行時，不應堅持本機付費整包才能開始研究。仍須另外驗證 ETF／ADR 是否能由同平台免費資料合法覆蓋、2017/2020/2023/2025 真歷史排序，否則不得宣稱 DATA_READY。前案狀態 BLOCKED/Writer stopped 是真實歷史快照；本段只是新的 continuation 請求，**原生受理前不得標 RUNNING**。
 
 完整驗收、免費帳戶／身份保護、資料來源與替代停止條件見 [同工單續辦文件](CONTINUATION_20261107.md)。沿用本 task id、原 native thread、唯一 Writer 與既有 INPUT，不建新主單、不重下載 Stooq、不復活逐檔拼補。
+
+原 C_AIStock_11 已在本對話實作續辦的來源核對、瀏覽器查驗和驗收程式。QuantConnect 工作台未登入，真實雲端執行仍待免費帳戶登入。Twelve Data 的退市目錄覆蓋與 SEC MIDAS 的限制同時記入報告，未升為正式來源。原受理欄位及唯一驗收門檻維持。
