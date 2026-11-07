@@ -1,0 +1,75 @@
+# 004 美股全市場研究資料建置
+
+**全市場研究資料尚未就緒。** 已建立可重播的本機證據庫，驗證交易所名錄、證券身分、成交摘要及停復牌資料的讀取。全期逐日名單、證券生命週期及具授權的未調整成交價量仍缺。2016 只作暖機，沒有讀取 2026 價量作研究。
+
+## 本機資料庫與交易日覆蓋
+
+沿用前案 Stooq ZIP 及 827 筆差集。新增本機 SQLite 包含 **391,199 筆名錄觀測、76,736 筆 CTA 日終綜合摘要與 78 則 UTP 停復牌訊息**。名錄共 59 份來源檔，另有 14 份 CTA 成交摘要。每份入庫原檔按 SHA-256 檢查。名錄觀測、正量及證券身分分欄，既不以成交推定上市，也不把無成交列填零。
+
+| 年 | SPY 日曆代理 | CTA 日終摘要已列檔 | CTA 證券名錄已列檔 | 已入庫 CTA 摘要日 | 已入庫名錄日期 |
+|---|---:|---:|---:|---:|---:|
+| 2016 暖機 | 252 | 252 | 0 | 1 | 0 |
+| 2017 | 251 | 251 | 0 | 1 | 2 |
+| 2018 | 251 | 251 | 0 | 1 | 0 |
+| 2019 | 252 | 252 | 0 | 0 | 2 |
+| 2020 | 253 | 254 | 0 | 1 | 1 |
+| 2021 | 252 | 254 | 0 | 0 | 1 |
+| 2022 | 251 | 251 | 0 | 2 | 4 |
+| 2023 | 250 | 250 | 0 | 0 | 0 |
+| 2024 | 252 | 252 | 0 | 4 | 4 |
+| 2025 | 250 | 250 | 167 | 4 | 45 |
+
+公開 CTA 摘要索引含 SPY 代理日曆全部 2,262 個研究期交易日，另列 2020-08-22、2021-03-20、2021-04-10 三個週六。2016–2025 列檔合計 68.47 GB，尚未整批取得。摘要屬 Tape A/B，綜合價量含高、低、末筆收盤欄及總量，無綜合開盤。證券名錄自 2025-05-05 起列出 167 日，實得 42 日，加前案 1 日共 43 日。其餘 124 筆下載回 HTTP 503，另以一般瀏覽器開啟一份，瀏覽器回報 `ERR_BLOCKED_BY_CLIENT`。其他公開來源已另行處理。 [CTA 原始檔規格](https://www.ctaplan.com/files) · [CTA 摘要索引](https://ftp.nyse.com/cts_summary_files/) · [CTA 證券名錄索引](https://ftp.nyse.com/cta_symbol_files/)
+
+Tape C 納入 Nasdaq ITCH 公開樣本、2017 歷史目錄、NYSE Group 盤前主檔和 2022-03-15 官方 UTP 管理資料。最後一份已核 3,821,400 則原檔訊息與尾列，保留 5,623 個 A/B 類型的 Issue Symbol Directory 代號，以及 30 檔的 78 則 A/H 跨市場交易狀態訊息（22 停牌、27 暫停、1 恢復報價、28 恢復交易）。這裡的 A/B 是訊息代碼，證券屬 Tape C。UTP 檔中可得的是名錄代號與狀態，未承接證券類別、穩定識別或綜合價量。各來源合計 Tape A/B 有 51 個名錄日期、Tape C 有 12 個名錄日期，來源可以重疊。 [Nasdaq ITCH 樣本](https://emi.nasdaq.com/ITCH/Nasdaq%20ITCH/) · [UTP 規格](https://www.utpplan.com/DOC/utdfspecification.pdf) · [NYSE Daily TAQ 樣本](https://ftp.nyse.com/Historical%20Data%20Samples/DAILY%20TAQ/)
+
+另外用 Nasdaq 免費歷史停牌 RSS 實測 2023-03-13，回傳該日 249 筆，含 SBNY 暫停紀錄。日後可按網站規定每分鐘最多一次補更多日期。RSS 以首次停牌日查詢，多日停牌要連同復牌欄與退市公告核對。SBNY 的 2023-03-28 欄顯示 00:00:01，而 Nasdaq 公告當日起下市暫停交易，此欄不能單獨作恢復正常交易證據。回執與原件另存本機。 [歷史 RSS](https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts&haltdate=03132023) · [查詢規格](https://nasdaqtrader.com/snippets/tradehaltaccordion.html) · [Nasdaq 下市公告](https://ir.nasdaq.com/news-releases/news-release-details/delisting-securities-pingtan-marine-enterprise-ltd-srax-inc-svb)
+
+### 盤前身分與當日成交對照
+
+NYSE Group Security Master 四份盤前樣本有 **45,628 筆**可用來源內的 Stock Number 識別，保留各日期的原證券類型及上市地。在非測試樣本裡，617 個 Stock Number 對應多個代號，34 個代號對應多個 Stock Number。這兩種情況分別可能包括改碼、交易所內部識別變更或代號重新使用。識別碼只在來源證據支持的日期使用，不跨樣本外推。Nasdaq、Cboe 的 NYSE 主檔 `ETF` 分類可能把其他 ETP 暫列進來。 [NYSE 主檔規格](https://www.nyse.com/publicdocs/nyse/data/NYSE_Group_Security_Master_Client_Specification_v4.0.8.pdf) · [官方主檔樣本](https://ftp.nyse.com/Reference%20Data%20Samples/NYSE%20GROUP%20SECURITY%20MASTER/)
+
+下表只計樣本中非測試、來源類型為普通股、普通股 ADR、ETF 或單一證券 ETF 的名錄列。A/B 欄為「CTA 同日正量精確代號／該來源盤前參考列」。Nasdaq 欄僅列參考名錄數，沒有同日 Tape C 綜合價量可以核對。
+
+| 日期 | NYSE | NYSE American | NYSE Arca | Nasdaq 參考列 |
+|---|---:|---:|---:|---:|
+| 2022-09-27 | 2,178／2,225 | 219／220 | 1,728／1,789 | 4,297 |
+| 2024-03-28 | 1,974／2,008 | 241／241 | 1,961／1,991 | 4,024 |
+| 2024-12-02 | 1,961／1,991 | 235／235 | 2,077／2,105 | 4,057 |
+| 2024-12-03 | 1,960／1,989 | 235／235 | 2,083／2,106 | 4,063 |
+
+上述是同日名錄與正量核對。無匹配的列可能沒有成交、存在格式或身分差異，或超出 CTA 摘要簡單代號範圍，不能直接算為缺 K 線。2017–2025 逐年各市場各類型完整可投資證券日、缺價日、IPO／退市／停牌分母和排名偏差均仍為 UNKNOWN。
+
+## 免費日線候選的實測
+
+DoltHub `post-no-preference/stocks` 發布者附有 CC BY-SA 4.0。以 SQL `AS OF` 固定版本 `3r2gjf1opc4o1110locovrbbnh6eql33`，八批查詢前案 827 檔同日差集，回傳 796 檔。其中 739 檔為結構有效正量、57 檔零量。763 檔確認缺列中，734 檔（96.20%）找到正量樣本，尚有 29 檔未補。739 筆正量的收盤與成交量全部與 CTA 摘要一致，738 筆高低收量逐欄相同。FRGE 最低價差 USD 0.000045，與小數精度差異相容。CTA 摘要不能獨立核 Dolt 開盤價。 [DoltHub 資料庫](https://www.dolthub.com/repositories/post-no-preference/stocks) · [DoltHub API](https://www.dolthub.com/docs/products/dolthub/api/) · [CC BY-SA 4.0 條款](https://creativecommons.org/licenses/by-sa/4.0/legalcode)
+
+較早另取 177 筆指定代號、日期的樣本，能和三個日期的 CTA 摘要對上的 17 筆收盤與成交量均吻合。AAPL 跨 2020-08-31 拆股的價位由拆股前約 USD 499 至拆股後約 USD 129，符合原價尺度。TWTR 與 ATVI 有退市前最後一個交易日的日線，最後現金權利仍需另帳。SBNY 在 Nasdaq 暫停後仍有報價列。Dolt 日線鍵是日期＋代號，證券表只以代號為鍵，同一代號如 2022 年 FB 和 2025 年 FB 不能用此結構自動視為同一證券。 [Apple 拆股](https://investor.apple.com/dividend-history/default.aspx) · [Nasdaq FB 改碼公告](https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2022-125) · [Nasdaq SBNY 停牌公告](https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-signature-bank)
+
+在已讀發布者文件中仍無法核定上游價量來源、發布者可授權的上游權利、逐年成交場地和調整規則。候選樣本只保留作覆蓋及口徑抽核，正式入庫仍是 0。沒有用零量列推定上市、停牌或可成交。 [DoltHub 對資料庫的說明](https://www.dolthub.com/blog/2024-09-27-dolt-post-no-preference/)
+
+## 尚需補齊的來源
+
+- **盤前可投資名單和公司行動。** NYSE Group 主檔公開樣本只有部分日期，完整主檔及差異檔屬授權資料。Nasdaq Daily List 的歷史上市、退市和改碼檔為訂閱品。SEC 個別提交 API 可達，但歷史季度索引抽試回 403；SEC 申報亦缺全市場盤前名錄和連續交易狀態。Alpha Vantage 官方文件描述可查歷史名單，demo 對 2017 樣本僅回空內容，未取得可核正式來源。 [NYSE 主檔產品](https://www.nyse.com/data-products/catalog/nyse-group-security-master) · [Nasdaq Daily List](https://nasdaqtrader.com/Trader.aspx?id=DailyListPD) · [SEC EDGAR API](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) · [Alpha Vantage 名單端點](https://www.alphavantage.co/documentation/#listing-status)
+- **Tape C 綜合價量及全市場原始開盤。** 免費 UTP／ITCH 樣本無全期連續資料，ITCH 單一交易所成交也不能當 SIP 全市場量。已查免費方案的年度或本機權限不夠用，Massive Basic 只有兩年，QuantConnect 本機整批下載要求資料訂閱。 [Massive 歷史範圍](https://massive.com/knowledge-base/article/how-much-historical-stock-data-does-massive-have) · [QuantConnect 本機資料權限](https://www.quantconnect.com/docs/v2/lean-cli/datasets/quantconnect/us-equity)
+
+要解除缺口，最小外部輸入是可合法在本機研究的 2016–2025 逐日證券主檔或起點名錄加連續增刪事件，以及同期間帶穩定證券對照的 A/B/C 未調整日線和權益事件。驗收前先核開盤定義、成交量場地範圍、退市和來源權利。本工單保留原身份，先前成果仍可重播。
+
+## 重播與核對
+
+在 repo 根目錄執行 `python -m tools.build_market_evidence`。輸入回執與原始樣本保留在 Git 忽略的 `DATA/local/us-complete-market-data-20261107/`。新檔案回執包括 `download-receipts.json`、`additional-receipts.json`、`nyse-reference-receipts.json`、`master-joins-receipts.json`、`taq-utp-full-receipt.json` 和 `dolt-sql-asof-receipts.json`。公開 repo 只保存程式、測試和彙總。
+
+| 本機輸出 | SHA-256 |
+|---|---|
+| `market-evidence.sqlite` | `2261077cd1bb74dd234a5d260718514d4db9af3e44c6396c034d15b2cf23ac6c` |
+| `evidence-coverage.json` | `144f41a5c324b81c057ada8857a23af0c35f0b25c289a75cace88d113da13b72` |
+
+```sql
+SELECT market, instrument_class, count(*) AS reference_rows
+FROM directory_observation
+WHERE session = '20241202' AND observation_window = 'START_OF_DAY_SAMPLE'
+  AND test_flag = 'N'
+GROUP BY market, instrument_class;
+```
+
+已核 SQLite 完整性、外鍵、四天同日對照、候選比對及日期截止。22 項本機測試與治理檢查通過。工作狀態與 CI 見 [同工單](TASK.md)。

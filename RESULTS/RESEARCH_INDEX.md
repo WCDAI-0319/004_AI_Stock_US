@@ -8,3 +8,4 @@
 - [Stooq 美股日線整包與免費替代資料](us-stooq-bulk-free-20261107/REPORT.md)
 - [Stooq 美股日線下載與歷史覆蓋驗收](us-stooq-browser-acquisition-20261107/REPORT.md)
 - [美股歷史股票池與 827 筆差集稽核](us-pit-universe-gap-reconciliation-20261107/REPORT.md)
+- [美股全市場研究資料建置](us-complete-market-data-20261107/REPORT.md)

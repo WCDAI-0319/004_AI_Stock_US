@@ -3,11 +3,11 @@
 task_id: us-complete-market-data-20261107
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_REMOTE_MATCH
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 accepted_input_blob_sha: 0ff442077bf8c1b47b1ee8d617849dc5e1a6e86a
@@ -18,6 +18,15 @@ report_path: RESULTS/us-complete-market-data-20261107/REPORT.md
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 completion_sha: null
+report_blob_sha: bc61be92714a42c5e7ad03b348a1611f6edce7ef
+checkpoint_at: 2026-11-07T05:58:09Z
+full_universe_research_ready: false
+formal_blocker: FULL_PERIOD_PIT_LISTINGS_AND_AUTHORIZED_RAW_SIP_OHLCV_UNAVAILABLE
+ci: PENDING
+
+## 本輪檢查點
+
+原 C_AIStock_11 受理並完成來源實測及本機可重播證據庫。按原任務保留未達標狀態。已驗 391,199 筆名錄觀測、76,736 筆 CTA 摘要、78 則 UTP 交易狀態，及 734 檔既有缺列的 DoltHub 正量候選。候選行情未准入。全期盤前名錄、穩定識別與生命週期，以及可合法取得且能獨立核對的 A/B/C 未調整日線仍待補。相容新來源到位後沿原工單續接。詳見 [報告](REPORT.md)。
 
 ## 使用者最終目標（唯一驗收）
 

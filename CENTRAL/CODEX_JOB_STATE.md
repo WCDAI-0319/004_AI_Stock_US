@@ -1,13 +1,13 @@
 # Codex Job State
 
 task_id: us-complete-market-data-20261107
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -23,9 +23,14 @@ requested_main_profile: SOL_HIGH
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
+report_blob_sha: bc61be92714a42c5e7ad03b348a1611f6edce7ef
+checkpoint_at: 2026-11-07T05:58:09Z
 full_universe_research_ready: false
 validated_new_data: false
-ci: NOT_RUN
+source_evidence_verified: true
+evidence_database_built: true
+formal_blocker: FULL_PERIOD_PIT_LISTINGS_AND_AUTHORIZED_RAW_SIP_OHLCV_UNAVAILABLE
+ci: PENDING
 
 predecessor_task_id: us-pit-universe-gap-reconciliation-20261107
 predecessor_status: COMPLETE
@@ -38,3 +43,5 @@ predecessor_ci_run_id: 42340748961
 existing_stooq_sha256: cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8
 
 原 C_AIStock_11 已在指定 Codex 對話原生受理，核對發布 HEAD、INPUT blob、前案完成與停止紀錄、報告 blob 及本機 Stooq 原檔 SHA-256。沿用原 Writer，未重新派工。唯一成功門檻為全市場研究資料就緒。
+
+本機已建官方來源證據庫並核對 DoltHub 候選。完整每日股票池、上游行情權利及 Tape C 綜合價量未准入。原 INPUT 與工單維持同一身份，待可驗證來源後原地續接。

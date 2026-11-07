@@ -24,3 +24,5 @@
 [Stooq 下載與覆蓋驗收](../RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md) 已驗 627 MB 原件、13,368 檔 CRC 及 2016–2025 共 16,297,831 筆。限本機個人探索。抽樣可見歷史調價及退市覆蓋缺口，正式行情清冊尚待補證。
 
 [歷史股票池與 827 筆差集稽核](../RESULTS/us-pit-universe-gap-reconciliation-20261107/REPORT.md) 補入 CTA 日終成交、Nasdaq 名錄歷史截面及六檔 Kibot 免費樣本，原件與回執僅存 `DATA/local/`。逐日上市身分及正式未調整價量仍未准入。
+
+[全市場資料建置證據](../RESULTS/us-complete-market-data-20261107/REPORT.md) 保存 CTA 索引和原始摘要、NYSE Group Security Master、UTP 管理訊息與 Nasdaq 目錄快照。DoltHub 正量日線僅作來源評估。已保存 SQLite 與覆蓋 JSON 在 `DATA/local/`，完整逐日資料仍未准入。

@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-07，已建立美股歷史資料的本機證據庫，包含 391,199 筆名錄觀測、76,736 筆 CTA 摘要及 UTP 停復牌樣本。734 檔既有缺列找到免費正量候選。全市場選股仍待可核逐日名單與具授權的未調整日線。 [建置報告](../RESULTS/us-complete-market-data-20261107/REPORT.md) · [目前工單](CODEX_JOB_STATE.md)
+
 2026-11-07，已逐檔核對 CTA A/B 的 827 筆差集與 2017、2020、2025 歷史截面。763 檔有 CTA 正量而 Stooq 缺同日日線，另找回 3 檔已核別名並補 6 檔免費評估樣本。全市場逐日名單與正式行情未准入，判定 `RESTRICTED_UNIVERSE_ONLY`。 [股票池稽核](../RESULTS/us-pit-universe-gap-reconciliation-20261107/REPORT.md) · [目前工單](CODEX_JOB_STATE.md)
 
 2026-11-07，已從官網下載並核驗 Stooq 美股日線 ZIP。2016–2025 共 16,297,831 筆，可用於本機探索。正式行情仍需未調整價量、完整歷史證券身分及權益。 [Stooq 下載與覆蓋報告](../RESULTS/us-stooq-browser-acquisition-20261107/REPORT.md) · [目前工單](CODEX_JOB_STATE.md)
