@@ -18,7 +18,7 @@ report_path: RESULTS/us-complete-market-data-20261107/REPORT.md
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 completion_sha: null
-report_blob_sha: 8cd93ad2fd8d0b0e16095228e624baac0316e816
+report_blob_sha: 9abf4a27f45ad183a322d9b8475b43d36eb72695
 checkpoint_at: 2026-11-07T05:58:09Z
 full_universe_research_ready: false
 formal_blocker: FULL_PERIOD_PIT_LISTINGS_AND_AUTHORIZED_RAW_SIP_OHLCV_UNAVAILABLE

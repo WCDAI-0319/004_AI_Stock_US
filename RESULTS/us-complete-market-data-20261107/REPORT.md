@@ -99,3 +99,9 @@ VTI 和證據庫 14 個 CTA 日期相比，收盤 14 日相符，高低收量全
 OpenFIGI 的 Fiserv 查詢以相同歷史 ISIN 得到同一 share-class FIGI，2022 和 2024 的實際代號以盤前主檔為準。Nasdaq 的 WIKI 公有領域資料約 3,000 個代號，2018 年停止維護，匿名 API 樣本回 HTTP 403。SEC 13F 可查季度申報資格，2016 Q4 PDF 網頁可讀，但本機下載回 403。該季 PDF 顯示檔案在 2017-01-04 產出，不能作 2017-01-03 的盤前輸入。 [OpenFIGI 規格](https://www.openfigi.com/api/documentation) · [Tiingo 規格](https://www.tiingo.com/documentation/end-of-day) · [Alpha Vantage 名單規格](https://www.alphavantage.co/documentation/#listing-status) · [MarketParquet 免費範圍](https://marketparquet.com/guides/free-historical-stock-data) · [WIKI](https://data.nasdaq.com/databases/WIKIP) · [SEC 季度清單](https://www.sec.gov/rules-regulations/staff-guidance/official-list-section-13f-securities)
 
 免費來源可分別補證券身分、個別歷史日線與成交口徑。2017–2025 逐日上市名單、生命週期與全市場未調整綜合價量仍缺，研究資料尚未准入。
+
+### Alpha Vantage 申請與 2023 年補證
+
+已在電腦開啟免費金鑰申請頁，確認電子郵件與組織欄為必填。本機尚無金鑰，等待確認可用於此服務的聯絡信箱。已備妥 `python -m tools.probe_alpha_listings`，以固定 2017、2024、2025 日期分別抽查上市與退市回應，核對交易所資料、缺列、類別及起訖日期。程式已用原官方 demo 和本機證據庫測試，真實研究期端點仍待金鑰。 [申請表](https://www.alphavantage.co/support/#api-key)
+
+另取得 2023-03-13 與 2023-12-29 的官方 CTA 日終成交摘要，分別解析 5,431、5,513 個代號，其中正量 5,343、5,467 個。檔案與 SHA-256 回執保存於 `DATA/local/us-complete-market-data-20261107/free-sources/`，可供日後對照歷史名單。 [CTA 摘要規格](https://www.ctaplan.com/files)

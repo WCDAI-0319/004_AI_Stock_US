@@ -23,7 +23,7 @@ requested_main_profile: SOL_HIGH
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 completion_sha: null
-report_blob_sha: 8cd93ad2fd8d0b0e16095228e624baac0316e816
+report_blob_sha: 9abf4a27f45ad183a322d9b8475b43d36eb72695
 checkpoint_at: 2026-11-07T05:58:09Z
 full_universe_research_ready: false
 validated_new_data: false
@@ -52,3 +52,5 @@ existing_stooq_sha256: cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce
 Massive 全期歷史行情驗收入口已備妥。實測匿名行情 HTTP 401，待有效帳戶方案與本機授權。
 
 按最新免費條件，已實測 EODHD 四檔完整日線、OpenFIGI 六檔身分、Tiingo 代號目錄及 Alpha Vantage 歷史退市樣本。全期研究資料仍待免費來源補齊。
+
+Alpha Vantage 免費申請需聯絡信箱。固定歷史名單的核對入口已備妥，另取得兩天 2023 年 CTA 成交摘要。
