@@ -1,13 +1,13 @@
 # us-stooq-bulk-free-20261107
 
 task_id: us-stooq-bulk-free-20261107
-status: RUNNING
+status: BLOCKED
 publication_status: PUBLISHED_REMOTE_MATCH
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 accepted_input_blob_sha: 570b0bba1b883386f9203e62c0265bc053579497
@@ -16,6 +16,17 @@ work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 completion_sha: null
+report_blob_sha: 5adb619625c3b89da5dd85d0a7440ee9370eef0f
+stopped_at: 2026-11-07T00:44:05Z
+blocker: STOOQ_MANUAL_CAPTCHA_AND_FULL_PIT_NOT_VERIFIED
+download_executed: true
+download_scope: HISTORICALDATA_FREE_SAMPLE_2022H2
+stooq_bulk_downloaded: false
+sample_daily_rows_validated: 464
+full_market_pit_admitted: false
+backtest_executed: false
+research_2026_used: false
+ci: NOT_RUN
 predecessor: us-free-ohlcv-proxy-and-universe-20261107 (BLOCKED; writer_stopped=true)
 
 ## Goal
@@ -41,3 +52,7 @@ predecessor: us-free-ohlcv-proxy-and-universe-20261107 (BLOCKED; writer_stopped=
 **完全免費**，不付款、不訂閱、不提供信用卡、不購買 API key，不繞 CAPTCHA、存取限制或反機器人，不擅自用任何其他帳號或秘密。不得下載未授權內容、不提交受限原始資料；不准修改 003/002、混用台股資料、以 2026 調參或啟動 LIVE。每批重用已有工具、樣本、hash、失敗來源，避免無謂重做。非商用個人研究資料不得當有商業/再散布授權。
 
 精確 user-action blocker 才停，例如 Stooq 必須真人在官方瀏覽器輸入 CAPTCHA 或已有來源實際只允許付款；指出最短一次操作與可證價值。對一個來源卡關時繼續其他合法免費整包來源。真正全市場及歷史 PIT 來源無法免費取得時，列至少 2 個已實際核過的不同路徑與明確缺口，保存 BLOCKED；不把有 partial research proxy 誤記整單 COMPLETE。
+
+## 實際結果
+
+[同工單報告](REPORT.md) 記錄 Stooq 官方入口、個人使用條件和實際 CAPTCHA。另已下載免費的 HistoricalData.net 2022H2 樣本並核對 464 筆日線，實測 IEX 兩個歷史檔可回檔頭，核對 SEC 季度清冊及其本機 HTTP 403。下一個人工動作是到 Stooq 官方頁下載 U.S. → Daily → ASCII ZIP，完成後通知原對話。

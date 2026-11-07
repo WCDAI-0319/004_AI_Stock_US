@@ -18,3 +18,5 @@
 [本輪資料取得](../RESULTS/us-market-data-acquisition-20261107/REPORT.md) 將 SPY 2016–2025 與 QQQ 2020–2025 的發行人稅前配息列入 manifest。Kibot 與 AlgoSeek 日線、CTA 公開名錄和 SEC 時鐘目前作本機驗證。
 
 [免費日線續查](../RESULTS/us-free-ohlcv-proxy-and-universe-20261107/REPORT.md) 新驗 VTI、IWM、QQQM、SGOV 及兩個退市切片。QQQ／SPY 日線用於固定買入持有的本機代理回測。完整 OHLCV、全市場歷史身分與可交易場地未正式准入。
+
+[Stooq 與替代整包](../RESULTS/us-stooq-bulk-free-20261107/REPORT.md) 確認 Stooq 免費個人下載需圖形驗證碼。HistoricalData.net 的 2022H2 樣本已取得並核對 464 筆日線，限本機評估。IEX 只涵蓋單一場地，SEC 13(f) 季度清冊可作歷史身分抽樣。
