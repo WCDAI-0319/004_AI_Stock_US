@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-09｜**Jacobs 持續營運 FCF 核對 DECISION_READY_LIMITED。** FY2024 持續營運 FCF 717.681 百萬美元，margin 6.2402%。FY2025 精確 CFO 與 margin 仍 UNKNOWN。J 維持不入 M，2025 混合覆蓋 75/79，PAYX 仍居首。正式 SIP 日線驗收待通過，2026 封存。 [報告](../RESULTS/us-2025-j-continuing-ops-fcf-scope-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-09｜**2025 XLI 第二截面 DECISION_READY（VALIDATION_LIMITED）。** 九份原件核對，八檔財務口徑可配對。2025 混合覆蓋由 71/79 升至 75/79，PAYX 仍居首。J 當期合併 FCF 為正，持續營運 margin 待核。前案 2020 全輸出重現，正式 SIP 日線未通過，2026 封存。 [報告](../RESULTS/us-m-sec-extractor-second-snapshot-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-09｜**2020 XLI 六檔財報補核 DECISION_READY（PRELIMINARY_M_RANKING_ONLY）。** 六份 SEC 同申報原文補核後，混合覆蓋 69/69，M 入榜 58 檔。URI 維持首名，CPRT 第五。J 保留負 FCF。正式 SIP 日線門檻未通過，2026 封存。 [報告](../RESULTS/us-2020-xli-six-sec-m-comparables-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。

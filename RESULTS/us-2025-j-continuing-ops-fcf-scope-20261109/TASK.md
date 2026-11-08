@@ -1,10 +1,10 @@
 # us-2025-j-continuing-ops-fcf-scope-20261109
 
 task_id: us-2025-j-continuing-ops-fcf-scope-20261109
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -25,7 +25,7 @@ predecessor_status: DECISION_READY
 predecessor_writer_stopped: true
 predecessor_task_blob_sha: 1ca9508cb96955898f2fd0929cfcff7267e0ddf3
 predecessor_completion_sha: db2dd44493a66ffca98893f9cc09a45ba22df401
-completion_sha: null
+completion_sha: c8c8dc842596c15b33b239229504613661ebaf1c
 research_budget_twd: 0
 success_gate: J_CONTINUING_FCF_SCOPE_DECISION_READY
 
@@ -49,3 +49,23 @@ native_turn_started_at: 2026-11-08T18:37:38+00:00
 native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
 
 read_thread 核對原 C_AIStock_11 本機回合 inProgress、發布 HEAD 510e2df、同 INPUT、STATE、TASK 與前案 Writer 停止。實際模型及 effort 為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42511490306
+research_executed: true
+research_checkpoint_report_blob_sha: c328b9a7b4ba18fa4682df0b56aa48e3778ce08d
+research_checkpoint_audit_blob_sha: 556f7968be58e7bf14e079f73ccb42557ffba609
+audit_sha256: 766faa3f6efa3528fbb639004c81d2cbe1b3e0b638e54229bdc8496b86a9b18f
+decision_gate: J_CONTINUING_FCF_SCOPE_DECISION_READY
+validation_result: DECISION_READY_LIMITED
+J_FY2024_continuing_FCF_usd: 717681000
+J_FY2025_continuing_CFO: UNKNOWN
+J_FY2025_continuing_FCF_margin: UNKNOWN
+prior_2020_2025_baseline_sha256_parity: PASS
+mixed_2025_coverage: 75_OF_79
+m_leader: PAYX
+local_tests: 92_PASS
+
+FY2024 持續營運 FCF 有當時的發行人對帳。FY2025 精確 CFO 與 margin 保留 UNKNOWN，J 維持不入排序。原 Writer 結束此工單。下一個可獨立驗證的步驟是補查 2025 年盤前 ODFL 同期財務口徑。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42511490306)
