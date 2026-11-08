@@ -1,0 +1,936 @@
+{
+  "baseline_sha256": "65604408e3324e2e653e2ed25416492e9318b50d452978b90449358406a33943",
+  "cutoff_utc": "2025-11-28T14:30:00Z",
+  "exposure": "EXPOSED_HISTORICAL",
+  "fund_holdings_accession": "0001410368-25-031986",
+  "issuers": {
+    "ADP": {
+      "acceptanceDateTime": "2025-10-31T16:09:56.000Z",
+      "accessionNumber": "0000008670-25-000047",
+      "cik": "0000008670",
+      "companyfacts_directory": "us-m-historical-universe-quality-migration-20261108",
+      "companyfacts_sha256": "0d183ac64410bcd09cff3cb81eb57231e8d9e44f491fe5d66751acbbe2a2a87b",
+      "current_period": [
+        "2025-07-01",
+        "2025-09-30"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "c-1",
+            "c-9"
+          ],
+          "displayed_signed": [
+            "46.7",
+            "58.8"
+          ],
+          "label": "Capital expenditures",
+          "periods": [
+            [
+              "2025-07-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-07-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquireOtherPropertyPlantAndEquipment",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "c-1",
+            "c-9"
+          ],
+          "displayed_signed": [
+            "642.3",
+            "824.4"
+          ],
+          "label": "Net cash flows provided by operating activities",
+          "periods": [
+            [
+              "2025-07-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-07-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "c-1",
+            "c-9"
+          ],
+          "displayed_signed": [
+            "5175.2",
+            "4832.7"
+          ],
+          "label": "TOTAL REVENUES",
+          "periods": [
+            [
+              "2025-07-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-07-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-10-31",
+      "form": "10-Q",
+      "original": "https://www.sec.gov/Archives/edgar/data/8670/000000867025000047/adp-20250930.htm",
+      "period_type": "FY2026_Q1_YTD_3M",
+      "primaryDocument": "adp-20250930.htm",
+      "prior_period": [
+        "2024-07-01",
+        "2024-09-30"
+      ],
+      "rendered_fields_sha256": "0483a164ee86cbcbc44ebb42eb6d500bbfba6ea6ae8f2d74d58b13734ea748ef",
+      "reportDate": "2025-09-30",
+      "sub_sha256": "aab488d381947a0c3fc00b41a5b90307839f3aeb25389f9bb263f21420036742",
+      "submissions": "https://data.sec.gov/submissions/CIK0000008670.json"
+    },
+    "AME": {
+      "acceptanceDateTime": "2025-10-30T18:29:03.000Z",
+      "accessionNumber": "0001037868-25-000077",
+      "cik": "0001037868",
+      "companyfacts_directory": "us-m-historical-universe-quality-migration-20261108",
+      "companyfacts_sha256": "9c47031c047ac01666c31aceede598df1713cb082162745037ee98e2353eb53d",
+      "current_period": [
+        "2025-01-01",
+        "2025-09-30"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "c-1",
+            "c-5"
+          ],
+          "displayed_signed": [
+            "73251",
+            "75350"
+          ],
+          "label": "Additions to property, plant and equipment",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "c-1",
+            "c-5"
+          ],
+          "displayed_signed": [
+            "1217499",
+            "1278832"
+          ],
+          "label": "Total operating activities",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "c-1",
+            "c-5"
+          ],
+          "displayed_signed": [
+            "5402668",
+            "5179578"
+          ],
+          "label": "Net sales",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-10-30",
+      "form": "10-Q",
+      "original": "https://www.sec.gov/Archives/edgar/data/1037868/000103786825000077/ame-20250930.htm",
+      "period_type": "YTD_9M",
+      "primaryDocument": "ame-20250930.htm",
+      "prior_period": [
+        "2024-01-01",
+        "2024-09-30"
+      ],
+      "rendered_fields_sha256": "f9f0e01f67f0e9449da6fac7d2d25023e3727c3dd42b1082985d3e94514a5c58",
+      "reportDate": "2025-09-30",
+      "sub_sha256": "96e4beb6e66daf8757ea3896bd33f99cb6743ae069c19cfe404eede6180005d2",
+      "submissions": "https://data.sec.gov/submissions/CIK0001037868.json"
+    },
+    "BA": {
+      "acceptanceDateTime": "2025-10-29T16:56:33.000Z",
+      "accessionNumber": "0001628280-25-047023",
+      "cik": "0000012927",
+      "companyfacts_directory": "us-gim-satellite-defense-matched-20261108",
+      "companyfacts_sha256": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d",
+      "current_period": [
+        "2025-01-01",
+        "2025-09-30"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "c-1",
+            "c-13"
+          ],
+          "displayed_signed": [
+            "1986",
+            "1582"
+          ],
+          "label": "Payments to acquire property, plant and equipment",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "c-1",
+            "c-13"
+          ],
+          "displayed_signed": [
+            "-266",
+            "-8630"
+          ],
+          "label": "Net cash used by operating activities",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "c-1",
+            "c-13"
+          ],
+          "displayed_signed": [
+            "65515",
+            "51275"
+          ],
+          "label": "Total revenues",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:Revenues",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-10-29",
+      "form": "10-Q",
+      "original": "https://www.sec.gov/Archives/edgar/data/12927/000162828025047023/ba-20250930.htm",
+      "period_type": "YTD_9M",
+      "primaryDocument": "ba-20250930.htm",
+      "prior_period": [
+        "2024-01-01",
+        "2024-09-30"
+      ],
+      "rendered_fields_sha256": "96ffa9305da66678e586d7dc635b0dc838b5b46ec118779ec45314276caaf6d1",
+      "reportDate": "2025-09-30",
+      "sub_sha256": "d6f54c35b7f948949998175acf0903d8ae00a3a9b29907df78b6c49bfd57cd5a",
+      "submissions": "https://data.sec.gov/submissions/CIK0000012927.json"
+    },
+    "CPRT": {
+      "acceptanceDateTime": "2025-11-21T22:39:54.000Z",
+      "accessionNumber": "0001193125-25-291660",
+      "broader_capex_and_acquisitions_usd": [
+        112741000,
+        238015000
+      ],
+      "cik": "0000900075",
+      "companyfacts_directory": "us-m-historical-universe-quality-migration-20261108",
+      "companyfacts_sha256": "74d116a2c2c83ed15715651c23293f659f79a41a28d9880bb0134735f05eb5a2",
+      "current_period": [
+        "2025-08-01",
+        "2025-10-31"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "C_50149cd5-7df1-4b35-a6f6-956800af483e",
+            "C_1d7e5a46-326b-436f-b8b6-501ce2e40e94"
+          ],
+          "displayed_signed": [
+            "108042",
+            "236758"
+          ],
+          "label": "Purchases of property and equipment",
+          "periods": [
+            [
+              "2025-08-01",
+              "2025-10-31"
+            ],
+            [
+              "2024-08-01",
+              "2024-10-31"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "C_50149cd5-7df1-4b35-a6f6-956800af483e",
+            "C_1d7e5a46-326b-436f-b8b6-501ce2e40e94"
+          ],
+          "displayed_signed": [
+            "535253",
+            "482274"
+          ],
+          "label": "Net cash provided by operating activities",
+          "periods": [
+            [
+              "2025-08-01",
+              "2025-10-31"
+            ],
+            [
+              "2024-08-01",
+              "2024-10-31"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "C_50149cd5-7df1-4b35-a6f6-956800af483e",
+            "C_1d7e5a46-326b-436f-b8b6-501ce2e40e94"
+          ],
+          "displayed_signed": [
+            "1155030",
+            "1146829"
+          ],
+          "label": "Total service revenues and vehicle sales",
+          "periods": [
+            [
+              "2025-08-01",
+              "2025-10-31"
+            ],
+            [
+              "2024-08-01",
+              "2024-10-31"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-11-24",
+      "form": "10-Q",
+      "original": "https://www.sec.gov/Archives/edgar/data/900075/000119312525291660/cprt-20251031.htm",
+      "period_type": "FY2026_Q1_YTD_3M",
+      "primaryDocument": "cprt-20251031.htm",
+      "prior_period": [
+        "2024-08-01",
+        "2024-10-31"
+      ],
+      "rendered_fields_sha256": "52537f116a6ddc1f8c90670e35fc2261193484b1170b6550402a6a06a38ba3b6",
+      "reportDate": "2025-10-31",
+      "sub_sha256": "0c991264c7a37160a1f6f5012e282155b4b9c5a96f362cfd8338394d4dbaf8c6",
+      "submissions": "https://data.sec.gov/submissions/CIK0000900075.json"
+    },
+    "HWM": {
+      "acceptanceDateTime": "2025-10-30T21:09:30.000Z",
+      "accessionNumber": "0001628280-25-047584",
+      "cik": "0000004281",
+      "companyfacts_directory": "us-m-historical-universe-quality-migration-20261108",
+      "companyfacts_sha256": "d43748eb524a680e9d6a6193ca8c9e0b8e15deb067851a1c9e914ea92564951c",
+      "current_period": [
+        "2025-01-01",
+        "2025-09-30"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "c-1",
+            "c-7"
+          ],
+          "displayed_signed": [
+            "329",
+            "219"
+          ],
+          "label": "Capital expenditures (C)",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "c-1",
+            "c-7"
+          ],
+          "displayed_signed": [
+            "1230",
+            "818"
+          ],
+          "label": "Cash provided from operations",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "c-1",
+            "c-7"
+          ],
+          "displayed_signed": [
+            "6084",
+            "5539"
+          ],
+          "label": "Sales (C)",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-10-30",
+      "form": "10-Q",
+      "historical_cik_guard": "Same CIK as 2020 ARNC; 2025 historical filing identifies HWM.",
+      "original": "https://www.sec.gov/Archives/edgar/data/4281/000162828025047584/hwm-20250930.htm",
+      "period_type": "YTD_9M",
+      "primaryDocument": "hwm-20250930.htm",
+      "prior_period": [
+        "2024-01-01",
+        "2024-09-30"
+      ],
+      "rendered_fields_sha256": "0e712ff8c7184c5b690253d73e07a9b9f4a4a36c52b04674e0ece19474cdc4bf",
+      "reportDate": "2025-09-30",
+      "sub_sha256": "580d0bcb64987bda520c928d3efae26c571bb6cda11643e7895d41d127fdac2a",
+      "submissions": "https://data.sec.gov/submissions/CIK0000004281.json"
+    },
+    "ITW": {
+      "acceptanceDateTime": "2025-10-24T20:15:55.000Z",
+      "accessionNumber": "0000049826-25-000057",
+      "cik": "0000049826",
+      "companyfacts_directory": "us-m-historical-universe-quality-migration-20261108",
+      "companyfacts_sha256": "acc8834515bc34464706ea98124ac281f9933546b8e4ed0999b6886c4eb5d696",
+      "current_period": [
+        "2025-01-01",
+        "2025-09-30"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "c-1",
+            "c-12"
+          ],
+          "displayed_signed": [
+            "314",
+            "319"
+          ],
+          "label": "Additions to plant and equipment",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "c-1",
+            "c-12"
+          ],
+          "displayed_signed": [
+            "2163",
+            "2167"
+          ],
+          "label": "Net cash provided by operating activities",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "c-1",
+            "c-12"
+          ],
+          "displayed_signed": [
+            "11951",
+            "11966"
+          ],
+          "label": "Operating Revenue",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-10-24",
+      "form": "10-Q",
+      "original": "https://www.sec.gov/Archives/edgar/data/49826/000004982625000057/itw-20250930.htm",
+      "period_type": "YTD_9M",
+      "primaryDocument": "itw-20250930.htm",
+      "prior_period": [
+        "2024-01-01",
+        "2024-09-30"
+      ],
+      "rendered_fields_sha256": "9eb351bf61bad50df161ccfce8f17b914a896df5738972322782953684a162bf",
+      "reportDate": "2025-09-30",
+      "sub_sha256": "34b5ae19a0272bc4ea206b89f365ab410fff31c17942a44a8ea0d1f66e9b313d",
+      "submissions": "https://data.sec.gov/submissions/CIK0000049826.json"
+    },
+    "J": {
+      "acceptanceDateTime": "2025-11-20T12:03:08.000Z",
+      "accessionNumber": "0001628280-25-053316",
+      "cik": "0000052988",
+      "companyfacts_directory": "us-m-historical-universe-quality-migration-20261108",
+      "companyfacts_sha256": "f4d6183a3c6bfbb1d47ce5ee74c8ea91057fb3bf4e7ca8c5525ce2365509cf89",
+      "current_period": [
+        "2024-09-28",
+        "2025-09-26"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "c-1",
+            "c-7"
+          ],
+          "displayed_signed": [
+            "79232",
+            "121114"
+          ],
+          "label": "Additions to property and equipment",
+          "periods": [
+            [
+              "2024-09-28",
+              "2025-09-26"
+            ],
+            [
+              "2023-09-30",
+              "2024-09-27"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "c-1",
+            "c-7"
+          ],
+          "displayed_signed": [
+            "686704",
+            "1054673"
+          ],
+          "label": "Net cash provided by operating activities",
+          "periods": [
+            [
+              "2024-09-28",
+              "2025-09-26"
+            ],
+            [
+              "2023-09-30",
+              "2024-09-27"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "c-1",
+            "c-7"
+          ],
+          "displayed_signed": [
+            "12029783",
+            "11500941"
+          ],
+          "label": "Revenues",
+          "periods": [
+            [
+              "2024-09-28",
+              "2025-09-26"
+            ],
+            [
+              "2023-09-30",
+              "2024-09-27"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONTINUING_OPERATIONS",
+          "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-11-20",
+      "form": "10-K",
+      "original": "https://www.sec.gov/Archives/edgar/data/52988/000162828025053316/jec-20250926.htm",
+      "other_disclosures_usd": {
+        "discontinued_capex_current": 0,
+        "discontinued_capex_prior": 13067000,
+        "discontinued_net_income_current": -23966000,
+        "discontinued_net_income_prior": 206850000,
+        "separate_discontinued_cfo": null
+      },
+      "period_type": "FY_52_WEEKS",
+      "primaryDocument": "jec-20250926.htm",
+      "prior_period": [
+        "2023-09-30",
+        "2024-09-27"
+      ],
+      "rendered_fields_sha256": "e36abc35a3f023adaec3cfc983f6c46a524ddc7b2779c67afabd616a98086ae2",
+      "reportDate": "2025-09-26",
+      "sub_sha256": "13583714cf6c3d849b1a8dc38c41076d9f07d21e9e368209cdaa2de12b512574",
+      "submissions": "https://data.sec.gov/submissions/CIK0000052988.json"
+    },
+    "JBHT": {
+      "acceptanceDateTime": "2025-10-24T16:31:50.000Z",
+      "accessionNumber": "0001437749-25-031696",
+      "cik": "0000728535",
+      "companyfacts_directory": "us-m-historical-universe-quality-migration-20261108",
+      "companyfacts_sha256": "6f8deb44001d94dbd82ce9ea75a415b04416348fb063802ed43a70087bd46ba1",
+      "current_period": [
+        "2025-01-01",
+        "2025-09-30"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "d_2025-01-01_2025-09-30",
+            "d_2024-01-01_2024-09-30"
+          ],
+          "displayed_signed": [
+            "596363",
+            "641083"
+          ],
+          "label": "Additions to property and equipment",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "d_2025-01-01_2025-09-30",
+            "d_2024-01-01_2024-09-30"
+          ],
+          "displayed_signed": [
+            "1292674",
+            "1165520"
+          ],
+          "label": "Net cash provided by operating activities",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "d_2025-01-01_2025-09-30",
+            "d_2024-01-01_2024-09-30"
+          ],
+          "displayed_signed": [
+            "8902470",
+            "8940856"
+          ],
+          "label": "Total operating revenues",
+          "periods": [
+            [
+              "2025-01-01",
+              "2025-09-30"
+            ],
+            [
+              "2024-01-01",
+              "2024-09-30"
+            ]
+          ],
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-10-24",
+      "form": "10-Q",
+      "identity_method": "DATED_ALIAS",
+      "original": "https://www.sec.gov/Archives/edgar/data/728535/000143774925031696/jbht20250930_10q.htm",
+      "period_type": "YTD_9M",
+      "primaryDocument": "jbht20250930_10q.htm",
+      "prior_period": [
+        "2024-01-01",
+        "2024-09-30"
+      ],
+      "rendered_fields_sha256": "219ce562f0aaeb0111b3c9c4beeba62282d20563ac7e05d7c0fe13b05940df6b",
+      "reportDate": "2025-09-30",
+      "sub_sha256": "d8226931cc1bb947821a248543d4527c096d4e8f96a2109aa14894fa2f74c3c9",
+      "submissions": "https://data.sec.gov/submissions/CIK0000728535.json"
+    },
+    "SNA": {
+      "acceptanceDateTime": "2025-10-16T15:14:06.000Z",
+      "accessionNumber": "0000091440-25-000081",
+      "cik": "0000091440",
+      "companyfacts_directory": "us-m-historical-universe-quality-migration-20261108",
+      "companyfacts_sha256": "f7478736b7c7ccba8eb1fdec041c06ed927f2429f5282af80230e5bba61a09d0",
+      "current_period": [
+        "2024-12-29",
+        "2025-09-27"
+      ],
+      "fields": {
+        "capex": {
+          "contexts": [
+            "c-1",
+            "c-13"
+          ],
+          "displayed_signed": [
+            "62.5",
+            "65.4"
+          ],
+          "label": "Capital expenditures",
+          "periods": [
+            [
+              "2024-12-29",
+              "2025-09-27"
+            ],
+            [
+              "2023-12-31",
+              "2024-09-28"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsForCapitalImprovements",
+          "unit": "USD"
+        },
+        "cfo": {
+          "contexts": [
+            "c-1",
+            "c-13"
+          ],
+          "displayed_signed": [
+            "813.6",
+            "924.0"
+          ],
+          "label": "Net cash provided by operating activities",
+          "periods": [
+            [
+              "2024-12-29",
+              "2025-09-27"
+            ],
+            [
+              "2023-12-31",
+              "2024-09-28"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD"
+        },
+        "revenue": {
+          "contexts": [
+            "c-1",
+            "c-13"
+          ],
+          "displayed_signed": [
+            "3816.2",
+            "3809.2"
+          ],
+          "label": "Total revenues",
+          "periods": [
+            [
+              "2024-12-29",
+              "2025-09-27"
+            ],
+            [
+              "2023-12-31",
+              "2024-09-28"
+            ]
+          ],
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:Revenues",
+          "unit": "USD"
+        }
+      },
+      "filingDate": "2025-10-16",
+      "form": "10-Q",
+      "original": "https://www.sec.gov/Archives/edgar/data/91440/000009144025000081/sna-20250927.htm",
+      "period_type": "YTD_39_WEEKS",
+      "primaryDocument": "sna-20250927.htm",
+      "prior_period": [
+        "2023-12-31",
+        "2024-09-28"
+      ],
+      "rendered_fields_sha256": "faebdb6d416c261080bd5f8742ce30b800f13d7880827bf0ce4002681bc3c43f",
+      "reportDate": "2025-09-27",
+      "sub_sha256": "82b095d210ef6547cfd32e029175631bea9332d61b760be7f1e39b6c4ba37cf6",
+      "submissions": "https://data.sec.gov/submissions/CIK0000091440.json"
+    }
+  },
+  "original_acquisition": "Official SEC public original DOM, with USD no-dimension iXBRL rows. Per-issuer hash is canonical field extract, not full HTML.",
+  "preregistration_commit": "6052ca7",
+  "prior_2020_audit_sha256": "8790a400d57945943151ffef3db08d07f4c1dd24718c555ac3ca40866e7ad494",
+  "rendered_documents_verified": 9,
+  "snapshot": "2025-11-28",
+  "status": "FIXED_SECOND_SNAPSHOT_DIAGNOSTIC"
+}
