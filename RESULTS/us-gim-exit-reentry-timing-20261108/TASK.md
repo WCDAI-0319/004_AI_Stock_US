@@ -1,10 +1,10 @@
 # us-gim-exit-reentry-timing-20261108
 
 task_id: us-gim-exit-reentry-timing-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -47,3 +47,11 @@ completion_sha: null
 | 驗證、整合、結論與決策 | C11 coordinator | 新REPORT、SOURCE/EVIDENCE、同STATE/TASK | 原版parity、進退場分別貢獻和下一個真正決策 |
 
 不因 task 發布自稱執行；收到原 user do job 後先用本 TASK/INPUT/SHA 及真host受理回執更新 STATE RUNNING，所需帳本只有C11 Writer。最多可用兩個真實相容唯讀helper，無host工具則單線，絕不盲spawn。CI與本機測試獨立證據。不得改別人Repo或持倉、券商帳號/權限、實際交易、付費/借款/放空、報表排程、Champion/Freeze/LIVE。
+
+accepted_input_blob_sha: 8463cfe971583fb793de2b5d1b635d10a33d1ab0
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb12-c337-73b1-a965-7489d531ed20
+native_turn_started_at: 2026-11-08T12:12:11+00:00
+
+原生 read_thread 核對 local C_AIStock_11、Do、inProgress。主模型與 effort 實際值 UNKNOWN。
