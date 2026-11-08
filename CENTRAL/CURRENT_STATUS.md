@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-08｜**GIM 70/30 下一使用者決策點工單已發布**：使用者授權`us-gim-70130-decision-checkpoint-20261108`繼續至可驗實質checkpoint。要完成至少SVB+另一2017–2025合法時點重大事件+一負例、G與M最小可驗來源、GIM→Allocation/Trading有差異前後測試、G vs G+I vs G+M vs GIM互動材料性和真數字或負結果。上一個C+B工單已停止/保留PARTIAL_EVIDENCE；研究以**G（全市場風險）/I（個股重大事件）/M（基本面）僅三個決策模組**，Allocation/Trading只計算委託為準。**GitHub已發布TASK/INPUT/STATE，但此Chat無原生Codex followup介面，因此`BLOCKED_NATIVE/PUBLISHED_NOT_ADMITTED`、尚未開始執行；原C_AIStock_11需在同thread取得宿主受理證據才可標RUNNING**。 [工單](../RESULTS/us-gim-70130-decision-checkpoint-20261108/TASK.md) · [現行STATE](CODEX_JOB_STATE.md)。資料缺口需有可行縮減方案，不准造歷史GIM CAGR>50或解除2026封存。
+
 2026-11-08｜**架構更正：004只設G/I/M三個決策模組。** Allocation/Trading是GIM的下游配置/委託計算，不新增第四/第五層，不獨立選股、不產生擇時投資訊號。G市場總曝險、I個股重大資訊、M基本面品質；先做GIM事件與風險判斷，再計70/30權重及交易可行性。已同步 [Roadmap v2.2](../RESEARCH_ROADMAP.md)、[SPEC](SPEC.md)、[GIM候選](../MODEL/CANDIDATES/US_GIMA_INFORMATION_FIRST_V0.1.md)。只是研究定義更正，未啟動新原生Codex、未定版或交易。
 
 2026-11-08｜使用者新增 **G/I/M/Allocation決策責任**：G＝市場整體曝險/防禦/恢復，I＝公司與產業重大資訊事件（政策、選舉、資料中心投資等）及ETF間接曝險，M＝逐股基本面品質，Allocation＝70%核心ETF/30%衛星配置與跨層限制，另設Trading控制價格進出。研究重點改成**事件真正進入持倉建議**（首次可得時間→確認/預期→事件關聯→限額→覆核），不僅新聞摘要；個股I事件不能以單一標題強迫全市場Red。 [Roadmap v2.1](../RESEARCH_ROADMAP.md) · [GIMA設計候選](../MODEL/CANDIDATES/US_GIMA_INFORMATION_FIRST_V0.1.md)。這是設計研究、非回測完成/正式採納，舊原生Codex RESEARCH_CHECKPOINT與2026封存均不變。
