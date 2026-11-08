@@ -1,22 +1,22 @@
 # Codex Job State — Current 2026-11-09
 
-task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
-status: DECISION_READY_NEGATIVE
-publication_status: NATIVE_ACCEPTED
+task_id: us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109
+status: PUBLISHED_AWAIT_NATIVE_DO
+publication_status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
 writer_stopped: true
-native_codex_started: true
+native_codex_started: false
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: f63084c83220b0624ff57509c028102fcd185a64
-accepted_input_blob_sha: f63084c83220b0624ff57509c028102fcd185a64
-task_path: RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/TASK.md
-design_path: RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/DESIGN.md
-design_blob_sha: c9feed53cf496472f25a27104b1d18feb8efb487
-report_path: RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/REPORT.md
+input_blob_sha: 2206288b94ffb9d20faab75552bcafbeb741947a
+accepted_input_blob_sha: null
+task_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/TASK.md
+design_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/DESIGN.md
+design_blob_sha: 1ef290568279b680911b36a7d68a63c216c46d0f
+report_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -24,19 +24,21 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: 5909b1fee7e0853c72afe231ab5a57e7a0bb89e9
-success_gate: US_C1_G_CORE_SAT_PRIORITY_MATCHED_DECISION_READY
-predecessor_task_id: us-c1-m-materiality-resolve-matched-batch-20261109
-predecessor_status: DECISION_READY_SOURCE_LIMITED
+completion_sha: null
+ci: NOT_RUN
+research_executed: false
+success_gate: US_C1_I_SEMI_QQQ_XLK_EVENT_PREANNOUNCED_MATCHED_DECISION_READY
+predecessor_task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
+predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
-predecessor_completion_sha: abd3234938823dfaaf52dabacdf18f02abb37190
-predecessor_input_blob_sha: fbf320ef869080bdf4676818426a69fda16ed1a8
-predecessor_state_blob_sha: 3f8f41ae2981ef9ca7a3ea23be0592dba4aef4b8
-predecessor_task_blob_sha: 08882daa173fa1313e35fe7a7ef762f514705e34
-roadmap_alignment_publisher_review: PASS_DIRECT_C1_MULTYEAR_G_COMPARISON
+predecessor_completion_sha: 5909b1fee7e0853c72afe231ab5a57e7a0bb89e9
+predecessor_input_blob_sha: f63084c83220b0624ff57509c028102fcd185a64
+predecessor_state_blob_sha: 4a4901041813a9be16d936786a2c72acc2c1d9a6
+predecessor_task_blob_sha: 47e9f6edac23d153f230b7ac75ac39cf5a6b962a
+roadmap_alignment_publisher_review: PASS_DIRECT_C1_I_MULTYEAR_RETURN
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: 0df3c6d7a57c07058ad6c76013a89448b7a835db
-preregistered_design_sha: c9feed53cf496472f25a27104b1d18feb8efb487
+preregistered_design_sha: 1ef290568279b680911b36a7d68a63c216c46d0f
 preregistered_design_before_new_outcomes: true
 research_phase: C1
 research_window: 2017-2025
@@ -51,31 +53,6 @@ automatic_followup_dispatch_by_executor: false
 automatic_routing_enabled: false
 formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
-no_paid_no_trade_no_leverage_no_short_no_crossrepo_no_adoption: true
+no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a1bd2d-8d60-7622-bbb1-67ef0c3e1a03
-native_turn_started_at: 2026-11-08T22:00:41.000Z
-native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
-
-原 C_AIStock_11 本機回合 inProgress，收到指定工單的 Do job。已核發布 HEAD a2149d1、INPUT／STATE／TASK／事前 DESIGN、Roadmap v3.0 C1 與前案 Writer 停止。實際模型及 effort 為 UNKNOWN。
-
-ci: SUCCESS
-ci_run_id: 42528658006
-research_executed: true
-decision_gate: US_C1_G_CORE_SAT_PRIORITY_MATCHED_DECISION_READY
-validation_result: EXPLORATORY_PROXY
-c1_decision: REJECT_C1_G_SLEEVE_PRIORITY
-next_dispatch_owner: COORDINATOR
-research_checkpoint_report_blob_sha: 1ceaa9f10cbe43b3b0ed3ed516815d39213f60e4
-research_checkpoint_metrics_blob_sha: d4a8b9dc73a74cdbc7e0cce7792a8a47ac47c6a8
-metrics_sha256: e21d71ae1ae3fb16c9640d3a21bc2520f3032741d788eb822e4b03f053b78d75
-local_ledger_sha256: 781165ac0b0a680e5da7d94d141940af199cbe66868dae727aac158c28248e55
-frozen_G_path_sha256: 56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7
-matched_accounts: 26
-sessions_per_account: 2262
-local_tests: 118_PASS
-
-QQQ 核心衛星優先全期年化 17.87%，高於等比例 17.54% 與核心優先 17.37%，但後段略落後、最大回撤亦較深。全期差主要來自袖套組成。保留數字，淘汰穩健優先假說。C11 結束本工單，004 C1 維持 ACTIVE_C1_COORDINATOR_CONTROLLED，由總管依派工契約接球。2026 封存。
-
-[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42528658006)
+目前只有GitHub發布，尚未原生受理或計算。使用者授權總管沿現有C1研究接續，原C11已completed/idle。此TASK完成後只停止本次唯一Writer，不得將整體004設PAUSED；由總管讀回合法成果後按原兩欄Gate選下單。所有事件最高為已曝光樣本探索／代理證據，2026封存。

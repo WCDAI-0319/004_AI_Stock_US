@@ -1,10 +1,10 @@
-# 004 C1｜G風險同燈號的核心ETF保護與減碼優先順序：預登錄＋多年公平帳戶研究
+# 004 C1｜I半導體政策公告 × QQQ／XLK共同曝險：多年事前登錄配對研究
 
-task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
+task_id: us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
-task_type: bounded_etf_core_g_exposure_allocation_research
+task_type: bounded_i_event_time_etf_overlap_research
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -17,32 +17,32 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/TASK.md
-design_path: RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/DESIGN.md
-report_path: RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/REPORT.md
-predecessor_task_id: us-c1-m-materiality-resolve-matched-batch-20261109
-predecessor_status: DECISION_READY_SOURCE_LIMITED
+task_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/TASK.md
+design_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/DESIGN.md
+report_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/REPORT.md
+predecessor_task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
+predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
 continuation_authorization: COORDINATOR_CONTROLLED_ACTIVE_RESEARCH
 
-- **預計交付**：預先封存一個新的 G 市場風險假說「同一風險燈號、相同總曝險下，先縮衛星而保留長線核心，比等比例減碼或先縮核心更能維持淨複利且不惡化風險」；使用已存合法核心／產業 ETF 歷史代理，實際完成 2017–2025 USD100000 連續帳戶逐年同窗配對：70% QQQ 核心＋3×10% XLK/XLI/XLU 研究衛星ETF、G關閉的70/30長抱、G同燈號下衛星優先／等比例／核心優先三版本，並以QQQ、SPY長抱及70% SPY核心敏感度對照。交逐年NAV/報酬、CAGR、MDD、終值、成本/換手、平均曝險、反彈錯失、帳戶交割及同曝險配對差額，明確C1保留/淘汰/資料受限決策，且不可只完成文件或重算舊G。
-- **Roadmap 對應**：RESEARCH_ROADMAP.md v3.0 當前 C1「跨年度同帳戶策略候選實證」：已核舊核心ETF研究中，QQQ長抱約20.79%CAGR、曾驗的核心ETF週減碼與全帳戶G防禦改善MDD但犧牲CAGR；原完整111股票M分支於前案a996ced關閉。當前未解C1問題是「相同G總曝險上限時，降低哪個既定70/30袖套的曝險，是否可改善反彈錯失/淨複利而不偷偷提高風險」；本單藉預先登錄的固定G燈號及三個同總曝險ETF帳戶直接交新增的多年配對績效與保留/淘汰結論，完成C1候選比較的一部分。不能用下一單承諾、改Roadmap、coverage/CI或重作已否定的B高頻輪動替本張過關。
+- **預計交付**：本單以既有官方首次公開時點的半導體／AI晶片出口政策事件，預先登錄兩種 I 產業/發行人共同曝險限制及反事實對照，在 2017–2025 連續 USD100,000、70%QQQ＋30%既有XLK/XLI/XLU衛星ETF研究帳戶實際完成多年配對；交每年NAV/報酬、CAGR/MDD、成本/換手、現金/總曝險、QQQ/XLK 同向因子與能核的歷史持股穿透、事件首次公告時鐘與交易後材料性、回撤及反彈錯失、同曝險無事件/常態低配/日期placebo比較，判斷I是否產生超出常態產業低配與已知G的增量。不能只交事件覆蓋、短事件窗、檔案或未來工作；若合法時點/ETF成分不足，量化受影響帳戶與經濟不確定性後作可驗收的C1拒絕或來源受限決策。
+- **Roadmap 對應**：現行Roadmap v3.0 C1要求預登錄有本質差異的策略機制、2017–2025同帳戶逐年NAV/CAGR/MDD/成本/曝險/反彈損失與保留/淘汰。前案2215759已完成G減碼袖套26組，該機制淘汰；已完成I短窗研究只驗事件時鐘與單公司/SPY風險上限，未驗QQQ/XLK共同曝險在連續多年帳戶的財務增量。本單直接完成C1新的『I公告後控制QQQ/XLK共振』多年消融（含無I、固定低配及日期placebo），或用實際配對與經濟材料性給出不具可識別性的負結論。不能靠下一單、只增CI/coverage或修改Roadmap通過。
 
-## 固定發布前事實與本單定位
-使用者核 a996ced 已完成且原C11 idle，要求 C1 繼續而原M完整111檔分支關閉。當期Roadmap v3.0／Spec／派工契約均已讀。主研究是**G（市場總曝險與對應風險狀態下的減碼結構）**，不是 M（基本面品質）、I（事件）或舊 ETF B高頻輪動。明確認定「優先縮哪個袖套」在本假說中**屬 G 風險控制政策的投資判斷**；Allocation只是把G核准的總上限與逐袖套上限轉成數學權重，Trading/Settlement只能執行、核帳，兩者不能自創技術/進出場判斷。原G路徑凍結，藉同燈號同上限配對隔離風險資金先減哪一層的效果。
+## 前案與研究定位
+已讀 2215759 原 C11 26組G減碼先後皆已完成，最強衛星先減CAGR17.87%但MDD/後段不支持晉級；已關閉111檔原M完整母體，不重開。最新Roadmap v3.0 C1、Spec、CURRENT_STATUS、DISPATCH_CONTRACT皆已核。已讀此前 `us-gim-cross-sector-blind-audit-20261108`（四事件短窗）、`us-gim-70130-decision-checkpoint-20261108`（I到持倉流程）及主ETF匹配帳本研究。**本案不是重複短窗或G策略調參，而是讓I首次公開政策狀態獨立觸發QQQ/XLK曝險限制，在2017–2025不重置連續帳戶中做反事實驗證。** 既有已驗2025短窗仍是歷史證據，不能冒稱全期I獲利。
 
-已在GitHub派工時事前登錄 `RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/DESIGN.md`（在新績效產生之前）。C11開始前先驗證同TASK/INPUT/DESIGN/STATE的hash與提交先後；所有新增結果以原設計固定 A/B/C/D 交付，不可看到績效後改G參數、回測期、比較基準或研究定義。對已見2017–2025歷史樣本只稱已曝光研究，不得稱 blind OOS。
+## 發布前預先登錄
+`RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/DESIGN.md` 與 INPUT/TASK/STATE 在同一GitHub發布commit，固定事件列表與來源最早公開時鐘、未知時分一律延至**下一美股交易日**、兩種I約束B(5pp)/C(10pp)、無I A/固定低配U/提前63交易日placebo P、20交易日限制窗、70%QQQ+10%XLK/XLI/XLU基準，並標明相關/穿透未知限制。**研究結果產生前，禁止改任務設計來優化本次2017–2025成績**。2025/01 AI Diffusion 已有短窗研究，原I僅驗證單股減碼，不表示本案有新完整事件樣本外。
 
-## 一張本質不同的實質C1研究工作
-1. **讀/凍結已知來源**：讀 `RESULTS/us-cb-dual-sleeve-factorial-20261108/REPORT.md`、`RESULTS/us-v3-goal-driven-batch-research-20261109/{REPORT.md,DESIGN.md,SOURCES.json}`、`tools/replay_v3_batch.py` 既有 G淺防禦路徑與合法 ETF 2016–2025 代理、現有富邦美元帳本。先校驗過往來源及核心基準指紋，毋須重跑所有59組舊ETF B動能輪動、CFTC、單股M補洞或舊G閾值搜尋。尤其**不得改寫或重新啟動已結案111股完整M研究**。
-2. **依已發布DESIGN執行新帳本**：2016暖機、2017–2025連續 USD100,000，核心 QQQ70%，衛星ETF XLK/XLI/XLU各10% 研究代理。用相同G cap路徑及同樣的2017–2025成交/買力，並行比較 A無G 70/30長抱、B G下先縮衛星、C等比例、D先縮核心，另SPY/QQQ單獨長抱。固定風險cap警戒87.5%、嚴重75%、復原全組一致；完整持有/訊號調整規則在DESIGN預先確定。不要換成事後精挑的正式核心ETF，不主張今日持倉回填2017；歷史ETF成立、重疊穿透、股息及價量口徑標示代理。SPY作核心的70/30同實驗為預先登錄次級敏感度，不作事後最佳。
-3. **對照紀律**：先固定G週期、每個決策使用上一完成交易日資料，下一日開盤代理執行；G決定曝險上限，不讓Trading獨立發出進出場訊號。比較 B/C/D 必須每個日期目標總曝險一致並揭露實現總曝險差、實際交易票數/交割/成交價/費用。對顯著不匹配的實際曝險先用等曝險帳本/完整暴露分解再評增量，不得把超額風險或空倉差當alpha。研究最多固定滑價0/10/25bps，成本富邦公開25bps單邊佣金+各期Section31分項，嚴禁以低佣金替達標。
-4. **多年度量化交付**：對所有主組交2017–2025每年末NAV和年報酬、全期CAGR/MDD/修復期、重大風險窗避損與反彈錯失、票數/換手/總成本/平均現金/總與產業曝險、QQQ／XLK重疊的透明風險限制、G生效與停止/恢復的決策時點。0/10/25bps +前後段（已曝光、不是新OOS）固定敏感度；SOURCES.json保留資料SHA及原始/調整價格語意；METRICS.json只公開可合法聚合，受限原價/逐日交易帳留本地。
-5. **本張收束決策**：`KEEP_C1_G_SLEEVE_PRIORITY_CONDITIONAL` 或 `REJECT_C1_G_SLEEVE_PRIORITY` 或 `C1_G_ETF_SOURCE_LIMITED`。必須用新增同資金同曝險配對數字支持保留/淘汰；**只說「高波動該退場」、只給文檔/CI/coverage、重複已知 G core de-risk 劣勢，都不是本張有效研究交付**。若新機制失敗，仍應交真差額與未來 C1 適合研究哪個 G/I/M 假說的證據；但不能自動發布下一單。
-6. **重現**：必要新 `RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/REPORT.md`、`METRICS.json`、`SOURCES.json` + 新研究程式與相關回歸/CI（兩種Python hash seed如可行），同單中核 SPY/QQQ已知基準、B/C/D相同 G訊號日期及同費用/settlement。CI真實狀態與原生完成收據分開，不能以CI PASS冒充alpha。
+## 當張必交實際C1多年研究
+1. 先檢核既有合法公開事件源原件及有日期之首次公告，沿既有 `RESULTS/us-gim-cross-sector-blind-audit-20261108/{SAMPLING.md,EVIDENCE.json,REPORT.md,SOURCES.json}`、`RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md` 的原回執；2022 NVDA SEC 8-K、2022/2023 BIS政策、2025 Diffusion／H20／取消執行以DESIGN固定。**時間僅有日期時絕不可推定盤前知道**；保守下一交易日開盤，2025 H20 4/9政府通知是未公開事實，不作4/9交易；2024政策澄清作MONITOR/NO_TRADE，CEG、一般財報做非適用事件控制。只在事前類別與可公開證據滿足時交易，不用已知當年漲跌決定事件入選。
+2. **ETF歷史穿透材料性**：核每個事件決策日以前公開之 QQQ/XLK 分別的基金持股文件（SEC N-PORT/N-CSR 或ETF原正式披露）日期/公開時間及NVDA/相關受限制標的權重；算出原70%QQQ+10%XLK 的可觀測合計曝險和B/C減少多少，若存在披露滯後標 stale/unknown 不用後續文件倒灌。若未取得完整穿透，仍可作清楚標 `SECTOR_PROXY_ONLY` 的配對研究，但不能宣稱確認減少NVDA個股風險、正式I Alpha或完全匹配；量化該缺口對研究決策的重要程度。注意QQQ＋XLK是固定基金名義80%不是股票NVDA 80%，不把名義重疊冒稱持股穿透。
+3. **相同帳戶的全期新績效**：復用已核美元現金帳與合法ETF調價/開盤代理及舊QQQ/SPY基準hash；2016暖機、2017–2025連續同一USD100000，B/C I 事件日才調XLK→XLI/XLU、到期依原固定規則返回，原核心QQQ70%不動，總股票曝險100%（用整股現金/交割後實現曝險/交易延後獨立揭露）。A無I長抱，U全期固定低配，P日期前置63交易日placebo，同樣費率交易時鐘。所有帳戶同日曆、同價格/費率/股息語意，禁止現金比率差/事後持倉名單影響因果。至少要 A/B/C/U/P 及 QQQ/SPY主結果，0/10/25bps滑價及前後子期/事件年度結果。
+4. **本張直接產出數字與決策**：逐年2017–2025每帳NAV及年收益、全期CAGR/MDD/最大修復期、費率/換手/資金/平均曝險、每次事件起/止/持倉變化/退出與20天後反彈錯失，原始 I 時鐘較首次交易日延遲造成多少NAV敏感度（不能以當日不可得新聞模擬正式績效）；至少2個彼此不同之事件年度2022、2023、2025結果，無2024不合法負面事件不得硬加；曝險匹配後與U、P的差別、對產業beta常態低配歸因及現有2025短窗結果偏差，最終三選一 KEEP/REJECT/SOURCE_LIMITED。若可交易歷史持股權重不足，按最高可能風險暴露/ETF持股過期長度做材料性，不可只交「待補」。
+5. **保存結果**：`RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/REPORT.md`、`METRICS.json`、`SOURCES.json`（含官方 URL／發布時點／讀取與SHA及結果可信度）、必要新程式/相關回歸測試及真CI。新I策略不得靠加碼/選股或短線ETF排行製造CAGR；不得修改曾關閉完整M分支、已失敗CFTC/舊G假說或歷史成果。原始資料若受使用權限制留local並發布受允許的聚合/來源校驗。
+6. **決策及回執**：`KEEP_C1_I_ETF_OVERLAP_CONDITIONAL` / `REJECT_C1_I_ETF_OVERLAP` / `C1_I_EVENT_CLOCK_OR_LOOKTHROUGH_LIMITED`。不能只交coverage/流程/短期事件分析，也不能把少數2022–2025事件在2017–2025無事件五年的全期CAGR當作可重複Alpha。C11真原生結案與相關CI SHA都保存；單張Writer停止不暫停整體004，維持 `ACTIVE_C1_COORDINATOR_CONTROLLED`，由總管讀回後才發布下一TASK。
 
-## 單Writer與原研究續航
-沿用原 `C_AIStock_11` 原生 thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`。本GitHub發布不代表原生受理；C11接收`do job`後fresh檢HEAD、INPUT/STATE/TASK/DESIGN hash、前案Writer停止，真native同步RUNNING再研究。原 C11 唯一Repo Writer及唯一同資金帳本計算者；如果宿主有經驗證的並行 agent 可最多兩個**唯讀**包（ETF資料/重疊與獨立結果核對），主Writer負責整合，不開新TASK、不假稱spawn。結案只停該工單 Writer，004仍 `ACTIVE_C1_COORDINATOR_CONTROLLED`；總管讀回後沿既有授權選擇後續C1研究，不把整體再次暫停、不擅自由C11改寫下一個INPUT。
+## 執行身分、財務與權限
+原C_AIStock_11 thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`；本 GitHub 發布**尚未**原生執行。需使用者在原C11 `do job` 後 fresh核HEAD/INPUT/STATE/TASK/DESIGN SHA及前Writer停止，按既有程序記真RUNNING／native接受／來源。C11唯一repo Writer與唯一同帳戶計算者；最多2位真正可查的獨立唯讀helper，不盲spawn/不雙寫，不拆新TASK。
 
-## 固定紅線
-2016暖機、2017–2025研究、2026 SEALED；USD100000無入出金、無槓桿/借款/放空，常態70/30，風險可降總曝險；公開富邦25bps/side只是情境不是個人實際費率、零付費預算、不購新金融資料、不登入付費、無實單、LIVE/Champion/FREEZE/正式名單不可自動採用、不得修改002/003；原ETF調整行情及未核歷史實際交割等皆須標 `EXPLORATORY_PROXY`／`RETROSPECTIVE_CONDITIONAL`。
+2016暖機、2017–2025研究、2026 SEALED；USD100000已交割現金、正常70%核心ETF＋30%衛星，不借貸/槓桿/放空，不花錢、無實單/私人憑證/外部權限改變，公開富邦25bps單邊佣金只是可重算情境、Section31及滑價另列，正式SIP及券商實收權益仍UNKNOWN；不修改002/003、正式名單、已關閉日/晚報風控、Champion/FREEZE/LIVE。不讓Allocation/Trading另行獨立擇時、不要將B ETF高頻輪動偷渡為I。
