@@ -1,0 +1,56 @@
+{
+  "frozen_input_blob": "92f3740b958ae31e6cf0683ff2c4b5d15478a9ec",
+  "prepublication_v2_2_blob": "f25ee00830382156b982e5e53cd4760d9a5fe0ef",
+  "design_commit": "1277b31b24cf7f597f9c31cf52f07fa09586eebc",
+  "protected_report_blobs": {
+    "RESULTS/us-cb-dual-sleeve-factorial-20261108/REPORT.md": "32d0ddbcee44b32820b47a262896141c7bae156e",
+    "RESULTS/us-gim-satellite-defense-matched-20261108/REPORT.md": "05f592e5d793bd65caf7b363cebc6596827168a0",
+    "RESULTS/us-gim-exit-reentry-timing-20261108/REPORT.md": "7c669a1fe4cee5a31dc681ee910f0e5ee24f07ac",
+    "RESULTS/us-institutional-flow-g-reentry-20261108/REPORT.md": "eafe5b1a1713363393be8c1ed075f5b0ae1422f2",
+    "RESULTS/us-m-historical-universe-quality-migration-20261108/REPORT.md": "10962cbb336ed8a7fcee4769bcecb802e2552165",
+    "RESULTS/us-fubon-buyingpower-gim-replay-20261108/REPORT.md": "f2f226f017f137fc76c80ec0e6ed2299f347a876",
+    "RESULTS/us-2025-xli-odfl-sec-comparable-20261109/REPORT.md": "9917856362577d9a51e455c302aba17f8801a988"
+  },
+  "inherited_source_manifests": [
+    "../us-gim-satellite-defense-matched-20261108/SOURCES.json",
+    "../us-fubon-buyingpower-gim-replay-20261108/SOURCES.json"
+  ],
+  "archive_input_sha256": {
+    "CIK0000012927.json": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d",
+    "CIK0000040545.json": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216",
+    "CIK0000050863.json": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+    "CIK0000723125.json": "162439f31208eaf4cd1a33939d80fd40479a559735b9488d32ac43d5516ff7bf",
+    "CIK0000753308.json": "99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954",
+    "CIK0000936468.json": "4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5",
+    "CIK0001045810.json": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
+    "CIK0001109357.json": "ef3c1307410a62e1ab5b578fd3fece7a0a2fb431b8e0af8227be6d23df3328c2",
+    "CIK0001326160.json": "1e94bb53863e9fef2f5554a229aa7e0ebc197e06c759b5879db6137d8f1b1b3d",
+    "DCPF3M.csv": "f0ac5820e6aadc7c4e91bea92ae852c94c04ecc27d21b7b34d799b23e9b79685",
+    "DTB3.csv": "ade6bb2275a656874948e46b4c9b099dcbd68a69dfa673e5912604c731610e52",
+    "PROXY_2017Q1_CANDIDATE_AUDIT.csv": "24ed02a34114bc0739f3b0738f94504edd567e494e6937a0d9444031b1e537d2",
+    "SEC_SIC_OBSERVATIONS.csv": "52712e7458e52616eb5cc0aee6c825e207c6ec66799f6e102e87a9b52b109ea4",
+    "VIXCLS.csv": "29aa6542229f7a814738f1248dbffb23b13bdf20ca4139956d2b634abc63198a",
+    "d_us_txt.zip": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "identity-BA.csv": "298a84b7f5bdfbfb9f8f833088335c920b2238c63436c7ac0a2842ea6487e448",
+    "identity-DUK.csv": "624dce65c86bd642f0e24d380b2aae5b113ce658d54ccf4c83a3fa6e8714c182",
+    "identity-EXC.csv": "f12ee80f38d790bcc8872d6f32100a19c6d2d21da1a2d8aa3f3b4533a369e288",
+    "identity-GE.csv": "c6a5a41d4fc23b53480e94b5f24f21756c72e4c50ec77549ec14a8f6a3589397",
+    "identity-INTC.csv": "bffe92815d4d89a43b842e77bc671c89ef69f2b41a3da0702e8ed20ef08f2622",
+    "identity-LMT.csv": "cf7fc75b4a9bf95160968c3f2db5a174c79e020c129a649d4fb57033af6a8f24",
+    "identity-MU.csv": "60c127bbd88b1e833afaf100813d4b3593fa7e9ef579e2d4a05a0fd69ade2f39",
+    "identity-NEE.csv": "acc7706be28d368fc1358c6cf50978b9212c5b30ca8c0d4b85653e4c3c69ab23",
+    "identity-NVDA.csv": "4d2f8cb48564f6c3901b2ba27f7140e2a4803fbf3796f7dab483f6f4871deb43"
+  },
+  "metrics_sha256": "56cbf101328775ce6da9d327f4c04ccd58ddacd7497e20ffccfa74aae0268a3a",
+  "local_ledgers_sha256": "7d0623741dc6ba234a3a09dccab605abbee6bc96284805dc69e929eb836a5d42",
+  "reproduction_seeds": [
+    17,
+    71
+  ],
+  "cutoff": "2025-12-31",
+  "evidence_class": "EXPLORATORY_PROXY",
+  "formal_sip_gate": "NOT_PASSED",
+  "distributions_splits_and_spinoffs": "Adjusted price proxy with no separate verified broker corporate-action postings; GE/EXC exclusion is a paired dependency check.",
+  "broker_clock": "B_PHASE with archived Taiwan banking calendars; public fee scenario; historical customer buying power not certified.",
+  "data_cost_twd": 0
+}

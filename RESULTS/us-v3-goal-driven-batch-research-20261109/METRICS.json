@@ -1,0 +1,3833 @@
+{
+  "archive_input_sha256": {
+    "CIK0000012927.json": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d",
+    "CIK0000040545.json": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216",
+    "CIK0000050863.json": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+    "CIK0000723125.json": "162439f31208eaf4cd1a33939d80fd40479a559735b9488d32ac43d5516ff7bf",
+    "CIK0000753308.json": "99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954",
+    "CIK0000936468.json": "4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5",
+    "CIK0001045810.json": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
+    "CIK0001109357.json": "ef3c1307410a62e1ab5b578fd3fece7a0a2fb431b8e0af8227be6d23df3328c2",
+    "CIK0001326160.json": "1e94bb53863e9fef2f5554a229aa7e0ebc197e06c759b5879db6137d8f1b1b3d",
+    "DCPF3M.csv": "f0ac5820e6aadc7c4e91bea92ae852c94c04ecc27d21b7b34d799b23e9b79685",
+    "DTB3.csv": "ade6bb2275a656874948e46b4c9b099dcbd68a69dfa673e5912604c731610e52",
+    "PROXY_2017Q1_CANDIDATE_AUDIT.csv": "24ed02a34114bc0739f3b0738f94504edd567e494e6937a0d9444031b1e537d2",
+    "SEC_SIC_OBSERVATIONS.csv": "52712e7458e52616eb5cc0aee6c825e207c6ec66799f6e102e87a9b52b109ea4",
+    "VIXCLS.csv": "29aa6542229f7a814738f1248dbffb23b13bdf20ca4139956d2b634abc63198a",
+    "d_us_txt.zip": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "identity-BA.csv": "298a84b7f5bdfbfb9f8f833088335c920b2238c63436c7ac0a2842ea6487e448",
+    "identity-DUK.csv": "624dce65c86bd642f0e24d380b2aae5b113ce658d54ccf4c83a3fa6e8714c182",
+    "identity-EXC.csv": "f12ee80f38d790bcc8872d6f32100a19c6d2d21da1a2d8aa3f3b4533a369e288",
+    "identity-GE.csv": "c6a5a41d4fc23b53480e94b5f24f21756c72e4c50ec77549ec14a8f6a3589397",
+    "identity-INTC.csv": "bffe92815d4d89a43b842e77bc671c89ef69f2b41a3da0702e8ed20ef08f2622",
+    "identity-LMT.csv": "cf7fc75b4a9bf95160968c3f2db5a174c79e020c129a649d4fb57033af6a8f24",
+    "identity-MU.csv": "60c127bbd88b1e833afaf100813d4b3593fa7e9ef579e2d4a05a0fd69ade2f39",
+    "identity-NEE.csv": "acc7706be28d368fc1358c6cf50978b9212c5b30ca8c0d4b85653e4c3c69ab23",
+    "identity-NVDA.csv": "4d2f8cb48564f6c3901b2ba27f7140e2a4803fbf3796f7dab483f6f4871deb43"
+  },
+  "capital_usd": "100000",
+  "effects": {
+    "nine/0": {
+      "diversification_on_hold_usd": "-12497.78116",
+      "interaction_log_wealth": "0.003333483927483928091638052617",
+      "shallow_on_diversified_usd": "-41168.34908",
+      "shallow_on_quality_usd": "-43689.77309"
+    },
+    "nine/10": {
+      "diversification_on_hold_usd": "-11533.12250356",
+      "interaction_log_wealth": "0.004910637265976044177081987970",
+      "shallow_on_diversified_usd": "-43148.48990748",
+      "shallow_on_quality_usd": "-46214.92024811"
+    },
+    "nine/25": {
+      "diversification_on_hold_usd": "-11210.588355925",
+      "interaction_log_wealth": "0.005316635567973871313747179163",
+      "shallow_on_diversified_usd": "-46142.079152500",
+      "shallow_on_quality_usd": "-49381.435325925"
+    },
+    "without_ge_exc/10": {
+      "diversification_on_hold_usd": "14215.98106033",
+      "interaction_log_wealth": "-0.002404518638708395809769645370",
+      "shallow_on_diversified_usd": "-42558.25014174",
+      "shallow_on_quality_usd": "-40222.65107565"
+    }
+  },
+  "evidence_class": "EXPLORATORY_PROXY",
+  "formal_sip_gate": "NOT_PASSED",
+  "full_ledgers_sha256": "7d0623741dc6ba234a3a09dccab605abbee6bc96284805dc69e929eb836a5d42",
+  "holdout": "2026_SEALED",
+  "matched_cases": {
+    "benchmark/10/QQQ": {
+      "2017_2021": {
+        "annual_intercept": 0.07231051534068807,
+        "beta": 1.0885275413885782,
+        "cagr": "0.280977204463021018082630455",
+        "mdd": "-0.2854933475582038222069794890",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-06-03",
+        "recovery_days": 79,
+        "trough": "2020-03-16"
+      },
+      "2022_2025": {
+        "annual_intercept": -0.008799829881754343,
+        "beta": 1.2583191455780618,
+        "cagr": "0.121760889045738953487886790",
+        "mdd": "-0.3482416129440528995828096888",
+        "peak_day": "2022-01-03",
+        "recovery": "2023-12-12",
+        "recovery_days": 404,
+        "trough": "2022-11-03"
+      },
+      "annual": {
+        "2017": {
+          "nav": "131227.017468",
+          "return": "0.31227017468"
+        },
+        "2018": {
+          "nav": "131076.269468",
+          "return": "-0.0011487573436374124329724799"
+        },
+        "2019": {
+          "nav": "182126.321468",
+          "return": "0.389468301220328715863022932"
+        },
+        "2020": {
+          "nav": "270707.273468",
+          "return": "0.486370950041748196189950184"
+        },
+        "2021": {
+          "nav": "344910.969468",
+          "return": "0.274110462749614796766765388"
+        },
+        "2022": {
+          "nav": "232563.569468",
+          "return": "-0.3257286950695933671724725698"
+        },
+        "2023": {
+          "nav": "360116.001468",
+          "return": "0.548462651703283238669524565"
+        },
+        "2024": {
+          "nav": "452216.785468",
+          "return": "0.255753100735747503915190284"
+        },
+        "2025": {
+          "nav": "546145.277468",
+          "return": "0.207706779178471288597736232"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.04135004719407153235920970558",
+      "average_available_cash": "40.577468",
+      "average_exposure": "0.9998128059625959527231118669",
+      "average_settled_cash": "173.1496464244031830238726790",
+      "average_uninvested_nav_share": "0.0001871940374040472768881331",
+      "defense_windows": [],
+      "final_nav": "546145.277468",
+      "full": {
+        "annual_intercept": 0.034271330474878986,
+        "beta": 1.1600909789362805,
+        "cagr": "0.207600075227938659095209662",
+        "mdd": "-0.3511534560297403173535192274",
+        "peak_day": "2021-11-19",
+        "recovery": "2023-12-13",
+        "recovery_days": 405,
+        "trough": "2022-11-03"
+      },
+      "funding_shortage_days": 1,
+      "max_direct_stock_weight": "0E+6",
+      "modeled_cost": {
+        "commission": "249.28",
+        "fees": "249.28",
+        "section31": "0",
+        "slippage": "99.610532"
+      },
+      "tickets": 1
+    },
+    "benchmark/10/SPY": {
+      "2017_2021": {
+        "annual_intercept": 0.0,
+        "beta": 1.0,
+        "cagr": "0.180928737748286270101402258",
+        "mdd": "-0.3369344964064488290608330867",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-10",
+        "recovery_days": 140,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.0,
+        "beta": 1.0,
+        "cagr": "0.109923413482939094523383940",
+        "mdd": "-0.2448442832115720152830038784",
+        "peak_day": "2022-01-03",
+        "recovery": "2023-12-13",
+        "recovery_days": 427,
+        "trough": "2022-10-12"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120447.032045",
+          "return": "0.20447032045"
+        },
+        "2018": {
+          "nav": "114948.377045",
+          "return": "-0.0456520588896342198782155139"
+        },
+        "2019": {
+          "nav": "150804.737045",
+          "return": "0.311934460683711517468689286"
+        },
+        "2020": {
+          "nav": "178437.577045",
+          "return": "0.183235888616379371506499350"
+        },
+        "2021": {
+          "nav": "229677.502045",
+          "return": "0.287158825223668290815980576"
+        },
+        "2022": {
+          "nav": "187959.412045",
+          "return": "-0.1816376860099527908029586825"
+        },
+        "2023": {
+          "nav": "237131.612045",
+          "return": "0.261610735344434451143635466"
+        },
+        "2024": {
+          "nav": "296119.712045",
+          "return": "0.248756795820229755736192866"
+        },
+        "2025": {
+          "nav": "348570.402045",
+          "return": "0.177126641241733009466529586"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.0578377537970204967746283926",
+      "average_available_cash": "103.377045",
+      "average_exposure": "0.9993920141779785725929377891",
+      "average_settled_cash": "235.8659348607427055702917772",
+      "average_uninvested_nav_share": "0.0006079858220214274070622109",
+      "defense_windows": [],
+      "final_nav": "348570.402045",
+      "full": {
+        "annual_intercept": 2.473706473965866e-17,
+        "beta": 0.9999999999999998,
+        "cagr": "0.148826647935161404798158895",
+        "mdd": "-0.3369344964064488290608330867",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-10",
+        "recovery_days": 140,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 1,
+      "max_direct_stock_weight": "0E+6",
+      "modeled_cost": {
+        "commission": "249.12",
+        "fees": "249.12",
+        "section31": "0",
+        "slippage": "99.547955"
+      },
+      "tickets": 1
+    },
+    "benchmark/10/sector": {
+      "2017_2021": {
+        "annual_intercept": 0.0021297644801836183,
+        "beta": 0.9946310100127105,
+        "cagr": "0.182350315521053261145643835",
+        "mdd": "-0.3430897484212269128577487839",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-18",
+        "recovery_days": 148,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.005908803031611009,
+        "beta": 0.9645455139026936,
+        "cagr": "0.112800055924987369128829554",
+        "mdd": "-0.2344877399793313588342961322",
+        "peak_day": "2022-01-04",
+        "recovery": "2023-07-31",
+        "recovery_days": 292,
+        "trough": "2022-10-12"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120977.0828536",
+          "return": "0.209770828536"
+        },
+        "2018": {
+          "nav": "115953.1351816",
+          "return": "-0.0415280940281864207762927463"
+        },
+        "2019": {
+          "nav": "153426.0446545",
+          "return": "0.323172887168697971729392641"
+        },
+        "2020": {
+          "nav": "181363.7920900",
+          "return": "0.182092600369207154023693120"
+        },
+        "2021": {
+          "nav": "231063.2395872",
+          "return": "0.274031806042835371771146120"
+        },
+        "2022": {
+          "nav": "194007.1075325",
+          "return": "-0.1603722518601473153750843786"
+        },
+        "2023": {
+          "nav": "241536.0325260",
+          "return": "0.244985483253689413385306485"
+        },
+        "2024": {
+          "nav": "298961.9762365",
+          "return": "0.237753113313718188419126770"
+        },
+        "2025": {
+          "nav": "354323.0561719",
+          "return": "0.185177662498476002911856675"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.1201992905778965220203012236",
+      "average_available_cash": "310.1936522302387267904509284",
+      "average_exposure": "0.9981820999155356857989474668",
+      "average_settled_cash": "475.2389030992926613616268789",
+      "average_uninvested_nav_share": "0.0018179000844643142010525332",
+      "defense_windows": [],
+      "final_nav": "354323.0561719",
+      "full": {
+        "annual_intercept": 0.004169886096047546,
+        "beta": 0.9819699159897689,
+        "cagr": "0.150917991791505640110244134",
+        "mdd": "-0.3430897484212269128577487839",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-18",
+        "recovery_days": 148,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 29,
+      "max_direct_stock_weight": "0E+7",
+      "modeled_cost": {
+        "commission": "525.48",
+        "fees": "526.70",
+        "section31": "1.22",
+        "slippage": "210.0899281"
+      },
+      "tickets": 162
+    },
+    "nine/0/diversified/hold": {
+      "2017_2021": {
+        "annual_intercept": -0.0037666768130611553,
+        "beta": 1.010090464877763,
+        "cagr": "0.177640617245978398312521591",
+        "mdd": "-0.3415668402177035510489614840",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.051656133271980396,
+        "beta": 0.9612321965658489,
+        "cagr": "0.163606102361381478901263555",
+        "mdd": "-0.2439982616734777509024421191",
+        "peak_day": "2022-01-04",
+        "recovery": "2023-12-08",
+        "recovery_days": 422,
+        "trough": "2022-10-12"
+      },
+      "annual": {
+        "2017": {
+          "nav": "124665.44835",
+          "return": "0.2466544835"
+        },
+        "2018": {
+          "nav": "120610.11478",
+          "return": "-0.0325297315629475293985897737"
+        },
+        "2019": {
+          "nav": "159654.77236",
+          "return": "0.323726228527514216167135962"
+        },
+        "2020": {
+          "nav": "181787.45185",
+          "return": "0.138628361450378632452424863"
+        },
+        "2021": {
+          "nav": "226497.74425",
+          "return": "0.245948177088109615856304771"
+        },
+        "2022": {
+          "nav": "187299.91495",
+          "return": "-0.1730605725447528380848322731"
+        },
+        "2023": {
+          "nav": "236560.20955",
+          "return": "0.263002226205762620395680003"
+        },
+        "2024": {
+          "nav": "323629.43835",
+          "return": "0.368063711837373962116529584"
+        },
+        "2025": {
+          "nav": "415229.15715",
+          "return": "0.283038895556022893552075406"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.7412636016364098074355220834",
+      "average_available_cash": "429.0373271264367816091954023",
+      "average_exposure": "0.9954486432601960240310083656",
+      "average_settled_cash": "968.8499168390804597701149425",
+      "average_uninvested_nav_share": "0.0045513567398039759689916344",
+      "defense_windows": [],
+      "final_nav": "415229.15715",
+      "full": {
+        "annual_intercept": 0.02141438574621439,
+        "beta": 0.9894393743655485,
+        "cagr": "0.171382277592100692778940252",
+        "mdd": "-0.3415668402177035510489614840",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 33,
+      "max_direct_stock_weight": "0.1678419492479092923973589827",
+      "modeled_cost": {
+        "commission": "3352.01",
+        "fees": "3361.71",
+        "section31": "9.70",
+        "slippage": "0.00000"
+      },
+      "tickets": 272
+    },
+    "nine/0/diversified/shallow": {
+      "2017_2021": {
+        "annual_intercept": 0.009627466781231588,
+        "beta": 0.8526758716811113,
+        "cagr": "0.165459348182925571390161135",
+        "mdd": "-0.2861780314657404803357757536",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.04914418912393814,
+        "beta": 0.8474917671986936,
+        "cagr": "0.148455414972054084783255547",
+        "mdd": "-0.2350021351844522003068510947",
+        "peak_day": "2022-01-04",
+        "recovery": "2023-12-14",
+        "recovery_days": 440,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "124665.44835",
+          "return": "0.2466544835"
+        },
+        "2018": {
+          "nav": "119983.27700",
+          "return": "-0.0375578912358678410031162416"
+        },
+        "2019": {
+          "nav": "153889.73964",
+          "return": "0.282593237055860709655396393"
+        },
+        "2020": {
+          "nav": "172615.63817",
+          "return": "0.121683866473529631868054800"
+        },
+        "2021": {
+          "nav": "215023.36227",
+          "return": "0.245677185158825983790643480"
+        },
+        "2022": {
+          "nav": "175988.31407",
+          "return": "-0.1815386374201728270649648604"
+        },
+        "2023": {
+          "nav": "218314.73027",
+          "return": "0.240506970156919124124432838"
+        },
+        "2024": {
+          "nav": "296832.81807",
+          "return": "0.359655474016311322720166170"
+        },
+        "2025": {
+          "nav": "374060.80807",
+          "return": "0.260173354490027666636571376"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "1.445263259807541948303166581",
+      "average_available_cash": "7067.023756198054818744473917",
+      "average_exposure": "0.9546887089114258221818383019",
+      "average_settled_cash": "7953.659981171529619805481874",
+      "average_uninvested_nav_share": "0.0453112910885741778181616981",
+      "defense_windows": [
+        {
+          "control_pnl_to_trough_usd": "-2345.88528",
+          "control_rebound_usd": "7953.47555",
+          "control_trough": "2018-02-08",
+          "defense_pnl_to_trough_usd": "-2381.68256",
+          "defense_rebound_usd": "6705.96597",
+          "first_reduction": "2018-02-06",
+          "full_cap_restored": "2018-02-15",
+          "last_measured": "2018-02-15",
+          "loss_avoided_return": "-0.0002884713956703074987957618",
+          "missed_rebound_return": "0.010230528099709242695926914"
+        },
+        {
+          "control_pnl_to_trough_usd": "715.84561",
+          "control_rebound_usd": "2029.70138",
+          "control_trough": "2018-03-02",
+          "defense_pnl_to_trough_usd": "439.62937",
+          "defense_rebound_usd": "1816.41232",
+          "first_reduction": "2018-03-02",
+          "full_cap_restored": "2018-03-07",
+          "last_measured": "2018-03-07",
+          "loss_avoided_return": "-0.002133138520045627381564199",
+          "missed_rebound_return": "0.001498550874049144364998957"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2946.23847",
+          "control_rebound_usd": "9255.37580",
+          "control_trough": "2018-04-02",
+          "defense_pnl_to_trough_usd": "-2767.33372",
+          "defense_rebound_usd": "7835.07330",
+          "first_reduction": "2018-03-23",
+          "full_cap_restored": "2018-06-07",
+          "last_measured": "2018-06-07",
+          "loss_avoided_return": "0.0011116394354878782696234017",
+          "missed_rebound_return": "0.010616347478276414839807496"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17664.42314",
+          "control_rebound_usd": "19822.87102",
+          "control_trough": "2018-12-24",
+          "defense_pnl_to_trough_usd": "-13868.24650",
+          "defense_rebound_usd": "15002.80982",
+          "first_reduction": "2018-10-12",
+          "full_cap_restored": "2019-02-05",
+          "last_measured": "2019-02-05",
+          "loss_avoided_return": "0.0268306393097400338378629306",
+          "missed_rebound_return": "0.043901588617670357876662372"
+        },
+        {
+          "control_pnl_to_trough_usd": "-80.66140",
+          "control_rebound_usd": "3820.42760",
+          "control_trough": "2019-06-03",
+          "defense_pnl_to_trough_usd": "-143.29200",
+          "defense_rebound_usd": "3220.79150",
+          "first_reduction": "2019-06-03",
+          "full_cap_restored": "2019-06-05",
+          "last_measured": "2019-06-05",
+          "loss_avoided_return": "-0.0004992865675834322803435336",
+          "missed_rebound_return": "0.003825502389476373193130349"
+        },
+        {
+          "control_pnl_to_trough_usd": "1880.09875",
+          "control_rebound_usd": "1667.09385",
+          "control_trough": "2019-08-06",
+          "defense_pnl_to_trough_usd": "1672.44292",
+          "defense_rebound_usd": "1318.12290",
+          "first_reduction": "2019-08-06",
+          "full_cap_restored": "2019-08-09",
+          "last_measured": "2019-08-09",
+          "loss_avoided_return": "-0.001143255800273335998958185",
+          "missed_rebound_return": "0.002201209929845306567773874"
+        },
+        {
+          "control_pnl_to_trough_usd": "650.94580",
+          "control_rebound_usd": "4372.99890",
+          "control_trough": "2019-08-15",
+          "defense_pnl_to_trough_usd": "566.49754",
+          "defense_rebound_usd": "3705.72877",
+          "first_reduction": "2019-08-15",
+          "full_cap_restored": "2019-09-03",
+          "last_measured": "2019-09-03",
+          "loss_avoided_return": "-0.000474424329825845862448561",
+          "missed_rebound_return": "0.003901973546720281311716978"
+        },
+        {
+          "control_pnl_to_trough_usd": "-44933.12280",
+          "control_rebound_usd": "42863.14348",
+          "control_trough": "2020-03-23",
+          "defense_pnl_to_trough_usd": "-34196.09992",
+          "defense_rebound_usd": "32175.82560",
+          "first_reduction": "2020-02-26",
+          "full_cap_restored": "2020-06-03",
+          "last_measured": "2020-06-03",
+          "loss_avoided_return": "0.0600367693502585029437206064",
+          "missed_rebound_return": "0.107150995088615802534232016"
+        },
+        {
+          "control_pnl_to_trough_usd": "1465.09560",
+          "control_rebound_usd": "3991.97340",
+          "control_trough": "2020-06-12",
+          "defense_pnl_to_trough_usd": "1671.18940",
+          "defense_rebound_usd": "3091.01260",
+          "first_reduction": "2020-06-12",
+          "full_cap_restored": "2020-06-16",
+          "last_measured": "2020-06-16",
+          "loss_avoided_return": "0.001795514481485666540795533",
+          "missed_rebound_return": "0.005230320164484970704742172"
+        },
+        {
+          "control_pnl_to_trough_usd": "2525.79740",
+          "control_rebound_usd": "1985.22840",
+          "control_trough": "2020-06-29",
+          "defense_pnl_to_trough_usd": "2206.79360",
+          "defense_rebound_usd": "1637.81350",
+          "first_reduction": "2020-06-29",
+          "full_cap_restored": "2020-06-30",
+          "last_measured": "2020-06-30",
+          "loss_avoided_return": "-0.001532345985740701839936281",
+          "missed_rebound_return": "0.001836139047688020188824107"
+        },
+        {
+          "control_pnl_to_trough_usd": "-181.61580",
+          "control_rebound_usd": "7987.23240",
+          "control_trough": "2020-10-30",
+          "defense_pnl_to_trough_usd": "-200.56770",
+          "defense_rebound_usd": "6815.81480",
+          "first_reduction": "2020-10-29",
+          "full_cap_restored": "2020-11-04",
+          "last_measured": "2020-11-04",
+          "loss_avoided_return": "-0.0001757676893837332140851140",
+          "missed_rebound_return": "0.005312103895305859027932006"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3532.66130",
+          "control_rebound_usd": "7391.04160",
+          "control_trough": "2022-01-27",
+          "defense_pnl_to_trough_usd": "-3359.57750",
+          "defense_rebound_usd": "5991.73170",
+          "first_reduction": "2022-01-24",
+          "full_cap_restored": "2022-02-03",
+          "last_measured": "2022-02-03",
+          "loss_avoided_return": "-0.0000268578566884162666736389",
+          "missed_rebound_return": "0.005192945237212022596020876"
+        },
+        {
+          "control_pnl_to_trough_usd": "527.06890",
+          "control_rebound_usd": "0.00000",
+          "control_trough": "2022-02-10",
+          "defense_pnl_to_trough_usd": "282.50940",
+          "defense_rebound_usd": "0.00000",
+          "first_reduction": "2022-02-08",
+          "full_cap_restored": "2022-02-10",
+          "last_measured": "2022-02-10",
+          "loss_avoided_return": "-0.001056701431067065781205966",
+          "missed_rebound_return": "0"
+        },
+        {
+          "control_pnl_to_trough_usd": "-8147.59320",
+          "control_rebound_usd": "12215.16310",
+          "control_trough": "2022-02-23",
+          "defense_pnl_to_trough_usd": "-6304.06780",
+          "defense_rebound_usd": "8204.99760",
+          "first_reduction": "2022-02-14",
+          "full_cap_restored": "2022-03-23",
+          "last_measured": "2022-03-23",
+          "loss_avoided_return": "0.0068812694132841053741739745",
+          "missed_rebound_return": "0.017487676129981044069210492"
+        },
+        {
+          "control_pnl_to_trough_usd": "3891.27450",
+          "control_rebound_usd": "1125.35900",
+          "control_trough": "2022-03-24",
+          "defense_pnl_to_trough_usd": "3326.20470",
+          "defense_rebound_usd": "874.76950",
+          "first_reduction": "2022-03-24",
+          "full_cap_restored": "2022-03-25",
+          "last_measured": "2022-03-25",
+          "loss_avoided_return": "-0.001527136897973156317224624",
+          "missed_rebound_return": "0.000850236383624137802701203"
+        },
+        {
+          "control_pnl_to_trough_usd": "-30778.05980",
+          "control_rebound_usd": "19500.63290",
+          "control_trough": "2022-06-16",
+          "defense_pnl_to_trough_usd": "-22815.32500",
+          "defense_rebound_usd": "13861.46610",
+          "first_reduction": "2022-04-25",
+          "full_cap_restored": "2022-08-01",
+          "last_measured": "2022-08-01",
+          "loss_avoided_return": "0.0300222125660879500867054790",
+          "missed_rebound_return": "0.028670529280100149507743353"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5724.50250",
+          "control_rebound_usd": "8579.76560",
+          "control_trough": "2022-09-06",
+          "defense_pnl_to_trough_usd": "-4758.87900",
+          "defense_rebound_usd": "7050.24600",
+          "first_reduction": "2022-08-30",
+          "full_cap_restored": "2022-09-12",
+          "last_measured": "2022-09-12",
+          "loss_avoided_return": "0.0033977270657677756432196221",
+          "missed_rebound_return": "0.005847200707833213109102503"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17128.68160",
+          "control_rebound_usd": "19645.80430",
+          "control_trough": "2022-10-12",
+          "defense_pnl_to_trough_usd": "-12053.15560",
+          "defense_rebound_usd": "14694.70880",
+          "first_reduction": "2022-09-14",
+          "full_cap_restored": "2022-11-17",
+          "last_measured": "2022-11-17",
+          "loss_avoided_return": "0.0225779045242253466638654357",
+          "missed_rebound_return": "0.025287057976956713155742513"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2706.96360",
+          "control_rebound_usd": "12264.90100",
+          "control_trough": "2023-03-13",
+          "defense_pnl_to_trough_usd": "-2240.31410",
+          "defense_rebound_usd": "9816.23100",
+          "first_reduction": "2023-03-10",
+          "full_cap_restored": "2023-04-04",
+          "last_measured": "2023-04-04",
+          "loss_avoided_return": "0.0016611187867491732800517873",
+          "missed_rebound_return": "0.009583906404302669757580095"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5805.35890",
+          "control_rebound_usd": "22013.11270",
+          "control_trough": "2023-10-27",
+          "defense_pnl_to_trough_usd": "-4894.42860",
+          "defense_rebound_usd": "17900.19770",
+          "first_reduction": "2023-09-27",
+          "full_cap_restored": "2023-11-24",
+          "last_measured": "2023-11-24",
+          "loss_avoided_return": "0.0026642198096942203571443402",
+          "missed_rebound_return": "0.014125226149278050850183287"
+        },
+        {
+          "control_pnl_to_trough_usd": "1006.81860",
+          "control_rebound_usd": "15571.52990",
+          "control_trough": "2024-08-07",
+          "defense_pnl_to_trough_usd": "758.02970",
+          "defense_rebound_usd": "13051.77640",
+          "first_reduction": "2024-08-06",
+          "full_cap_restored": "2024-08-14",
+          "last_measured": "2024-08-14",
+          "loss_avoided_return": "-0.000648170277459682600743332",
+          "missed_rebound_return": "0.004932217148040149753450889"
+        },
+        {
+          "control_pnl_to_trough_usd": "-36124.63500",
+          "control_rebound_usd": "49292.48200",
+          "control_trough": "2025-04-08",
+          "defense_pnl_to_trough_usd": "-27460.41440",
+          "defense_rebound_usd": "34642.81970",
+          "first_reduction": "2025-03-07",
+          "full_cap_restored": "2025-05-13",
+          "last_measured": "2025-05-13",
+          "loss_avoided_return": "0.0194076970040152511173215049",
+          "missed_rebound_return": "0.043635241719297489139925675"
+        }
+      ],
+      "final_nav": "374060.80807",
+      "full": {
+        "annual_intercept": 0.027223544581469947,
+        "beta": 0.8504234594689057,
+        "cagr": "0.157871182788877527517989628",
+        "mdd": "-0.2861780314657404803357757536",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 30,
+      "max_direct_stock_weight": "0.1678242571102825802622018712",
+      "modeled_cost": {
+        "commission": "6156.21",
+        "fees": "6176.54",
+        "section31": "20.33",
+        "slippage": "0.00000"
+      },
+      "tickets": 611
+    },
+    "nine/0/quality/hold": {
+      "2017_2021": {
+        "annual_intercept": 0.0004776687263673754,
+        "beta": 1.0078929108119132,
+        "cagr": "0.181955554858412716541200870",
+        "mdd": "-0.3343108329615425612999751161",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.05465244638157525,
+        "beta": 0.9610176461307315,
+        "cagr": "0.166917675429100566770290678",
+        "mdd": "-0.2114437371016610705618603156",
+        "peak_day": "2022-03-29",
+        "recovery": "2023-06-12",
+        "recovery_days": 255,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120625.99443",
+          "return": "0.2062599443"
+        },
+        "2018": {
+          "nav": "118724.45358",
+          "return": "-0.0157639392652093388425050765"
+        },
+        "2019": {
+          "nav": "155321.52188",
+          "return": "0.308252151906850662803446360"
+        },
+        "2020": {
+          "nav": "179582.50371",
+          "return": "0.156198455541427250918718593"
+        },
+        "2021": {
+          "nav": "230677.76251",
+          "return": "0.284522477103401556089152489"
+        },
+        "2022": {
+          "nav": "200110.75211",
+          "return": "-0.1325095668841286958952478700"
+        },
+        "2023": {
+          "nav": "258782.55841",
+          "return": "0.293196670750347118866765425"
+        },
+        "2024": {
+          "nav": "341492.12851",
+          "return": "0.319610296026827969715797200"
+        },
+        "2025": {
+          "nav": "427726.93831",
+          "return": "0.252523565261255397713764421"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.8241364948146683691336766212",
+      "average_available_cash": "432.5531455172413793103448276",
+      "average_exposure": "0.9949947511822273679624919394",
+      "average_settled_cash": "1048.462418355437665782493369",
+      "average_uninvested_nav_share": "0.0050052488177726320375080606",
+      "defense_windows": [],
+      "final_nav": "427726.93831",
+      "full": {
+        "annual_intercept": 0.02508103193087338,
+        "beta": 0.9880781602930059,
+        "cagr": "0.175248275398518695931190110",
+        "mdd": "-0.3343108329615425612999751161",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 35,
+      "max_direct_stock_weight": "0.1717243577631358131332668109",
+      "modeled_cost": {
+        "commission": "3841.87",
+        "fees": "3853.55",
+        "section31": "11.68",
+        "slippage": "0.00000"
+      },
+      "tickets": 201
+    },
+    "nine/0/quality/shallow": {
+      "2017_2021": {
+        "annual_intercept": 0.014136887806483204,
+        "beta": 0.8524100770496398,
+        "cagr": "0.170385681090884277507494840",
+        "mdd": "-0.2805647822047682115693416321",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-25",
+        "recovery_days": 155,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.050367298099625944,
+        "beta": 0.8493564257010129,
+        "cagr": "0.149958225457473779964883693",
+        "mdd": "-0.2015154209654379179551234392",
+        "peak_day": "2022-01-03",
+        "recovery": "2023-06-15",
+        "recovery_days": 258,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120625.99443",
+          "return": "0.2062599443"
+        },
+        "2018": {
+          "nav": "118738.08552",
+          "return": "-0.0156509292953067843985441704"
+        },
+        "2019": {
+          "nav": "150044.89442",
+          "return": "0.263662739405771749721234683"
+        },
+        "2020": {
+          "nav": "170978.73632",
+          "return": "0.139517189044785360048240954"
+        },
+        "2021": {
+          "nav": "219606.40332",
+          "return": "0.284407687450616900196306235"
+        },
+        "2022": {
+          "nav": "187645.89762",
+          "return": "-0.1455353997735151286662400223"
+        },
+        "2023": {
+          "nav": "238188.41782",
+          "return": "0.269350520533911153245067144"
+        },
+        "2024": {
+          "nav": "312857.86832",
+          "return": "0.313489006658703368182102819"
+        },
+        "2025": {
+          "nav": "384037.16522",
+          "return": "0.227513206818873335216746196"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "1.520002122777144259892705494",
+      "average_available_cash": "7145.879525499557913351016799",
+      "average_exposure": "0.9548920028366109491839369359",
+      "average_settled_cash": "8102.645142007073386383731211",
+      "average_uninvested_nav_share": "0.0451079971633890508160630641",
+      "defense_windows": [
+        {
+          "control_pnl_to_trough_usd": "-2025.52280",
+          "control_rebound_usd": "7449.46920",
+          "control_trough": "2018-02-08",
+          "defense_pnl_to_trough_usd": "-2043.93020",
+          "defense_rebound_usd": "6266.56200",
+          "first_reduction": "2018-02-06",
+          "full_cap_restored": "2018-02-15",
+          "last_measured": "2018-02-15",
+          "loss_avoided_return": "-0.0001550966961606527455801751",
+          "missed_rebound_return": "0.010131492915518942295598068"
+        },
+        {
+          "control_pnl_to_trough_usd": "620.02560",
+          "control_rebound_usd": "2516.76600",
+          "control_trough": "2018-03-02",
+          "defense_pnl_to_trough_usd": "358.52310",
+          "defense_rebound_usd": "2253.36070",
+          "first_reduction": "2018-03-02",
+          "full_cap_restored": "2018-03-07",
+          "last_measured": "2018-03-07",
+          "loss_avoided_return": "-0.002098325925359013639127128",
+          "missed_rebound_return": "0.001925249585190220613156525"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3957.56290",
+          "control_rebound_usd": "10136.21080",
+          "control_trough": "2018-04-02",
+          "defense_pnl_to_trough_usd": "-3356.20800",
+          "defense_rebound_usd": "8789.93630",
+          "first_reduction": "2018-03-23",
+          "full_cap_restored": "2018-06-07",
+          "last_measured": "2018-06-07",
+          "loss_avoided_return": "0.0044653110594540664490265767",
+          "missed_rebound_return": "0.010519638236989761516656987"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17757.34550",
+          "control_rebound_usd": "21743.95410",
+          "control_trough": "2018-12-24",
+          "defense_pnl_to_trough_usd": "-13872.79980",
+          "defense_rebound_usd": "16538.42010",
+          "first_reduction": "2018-10-12",
+          "full_cap_restored": "2019-02-05",
+          "last_measured": "2019-02-05",
+          "loss_avoided_return": "0.0283629323752332686311934540",
+          "missed_rebound_return": "0.049179268572100887881249993"
+        },
+        {
+          "control_pnl_to_trough_usd": "-351.77740",
+          "control_rebound_usd": "3798.87020",
+          "control_trough": "2019-06-03",
+          "defense_pnl_to_trough_usd": "-361.68850",
+          "defense_rebound_usd": "3238.81520",
+          "first_reduction": "2019-06-03",
+          "full_cap_restored": "2019-06-05",
+          "last_measured": "2019-06-05",
+          "loss_avoided_return": "-0.0001446289316877604874392263",
+          "missed_rebound_return": "0.003685988493215311320016379"
+        },
+        {
+          "control_pnl_to_trough_usd": "1609.63230",
+          "control_rebound_usd": "1469.70390",
+          "control_trough": "2019-08-07",
+          "defense_pnl_to_trough_usd": "1441.54100",
+          "defense_rebound_usd": "1154.99570",
+          "first_reduction": "2019-08-06",
+          "full_cap_restored": "2019-08-09",
+          "last_measured": "2019-08-09",
+          "loss_avoided_return": "-0.000958157895955465258946976",
+          "missed_rebound_return": "0.002080173915946603894669431"
+        },
+        {
+          "control_pnl_to_trough_usd": "676.82530",
+          "control_rebound_usd": "4014.63050",
+          "control_trough": "2019-08-15",
+          "defense_pnl_to_trough_usd": "600.56130",
+          "defense_rebound_usd": "3406.66620",
+          "first_reduction": "2019-08-15",
+          "full_cap_restored": "2019-09-03",
+          "last_measured": "2019-09-03",
+          "loss_avoided_return": "-0.000432933661574716277139353",
+          "missed_rebound_return": "0.003739573264171006829033916"
+        },
+        {
+          "control_pnl_to_trough_usd": "-42978.78500",
+          "control_rebound_usd": "42398.00540",
+          "control_trough": "2020-03-23",
+          "defense_pnl_to_trough_usd": "-32900.71060",
+          "defense_rebound_usd": "32030.38630",
+          "first_reduction": "2020-02-26",
+          "full_cap_restored": "2020-06-03",
+          "last_measured": "2020-06-03",
+          "loss_avoided_return": "0.0581488942007375422452866790",
+          "missed_rebound_return": "0.106096757511995445643953037"
+        },
+        {
+          "control_pnl_to_trough_usd": "1060.36430",
+          "control_rebound_usd": "3497.72320",
+          "control_trough": "2020-06-12",
+          "defense_pnl_to_trough_usd": "1227.07560",
+          "defense_rebound_usd": "2670.73380",
+          "first_reduction": "2020-06-12",
+          "full_cap_restored": "2020-06-16",
+          "last_measured": "2020-06-16",
+          "loss_avoided_return": "0.001445676692830448086276152",
+          "missed_rebound_return": "0.004939978373683789724892276"
+        },
+        {
+          "control_pnl_to_trough_usd": "2375.67700",
+          "control_rebound_usd": "1691.06240",
+          "control_trough": "2020-06-29",
+          "defense_pnl_to_trough_usd": "2049.14860",
+          "defense_rebound_usd": "1400.41990",
+          "first_reduction": "2020-06-29",
+          "full_cap_restored": "2020-06-30",
+          "last_measured": "2020-06-30",
+          "loss_avoided_return": "-0.001667667510049331845650552",
+          "missed_rebound_return": "0.001563026481633809386389566"
+        },
+        {
+          "control_pnl_to_trough_usd": "-301.89620",
+          "control_rebound_usd": "8741.62180",
+          "control_trough": "2020-10-30",
+          "defense_pnl_to_trough_usd": "-278.66680",
+          "defense_rebound_usd": "7496.50100",
+          "first_reduction": "2020-10-29",
+          "full_cap_restored": "2020-11-04",
+          "last_measured": "2020-11-04",
+          "loss_avoided_return": "0.0000669857763545999671318140",
+          "missed_rebound_return": "0.005650756882919151141572265"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2196.97080",
+          "control_rebound_usd": "7284.60340",
+          "control_trough": "2022-01-27",
+          "defense_pnl_to_trough_usd": "-2383.37990",
+          "defense_rebound_usd": "6107.84590",
+          "first_reduction": "2022-01-24",
+          "full_cap_restored": "2022-02-03",
+          "last_measured": "2022-02-03",
+          "loss_avoided_return": "-0.0014325173919151489583873906",
+          "missed_rebound_return": "0.004049705304789838325467041"
+        },
+        {
+          "control_pnl_to_trough_usd": "90.55750",
+          "control_rebound_usd": "0.00000",
+          "control_trough": "2022-02-10",
+          "defense_pnl_to_trough_usd": "-110.08150",
+          "defense_rebound_usd": "0.00000",
+          "first_reduction": "2022-02-08",
+          "full_cap_restored": "2022-02-10",
+          "last_measured": "2022-02-10",
+          "loss_avoided_return": "-0.0009395555255870766126000585",
+          "missed_rebound_return": "0"
+        },
+        {
+          "control_pnl_to_trough_usd": "-8192.03720",
+          "control_rebound_usd": "16232.64210",
+          "control_trough": "2022-02-23",
+          "defense_pnl_to_trough_usd": "-6465.15550",
+          "defense_rebound_usd": "11151.66270",
+          "first_reduction": "2022-02-14",
+          "full_cap_restored": "2022-03-23",
+          "last_measured": "2022-03-23",
+          "loss_avoided_return": "0.0062449815797716260900456797",
+          "missed_rebound_return": "0.021658989336969603823401663"
+        },
+        {
+          "control_pnl_to_trough_usd": "4655.49680",
+          "control_rebound_usd": "1018.50420",
+          "control_trough": "2022-03-24",
+          "defense_pnl_to_trough_usd": "4059.63670",
+          "defense_rebound_usd": "761.43000",
+          "first_reduction": "2022-03-24",
+          "full_cap_restored": "2022-03-25",
+          "last_measured": "2022-03-25",
+          "loss_avoided_return": "-0.001337787668760465439751579",
+          "missed_rebound_return": "0.000875466912734288798998076"
+        },
+        {
+          "control_pnl_to_trough_usd": "-30026.09740",
+          "control_rebound_usd": "21820.73080",
+          "control_trough": "2022-06-17",
+          "defense_pnl_to_trough_usd": "-22207.74780",
+          "defense_rebound_usd": "16529.03350",
+          "first_reduction": "2022-04-25",
+          "full_cap_restored": "2022-08-01",
+          "last_measured": "2022-08-01",
+          "loss_avoided_return": "0.0281752275366455740833961143",
+          "missed_rebound_return": "0.024486392746483837089955494"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5630.20770",
+          "control_rebound_usd": "9186.24610",
+          "control_trough": "2022-09-06",
+          "defense_pnl_to_trough_usd": "-4650.12820",
+          "defense_rebound_usd": "7598.56090",
+          "first_reduction": "2022-08-30",
+          "full_cap_restored": "2022-09-12",
+          "last_measured": "2022-09-12",
+          "loss_avoided_return": "0.0033196561115918769598836025",
+          "missed_rebound_return": "0.005644217215952742081100807"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17490.82600",
+          "control_rebound_usd": "21145.87960",
+          "control_trough": "2022-09-30",
+          "defense_pnl_to_trough_usd": "-12588.59590",
+          "defense_rebound_usd": "15821.76720",
+          "first_reduction": "2022-09-14",
+          "full_cap_restored": "2022-11-17",
+          "last_measured": "2022-11-17",
+          "loss_avoided_return": "0.0202435229714055657002804616",
+          "missed_rebound_return": "0.025298518196609712057380156"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3295.78420",
+          "control_rebound_usd": "13955.96070",
+          "control_trough": "2023-03-13",
+          "defense_pnl_to_trough_usd": "-2680.16470",
+          "defense_rebound_usd": "11350.99290",
+          "first_reduction": "2023-03-10",
+          "full_cap_restored": "2023-04-04",
+          "last_measured": "2023-04-04",
+          "loss_avoided_return": "0.0020815658076532276236258248",
+          "missed_rebound_return": "0.009068252999791431362990738"
+        },
+        {
+          "control_pnl_to_trough_usd": "-7806.88550",
+          "control_rebound_usd": "25972.24420",
+          "control_trough": "2023-10-27",
+          "defense_pnl_to_trough_usd": "-6656.61730",
+          "defense_rebound_usd": "21092.78150",
+          "first_reduction": "2023-09-27",
+          "full_cap_restored": "2023-11-24",
+          "last_measured": "2023-11-24",
+          "loss_avoided_return": "0.0029240095597897616705556738",
+          "missed_rebound_return": "0.015566453409809511139911023"
+        },
+        {
+          "control_pnl_to_trough_usd": "798.18610",
+          "control_rebound_usd": "16351.20690",
+          "control_trough": "2024-08-07",
+          "defense_pnl_to_trough_usd": "553.79770",
+          "defense_rebound_usd": "13774.95720",
+          "first_reduction": "2024-08-06",
+          "full_cap_restored": "2024-08-14",
+          "last_measured": "2024-08-14",
+          "loss_avoided_return": "-0.000647287151960322697777503",
+          "missed_rebound_return": "0.004523786828609081696962476"
+        },
+        {
+          "control_pnl_to_trough_usd": "-39635.24580",
+          "control_rebound_usd": "55731.57180",
+          "control_trough": "2025-04-08",
+          "defense_pnl_to_trough_usd": "-30417.91120",
+          "defense_rebound_usd": "39204.62670",
+          "first_reduction": "2025-03-07",
+          "full_cap_restored": "2025-05-13",
+          "last_measured": "2025-05-13",
+          "loss_avoided_return": "0.0191621162455663402151192714",
+          "missed_rebound_return": "0.046768913119477416790789585"
+        }
+      ],
+      "final_nav": "384037.16522",
+      "full": {
+        "annual_intercept": 0.030249106130873903,
+        "beta": 0.8510597337054577,
+        "cagr": "0.161262392671967855429754590",
+        "mdd": "-0.2805647822047682115693416321",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-25",
+        "recovery_days": 155,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 28,
+      "max_direct_stock_weight": "0.1715490376890846006172561996",
+      "modeled_cost": {
+        "commission": "6666.25",
+        "fees": "6688.46",
+        "section31": "22.21",
+        "slippage": "0.00000"
+      },
+      "tickets": 423
+    },
+    "nine/10/diversified/hold": {
+      "2017_2021": {
+        "annual_intercept": -0.004426584327214508,
+        "beta": 1.0093881695572715,
+        "cagr": "0.176745357337769401575734861",
+        "mdd": "-0.3409822594587029554614834798",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.05096777066270365,
+        "beta": 0.9615804584715862,
+        "cagr": "0.162846073957660553231264950",
+        "mdd": "-0.2444750513288890382092620894",
+        "peak_day": "2022-01-04",
+        "recovery": "2023-12-08",
+        "recovery_days": 422,
+        "trough": "2022-10-12"
+      },
+      "annual": {
+        "2017": {
+          "nav": "124476.15672168",
+          "return": "0.2447615672168"
+        },
+        "2018": {
+          "nav": "120307.75236101",
+          "return": "-0.0334875728047280674242852446"
+        },
+        "2019": {
+          "nav": "159208.02124663",
+          "return": "0.323339669491049470503249289"
+        },
+        "2020": {
+          "nav": "181187.39532480",
+          "return": "0.138054439129807622427613406"
+        },
+        "2021": {
+          "nav": "225638.11748060",
+          "return": "0.245330101887699102395480279"
+        },
+        "2022": {
+          "nav": "186456.20313260",
+          "return": "-0.1736493584749429473254397860"
+        },
+        "2023": {
+          "nav": "235331.75541000",
+          "return": "0.262128861664321851192641322"
+        },
+        "2024": {
+          "nav": "321804.51648940",
+          "return": "0.367450457031373911341190212"
+        },
+        "2025": {
+          "nav": "412573.55896160",
+          "return": "0.282062674142703849670527110"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.7403423164421250264603399712",
+      "average_available_cash": "372.6942950625419982316534041",
+      "average_exposure": "0.9956524968971194380040004200",
+      "average_settled_cash": "910.3861452674447391688770999",
+      "average_uninvested_nav_share": "0.0043475031028805619959995800",
+      "defense_windows": [],
+      "final_nav": "412573.55896160",
+      "full": {
+        "annual_intercept": 0.020729164163501526,
+        "beta": 0.9891790041244914,
+        "cagr": "0.170547504679622461666027311",
+        "mdd": "-0.3409822594587029554614834798",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 33,
+      "max_direct_stock_weight": "0.1680520391661536847163181239",
+      "modeled_cost": {
+        "commission": "3333.64",
+        "fees": "3343.28",
+        "section31": "9.64",
+        "slippage": "1333.36883840"
+      },
+      "tickets": 270
+    },
+    "nine/10/diversified/shallow": {
+      "2017_2021": {
+        "annual_intercept": 0.008186134142211228,
+        "beta": 0.8526806757713942,
+        "cagr": "0.163782182751944587672688518",
+        "mdd": "-0.2863610498348283064653110618",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.04776835884205227,
+        "beta": 0.8480588158421439,
+        "cagr": "0.146943331927307818817522398",
+        "mdd": "-0.2370228110744493168307240193",
+        "peak_day": "2022-01-04",
+        "recovery": "2023-12-19",
+        "recovery_days": 445,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "124476.15672168",
+          "return": "0.2447615672168"
+        },
+        "2018": {
+          "nav": "119514.06614457",
+          "return": "-0.0398637836176520797992255404"
+        },
+        "2019": {
+          "nav": "153149.86391186",
+          "return": "0.281437983430356312498592324"
+        },
+        "2020": {
+          "nav": "171468.28626742",
+          "return": "0.119611091304021801727074871"
+        },
+        "2021": {
+          "nav": "213480.65163062",
+          "return": "0.245015368601036754567609961"
+        },
+        "2022": {
+          "nav": "174236.42292862",
+          "return": "-0.1838303771430455660642172443"
+        },
+        "2023": {
+          "nav": "215854.84111722",
+          "return": "0.238861757427434975780984143"
+        },
+        "2024": {
+          "nav": "293472.40892692",
+          "return": "0.359582242436479659687576126"
+        },
+        "2025": {
+          "nav": "369425.06905412",
+          "return": "0.258806817325418834211912604"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "1.447905387401506587298444519",
+      "average_available_cash": "6941.372727130358090185676393",
+      "average_exposure": "0.9549348759218491991895852126",
+      "average_settled_cash": "7823.780820225729442970822281",
+      "average_uninvested_nav_share": "0.0450651240781508008104147874",
+      "defense_windows": [
+        {
+          "control_pnl_to_trough_usd": "-2339.96852000",
+          "control_rebound_usd": "7938.28560000",
+          "control_trough": "2018-02-08",
+          "defense_pnl_to_trough_usd": "-2392.88329613",
+          "defense_rebound_usd": "6641.74623705",
+          "first_reduction": "2018-02-06",
+          "full_cap_restored": "2018-02-15",
+          "last_measured": "2018-02-15",
+          "loss_avoided_return": "-0.0004271470561822734909902244",
+          "missed_rebound_return": "0.010643830503062082940286169"
+        },
+        {
+          "control_pnl_to_trough_usd": "714.54554000",
+          "control_rebound_usd": "2026.39122000",
+          "control_trough": "2018-03-02",
+          "defense_pnl_to_trough_usd": "420.75797820",
+          "defense_rebound_usd": "1797.56963695",
+          "first_reduction": "2018-03-02",
+          "full_cap_restored": "2018-03-07",
+          "last_measured": "2018-03-07",
+          "loss_avoided_return": "-0.002274389901144866645486697",
+          "missed_rebound_return": "0.001614452587092841740569126"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2966.34594756",
+          "control_rebound_usd": "9216.43591840",
+          "control_trough": "2018-04-02",
+          "defense_pnl_to_trough_usd": "-2810.30613258",
+          "defense_rebound_usd": "7796.33347100",
+          "first_reduction": "2018-03-23",
+          "full_cap_restored": "2018-06-07",
+          "last_measured": "2018-06-07",
+          "loss_avoided_return": "0.0009103423111574659584578422",
+          "missed_rebound_return": "0.010570606771758048073604129"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17627.51756000",
+          "control_rebound_usd": "19777.02285763",
+          "control_trough": "2018-12-24",
+          "defense_pnl_to_trough_usd": "-13840.69006536",
+          "defense_rebound_usd": "14902.90749563",
+          "first_reduction": "2018-10-12",
+          "full_cap_restored": "2019-02-05",
+          "last_measured": "2019-02-05",
+          "loss_avoided_return": "0.0267179552095748453687732652",
+          "missed_rebound_return": "0.044330505996589655703085872"
+        },
+        {
+          "control_pnl_to_trough_usd": "-80.37220000",
+          "control_rebound_usd": "3811.62300000",
+          "control_trough": "2019-06-03",
+          "defense_pnl_to_trough_usd": "-155.90733280",
+          "defense_rebound_usd": "3209.19665140",
+          "first_reduction": "2019-06-03",
+          "full_cap_restored": "2019-06-05",
+          "last_measured": "2019-06-05",
+          "loss_avoided_return": "-0.0006016918428034518057883340",
+          "missed_rebound_return": "0.003825754438781976341323559"
+        },
+        {
+          "control_pnl_to_trough_usd": "1875.79100000",
+          "control_rebound_usd": "1662.85238000",
+          "control_trough": "2019-08-06",
+          "defense_pnl_to_trough_usd": "1650.68195920",
+          "defense_rebound_usd": "1293.36667730",
+          "first_reduction": "2019-08-06",
+          "full_cap_restored": "2019-08-09",
+          "last_measured": "2019-08-09",
+          "loss_avoided_return": "-0.001260266755360002297290626",
+          "missed_rebound_return": "0.002345103009645433819823796"
+        },
+        {
+          "control_pnl_to_trough_usd": "649.73398000",
+          "control_rebound_usd": "4364.27714000",
+          "control_trough": "2019-08-15",
+          "defense_pnl_to_trough_usd": "548.46702700",
+          "defense_rebound_usd": "3679.68839962",
+          "first_reduction": "2019-08-15",
+          "full_cap_restored": "2019-09-03",
+          "last_measured": "2019-09-03",
+          "loss_avoided_return": "-0.000594920223207628088528049",
+          "missed_rebound_return": "0.003993759767656893291238772"
+        },
+        {
+          "control_pnl_to_trough_usd": "-44714.59440000",
+          "control_rebound_usd": "42621.76577870",
+          "control_trough": "2020-03-23",
+          "defense_pnl_to_trough_usd": "-34035.52316563",
+          "defense_rebound_usd": "31966.58466283",
+          "first_reduction": "2020-02-26",
+          "full_cap_restored": "2020-06-03",
+          "last_measured": "2020-06-03",
+          "loss_avoided_return": "0.0593716828555372923331308850",
+          "missed_rebound_return": "0.106154428360775339720625822"
+        },
+        {
+          "control_pnl_to_trough_usd": "1456.07270000",
+          "control_rebound_usd": "3974.27100000",
+          "control_trough": "2020-06-12",
+          "defense_pnl_to_trough_usd": "1644.50922190",
+          "defense_rebound_usd": "3051.53732340",
+          "first_reduction": "2020-06-12",
+          "full_cap_restored": "2020-06-16",
+          "last_measured": "2020-06-16",
+          "loss_avoided_return": "0.001704946722220784639954672",
+          "missed_rebound_return": "0.005346656649888357691139431"
+        },
+        {
+          "control_pnl_to_trough_usd": "2518.06960000",
+          "control_rebound_usd": "1976.15950000",
+          "control_trough": "2020-06-29",
+          "defense_pnl_to_trough_usd": "2179.64407210",
+          "defense_rebound_usd": "1628.62816730",
+          "first_reduction": "2020-06-29",
+          "full_cap_restored": "2020-06-30",
+          "last_measured": "2020-06-30",
+          "loss_avoided_return": "-0.001635087208351506168076523",
+          "missed_rebound_return": "0.001813834892763607928252475"
+        },
+        {
+          "control_pnl_to_trough_usd": "-181.06120000",
+          "control_rebound_usd": "7969.21240000",
+          "control_trough": "2020-10-30",
+          "defense_pnl_to_trough_usd": "-219.26019680",
+          "defense_rebound_usd": "6739.44460590",
+          "first_reduction": "2020-10-29",
+          "full_cap_restored": "2020-11-04",
+          "last_measured": "2020-11-04",
+          "loss_avoided_return": "-0.0003060251968507370651334936",
+          "missed_rebound_return": "0.005583517585585665656321262"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3510.11700000",
+          "control_rebound_usd": "7351.62080000",
+          "control_trough": "2022-01-27",
+          "defense_pnl_to_trough_usd": "-3357.92846350",
+          "defense_rebound_usd": "5911.98390800",
+          "first_reduction": "2022-01-24",
+          "full_cap_restored": "2022-02-03",
+          "last_measured": "2022-02-03",
+          "loss_avoided_return": "-0.0001846835346520257865262283",
+          "missed_rebound_return": "0.005318330721531161423411662"
+        },
+        {
+          "control_pnl_to_trough_usd": "526.14300000",
+          "control_rebound_usd": "0E-8",
+          "control_trough": "2022-02-10",
+          "defense_pnl_to_trough_usd": "238.13750120",
+          "defense_rebound_usd": "0E-8",
+          "first_reduction": "2022-02-08",
+          "full_cap_restored": "2022-02-10",
+          "last_measured": "2022-02-10",
+          "loss_avoided_return": "-0.001270707935351458892859136",
+          "missed_rebound_return": "0"
+        },
+        {
+          "control_pnl_to_trough_usd": "-8104.33300000",
+          "control_rebound_usd": "12156.33920000",
+          "control_trough": "2022-02-23",
+          "defense_pnl_to_trough_usd": "-6303.09268720",
+          "defense_rebound_usd": "8091.40534550",
+          "first_reduction": "2022-02-14",
+          "full_cap_restored": "2022-03-23",
+          "last_measured": "2022-03-23",
+          "loss_avoided_return": "0.0065828379920846183633606731",
+          "missed_rebound_return": "0.017673977850102606598699273"
+        },
+        {
+          "control_pnl_to_trough_usd": "3872.18000000",
+          "control_rebound_usd": "1120.15520000",
+          "control_trough": "2022-03-24",
+          "defense_pnl_to_trough_usd": "3275.27568010",
+          "defense_rebound_usd": "868.20581270",
+          "first_reduction": "2022-03-24",
+          "full_cap_restored": "2022-03-25",
+          "last_measured": "2022-03-25",
+          "loss_avoided_return": "-0.001624076436679004215833257",
+          "missed_rebound_return": "0.000842495588102339091014146"
+        },
+        {
+          "control_pnl_to_trough_usd": "-30665.85610000",
+          "control_rebound_usd": "19419.45085430",
+          "control_trough": "2022-06-16",
+          "defense_pnl_to_trough_usd": "-22648.55134970",
+          "defense_rebound_usd": "13670.18341250",
+          "first_reduction": "2022-04-25",
+          "full_cap_restored": "2022-08-01",
+          "last_measured": "2022-08-01",
+          "loss_avoided_return": "0.0299369263398675628440424094",
+          "missed_rebound_return": "0.029082842721328890173031166"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5697.44830000",
+          "control_rebound_usd": "8552.00770000",
+          "control_trough": "2022-09-06",
+          "defense_pnl_to_trough_usd": "-4739.08154740",
+          "defense_rebound_usd": "6957.64722260",
+          "first_reduction": "2022-08-30",
+          "full_cap_restored": "2022-09-12",
+          "last_measured": "2022-09-12",
+          "loss_avoided_return": "0.0032506589981466045734656467",
+          "missed_rebound_return": "0.006043127948001458089502302"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17071.13614700",
+          "control_rebound_usd": "19557.24770000",
+          "control_trough": "2022-10-12",
+          "defense_pnl_to_trough_usd": "-11966.63918190",
+          "defense_rebound_usd": "14543.75478270",
+          "first_reduction": "2022-09-14",
+          "full_cap_restored": "2022-11-17",
+          "last_measured": "2022-11-17",
+          "loss_avoided_return": "0.0224951185364143281290740740",
+          "missed_rebound_return": "0.025315073901574755422251977"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2692.22700000",
+          "control_rebound_usd": "12190.89305560",
+          "control_trough": "2023-03-13",
+          "defense_pnl_to_trough_usd": "-2239.12303490",
+          "defense_rebound_usd": "9687.09646130",
+          "first_reduction": "2023-03-10",
+          "full_cap_restored": "2023-04-04",
+          "last_measured": "2023-04-04",
+          "loss_avoided_return": "0.0015315764920586773306196607",
+          "missed_rebound_return": "0.009657939326327892709770395"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5801.12219610",
+          "control_rebound_usd": "21928.55550000",
+          "control_trough": "2023-10-27",
+          "defense_pnl_to_trough_usd": "-4871.38747080",
+          "defense_rebound_usd": "17672.32308930",
+          "first_reduction": "2023-09-27",
+          "full_cap_restored": "2023-11-24",
+          "last_measured": "2023-11-24",
+          "loss_avoided_return": "0.0026362388154998809857716359",
+          "missed_rebound_return": "0.014463713727595564711287435"
+        },
+        {
+          "control_pnl_to_trough_usd": "1001.27820000",
+          "control_rebound_usd": "15476.68380000",
+          "control_trough": "2024-08-07",
+          "defense_pnl_to_trough_usd": "716.63435980",
+          "defense_rebound_usd": "12899.68940050",
+          "first_reduction": "2024-08-06",
+          "full_cap_restored": "2024-08-14",
+          "last_measured": "2024-08-14",
+          "loss_avoided_return": "-0.000774716436173035218543374",
+          "missed_rebound_return": "0.004919918676696158607081739"
+        },
+        {
+          "control_pnl_to_trough_usd": "-36048.85814360",
+          "control_rebound_usd": "49050.35040000",
+          "control_trough": "2025-04-08",
+          "defense_pnl_to_trough_usd": "-27397.14180890",
+          "defense_rebound_usd": "34213.05797300",
+          "first_reduction": "2025-03-07",
+          "full_cap_restored": "2025-05-13",
+          "last_measured": "2025-05-13",
+          "loss_avoided_return": "0.0189542287758477483026046114",
+          "missed_rebound_return": "0.043861876085354399949531153"
+        }
+      ],
+      "final_nav": "369425.06905412",
+      "full": {
+        "annual_intercept": 0.025804484379879592,
+        "beta": 0.8506646291513102,
+        "cagr": "0.156267941943374712165848206",
+        "mdd": "-0.2863610498348283064653110618",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 28,
+      "max_direct_stock_weight": "0.1678093182073234476200886831",
+      "modeled_cost": {
+        "commission": "6116.20",
+        "fees": "6136.40",
+        "section31": "20.20",
+        "slippage": "2446.41018588"
+      },
+      "tickets": 610
+    },
+    "nine/10/quality/hold": {
+      "2017_2021": {
+        "annual_intercept": -0.0006490833830053995,
+        "beta": 1.0084806223672478,
+        "cagr": "0.180728232996445311804764555",
+        "mdd": "-0.3347743378437415176847993882",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.053770708783035755,
+        "beta": 0.9615750041337204,
+        "cagr": "0.165953803841136867289510760",
+        "mdd": "-0.2120800669831618794421779823",
+        "peak_day": "2022-03-29",
+        "recovery": "2023-06-12",
+        "recovery_days": 255,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120450.56449922",
+          "return": "0.2045056449922"
+        },
+        "2018": {
+          "nav": "118422.43280927",
+          "return": "-0.0168378761725366056164442347"
+        },
+        "2019": {
+          "nav": "154729.29640317",
+          "return": "0.306587719341786160651325872"
+        },
+        "2020": {
+          "nav": "178702.86640496",
+          "return": "0.154938790255488061761069980"
+        },
+        "2021": {
+          "nav": "229482.58852486",
+          "return": "0.284157289367858622354674336"
+        },
+        "2022": {
+          "nav": "198773.30708896",
+          "return": "-0.1338196576624951365776945248"
+        },
+        "2023": {
+          "nav": "256714.54018516",
+          "return": "0.291494033805397677227716610"
+        },
+        "2024": {
+          "nav": "338728.42810526",
+          "return": "0.319475039711213870655988709"
+        },
+        "2025": {
+          "nav": "424106.68146516",
+          "return": "0.252055175402545995451931801"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.8248477402209620524508065497",
+      "average_available_cash": "411.9341583988815207780725022",
+      "average_exposure": "0.9950637073884309036061110566",
+      "average_settled_cash": "1025.258259075698496905393457",
+      "average_uninvested_nav_share": "0.0049362926115690963938889434",
+      "defense_windows": [],
+      "final_nav": "424106.68146516",
+      "full": {
+        "annual_intercept": 0.024063358715946667,
+        "beta": 0.9886526588768977,
+        "cagr": "0.174138847037738215410603487",
+        "mdd": "-0.3347743378437415176847993882",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 35,
+      "max_direct_stock_weight": "0.1718273675406396996971561750",
+      "modeled_cost": {
+        "commission": "3821.87",
+        "fees": "3833.52",
+        "section31": "11.65",
+        "slippage": "1528.68141484"
+      },
+      "tickets": 200
+    },
+    "nine/10/quality/shallow": {
+      "2017_2021": {
+        "annual_intercept": 0.012319873162195159,
+        "beta": 0.8532452711955315,
+        "cagr": "0.168415720125588604426779079",
+        "mdd": "-0.2812076409097568499494053922",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-26",
+        "recovery_days": 156,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.04840931687393876,
+        "beta": 0.8495791825744708,
+        "cagr": "0.147744225921495496914754765",
+        "mdd": "-0.2038848211074615531651356926",
+        "peak_day": "2022-01-03",
+        "recovery": "2023-07-12",
+        "recovery_days": 285,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120450.56449922",
+          "return": "0.2045056449922"
+        },
+        "2018": {
+          "nav": "118236.28548905",
+          "return": "-0.0183833012271548048656690251"
+        },
+        "2019": {
+          "nav": "149172.94234945",
+          "return": "0.261651122854879264582960262"
+        },
+        "2020": {
+          "nav": "169616.55886405",
+          "return": "0.137046411987430879596061591"
+        },
+        "2021": {
+          "nav": "217764.43719035",
+          "return": "0.283863077100221006911094370"
+        },
+        "2022": {
+          "nav": "185400.68016165",
+          "return": "-0.1486181924205122945430960554"
+        },
+        "2023": {
+          "nav": "234918.09842445",
+          "return": "0.267083261073400544418093839"
+        },
+        "2024": {
+          "nav": "308291.14144865",
+          "return": "0.312334569010641283939874684"
+        },
+        "2025": {
+          "nav": "377891.76121705",
+          "return": "0.225762632819577500559760017"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "1.521367015461797982051681559",
+      "average_available_cash": "7029.768530775486295313881521",
+      "average_exposure": "0.9551855920410504486628555964",
+      "average_settled_cash": "7981.054996922038019451812555",
+      "average_uninvested_nav_share": "0.0448144079589495513371444036",
+      "defense_windows": [
+        {
+          "control_pnl_to_trough_usd": "-2019.51190000",
+          "control_rebound_usd": "7434.99450000",
+          "control_trough": "2018-02-08",
+          "defense_pnl_to_trough_usd": "-2052.57023230",
+          "defense_rebound_usd": "6198.83840480",
+          "first_reduction": "2018-02-06",
+          "full_cap_restored": "2018-02-15",
+          "last_measured": "2018-02-15",
+          "loss_avoided_return": "-0.0002790472005246281750139470",
+          "missed_rebound_return": "0.010600304443460205006942894"
+        },
+        {
+          "control_pnl_to_trough_usd": "618.83260000",
+          "control_rebound_usd": "2513.58690000",
+          "control_trough": "2018-03-02",
+          "defense_pnl_to_trough_usd": "347.27417940",
+          "defense_rebound_usd": "2237.15002580",
+          "first_reduction": "2018-03-02",
+          "full_cap_restored": "2018-03-07",
+          "last_measured": "2018-03-07",
+          "loss_avoided_return": "-0.002183017463169647311403261",
+          "missed_rebound_return": "0.002023059272037052811467178"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3967.92877220",
+          "control_rebound_usd": "10105.47171600",
+          "control_trough": "2018-04-02",
+          "defense_pnl_to_trough_usd": "-3390.07111330",
+          "defense_rebound_usd": "8717.16560700",
+          "first_reduction": "2018-03-23",
+          "full_cap_restored": "2018-06-07",
+          "last_measured": "2018-06-07",
+          "loss_avoided_return": "0.0042580122119504222806881738",
+          "missed_rebound_return": "0.010820737209871953743907845"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17685.72740000",
+          "control_rebound_usd": "21590.99466510",
+          "control_trough": "2018-12-24",
+          "defense_pnl_to_trough_usd": "-13859.53712870",
+          "defense_rebound_usd": "16451.87474990",
+          "first_reduction": "2018-10-12",
+          "full_cap_restored": "2019-02-05",
+          "last_measured": "2019-02-05",
+          "loss_avoided_return": "0.0278471365503191087335903302",
+          "missed_rebound_return": "0.048416870808414081782496659"
+        },
+        {
+          "control_pnl_to_trough_usd": "-352.12510000",
+          "control_rebound_usd": "3786.45410000",
+          "control_trough": "2019-06-03",
+          "defense_pnl_to_trough_usd": "-376.77175160",
+          "defense_rebound_usd": "3213.78033940",
+          "first_reduction": "2019-06-03",
+          "full_cap_restored": "2019-06-05",
+          "last_measured": "2019-06-05",
+          "loss_avoided_return": "-0.0002652950391943054131632002",
+          "missed_rebound_return": "0.003763235725642149261797399"
+        },
+        {
+          "control_pnl_to_trough_usd": "1603.32760000",
+          "control_rebound_usd": "1465.13730000",
+          "control_trough": "2019-08-07",
+          "defense_pnl_to_trough_usd": "1417.70112850",
+          "defense_rebound_usd": "1136.28548520",
+          "first_reduction": "2019-08-06",
+          "full_cap_restored": "2019-08-09",
+          "last_measured": "2019-08-09",
+          "loss_avoided_return": "-0.001083329431980537561644238",
+          "missed_rebound_return": "0.002183550029004805850108640"
+        },
+        {
+          "control_pnl_to_trough_usd": "674.10810000",
+          "control_rebound_usd": "4000.71350000",
+          "control_trough": "2019-08-15",
+          "defense_pnl_to_trough_usd": "582.15206170",
+          "defense_rebound_usd": "3376.23758170",
+          "first_reduction": "2019-08-15",
+          "full_cap_restored": "2019-09-03",
+          "last_measured": "2019-09-03",
+          "loss_avoided_return": "-0.000549437670736368062231532",
+          "missed_rebound_return": "0.003838300818082733503014135"
+        },
+        {
+          "control_pnl_to_trough_usd": "-42869.54840000",
+          "control_rebound_usd": "42203.11843840",
+          "control_trough": "2020-03-23",
+          "defense_pnl_to_trough_usd": "-32791.72527220",
+          "defense_rebound_usd": "31792.69795950",
+          "first_reduction": "2020-02-26",
+          "full_cap_restored": "2020-06-03",
+          "last_measured": "2020-06-03",
+          "loss_avoided_return": "0.0579268469334262373852489398",
+          "missed_rebound_return": "0.106220108346690014857822183"
+        },
+        {
+          "control_pnl_to_trough_usd": "1054.31350000",
+          "control_rebound_usd": "3479.95900000",
+          "control_trough": "2020-06-12",
+          "defense_pnl_to_trough_usd": "1189.95124240",
+          "defense_rebound_usd": "2638.08042740",
+          "first_reduction": "2020-06-12",
+          "full_cap_restored": "2020-06-16",
+          "last_measured": "2020-06-16",
+          "loss_avoided_return": "0.001250692110671230941892860",
+          "missed_rebound_return": "0.005024007035632081473620428"
+        },
+        {
+          "control_pnl_to_trough_usd": "2365.58700000",
+          "control_rebound_usd": "1682.24750000",
+          "control_trough": "2020-06-29",
+          "defense_pnl_to_trough_usd": "2019.85745400",
+          "defense_rebound_usd": "1390.08461750",
+          "first_reduction": "2020-06-29",
+          "full_cap_restored": "2020-06-30",
+          "last_measured": "2020-06-30",
+          "loss_avoided_return": "-0.001778052757500208205927974",
+          "missed_rebound_return": "0.001556294397173658092334053"
+        },
+        {
+          "control_pnl_to_trough_usd": "-299.96900000",
+          "control_rebound_usd": "8682.37770000",
+          "control_trough": "2020-10-30",
+          "defense_pnl_to_trough_usd": "-295.51248640",
+          "defense_rebound_usd": "7417.68251040",
+          "first_reduction": "2020-10-29",
+          "full_cap_restored": "2020-11-04",
+          "last_measured": "2020-11-04",
+          "loss_avoided_return": "-0.0000594503909792524188047128",
+          "missed_rebound_return": "0.005678237272126776908554415"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2194.61970000",
+          "control_rebound_usd": "7245.42600000",
+          "control_trough": "2022-01-27",
+          "defense_pnl_to_trough_usd": "-2396.73545990",
+          "defense_rebound_usd": "6000.90274840",
+          "first_reduction": "2022-01-24",
+          "full_cap_restored": "2022-02-03",
+          "last_measured": "2022-02-03",
+          "loss_avoided_return": "-0.0015544131393716735391906075",
+          "missed_rebound_return": "0.004322293166980562930662304"
+        },
+        {
+          "control_pnl_to_trough_usd": "92.23020000",
+          "control_rebound_usd": "0E-8",
+          "control_trough": "2022-02-10",
+          "defense_pnl_to_trough_usd": "-170.05238690",
+          "defense_rebound_usd": "0E-8",
+          "first_reduction": "2022-02-08",
+          "full_cap_restored": "2022-02-10",
+          "last_measured": "2022-02-10",
+          "loss_avoided_return": "-0.0012446016963515599860377642",
+          "missed_rebound_return": "0"
+        },
+        {
+          "control_pnl_to_trough_usd": "-8143.72240000",
+          "control_rebound_usd": "16115.96610000",
+          "control_trough": "2022-02-23",
+          "defense_pnl_to_trough_usd": "-6448.21616980",
+          "defense_rebound_usd": "10965.72056680",
+          "first_reduction": "2022-02-14",
+          "full_cap_restored": "2022-03-23",
+          "last_measured": "2022-03-23",
+          "loss_avoided_return": "0.0060188741794669744637081404",
+          "missed_rebound_return": "0.021936878102300203105584727"
+        },
+        {
+          "control_pnl_to_trough_usd": "4628.36340000",
+          "control_rebound_usd": "1011.29500000",
+          "control_trough": "2022-03-24",
+          "defense_pnl_to_trough_usd": "3996.02083400",
+          "defense_rebound_usd": "758.22382860",
+          "first_reduction": "2022-03-24",
+          "full_cap_restored": "2022-03-25",
+          "last_measured": "2022-03-25",
+          "loss_avoided_return": "-0.001447463362410154519225987",
+          "missed_rebound_return": "0.000848240081569833527670827"
+        },
+        {
+          "control_pnl_to_trough_usd": "-29869.27780000",
+          "control_rebound_usd": "21646.17205300",
+          "control_trough": "2022-06-17",
+          "defense_pnl_to_trough_usd": "-22008.33231710",
+          "defense_rebound_usd": "16284.98261060",
+          "first_reduction": "2022-04-25",
+          "full_cap_restored": "2022-08-01",
+          "last_measured": "2022-08-01",
+          "loss_avoided_return": "0.0281212608668730205061050807",
+          "missed_rebound_return": "0.024650352069957422555931678"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5592.33510000",
+          "control_rebound_usd": "9133.41480000",
+          "control_trough": "2022-09-06",
+          "defense_pnl_to_trough_usd": "-4626.49423380",
+          "defense_rebound_usd": "7496.07399240",
+          "first_reduction": "2022-08-30",
+          "full_cap_restored": "2022-09-12",
+          "last_measured": "2022-09-12",
+          "loss_avoided_return": "0.0031675513842396634030898191",
+          "missed_rebound_return": "0.005768316838948975394226941"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17376.83880000",
+          "control_rebound_usd": "20975.67730660",
+          "control_trough": "2022-09-30",
+          "defense_pnl_to_trough_usd": "-12462.88439740",
+          "defense_rebound_usd": "15552.75767540",
+          "first_reduction": "2022-09-14",
+          "full_cap_restored": "2022-11-17",
+          "last_measured": "2022-11-17",
+          "loss_avoided_return": "0.0201440845032732700557975548",
+          "missed_rebound_return": "0.025614248703395781152187447"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3271.45540000",
+          "control_rebound_usd": "13821.50140380",
+          "control_trough": "2023-03-13",
+          "defense_pnl_to_trough_usd": "-2671.93296000",
+          "defense_rebound_usd": "11169.49744010",
+          "first_reduction": "2023-03-10",
+          "full_cap_restored": "2023-04-04",
+          "last_measured": "2023-04-04",
+          "loss_avoided_return": "0.0019489876472182317933335651",
+          "missed_rebound_return": "0.009100834773265302228644540"
+        },
+        {
+          "control_pnl_to_trough_usd": "-7789.77557860",
+          "control_rebound_usd": "25755.88210000",
+          "control_trough": "2023-10-27",
+          "defense_pnl_to_trough_usd": "-6624.82312120",
+          "defense_rebound_usd": "20763.39555650",
+          "first_reduction": "2023-09-27",
+          "full_cap_restored": "2023-11-24",
+          "last_measured": "2023-11-24",
+          "loss_avoided_return": "0.0028427756373136538910901458",
+          "missed_rebound_return": "0.015728787135173989299878892"
+        },
+        {
+          "control_pnl_to_trough_usd": "792.43350000",
+          "control_rebound_usd": "16212.02750000",
+          "control_trough": "2024-08-07",
+          "defense_pnl_to_trough_usd": "508.35192240",
+          "defense_rebound_usd": "13554.70196430",
+          "first_reduction": "2024-08-06",
+          "full_cap_restored": "2024-08-14",
+          "last_measured": "2024-08-14",
+          "loss_avoided_return": "-0.000786445982336762256918752",
+          "missed_rebound_return": "0.004594226487701217467824655"
+        },
+        {
+          "control_pnl_to_trough_usd": "-39434.07028400",
+          "control_rebound_usd": "55351.49520000",
+          "control_trough": "2025-04-08",
+          "defense_pnl_to_trough_usd": "-30181.08844370",
+          "defense_rebound_usd": "38547.63892900",
+          "first_reduction": "2025-03-07",
+          "full_cap_restored": "2025-05-13",
+          "last_measured": "2025-05-13",
+          "loss_avoided_return": "0.0188367884495575365039166138",
+          "missed_rebound_return": "0.047292459965730498388494956"
+        }
+      ],
+      "final_nav": "377891.76121705",
+      "full": {
+        "annual_intercept": 0.02837694200136558,
+        "beta": 0.8516375881462892,
+        "cagr": "0.159182820064733249259962159",
+        "mdd": "-0.2812076409097568499494053922",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-26",
+        "recovery_days": 156,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 29,
+      "max_direct_stock_weight": "0.1718326663253707461929870955",
+      "modeled_cost": {
+        "commission": "6603.17",
+        "fees": "6625.21",
+        "section31": "22.04",
+        "slippage": "2641.18573295"
+      },
+      "tickets": 423
+    },
+    "nine/25/diversified/hold": {
+      "2017_2021": {
+        "annual_intercept": -0.005906980582259361,
+        "beta": 1.0098345298977096,
+        "cagr": "0.175082539615451261884946202",
+        "mdd": "-0.3411502171314392962093540686",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.049919678468550756,
+        "beta": 0.9619379077348782,
+        "cagr": "0.161671166324538142990801284",
+        "mdd": "-0.2455530661186107224613564227",
+        "peak_day": "2022-01-04",
+        "recovery": "2023-12-08",
+        "recovery_days": 422,
+        "trough": "2022-10-12"
+      },
+      "annual": {
+        "2017": {
+          "nav": "124221.390843650",
+          "return": "0.2422139084365"
+        },
+        "2018": {
+          "nav": "119899.180460500",
+          "return": "-0.0347944130539490294468279683"
+        },
+        "2019": {
+          "nav": "158498.082753000",
+          "return": "0.321927991035903332516256703"
+        },
+        "2020": {
+          "nav": "180125.107328025",
+          "return": "0.136449755097215210539878624"
+        },
+        "2021": {
+          "nav": "224048.409879525",
+          "return": "0.243848862621419438427364203"
+        },
+        "2022": {
+          "nav": "184863.919865025",
+          "return": "-0.1748929619075191365375383292"
+        },
+        "2023": {
+          "nav": "233128.765044775",
+          "return": "0.261083099476575479692580225"
+        },
+        "2024": {
+          "nav": "318589.427275775",
+          "return": "0.366581370662630667342061851"
+        },
+        "2025": {
+          "nav": "408013.662346525",
+          "return": "0.280688018542885485293696690"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.7413677562434609105298393267",
+      "average_available_cash": "343.3433255834106984969053935",
+      "average_exposure": "0.9958065156144310363710389120",
+      "average_settled_cash": "879.0777525037356321839080460",
+      "average_uninvested_nav_share": "0.0041934843855689636289610880",
+      "defense_windows": [],
+      "final_nav": "408013.662346525",
+      "full": {
+        "annual_intercept": 0.019441653933581247,
+        "beta": 0.989587180771051,
+        "cagr": "0.169102919600081435235296974",
+        "mdd": "-0.3411502171314392962093540686",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 32,
+      "max_direct_stock_weight": "0.1679438530617103854477569944",
+      "modeled_cost": {
+        "commission": "3313.27",
+        "fees": "3322.84",
+        "section31": "9.57",
+        "slippage": "3312.764743475"
+      },
+      "tickets": 271
+    },
+    "nine/25/diversified/shallow": {
+      "2017_2021": {
+        "annual_intercept": 0.0060413014474958475,
+        "beta": 0.8531923931042918,
+        "cagr": "0.161383480229781137312652228",
+        "mdd": "-0.2867348518146189538754670879",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.04518568076420884,
+        "beta": 0.8478887802936672,
+        "cagr": "0.143981667350005089310420701",
+        "mdd": "-0.2400315153380821772885529782",
+        "peak_day": "2022-01-04",
+        "recovery": "2023-12-28",
+        "recovery_days": 454,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "124221.390843650",
+          "return": "0.2422139084365"
+        },
+        "2018": {
+          "nav": "118899.096335025",
+          "return": "-0.0428452335984858861637064449"
+        },
+        "2019": {
+          "nav": "152089.168416825",
+          "return": "0.279144864047406146153691159"
+        },
+        "2020": {
+          "nav": "169870.033960525",
+          "return": "0.116910794692286422412329272"
+        },
+        "2021": {
+          "nav": "211289.648786525",
+          "return": "0.243831203540144324453053310"
+        },
+        "2022": {
+          "nav": "171585.376731525",
+          "return": "-0.1879139479052990902979999901"
+        },
+        "2023": {
+          "nav": "212183.731960775",
+          "return": "0.236607314694265285861410396"
+        },
+        "2024": {
+          "nav": "288123.310735525",
+          "return": "0.357895386573690986537804081"
+        },
+        "2025": {
+          "nav": "361871.583194025",
+          "return": "0.255960797723149974414357919"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "1.447424043223748085798063614",
+      "average_available_cash": "6871.655234157139699381078691",
+      "average_exposure": "0.9548911390352133380059796883",
+      "average_settled_cash": "7745.846665182990716180371353",
+      "average_uninvested_nav_share": "0.0451088609647866619940203117",
+      "defense_windows": [
+        {
+          "control_pnl_to_trough_usd": "-2339.169000000",
+          "control_rebound_usd": "7934.891700000",
+          "control_trough": "2018-02-08",
+          "defense_pnl_to_trough_usd": "-2413.484687350",
+          "defense_rebound_usd": "6560.314056700",
+          "first_reduction": "2018-02-06",
+          "full_cap_restored": "2018-02-15",
+          "last_measured": "2018-02-15",
+          "loss_avoided_return": "-0.0006013450872702559010318323",
+          "missed_rebound_return": "0.011304166825889417973786458"
+        },
+        {
+          "control_pnl_to_trough_usd": "714.353400000",
+          "control_rebound_usd": "2026.232900000",
+          "control_trough": "2018-03-02",
+          "defense_pnl_to_trough_usd": "396.116605500",
+          "defense_rebound_usd": "1769.587599875",
+          "first_reduction": "2018-03-02",
+          "full_cap_restored": "2018-03-07",
+          "last_measured": "2018-03-07",
+          "loss_avoided_return": "-0.002471667427655329144798416",
+          "missed_rebound_return": "0.001824898743798022274899900"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2993.683639500",
+          "control_rebound_usd": "9161.564548000",
+          "control_trough": "2018-04-02",
+          "defense_pnl_to_trough_usd": "-2874.379867550",
+          "defense_rebound_usd": "7738.302563000",
+          "first_reduction": "2018-03-23",
+          "full_cap_restored": "2018-06-07",
+          "last_measured": "2018-06-07",
+          "loss_avoided_return": "0.0005911975390600479494043060",
+          "missed_rebound_return": "0.010539595763193652560833739"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17578.754680000",
+          "control_rebound_usd": "19686.671866075",
+          "control_trough": "2018-12-24",
+          "defense_pnl_to_trough_usd": "-13823.695297950",
+          "defense_rebound_usd": "14799.894877775",
+          "first_reduction": "2018-10-12",
+          "full_cap_restored": "2019-02-05",
+          "last_measured": "2019-02-05",
+          "loss_avoided_return": "0.0264220740927508406420581826",
+          "missed_rebound_return": "0.044371129448748366651165231"
+        },
+        {
+          "control_pnl_to_trough_usd": "-79.746300000",
+          "control_rebound_usd": "3801.848500000",
+          "control_trough": "2019-06-03",
+          "defense_pnl_to_trough_usd": "-182.047023500",
+          "defense_rebound_usd": "3157.411015750",
+          "first_reduction": "2019-06-03",
+          "full_cap_restored": "2019-06-05",
+          "last_measured": "2019-06-05",
+          "loss_avoided_return": "-0.0008139892821243293302788502",
+          "missed_rebound_return": "0.004124680815280045294263241"
+        },
+        {
+          "control_pnl_to_trough_usd": "1864.317900000",
+          "control_rebound_usd": "1651.050220000",
+          "control_trough": "2019-08-06",
+          "defense_pnl_to_trough_usd": "1616.462260500",
+          "defense_rebound_usd": "1263.753724250",
+          "first_reduction": "2019-08-06",
+          "full_cap_restored": "2019-08-09",
+          "last_measured": "2019-08-09",
+          "loss_avoided_return": "-0.001412368227059716888516226",
+          "missed_rebound_return": "0.002467881890706325861340180"
+        },
+        {
+          "control_pnl_to_trough_usd": "644.989320000",
+          "control_rebound_usd": "4343.049760000",
+          "control_trough": "2019-08-15",
+          "defense_pnl_to_trough_usd": "521.325080000",
+          "defense_rebound_usd": "3634.437750575",
+          "first_reduction": "2019-08-15",
+          "full_cap_restored": "2019-09-03",
+          "last_measured": "2019-09-03",
+          "loss_avoided_return": "-0.000757632289129763565827746",
+          "missed_rebound_return": "0.004124566515000276841370071"
+        },
+        {
+          "control_pnl_to_trough_usd": "-44520.103800000",
+          "control_rebound_usd": "42341.712490850",
+          "control_trough": "2020-03-23",
+          "defense_pnl_to_trough_usd": "-33853.147033450",
+          "defense_rebound_usd": "31654.259963950",
+          "first_reduction": "2020-02-26",
+          "full_cap_restored": "2020-06-03",
+          "last_measured": "2020-06-03",
+          "loss_avoided_return": "0.0590881015483378921185831214",
+          "missed_rebound_return": "0.106125439310413166364337446"
+        },
+        {
+          "control_pnl_to_trough_usd": "1448.472200000",
+          "control_rebound_usd": "3953.769000000",
+          "control_trough": "2020-06-12",
+          "defense_pnl_to_trough_usd": "1602.668962750",
+          "defense_rebound_usd": "3011.504514750",
+          "first_reduction": "2020-06-12",
+          "full_cap_restored": "2020-06-16",
+          "last_measured": "2020-06-16",
+          "loss_avoided_return": "0.001504132604226874650496039",
+          "missed_rebound_return": "0.005453666178188520033846351"
+        },
+        {
+          "control_pnl_to_trough_usd": "2503.844400000",
+          "control_rebound_usd": "1966.726200000",
+          "control_trough": "2020-06-29",
+          "defense_pnl_to_trough_usd": "2133.830580000",
+          "defense_rebound_usd": "1616.526200000",
+          "first_reduction": "2020-06-29",
+          "full_cap_restored": "2020-06-30",
+          "last_measured": "2020-06-30",
+          "loss_avoided_return": "-0.001827074990039697906379141",
+          "missed_rebound_return": "0.001808824338315539677740549"
+        },
+        {
+          "control_pnl_to_trough_usd": "-180.309100000",
+          "control_rebound_usd": "7930.325200000",
+          "control_trough": "2020-10-30",
+          "defense_pnl_to_trough_usd": "-242.826792500",
+          "defense_rebound_usd": "6656.115246000",
+          "first_reduction": "2020-10-29",
+          "full_cap_restored": "2020-11-04",
+          "last_measured": "2020-11-04",
+          "loss_avoided_return": "-0.0004729691071040936298410199",
+          "missed_rebound_return": "0.005771569482243030513345026"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3499.013000000",
+          "control_rebound_usd": "7304.663700000",
+          "control_trough": "2022-01-27",
+          "defense_pnl_to_trough_usd": "-3350.139824250",
+          "defense_rebound_usd": "5836.630395000",
+          "first_reduction": "2022-01-24",
+          "full_cap_restored": "2022-02-03",
+          "last_measured": "2022-02-03",
+          "loss_avoided_return": "-0.0002513179648069061516888160",
+          "missed_rebound_return": "0.005425761183747267205260501"
+        },
+        {
+          "control_pnl_to_trough_usd": "524.099200000",
+          "control_rebound_usd": "0E-9",
+          "control_trough": "2022-02-10",
+          "defense_pnl_to_trough_usd": "162.694028750",
+          "defense_rebound_usd": "0E-9",
+          "first_reduction": "2022-02-08",
+          "full_cap_restored": "2022-02-10",
+          "last_measured": "2022-02-10",
+          "loss_avoided_return": "-0.001644205799405854406575424",
+          "missed_rebound_return": "0"
+        },
+        {
+          "control_pnl_to_trough_usd": "-8049.771300000",
+          "control_rebound_usd": "12045.561400000",
+          "control_trough": "2022-02-23",
+          "defense_pnl_to_trough_usd": "-6306.743892000",
+          "defense_rebound_usd": "7929.206684250",
+          "first_reduction": "2022-02-14",
+          "full_cap_restored": "2022-03-23",
+          "last_measured": "2022-03-23",
+          "loss_avoided_return": "0.0062448577326748592696022216",
+          "missed_rebound_return": "0.017954044798656129582070511"
+        },
+        {
+          "control_pnl_to_trough_usd": "3843.561900000",
+          "control_rebound_usd": "1110.625600000",
+          "control_trough": "2022-03-24",
+          "defense_pnl_to_trough_usd": "3197.502545250",
+          "defense_rebound_usd": "857.885518500",
+          "first_reduction": "2022-03-24",
+          "full_cap_restored": "2022-03-25",
+          "last_measured": "2022-03-25",
+          "loss_avoided_return": "-0.001827672305244536016732371",
+          "missed_rebound_return": "0.000838166007851376569218080"
+        },
+        {
+          "control_pnl_to_trough_usd": "-30399.339500000",
+          "control_rebound_usd": "19222.884029750",
+          "control_trough": "2022-06-16",
+          "defense_pnl_to_trough_usd": "-22429.171261500",
+          "defense_rebound_usd": "13403.775217250",
+          "first_reduction": "2022-04-25",
+          "full_cap_restored": "2022-08-01",
+          "last_measured": "2022-08-01",
+          "loss_avoided_return": "0.0295173537707105104925786906",
+          "missed_rebound_return": "0.029388761448388545984033463"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5654.587800000",
+          "control_rebound_usd": "8482.406900000",
+          "control_trough": "2022-09-06",
+          "defense_pnl_to_trough_usd": "-4703.484731000",
+          "defense_rebound_usd": "6827.445317750",
+          "first_reduction": "2022-08-30",
+          "full_cap_restored": "2022-09-12",
+          "last_measured": "2022-09-12",
+          "loss_avoided_return": "0.0031156784736539852143117889",
+          "missed_rebound_return": "0.006254257428354346581075260"
+        },
+        {
+          "control_pnl_to_trough_usd": "-16968.522629500",
+          "control_rebound_usd": "19419.185200000",
+          "control_trough": "2022-10-12",
+          "defense_pnl_to_trough_usd": "-11899.540359250",
+          "defense_rebound_usd": "14224.596976250",
+          "first_reduction": "2022-09-14",
+          "full_cap_restored": "2022-11-17",
+          "last_measured": "2022-11-17",
+          "loss_avoided_return": "0.0221472624259695061040744504",
+          "missed_rebound_return": "0.026174780954342849718107752"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2669.891600000",
+          "control_rebound_usd": "12071.247283750",
+          "control_trough": "2023-03-13",
+          "defense_pnl_to_trough_usd": "-2236.694274750",
+          "defense_rebound_usd": "9481.424013750",
+          "first_reduction": "2023-03-10",
+          "full_cap_restored": "2023-04-04",
+          "last_measured": "2023-04-04",
+          "loss_avoided_return": "0.0013546619625001924405870776",
+          "missed_rebound_return": "0.009889233276859994031250709"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5764.372574750",
+          "control_rebound_usd": "21692.017400000",
+          "control_trough": "2023-10-27",
+          "defense_pnl_to_trough_usd": "-4877.655891500",
+          "defense_rebound_usd": "17349.771958250",
+          "first_reduction": "2023-09-27",
+          "full_cap_restored": "2023-11-24",
+          "last_measured": "2023-11-24",
+          "loss_avoided_return": "0.0022553813092349730926766731",
+          "missed_rebound_return": "0.014403718793981134902543532"
+        },
+        {
+          "control_pnl_to_trough_usd": "991.326200000",
+          "control_rebound_usd": "15331.365300000",
+          "control_trough": "2024-08-07",
+          "defense_pnl_to_trough_usd": "652.843253000",
+          "defense_rebound_usd": "12606.332724750",
+          "first_reduction": "2024-08-06",
+          "full_cap_restored": "2024-08-14",
+          "last_measured": "2024-08-14",
+          "loss_avoided_return": "-0.000974093592591398110327614",
+          "missed_rebound_return": "0.005186408447640296883193578"
+        },
+        {
+          "control_pnl_to_trough_usd": "-35838.122179750",
+          "control_rebound_usd": "48534.745500000",
+          "control_trough": "2025-04-08",
+          "defense_pnl_to_trough_usd": "-27161.975172250",
+          "defense_rebound_usd": "33416.127002500",
+          "first_reduction": "2025-03-07",
+          "full_cap_restored": "2025-05-13",
+          "last_measured": "2025-05-13",
+          "loss_avoided_return": "0.0185067656282136534045165493",
+          "missed_rebound_return": "0.044422038788634423504759162"
+        }
+      ],
+      "final_nav": "361871.583194025",
+      "full": {
+        "annual_intercept": 0.023473615061091097,
+        "beta": 0.8508903924665044,
+        "cagr": "0.153616898108702470945388493",
+        "mdd": "-0.2867348518146189538754670879",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 28,
+      "max_direct_stock_weight": "0.1681372540134549611920450932",
+      "modeled_cost": {
+        "commission": "6036.50",
+        "fees": "6056.45",
+        "section31": "19.95",
+        "slippage": "6036.005715975"
+      },
+      "tickets": 606
+    },
+    "nine/25/quality/hold": {
+      "2017_2021": {
+        "annual_intercept": -0.0021306364934509034,
+        "beta": 1.0087019240664161,
+        "cagr": "0.179018798199677561053275527",
+        "mdd": "-0.3349187214739829111372570944",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.05265592586754441,
+        "beta": 0.961871771782635,
+        "cagr": "0.164690913834698748411676631",
+        "mdd": "-0.2128991260144116848361663738",
+        "peak_day": "2022-03-29",
+        "recovery": "2023-06-13",
+        "recovery_days": 256,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120149.339970200",
+          "return": "0.201493399702"
+        },
+        "2018": {
+          "nav": "117923.846323650",
+          "return": "-0.0185227288564546198915645119"
+        },
+        "2019": {
+          "nav": "153945.418001650",
+          "return": "0.305464694385360800242030581"
+        },
+        "2020": {
+          "nav": "177601.655590700",
+          "return": "0.153666396156048310878226465"
+        },
+        "2021": {
+          "nav": "227826.190091450",
+          "return": "0.282793166165619778407855472"
+        },
+        "2022": {
+          "nav": "197117.451156450",
+          "return": "-0.1347902052993706988883611212"
+        },
+        "2023": {
+          "nav": "254319.011404700",
+          "return": "0.290190238929427598571630536"
+        },
+        "2024": {
+          "nav": "335248.934628450",
+          "return": "0.318222073830593524605829804"
+        },
+        "2025": {
+          "nav": "419224.250702450",
+          "return": "0.250486451708096376598909132"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.8258150246076390851076365222",
+      "average_available_cash": "328.0472885945181255526083112",
+      "average_exposure": "0.9954692991057451660678789620",
+      "average_settled_cash": "938.4724462645225464190981432",
+      "average_uninvested_nav_share": "0.0045307008942548339321210380",
+      "defense_windows": [],
+      "final_nav": "419224.250702450",
+      "full": {
+        "annual_intercept": 0.022743629085254406,
+        "beta": 0.9889050345480953,
+        "cagr": "0.172629217044321168337103111",
+        "mdd": "-0.3349187214739829111372570944",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 37,
+      "max_direct_stock_weight": "0.1718775453446199559377151118",
+      "modeled_cost": {
+        "commission": "3796.38",
+        "fees": "3807.93",
+        "section31": "11.55",
+        "slippage": "3795.804897550"
+      },
+      "tickets": 196
+    },
+    "nine/25/quality/shallow": {
+      "2017_2021": {
+        "annual_intercept": 0.009942267280922248,
+        "beta": 0.8530209212222712,
+        "cagr": "0.165603152228426868967134614",
+        "mdd": "-0.2812249562351470383687768324",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-26",
+        "recovery_days": 156,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.045984464802250095,
+        "beta": 0.8500595771486111,
+        "cagr": "0.145027467925219991633962051",
+        "mdd": "-0.2075376655446706692448582361",
+        "peak_day": "2022-01-03",
+        "recovery": "2023-07-13",
+        "recovery_days": 286,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120149.339970200",
+          "return": "0.201493399702"
+        },
+        "2018": {
+          "nav": "117497.092740275",
+          "return": "-0.0220745884295562733444959160"
+        },
+        "2019": {
+          "nav": "147902.864178525",
+          "return": "0.258778925751476732201385563"
+        },
+        "2020": {
+          "nav": "167746.522980025",
+          "return": "0.134166832479646007609231938"
+        },
+        "2021": {
+          "nav": "215156.051844275",
+          "return": "0.282626000360648037737294528"
+        },
+        "2022": {
+          "nav": "182285.738279525",
+          "return": "-0.1527742923473088113542103136"
+        },
+        "2023": {
+          "nav": "230591.365471775",
+          "return": "0.264999487333320713785921790"
+        },
+        "2024": {
+          "nav": "302350.914285525",
+          "return": "0.311197900523875256475231633"
+        },
+        "2025": {
+          "nav": "369842.815376525",
+          "return": "0.223223737392981859419379346"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "1.523889266124025009528982302",
+      "average_available_cash": "6909.297442866158267020335986",
+      "average_exposure": "0.9552625429276271300252048523",
+      "average_settled_cash": "7850.961580505813439434129089",
+      "average_uninvested_nav_share": "0.0447374570723728699747951477",
+      "defense_windows": [
+        {
+          "control_pnl_to_trough_usd": "-2013.592400000",
+          "control_rebound_usd": "7416.125100000",
+          "control_trough": "2018-02-08",
+          "defense_pnl_to_trough_usd": "-2068.637130750",
+          "defense_rebound_usd": "6114.202212750",
+          "first_reduction": "2018-02-06",
+          "full_cap_restored": "2018-02-15",
+          "last_measured": "2018-02-15",
+          "loss_avoided_return": "-0.0004660643363105201178956715",
+          "missed_rebound_return": "0.011189610360228396154224540"
+        },
+        {
+          "control_pnl_to_trough_usd": "616.197800000",
+          "control_rebound_usd": "2505.720000000",
+          "control_trough": "2018-03-02",
+          "defense_pnl_to_trough_usd": "318.291963500",
+          "defense_rebound_usd": "2205.001162500",
+          "first_reduction": "2018-03-02",
+          "full_cap_restored": "2018-03-07",
+          "last_measured": "2018-03-07",
+          "loss_avoided_return": "-0.002405144113456948003928591",
+          "missed_rebound_return": "0.002211959835468877952520303"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3976.112470500",
+          "control_rebound_usd": "10058.391462500",
+          "control_trough": "2018-04-02",
+          "defense_pnl_to_trough_usd": "-3429.854204000",
+          "defense_rebound_usd": "8650.334091500",
+          "first_reduction": "2018-03-23",
+          "full_cap_restored": "2018-06-07",
+          "last_measured": "2018-06-07",
+          "loss_avoided_return": "0.0039778848578123682133404934",
+          "missed_rebound_return": "0.010919119595112100713408075"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17609.957300000",
+          "control_rebound_usd": "21518.406450000",
+          "control_trough": "2018-12-24",
+          "defense_pnl_to_trough_usd": "-13826.386931750",
+          "defense_rebound_usd": "16313.053578000",
+          "first_reduction": "2018-10-12",
+          "full_cap_restored": "2019-02-05",
+          "last_measured": "2019-02-05",
+          "loss_avoided_return": "0.0274566463822596970629405323",
+          "missed_rebound_return": "0.048899455131565431075760239"
+        },
+        {
+          "control_pnl_to_trough_usd": "-350.282200000",
+          "control_rebound_usd": "3779.981600000",
+          "control_trough": "2019-06-03",
+          "defense_pnl_to_trough_usd": "-399.305345500",
+          "defense_rebound_usd": "3170.649365750",
+          "first_reduction": "2019-06-03",
+          "full_cap_restored": "2019-06-05",
+          "last_measured": "2019-06-05",
+          "loss_avoided_return": "-0.0004669019749507133874239197",
+          "missed_rebound_return": "0.004008833126155217227279806"
+        },
+        {
+          "control_pnl_to_trough_usd": "1599.384100000",
+          "control_rebound_usd": "1454.101500000",
+          "control_trough": "2019-08-07",
+          "defense_pnl_to_trough_usd": "1381.161420000",
+          "defense_rebound_usd": "1100.074113000",
+          "first_reduction": "2019-08-06",
+          "full_cap_restored": "2019-08-09",
+          "last_measured": "2019-08-09",
+          "loss_avoided_return": "-0.001308341597990123600179292",
+          "missed_rebound_return": "0.002360818344962303469741894"
+        },
+        {
+          "control_pnl_to_trough_usd": "668.828300000",
+          "control_rebound_usd": "3974.057900000",
+          "control_trough": "2019-08-15",
+          "defense_pnl_to_trough_usd": "555.486966750",
+          "defense_rebound_usd": "3336.345420000",
+          "first_reduction": "2019-08-15",
+          "full_cap_restored": "2019-09-03",
+          "last_measured": "2019-09-03",
+          "loss_avoided_return": "-0.000704657957973889318679577",
+          "missed_rebound_return": "0.003869334398866857333601066"
+        },
+        {
+          "control_pnl_to_trough_usd": "-42661.038600000",
+          "control_rebound_usd": "41937.403769500",
+          "control_trough": "2020-03-23",
+          "defense_pnl_to_trough_usd": "-32518.212381000",
+          "defense_rebound_usd": "31433.718718250",
+          "first_reduction": "2020-02-26",
+          "full_cap_restored": "2020-06-03",
+          "last_measured": "2020-06-03",
+          "loss_avoided_return": "0.0579866739126414734936067960",
+          "missed_rebound_return": "0.106631061946230718419392062"
+        },
+        {
+          "control_pnl_to_trough_usd": "1048.899700000",
+          "control_rebound_usd": "3459.872600000",
+          "control_trough": "2020-06-12",
+          "defense_pnl_to_trough_usd": "1162.258404000",
+          "defense_rebound_usd": "2584.199898750",
+          "first_reduction": "2020-06-12",
+          "full_cap_restored": "2020-06-16",
+          "last_measured": "2020-06-16",
+          "loss_avoided_return": "0.001127854486360243380763040",
+          "missed_rebound_return": "0.005228059658015115981492245"
+        },
+        {
+          "control_pnl_to_trough_usd": "2352.662600000",
+          "control_rebound_usd": "1671.618500000",
+          "control_trough": "2020-06-29",
+          "defense_pnl_to_trough_usd": "1969.353562250",
+          "defense_rebound_usd": "1378.870587500",
+          "first_reduction": "2020-06-29",
+          "full_cap_restored": "2020-06-30",
+          "last_measured": "2020-06-30",
+          "loss_avoided_return": "-0.002008933947538592451945022",
+          "missed_rebound_return": "0.001531354810307662373367763"
+        },
+        {
+          "control_pnl_to_trough_usd": "-298.305400000",
+          "control_rebound_usd": "8638.814900000",
+          "control_trough": "2020-10-30",
+          "defense_pnl_to_trough_usd": "-321.459207750",
+          "defense_rebound_usd": "7305.157573000",
+          "first_reduction": "2020-10-29",
+          "full_cap_restored": "2020-11-04",
+          "last_measured": "2020-11-04",
+          "loss_avoided_return": "-0.0002493370052025405528904778",
+          "missed_rebound_return": "0.005961206054393767531290998"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2175.299500000",
+          "control_rebound_usd": "7202.986000000",
+          "control_trough": "2022-01-27",
+          "defense_pnl_to_trough_usd": "-2413.072788000",
+          "defense_rebound_usd": "5881.281703750",
+          "first_reduction": "2022-01-24",
+          "full_cap_restored": "2022-02-03",
+          "last_measured": "2022-02-03",
+          "loss_avoided_return": "-0.0017964169647838658692974491",
+          "missed_rebound_return": "0.004608335155450081052780265"
+        },
+        {
+          "control_pnl_to_trough_usd": "90.501500000",
+          "control_rebound_usd": "0E-9",
+          "control_trough": "2022-02-10",
+          "defense_pnl_to_trough_usd": "-242.883583000",
+          "defense_rebound_usd": "0E-9",
+          "first_reduction": "2022-02-08",
+          "full_cap_restored": "2022-02-10",
+          "last_measured": "2022-02-10",
+          "loss_avoided_return": "-0.0016077525796543188877677810",
+          "missed_rebound_return": "0"
+        },
+        {
+          "control_pnl_to_trough_usd": "-8099.365000000",
+          "control_rebound_usd": "16040.754000000",
+          "control_trough": "2022-02-23",
+          "defense_pnl_to_trough_usd": "-6442.690316750",
+          "defense_rebound_usd": "10774.264483750",
+          "first_reduction": "2022-02-14",
+          "full_cap_restored": "2022-03-23",
+          "last_measured": "2022-03-23",
+          "loss_avoided_return": "0.0057030639944859963300516882",
+          "missed_rebound_return": "0.022392982763862166561493070"
+        },
+        {
+          "control_pnl_to_trough_usd": "4602.168000000",
+          "control_rebound_usd": "1006.638000000",
+          "control_trough": "2022-03-24",
+          "defense_pnl_to_trough_usd": "3899.441887250",
+          "defense_rebound_usd": "741.458470500",
+          "first_reduction": "2022-03-24",
+          "full_cap_restored": "2022-03-25",
+          "last_measured": "2022-03-25",
+          "loss_avoided_return": "-0.001687872714964713725020538",
+          "missed_rebound_return": "0.000890426819576995786158475"
+        },
+        {
+          "control_pnl_to_trough_usd": "-29617.854600000",
+          "control_rebound_usd": "21407.221942250",
+          "control_trough": "2022-06-17",
+          "defense_pnl_to_trough_usd": "-21745.436463500",
+          "defense_rebound_usd": "15922.357741250",
+          "first_reduction": "2022-04-25",
+          "full_cap_restored": "2022-08-01",
+          "last_measured": "2022-08-01",
+          "loss_avoided_return": "0.0277589588879811970616282382",
+          "missed_rebound_return": "0.024956720356043950702102295"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5550.893400000",
+          "control_rebound_usd": "9060.782200000",
+          "control_trough": "2022-09-06",
+          "defense_pnl_to_trough_usd": "-4591.238354500",
+          "defense_rebound_usd": "7342.688675750",
+          "first_reduction": "2022-08-30",
+          "full_cap_restored": "2022-09-12",
+          "last_measured": "2022-09-12",
+          "loss_avoided_return": "0.0029944189629135514967663439",
+          "missed_rebound_return": "0.005970542798861107651060552"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17246.566000000",
+          "control_rebound_usd": "20827.450617750",
+          "control_trough": "2022-09-30",
+          "defense_pnl_to_trough_usd": "-12359.966300750",
+          "defense_rebound_usd": "15258.693365750",
+          "first_reduction": "2022-09-14",
+          "full_cap_restored": "2022-11-17",
+          "last_measured": "2022-11-17",
+          "loss_avoided_return": "0.0196902320920087632925268557",
+          "missed_rebound_return": "0.025980481716220865647000181"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3245.024000000",
+          "control_rebound_usd": "13663.133791750",
+          "control_trough": "2023-03-13",
+          "defense_pnl_to_trough_usd": "-2660.684927000",
+          "defense_rebound_usd": "10901.534068250",
+          "first_reduction": "2023-03-10",
+          "full_cap_restored": "2023-04-04",
+          "last_measured": "2023-04-04",
+          "loss_avoided_return": "0.0017786609380524721678196856",
+          "missed_rebound_return": "0.009309681593118029228514336"
+        },
+        {
+          "control_pnl_to_trough_usd": "-7795.960261500",
+          "control_rebound_usd": "25560.565700000",
+          "control_trough": "2023-10-27",
+          "defense_pnl_to_trough_usd": "-6614.531358000",
+          "defense_rebound_usd": "20406.114584750",
+          "first_reduction": "2023-09-27",
+          "full_cap_restored": "2023-11-24",
+          "last_measured": "2023-11-24",
+          "loss_avoided_return": "0.0026614116590668742684062926",
+          "missed_rebound_return": "0.015834114828792536097580145"
+        },
+        {
+          "control_pnl_to_trough_usd": "784.307400000",
+          "control_rebound_usd": "16039.071600000",
+          "control_trough": "2024-08-07",
+          "defense_pnl_to_trough_usd": "451.589846500",
+          "defense_rebound_usd": "13243.493501000",
+          "first_reduction": "2024-08-06",
+          "full_cap_restored": "2024-08-14",
+          "last_measured": "2024-08-14",
+          "loss_avoided_return": "-0.000960796382029139958071991",
+          "missed_rebound_return": "0.004765195229049604794922589"
+        },
+        {
+          "control_pnl_to_trough_usd": "-39098.483177500",
+          "control_rebound_usd": "54677.495000000",
+          "control_trough": "2025-04-08",
+          "defense_pnl_to_trough_usd": "-29899.912679000",
+          "defense_rebound_usd": "37682.032965000",
+          "first_reduction": "2025-03-07",
+          "full_cap_restored": "2025-05-13",
+          "last_measured": "2025-05-13",
+          "loss_avoided_return": "0.0180497014466733363858863632",
+          "missed_rebound_return": "0.047305891192811470755906285"
+        }
+      ],
+      "final_nav": "369842.815376525",
+      "full": {
+        "annual_intercept": 0.02596986121448832,
+        "beta": 0.8517097457123297,
+        "cagr": "0.156413147782532618381445884",
+        "mdd": "-0.2812249562351470383687768324",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-26",
+        "recovery_days": 156,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 30,
+      "max_direct_stock_weight": "0.1718237717587868430341874950",
+      "modeled_cost": {
+        "commission": "6520.53",
+        "fees": "6542.28",
+        "section31": "21.75",
+        "slippage": "6520.064253475"
+      },
+      "tickets": 421
+    },
+    "without_ge_exc/10/diversified/hold": {
+      "2017_2021": {
+        "annual_intercept": 0.0010019683546830004,
+        "beta": 0.9995040789130005,
+        "cagr": "0.181439377812121488396414364",
+        "mdd": "-0.3373375964746055598157119369",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-28",
+        "recovery_days": 158,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.04454962511958728,
+        "beta": 0.927348950711604,
+        "cagr": "0.151817863772976589868159808",
+        "mdd": "-0.2215721796005929147341195053",
+        "peak_day": "2022-03-29",
+        "recovery": "2023-12-01",
+        "recovery_days": 415,
+        "trough": "2022-10-12"
+      },
+      "annual": {
+        "2017": {
+          "nav": "124764.49930186",
+          "return": "0.2476449930186"
+        },
+        "2018": {
+          "nav": "119734.62847496",
+          "return": "-0.0403149201499261276522522573"
+        },
+        "2019": {
+          "nav": "159753.64493046",
+          "return": "0.334230931896774896117001302"
+        },
+        "2020": {
+          "nav": "184463.00492526",
+          "return": "0.154671650875670890651003010"
+        },
+        "2021": {
+          "nav": "230174.50072766",
+          "return": "0.247808474229947654620211178"
+        },
+        "2022": {
+          "nav": "196556.80190296",
+          "return": "-0.1460530976212525843867124484"
+        },
+        "2023": {
+          "nav": "242741.04389896",
+          "return": "0.234966389099071414471700094"
+        },
+        "2024": {
+          "nav": "325789.35727486",
+          "return": "0.342127198771001957805792571"
+        },
+        "2025": {
+          "nav": "405128.17629436",
+          "return": "0.243527964458838671297796885"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.5715351352741937161634765019",
+      "average_available_cash": "408.9304151610610079575596817",
+      "average_exposure": "0.9963536890155511229015558594",
+      "average_settled_cash": "817.1756634096153846153846154",
+      "average_uninvested_nav_share": "0.0036463109844488770984441406",
+      "defense_windows": [],
+      "final_nav": "405128.17629436",
+      "full": {
+        "annual_intercept": 0.02119543629911926,
+        "beta": 0.9690757483207753,
+        "cagr": "0.168181359844401602019524014",
+        "mdd": "-0.3373375964746055598157119369",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-28",
+        "recovery_days": 158,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 33,
+      "max_direct_stock_weight": "0.1703964002720870553808322425",
+      "modeled_cost": {
+        "commission": "2607.38",
+        "fees": "2614.52",
+        "section31": "7.14",
+        "slippage": "1042.83722564"
+      },
+      "tickets": 242
+    },
+    "without_ge_exc/10/diversified/shallow": {
+      "2017_2021": {
+        "annual_intercept": 0.014021118780582667,
+        "beta": 0.8436246260240492,
+        "cagr": "0.168956596250150929890948929",
+        "mdd": "-0.2831772627909619985050808899",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.04014886690317454,
+        "beta": 0.8198648238920166,
+        "cagr": "0.135272092528937482098902957",
+        "mdd": "-0.2159935432864528820417079837",
+        "peak_day": "2022-01-04",
+        "recovery": "2023-12-13",
+        "recovery_days": 439,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "124764.49930186",
+          "return": "0.2476449930186"
+        },
+        "2018": {
+          "nav": "119262.84869543",
+          "return": "-0.0440962824939416152857615692"
+        },
+        "2019": {
+          "nav": "154210.58530104",
+          "return": "0.293031207856341877065221253"
+        },
+        "2020": {
+          "nav": "174981.60685622",
+          "return": "0.134692579725523677894279125"
+        },
+        "2021": {
+          "nav": "218268.93520712",
+          "return": "0.247382162780506452684373951"
+        },
+        "2022": {
+          "nav": "183239.73889142",
+          "return": "-0.1604864030809517451206387870"
+        },
+        "2023": {
+          "nav": "222143.06767822",
+          "return": "0.212308361833305394131020344"
+        },
+        "2024": {
+          "nav": "296458.36675152",
+          "return": "0.334538006745038921540503007"
+        },
+        "2025": {
+          "nav": "362569.92615262",
+          "return": "0.223004532223278981250140804"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "1.290303632140660451544733733",
+      "average_available_cash": "7125.308726439801061007957560",
+      "average_exposure": "0.9555509852400326178263193603",
+      "average_settled_cash": "7898.904913420256410256410256",
+      "average_uninvested_nav_share": "0.0444490147599673821736806397",
+      "defense_windows": [
+        {
+          "control_pnl_to_trough_usd": "-2405.70794000",
+          "control_rebound_usd": "7873.34350000",
+          "control_trough": "2018-02-08",
+          "defense_pnl_to_trough_usd": "-2451.26469362",
+          "defense_rebound_usd": "6567.12527288",
+          "first_reduction": "2018-02-06",
+          "full_cap_restored": "2018-02-15",
+          "last_measured": "2018-02-15",
+          "loss_avoided_return": "-0.0003672423549184245079088413",
+          "missed_rebound_return": "0.010717707784706343646608579"
+        },
+        {
+          "control_pnl_to_trough_usd": "693.80428000",
+          "control_rebound_usd": "2061.89194000",
+          "control_trough": "2018-03-02",
+          "defense_pnl_to_trough_usd": "400.54464860",
+          "defense_rebound_usd": "1824.08186880",
+          "first_reduction": "2018-03-02",
+          "full_cap_restored": "2018-03-07",
+          "last_measured": "2018-03-07",
+          "loss_avoided_return": "-0.002270377463504035206017259",
+          "missed_rebound_return": "0.001681038979571991840197941"
+        },
+        {
+          "control_pnl_to_trough_usd": "-3114.60082052",
+          "control_rebound_usd": "9245.90650540",
+          "control_trough": "2018-04-02",
+          "defense_pnl_to_trough_usd": "-2704.63706546",
+          "defense_rebound_usd": "7822.67976720",
+          "first_reduction": "2018-03-23",
+          "full_cap_restored": "2018-06-07",
+          "last_measured": "2018-06-07",
+          "loss_avoided_return": "0.0029116856258215683756803934",
+          "missed_rebound_return": "0.010733050760632480437718374"
+        },
+        {
+          "control_pnl_to_trough_usd": "-18270.20028000",
+          "control_rebound_usd": "19491.13107795",
+          "control_trough": "2018-12-24",
+          "defense_pnl_to_trough_usd": "-14418.02161056",
+          "defense_rebound_usd": "14758.03276473",
+          "first_reduction": "2018-10-12",
+          "full_cap_restored": "2019-02-05",
+          "last_measured": "2019-02-05",
+          "loss_avoided_return": "0.0272887208549062931598055140",
+          "missed_rebound_return": "0.043591466771670528095892365"
+        },
+        {
+          "control_pnl_to_trough_usd": "-62.98730000",
+          "control_rebound_usd": "3774.94370000",
+          "control_trough": "2019-06-03",
+          "defense_pnl_to_trough_usd": "-149.96919660",
+          "defense_rebound_usd": "3184.73195780",
+          "first_reduction": "2019-06-03",
+          "full_cap_restored": "2019-06-05",
+          "last_measured": "2019-06-05",
+          "loss_avoided_return": "-0.0006842055760419676251604473",
+          "missed_rebound_return": "0.003819735919777837500877040"
+        },
+        {
+          "control_pnl_to_trough_usd": "1882.50460000",
+          "control_rebound_usd": "1669.82774000",
+          "control_trough": "2019-08-06",
+          "defense_pnl_to_trough_usd": "1664.17756190",
+          "defense_rebound_usd": "1312.88148780",
+          "first_reduction": "2019-08-06",
+          "full_cap_restored": "2019-08-09",
+          "last_measured": "2019-08-09",
+          "loss_avoided_return": "-0.001244292926551020019924002",
+          "missed_rebound_return": "0.002274789198589095938769130"
+        },
+        {
+          "control_pnl_to_trough_usd": "653.40394000",
+          "control_rebound_usd": "4381.76302000",
+          "control_trough": "2019-08-15",
+          "defense_pnl_to_trough_usd": "550.80567020",
+          "defense_rebound_usd": "3699.02922242",
+          "first_reduction": "2019-08-15",
+          "full_cap_restored": "2019-09-03",
+          "last_measured": "2019-09-03",
+          "loss_avoided_return": "-0.000615818754829163783644621",
+          "missed_rebound_return": "0.004054231158540835386356226"
+        },
+        {
+          "control_pnl_to_trough_usd": "-44366.82680000",
+          "control_rebound_usd": "44703.86931757",
+          "control_trough": "2020-03-23",
+          "defense_pnl_to_trough_usd": "-33889.84619383",
+          "defense_rebound_usd": "33737.43080889",
+          "first_reduction": "2020-02-26",
+          "full_cap_restored": "2020-06-03",
+          "last_measured": "2020-06-03",
+          "loss_avoided_return": "0.0586898420581584910111370614",
+          "missed_rebound_return": "0.109276459075800428075815667"
+        },
+        {
+          "control_pnl_to_trough_usd": "1161.77320000",
+          "control_rebound_usd": "3842.73440000",
+          "control_trough": "2020-06-12",
+          "defense_pnl_to_trough_usd": "1339.88911610",
+          "defense_rebound_usd": "2959.61901690",
+          "first_reduction": "2020-06-12",
+          "full_cap_restored": "2020-06-16",
+          "last_measured": "2020-06-16",
+          "loss_avoided_return": "0.001514219961529385579859276",
+          "missed_rebound_return": "0.005032440892664886348241668"
+        },
+        {
+          "control_pnl_to_trough_usd": "2461.65320000",
+          "control_rebound_usd": "1927.51140000",
+          "control_trough": "2020-06-29",
+          "defense_pnl_to_trough_usd": "2103.02600800",
+          "defense_rebound_usd": "1593.56913180",
+          "first_reduction": "2020-06-29",
+          "full_cap_restored": "2020-06-30",
+          "last_measured": "2020-06-30",
+          "loss_avoided_return": "-0.001783323624047693806087246",
+          "missed_rebound_return": "0.001717226597990623008693940"
+        },
+        {
+          "control_pnl_to_trough_usd": "-184.39000000",
+          "control_rebound_usd": "8103.01960000",
+          "control_trough": "2020-10-30",
+          "defense_pnl_to_trough_usd": "-223.53941590",
+          "defense_rebound_usd": "6874.96187250",
+          "first_reduction": "2020-10-29",
+          "full_cap_restored": "2020-11-04",
+          "last_measured": "2020-11-04",
+          "loss_avoided_return": "-0.0003044463041227890194165718",
+          "missed_rebound_return": "0.005529737211472121008955649"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2289.39430000",
+          "control_rebound_usd": "6557.47850000",
+          "control_trough": "2022-01-27",
+          "defense_pnl_to_trough_usd": "-2394.17066930",
+          "defense_rebound_usd": "5306.13692020",
+          "first_reduction": "2022-01-24",
+          "full_cap_restored": "2022-02-03",
+          "last_measured": "2022-02-03",
+          "loss_avoided_return": "-0.0010901424356703880383406641",
+          "missed_rebound_return": "0.004474895194802273620823299"
+        },
+        {
+          "control_pnl_to_trough_usd": "445.68840000",
+          "control_rebound_usd": "0E-8",
+          "control_trough": "2022-02-10",
+          "defense_pnl_to_trough_usd": "159.14979580",
+          "defense_rebound_usd": "0E-8",
+          "first_reduction": "2022-02-08",
+          "full_cap_restored": "2022-02-10",
+          "last_measured": "2022-02-10",
+          "loss_avoided_return": "-0.001256355724961916286548150",
+          "missed_rebound_return": "0"
+        },
+        {
+          "control_pnl_to_trough_usd": "-8025.39010000",
+          "control_rebound_usd": "14142.67570000",
+          "control_trough": "2022-02-23",
+          "defense_pnl_to_trough_usd": "-6297.24473760",
+          "defense_rebound_usd": "9472.54402470",
+          "first_reduction": "2022-02-14",
+          "full_cap_restored": "2022-03-23",
+          "last_measured": "2022-03-23",
+          "loss_avoided_return": "0.0061290041321161977521925769",
+          "missed_rebound_return": "0.019746146500654363427488875"
+        },
+        {
+          "control_pnl_to_trough_usd": "4045.43830000",
+          "control_rebound_usd": "1278.94660000",
+          "control_trough": "2022-03-24",
+          "defense_pnl_to_trough_usd": "3433.58892660",
+          "defense_rebound_usd": "989.78573100",
+          "first_reduction": "2022-03-24",
+          "full_cap_restored": "2022-03-25",
+          "last_measured": "2022-03-25",
+          "loss_avoided_return": "-0.001572785577853448095332341",
+          "missed_rebound_return": "0.000932865128174396134795024"
+        },
+        {
+          "control_pnl_to_trough_usd": "-29804.27930000",
+          "control_rebound_usd": "20948.20181010",
+          "control_trough": "2022-06-16",
+          "defense_pnl_to_trough_usd": "-21992.99760730",
+          "defense_rebound_usd": "14997.86574110",
+          "first_reduction": "2022-04-25",
+          "full_cap_restored": "2022-08-01",
+          "last_measured": "2022-08-01",
+          "loss_avoided_return": "0.0280813236831520421984923765",
+          "missed_rebound_return": "0.028244939753018557590285714"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5976.38610000",
+          "control_rebound_usd": "8984.71660000",
+          "control_trough": "2022-09-06",
+          "defense_pnl_to_trough_usd": "-4981.32752080",
+          "defense_rebound_usd": "7317.32975000",
+          "first_reduction": "2022-08-30",
+          "full_cap_restored": "2022-09-12",
+          "last_measured": "2022-09-12",
+          "loss_avoided_return": "0.0031384997853409911264345320",
+          "missed_rebound_return": "0.005912875276077073570009994"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17904.52309130",
+          "control_rebound_usd": "20633.25600000",
+          "control_trough": "2022-10-12",
+          "defense_pnl_to_trough_usd": "-12585.47231190",
+          "defense_rebound_usd": "15305.23726440",
+          "first_reduction": "2022-09-14",
+          "full_cap_restored": "2022-11-17",
+          "last_measured": "2022-11-17",
+          "loss_avoided_return": "0.0220819686414670863023846139",
+          "missed_rebound_return": "0.025359345333055181275064021"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2712.11370000",
+          "control_rebound_usd": "12235.57650080",
+          "control_trough": "2023-03-10",
+          "defense_pnl_to_trough_usd": "-2315.05755920",
+          "defense_rebound_usd": "9765.21041640",
+          "first_reduction": "2023-03-10",
+          "full_cap_restored": "2023-04-04",
+          "last_measured": "2023-04-04",
+          "loss_avoided_return": "0.0011415568446747041771687023",
+          "missed_rebound_return": "0.008962916845746089230379209"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5983.28917670",
+          "control_rebound_usd": "22625.35670000",
+          "control_trough": "2023-10-27",
+          "defense_pnl_to_trough_usd": "-5039.13492760",
+          "defense_rebound_usd": "18197.71790530",
+          "first_reduction": "2023-09-27",
+          "full_cap_restored": "2023-11-24",
+          "last_measured": "2023-11-24",
+          "loss_avoided_return": "0.0025085763518309986922349512",
+          "missed_rebound_return": "0.014445464815657611619854541"
+        },
+        {
+          "control_pnl_to_trough_usd": "762.49470000",
+          "control_rebound_usd": "15597.93980000",
+          "control_trough": "2024-08-07",
+          "defense_pnl_to_trough_usd": "488.30236300",
+          "defense_rebound_usd": "13027.74310680",
+          "first_reduction": "2024-08-06",
+          "full_cap_restored": "2024-08-14",
+          "last_measured": "2024-08-14",
+          "loss_avoided_return": "-0.000789426174235413778830185",
+          "missed_rebound_return": "0.004632752386111695695498859"
+        },
+        {
+          "control_pnl_to_trough_usd": "-34632.57501130",
+          "control_rebound_usd": "45442.47340000",
+          "control_trough": "2025-04-08",
+          "defense_pnl_to_trough_usd": "-26133.34933590",
+          "defense_rebound_usd": "31545.77573200",
+          "first_reduction": "2025-03-07",
+          "full_cap_restored": "2025-05-13",
+          "last_measured": "2025-05-13",
+          "loss_avoided_return": "0.0186318399890549766182954650",
+          "missed_rebound_return": "0.040623069655602497773222676"
+        }
+      ],
+      "final_nav": "362569.92615262",
+      "full": {
+        "annual_intercept": 0.025900901526330174,
+        "beta": 0.8335834902900864,
+        "cagr": "0.153864048429679747879601140",
+        "mdd": "-0.2831772627909619985050808899",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-09-02",
+        "recovery_days": 163,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 26,
+      "max_direct_stock_weight": "0.1703317208600235617556063278",
+      "modeled_cost": {
+        "commission": "5521.79",
+        "fees": "5539.88",
+        "section31": "18.09",
+        "slippage": "2208.61854738"
+      },
+      "tickets": 552
+    },
+    "without_ge_exc/10/quality/hold": {
+      "2017_2021": {
+        "annual_intercept": 0.003330563835285562,
+        "beta": 1.0009080789294589,
+        "cagr": "0.184110475761984585409936736",
+        "mdd": "-0.3306338123935853665611957653",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-17",
+        "recovery_days": 147,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.032291194535059464,
+        "beta": 0.9322414218887156,
+        "cagr": "0.138359734446585193866754332",
+        "mdd": "-0.2119641012208281521665602092",
+        "peak_day": "2022-03-29",
+        "recovery": "2023-07-18",
+        "recovery_days": 291,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120988.95074612",
+          "return": "0.2098895074612"
+        },
+        "2018": {
+          "nav": "118328.33064124",
+          "return": "-0.0219906040053440462086223597"
+        },
+        "2019": {
+          "nav": "155878.17180594",
+          "return": "0.317336017175358194833589819"
+        },
+        "2020": {
+          "nav": "181309.87213003",
+          "return": "0.163151132897241756530470060"
+        },
+        "2021": {
+          "nav": "232788.28273353",
+          "return": "0.283925028453945566461673185"
+        },
+        "2022": {
+          "nav": "201664.94687963",
+          "return": "-0.1336980344905353988572224133"
+        },
+        "2023": {
+          "nav": "251666.59048053",
+          "return": "0.247944148819998138761632065"
+        },
+        "2024": {
+          "nav": "331917.65668193",
+          "return": "0.318878505280217417249135551"
+        },
+        "2025": {
+          "nav": "390912.19523403",
+          "return": "0.177738476289115517446783413"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "0.6772067848858482899524704314",
+      "average_available_cash": "406.1419411429531388152077807",
+      "average_exposure": "0.9956845747246230330488681658",
+      "average_settled_cash": "930.3824555217860300618921309",
+      "average_uninvested_nav_share": "0.0043154252753769669511318342",
+      "defense_windows": [],
+      "final_nav": "390912.19523403",
+      "full": {
+        "annual_intercept": 0.017009673527143936,
+        "beta": 0.9719735822548047,
+        "cagr": "0.163554097584848222741993181",
+        "mdd": "-0.3306338123935853665611957653",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-17",
+        "recovery_days": 147,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 33,
+      "max_direct_stock_weight": "0.1716665089698559394883756976",
+      "modeled_cost": {
+        "commission": "3097.16",
+        "fees": "3105.74",
+        "section31": "8.58",
+        "slippage": "1238.78311597"
+      },
+      "tickets": 191
+    },
+    "without_ge_exc/10/quality/shallow": {
+      "2017_2021": {
+        "annual_intercept": 0.016392576001083885,
+        "beta": 0.8466274087239547,
+        "cagr": "0.171971498273544084064720927",
+        "mdd": "-0.2778814447888964510624283001",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "2022_2025": {
+        "annual_intercept": 0.028079775812926755,
+        "beta": 0.8248628329088096,
+        "cagr": "0.122236505555078932006214768",
+        "mdd": "-0.2035322253178201084313633623",
+        "peak_day": "2022-01-03",
+        "recovery": "2023-12-08",
+        "recovery_days": 434,
+        "trough": "2022-09-30"
+      },
+      "annual": {
+        "2017": {
+          "nav": "120988.95074612",
+          "return": "0.2098895074612"
+        },
+        "2018": {
+          "nav": "118423.51502978",
+          "return": "-0.0212038843259599973940986077"
+        },
+        "2019": {
+          "nav": "150651.22767508",
+          "return": "0.272139470249601074380935915"
+        },
+        "2020": {
+          "nav": "172231.44192048",
+          "return": "0.143246189084788288333297958"
+        },
+        "2021": {
+          "nav": "221098.22192628",
+          "return": "0.283727404595277110978473001"
+        },
+        "2022": {
+          "nav": "188354.29197768",
+          "return": "-0.1480967583697606262388611762"
+        },
+        "2023": {
+          "nav": "230665.69572668",
+          "return": "0.224637322063326834243062828"
+        },
+        "2024": {
+          "nav": "302732.67778458",
+          "return": "0.312430428074114169977042815"
+        },
+        "2025": {
+          "nav": "350689.54415838",
+          "return": "0.158413246712419270465375262"
+        }
+      },
+      "annual_gross_turnover_to_mean_nav": "1.399439555430244439639064922",
+      "average_available_cash": "7055.498622407259062776304156",
+      "average_exposure": "0.9555175360965591272614304695",
+      "average_settled_cash": "7936.657834508019451812555261",
+      "average_uninvested_nav_share": "0.0444824639034408727385695305",
+      "defense_windows": [
+        {
+          "control_pnl_to_trough_usd": "-2083.17850000",
+          "control_rebound_usd": "7392.31860000",
+          "control_trough": "2018-02-08",
+          "defense_pnl_to_trough_usd": "-2124.00840560",
+          "defense_rebound_usd": "6149.11359710",
+          "first_reduction": "2018-02-06",
+          "full_cap_restored": "2018-02-15",
+          "last_measured": "2018-02-15",
+          "loss_avoided_return": "-0.0003432230020458961687120051",
+          "missed_rebound_return": "0.010618470731822369718440133"
+        },
+        {
+          "control_pnl_to_trough_usd": "590.99540000",
+          "control_rebound_usd": "2540.74800000",
+          "control_trough": "2018-03-02",
+          "defense_pnl_to_trough_usd": "322.48242360",
+          "defense_rebound_usd": "2262.79770180",
+          "first_reduction": "2018-03-02",
+          "full_cap_restored": "2018-03-07",
+          "last_measured": "2018-03-07",
+          "loss_avoided_return": "-0.002153074488809943099154771",
+          "missed_rebound_return": "0.002027187124945434775036810"
+        },
+        {
+          "control_pnl_to_trough_usd": "-4060.31698560",
+          "control_rebound_usd": "10179.11699000",
+          "control_trough": "2018-04-02",
+          "defense_pnl_to_trough_usd": "-3337.50169440",
+          "defense_rebound_usd": "8765.71504600",
+          "first_reduction": "2018-03-23",
+          "full_cap_restored": "2018-06-07",
+          "last_measured": "2018-06-07",
+          "loss_avoided_return": "0.0054279738002639780194003693",
+          "missed_rebound_return": "0.011117271782628602574779163"
+        },
+        {
+          "control_pnl_to_trough_usd": "-18528.55270000",
+          "control_rebound_usd": "21423.88673100",
+          "control_trough": "2018-12-24",
+          "defense_pnl_to_trough_usd": "-14531.65813560",
+          "defense_rebound_usd": "16347.74729560",
+          "first_reduction": "2018-10-12",
+          "full_cap_restored": "2019-02-05",
+          "last_measured": "2019-02-05",
+          "loss_avoided_return": "0.0290362333910707640225948200",
+          "missed_rebound_return": "0.048257697748842005848940745"
+        },
+        {
+          "control_pnl_to_trough_usd": "-333.74390000",
+          "control_rebound_usd": "3762.58190000",
+          "control_trough": "2019-06-03",
+          "defense_pnl_to_trough_usd": "-371.58264990",
+          "defense_rebound_usd": "3196.77373580",
+          "first_reduction": "2019-06-03",
+          "full_cap_restored": "2019-06-05",
+          "last_measured": "2019-06-05",
+          "loss_avoided_return": "-0.0003574781796744362291124968",
+          "missed_rebound_return": "0.003767893071840870622406465"
+        },
+        {
+          "control_pnl_to_trough_usd": "1622.01510000",
+          "control_rebound_usd": "1486.06740000",
+          "control_trough": "2019-08-07",
+          "defense_pnl_to_trough_usd": "1430.51121500",
+          "defense_rebound_usd": "1150.02075430",
+          "first_reduction": "2019-08-06",
+          "full_cap_restored": "2019-08-09",
+          "last_measured": "2019-08-09",
+          "loss_avoided_return": "-0.001142164136248459961743598",
+          "missed_rebound_return": "0.002237256910815689892964893"
+        },
+        {
+          "control_pnl_to_trough_usd": "686.93620000",
+          "control_rebound_usd": "4037.28720000",
+          "control_trough": "2019-08-15",
+          "defense_pnl_to_trough_usd": "585.38497030",
+          "defense_rebound_usd": "3399.90752220",
+          "first_reduction": "2019-08-15",
+          "full_cap_restored": "2019-09-03",
+          "last_measured": "2019-09-03",
+          "loss_avoided_return": "-0.000626428247181246682956853",
+          "missed_rebound_return": "0.003956740029333675661422445"
+        },
+        {
+          "control_pnl_to_trough_usd": "-42632.65600000",
+          "control_rebound_usd": "42976.73703310",
+          "control_trough": "2020-03-23",
+          "defense_pnl_to_trough_usd": "-32697.44715530",
+          "defense_rebound_usd": "32428.75448260",
+          "first_reduction": "2020-02-26",
+          "full_cap_restored": "2020-06-03",
+          "last_measured": "2020-06-03",
+          "loss_avoided_return": "0.0571235523766201550867138104",
+          "missed_rebound_return": "0.106600107713947571228522409"
+        },
+        {
+          "control_pnl_to_trough_usd": "1064.27450000",
+          "control_rebound_usd": "3523.98180000",
+          "control_trough": "2020-06-12",
+          "defense_pnl_to_trough_usd": "1217.68451620",
+          "defense_rebound_usd": "2679.59328560",
+          "first_reduction": "2020-06-12",
+          "full_cap_restored": "2020-06-16",
+          "last_measured": "2020-06-16",
+          "loss_avoided_return": "0.001352143042275284455774977",
+          "missed_rebound_return": "0.004975377133774839701168574"
+        },
+        {
+          "control_pnl_to_trough_usd": "2397.45860000",
+          "control_rebound_usd": "1704.71790000",
+          "control_trough": "2020-06-29",
+          "defense_pnl_to_trough_usd": "2046.81518160",
+          "defense_rebound_usd": "1415.85615790",
+          "first_reduction": "2020-06-29",
+          "full_cap_restored": "2020-06-30",
+          "last_measured": "2020-06-30",
+          "loss_avoided_return": "-0.001794068069214345328896776",
+          "missed_rebound_return": "0.001514634607815191345446645"
+        },
+        {
+          "control_pnl_to_trough_usd": "-304.29920000",
+          "control_rebound_usd": "8805.71220000",
+          "control_trough": "2020-10-30",
+          "defense_pnl_to_trough_usd": "-301.68968410",
+          "defense_rebound_usd": "7522.46251600",
+          "first_reduction": "2020-10-29",
+          "full_cap_restored": "2020-11-04",
+          "last_measured": "2020-11-04",
+          "loss_avoided_return": "-0.0000700033900011293481714601",
+          "missed_rebound_return": "0.005720904310173826640064115"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2231.79500000",
+          "control_rebound_usd": "7359.86460000",
+          "control_trough": "2022-01-27",
+          "defense_pnl_to_trough_usd": "-2430.12846320",
+          "defense_rebound_usd": "6115.13783370",
+          "first_reduction": "2022-01-24",
+          "full_cap_restored": "2022-02-03",
+          "last_measured": "2022-02-03",
+          "loss_avoided_return": "-0.0015106582094452478888101325",
+          "missed_rebound_return": "0.004266640220816111706286726"
+        },
+        {
+          "control_pnl_to_trough_usd": "98.32480000",
+          "control_rebound_usd": "0E-8",
+          "control_trough": "2022-02-10",
+          "defense_pnl_to_trough_usd": "-169.01817240",
+          "defense_rebound_usd": "0E-8",
+          "first_reduction": "2022-02-08",
+          "full_cap_restored": "2022-02-10",
+          "last_measured": "2022-02-10",
+          "loss_avoided_return": "-0.0012486437233478928422062872",
+          "missed_rebound_return": "0"
+        },
+        {
+          "control_pnl_to_trough_usd": "-8274.24740000",
+          "control_rebound_usd": "16357.94280000",
+          "control_trough": "2022-02-23",
+          "defense_pnl_to_trough_usd": "-6543.12816080",
+          "defense_rebound_usd": "11149.67916040",
+          "first_reduction": "2022-02-14",
+          "full_cap_restored": "2022-03-23",
+          "last_measured": "2022-03-23",
+          "loss_avoided_return": "0.0061086228649373341896473756",
+          "missed_rebound_return": "0.021929825332770790987295093"
+        },
+        {
+          "control_pnl_to_trough_usd": "4699.29780000",
+          "control_rebound_usd": "1026.39280000",
+          "control_trough": "2022-03-24",
+          "defense_pnl_to_trough_usd": "4053.72445040",
+          "defense_rebound_usd": "764.72045840",
+          "first_reduction": "2022-03-24",
+          "full_cap_restored": "2022-03-25",
+          "last_measured": "2022-03-25",
+          "loss_avoided_return": "-0.001490991015461669900398102",
+          "missed_rebound_return": "0.000875802397367860010558633"
+        },
+        {
+          "control_pnl_to_trough_usd": "-30285.70980000",
+          "control_rebound_usd": "21946.55225010",
+          "control_trough": "2022-06-17",
+          "defense_pnl_to_trough_usd": "-22344.45835010",
+          "defense_rebound_usd": "16553.75771850",
+          "first_reduction": "2022-04-25",
+          "full_cap_restored": "2022-08-01",
+          "last_measured": "2022-08-01",
+          "loss_avoided_return": "0.0280990600232481569894361160",
+          "missed_rebound_return": "0.024509808336651532085667821"
+        },
+        {
+          "control_pnl_to_trough_usd": "-5669.90400000",
+          "control_rebound_usd": "9256.22100000",
+          "control_trough": "2022-09-06",
+          "defense_pnl_to_trough_usd": "-4703.81144780",
+          "defense_rebound_usd": "7617.80850310",
+          "first_reduction": "2022-08-30",
+          "full_cap_restored": "2022-09-12",
+          "last_measured": "2022-09-12",
+          "loss_avoided_return": "0.0031303101819230708346622650",
+          "missed_rebound_return": "0.005704024639723241249578260"
+        },
+        {
+          "control_pnl_to_trough_usd": "-17617.64720000",
+          "control_rebound_usd": "21283.69767840",
+          "control_trough": "2022-09-30",
+          "defense_pnl_to_trough_usd": "-12664.90847110",
+          "defense_rebound_usd": "15818.24821360",
+          "first_reduction": "2022-09-14",
+          "full_cap_restored": "2022-11-17",
+          "last_measured": "2022-11-17",
+          "loss_avoided_return": "0.0200680879736655855422126808",
+          "missed_rebound_return": "0.025522668898462079213546174"
+        },
+        {
+          "control_pnl_to_trough_usd": "-2784.33510000",
+          "control_rebound_usd": "12177.12320020",
+          "control_trough": "2023-03-10",
+          "defense_pnl_to_trough_usd": "-2381.13500060",
+          "defense_rebound_usd": "9847.13117080",
+          "first_reduction": "2023-03-10",
+          "full_cap_restored": "2023-04-04",
+          "last_measured": "2023-04-04",
+          "loss_avoided_return": "0.0011425278093259141762296057",
+          "missed_rebound_return": "0.008113464615806700220362352"
+        },
+        {
+          "control_pnl_to_trough_usd": "-7633.21283710",
+          "control_rebound_usd": "25259.05130000",
+          "control_trough": "2023-10-27",
+          "defense_pnl_to_trough_usd": "-6521.53860670",
+          "defense_rebound_usd": "20443.57311390",
+          "first_reduction": "2023-09-27",
+          "full_cap_restored": "2023-11-24",
+          "last_measured": "2023-11-24",
+          "loss_avoided_return": "0.0027400841920744554525256582",
+          "missed_rebound_return": "0.015460634711336152390793663"
+        },
+        {
+          "control_pnl_to_trough_usd": "775.12440000",
+          "control_rebound_usd": "15885.62710000",
+          "control_trough": "2024-08-07",
+          "defense_pnl_to_trough_usd": "498.26762960",
+          "defense_rebound_usd": "13314.12148340",
+          "first_reduction": "2024-08-06",
+          "full_cap_restored": "2024-08-14",
+          "last_measured": "2024-08-14",
+          "loss_avoided_return": "-0.000785004533145401428164363",
+          "missed_rebound_return": "0.004575459491955748773732577"
+        },
+        {
+          "control_pnl_to_trough_usd": "-34983.27030150",
+          "control_rebound_usd": "45770.75800000",
+          "control_trough": "2025-04-08",
+          "defense_pnl_to_trough_usd": "-26552.76485780",
+          "defense_rebound_usd": "31830.82513500",
+          "first_reduction": "2025-03-07",
+          "full_cap_restored": "2025-05-13",
+          "last_measured": "2025-05-13",
+          "loss_avoided_return": "0.0183877132346401060455148591",
+          "missed_rebound_return": "0.040712978117617416395486018"
+        }
+      ],
+      "final_nav": "350689.54415838",
+      "full": {
+        "annual_intercept": 0.02184102767799775,
+        "beta": 0.8374517688193477,
+        "cagr": "0.149600594530444150876961966",
+        "mdd": "-0.2778814447888964510624283001",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 29,
+      "max_direct_stock_weight": "0.1717275526288177481751942929",
+      "modeled_cost": {
+        "commission": "6012.58",
+        "fees": "6031.95",
+        "section31": "19.37",
+        "slippage": "2404.90854162"
+      },
+      "tickets": 418
+    }
+  },
+  "pool": {
+    "XLI": [
+      "GE",
+      "BA",
+      "LMT"
+    ],
+    "XLK": [
+      "NVDA",
+      "INTC",
+      "MU"
+    ],
+    "XLU": [
+      "NEE",
+      "EXC",
+      "DUK"
+    ]
+  },
+  "sessions": 2262
+}
