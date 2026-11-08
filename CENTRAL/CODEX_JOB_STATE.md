@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-2025-xli-odfl-sec-comparable-20261109
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,9 +22,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 25cd5d659eabf99171a92e68c576b6f15a326a85
 success_gate: ODFL_2025_SEC_COMPARABLES_DECISION_READY
 predecessor_task_id: us-2025-j-continuing-ops-fcf-scope-20261109
 predecessor_status: DECISION_READY
@@ -58,3 +56,24 @@ native_turn_started_at: 2026-11-08T18:53:24.000Z
 native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
 
 原 C_AIStock_11 本機回合 inProgress，已核對發布 HEAD 89a2b65、INPUT、STATE、TASK 及前案 Writer 結束證據。實際模型與 effort 仍為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42512657909
+research_executed: true
+research_checkpoint_report_blob_sha: 9917856362577d9a51e455c302aba17f8801a988
+research_checkpoint_audit_blob_sha: a5658952dc7c8e41e30e2cb51cdd60290237eee1
+audit_sha256: bf9305a3b819cb4e7cb65503a01564b6d229729afa8230bd52e29ca4efee78a4
+decision_gate: ODFL_2025_SEC_COMPARABLES_DECISION_READY
+validation_result: PRELIMINARY_M_RANKING_ONLY
+prior_2025_quote_panel_sha256: 243c51c7aad6dd3c320c7efbfc384b45d85c976fc5c7a9f7785bc4cad1b4f24e
+mixed_2025_coverage: 76_OF_79
+ODFL_rank: 50_OF_72
+ODFL_FCF_usd: 690582000
+m_leader: PAYX
+remaining_unobserved: DAY_J_URI
+prior_2020_and_2025_J_parity: PASS
+local_tests: 97_PASS
+
+ODFL 同一 10-Q 的三項財務已核，僅修改一筆財務輸入。原 Writer 結束此工單。下一個可獨立驗證的步驟為補核 URI 的 2025 年盤前同申報財務。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42512657909)
