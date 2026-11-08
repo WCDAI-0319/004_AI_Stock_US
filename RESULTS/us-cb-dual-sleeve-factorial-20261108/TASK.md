@@ -1,14 +1,14 @@
-# 004 長線 C + 短線 B：共用帳戶交叉研究與架構決策
+# us-cb-dual-sleeve-factorial-20261108
 
 task_id: us-cb-dual-sleeve-factorial-20261108
-status: PREPARED_PENDING_NATIVE_ACCEPTANCE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RESEARCH_CHECKPOINT
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
 writer_stopped: true
-native_codex_started: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 work_class: L3
 requested_main_profile: SOL_HIGH
@@ -18,6 +18,13 @@ predecessor_writer_stopped: true
 report_path: RESULTS/us-cb-dual-sleeve-factorial-20261108/REPORT.md
 success_gate: CB_FACTORIAL_EVIDENCE_DELIVERED
 completion_sha: null
+accepted_input_blob_sha: a296882254582bc2e2e3009aac86771c792f70ca
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1b878-0638-7760-83ba-572cef7b73f3
+native_turn_started_at: 2026-11-08T00:03:56Z
+checkpoint_at: 2026-11-08T00:13:01Z
+report_blob_sha: 22f09f87468070a2be27b7e0c10f97a12bfbcf48
+research_evidence_grade: PARTIAL_EVIDENCE
 research_budget: NT$0 (existing legal free datasets; no payments)
 
 ## 使用者本輪命令與研究主線
@@ -73,3 +80,5 @@ Top5類股×10/8/6/4/2=30slots、GICS/FF49只列為B的**替代選股候選與�
 ## 必要的公平對照修正
 
 R1/R3的B額度「現金/短債」只是無B交易的風險預算基準，**不能僅以R2-R1增量宣稱B選股alpha**，因為R2可能只是由0%曝險變為有股票曝險。額外用**同B預算、同起止日且盡量相近風險曝險**的被動ETF（例如SPY/QQQ按歷史可交易起點）與B簡單定期再平衡作投資替代對照；把「B投入風險資產的beta效果」、「B擇股」、「B買賣時機」分項量化。不能拿完全不同風險預算的兩版CAGR直接排名或歸因。C名單預設QQQ/SPY只是研究可行先行基準，使用者後續實際批准的長線C清單需另做回測，並且不能稱今日名單2017就被選中。
+
+已完成受限 ETF 研究檢查點，詳見 [報告](REPORT.md)。B 個股 PIT 選股及每日決策仍未驗收。

@@ -85,6 +85,10 @@ class CashLedger:
     def available(self):
         return self.cash + sum((min(ZERO, amount) for _, amount in self._pending), ZERO)
 
+    @property
+    def unsettled(self):
+        return tuple(self._pending)
+
     def advance(self, day):
         if not FIRST <= day <= LAST or (self.day is not None and day <= self.day):
             raise ValueError("account dates must increase within 2017–2025")
