@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-09｜**2020 XLI 六檔財報補核 DECISION_READY（PRELIMINARY_M_RANKING_ONLY）。** 六份 SEC 同申報原文補核後，混合覆蓋 69/69，M 入榜 58 檔。URI 維持首名，CPRT 第五。J 保留負 FCF。正式 SIP 日線門檻未通過，2026 封存。 [報告](../RESULTS/us-2020-xli-six-sec-m-comparables-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-08｜**2020 XLI 原始 SIP 來源 DECISION_READY（SOURCE_LIMITED）。** QuantConnect 免費雲端未登入，條款限制本機匯出。Alpaca 同窗匿名查詢回 401。RTN 與舊 IR 本輪新增准入 0 筆，69 檔正式覆蓋未評估。2026 封存。 [報告](../RESULTS/us-2020-xli-sip-raw-validation-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-08｜**2020 XLI 缺價補查 DECISION_READY（PARTIAL_SOURCE_LIMITED）。** 八檔均驗 20 日 CTA 綜合 HLCV 與 NYSE 場地 OHLCV。混合價量＋財報覆蓋 63/69，URI 仍居首。發行人權益條款均已核，綜合開盤及券商實際到帳仍待驗。2026 封存。 [報告](../RESULTS/us-2020-xli-missing-ohlcv-exits-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。

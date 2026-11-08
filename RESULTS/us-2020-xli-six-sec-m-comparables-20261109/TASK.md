@@ -1,10 +1,10 @@
 # us-2020-xli-six-sec-m-comparables-20261109
 
 task_id: us-2020-xli-six-sec-m-comparables-20261109
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -25,7 +25,7 @@ predecessor_status: DECISION_READY
 predecessor_writer_stopped: true
 predecessor_task_blob_sha: bedcef9c226bb4621b0f2587c6d60284f003a6f9
 predecessor_completion_sha: 9a7f9312aff01fe576032d4c489902c2f8377a87
-completion_sha: null
+completion_sha: 5308e009c268cd0146478984c0d5635cd9c4ef64
 research_budget_twd: 0
 success_gate: SIX_SEC_COMPARABLES_PRELIMINARY_M_DECISION_READY
 
@@ -50,3 +50,21 @@ native_turn_started_at: 2026-11-08T18:05:23+00:00
 native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
 
 read_thread 核實原 C_AIStock_11 本機原生回合 inProgress，並核對發布 HEAD 2adb01e、INPUT blob、同 TASK 與前案已停止 Writer。主模型及 effort 觀測值為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42508962237
+research_executed: true
+research_checkpoint_report_blob_sha: fc00523b314fae328c466564f25df0fb34659009
+decision_gate: SIX_SEC_COMPARABLES_PRELIMINARY_M_DECISION_READY
+result_scope: PRELIMINARY_M_RANKING_ONLY
+coverage_basis: PROXY_MIXED_DIAGNOSTIC
+new_mixed_coverage: 69_OF_69
+verified_sec_originals: 6_OF_6
+positive_fcf_ranked: 58_OF_69
+m_leader: URI
+formal_sip_result: FORMAL_SIP_GATE_NOT_PASSED
+local_tests: 82_PASS
+
+六筆原文核對完畢。J 合併 FCF 為負，計入可觀測覆蓋並排除 M 榜。混合覆蓋 69/69，URI 維持第一，CPRT 第五。下一步由 C_AIStock_11 在另一個預定歷史截面盲驗本輪取數規則。本輪 Writer 已停止，2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42508962237)

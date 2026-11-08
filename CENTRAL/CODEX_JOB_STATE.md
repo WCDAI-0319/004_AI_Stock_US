@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-2020-xli-six-sec-m-comparables-20261109
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,9 +22,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 5308e009c268cd0146478984c0d5635cd9c4ef64
 success_gate: SIX_SEC_COMPARABLES_PRELIMINARY_M_DECISION_READY
 predecessor_task_id: us-2020-xli-sip-raw-validation-20261108
 predecessor_status: DECISION_READY
@@ -50,7 +48,7 @@ capital_usd: 100000
 automatic_routing_enabled: false
 no_paid_no_trade_no_model_adoption_no_cross_repo_writes: true
 
-僅GitHub發布新工單，不能把本發布當原生受理。使用者會在原C11對話do job。C11必須fresh驗INPUT blob、TASK與HEAD及前案已停，保存真native回執與accepted_input_blob_sha並先同步RUNNING，才可做六檔SEC同申報原文修復。原CTA及失敗SIP/Alpaca/QuantConnect工單保持不變。
+工單在 GitHub 發布後由下列原生回合受理，執行六檔 SEC 同申報補核與既有 CTA 的初步排序。
 
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1bc56-1e46-7223-ac24-49c124205889
@@ -58,3 +56,21 @@ native_turn_started_at: 2026-11-08T18:05:23+00:00
 native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
 
 read_thread 核實原 C_AIStock_11 本機原生回合 inProgress，並核對發布 HEAD 2adb01e、INPUT blob、同 TASK 與前案已停止 Writer。主模型及 effort 觀測值為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42508962237
+research_executed: true
+research_checkpoint_report_blob_sha: fc00523b314fae328c466564f25df0fb34659009
+decision_gate: SIX_SEC_COMPARABLES_PRELIMINARY_M_DECISION_READY
+result_scope: PRELIMINARY_M_RANKING_ONLY
+coverage_basis: PROXY_MIXED_DIAGNOSTIC
+new_mixed_coverage: 69_OF_69
+verified_sec_originals: 6_OF_6
+positive_fcf_ranked: 58_OF_69
+m_leader: URI
+formal_sip_result: FORMAL_SIP_GATE_NOT_PASSED
+local_tests: 82_PASS
+
+六筆原文核對完畢。J 合併 FCF 為負，計入可觀測覆蓋並排除 M 榜。混合覆蓋 69/69，URI 維持第一，CPRT 第五。下一步由 C_AIStock_11 在另一個預定歷史截面盲驗本輪取數規則。本輪 Writer 已停止，2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42508962237)
