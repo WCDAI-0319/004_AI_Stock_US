@@ -1,3 +1,5 @@
+2026-11-09｜**004 C1 研究已恢復由總管連續推進。** 使用者明確指示不再將每張工單結案視為「整體研究再次暫停」。目前新 `us-c1-m-materiality-resolve-matched-batch-20261109` 已發布，等待原 C11 Native `do job`，尚未受理、沒有在本次發布時計算；完成時 C11 Writer 停止，但研究仍為 `ACTIVE_C1_COORDINATOR_CONTROLLED`，由總管讀回後按Roadmap Alignment Gate決定並合法發布後續工單，不由C11自動加派。既有2026封存、零預算、唯一Writer及不實單規則不變。詳見 [當前STATE](CODEX_JOB_STATE.md)／[新TASK](../RESULTS/us-c1-m-materiality-resolve-matched-batch-20261109/TASK.md)。
+
 # 目前狀態
 
 2026-11-09｜**第二歷史衛星池 C1 已結案，後續研究與派工暫停。** 2020–2025 同窗 30 組各 1,488 日。2020 子池 M 年化 16.78%，原九檔同窗 17.70%。排除 GE／EXC 後跨池差翻轉。完整母體跨池推論 NO-GO，M 暫不進 C2。正式 SIP 待驗，2026 封存。 [報告](../RESULTS/us-c1-second-pit-satellite-pool-m-crosscohort-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
