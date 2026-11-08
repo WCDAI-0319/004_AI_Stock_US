@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-m-historical-universe-quality-migration-20261108
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,9 +22,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 51d917ae7cbd9d232578dce1c002710fb3698fc0
 success_gate: M_HISTORICAL_UNIVERSE_MIGRATION_DECISION_READY
 predecessor_task_id: us-m-satellite-pool-bias-scale-audit-20261108
 predecessor_status: DECISION_READY
@@ -53,3 +51,19 @@ native_turn_id: 01a1bb7c-5db3-7460-b6bf-aea3d18fbfe9
 native_turn_started_at: 2026-11-08T14:07:32+00:00
 
 宿主 send_message_to_thread 收到 Do job，來源執行緒 01a1bb50-37cd-7114-9f8b-ed48f2b3a005。原生 read_thread 核對 local C_AIStock_11 及此次 inProgress。主模型與 effort 實際值 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42489703459
+research_executed: true
+research_checkpoint_report_blob_sha: 10962cbb336ed8a7fcee4769bcecb802e2552165
+decision_gate: M_HISTORICAL_UNIVERSE_MIGRATION_DECISION_READY
+result_scope: SOURCE_LIMITED
+formal_raw_quote_financial_gate: NOT_PASSED
+historical_identity_mapped: 343_OF_343_DISCLOSURE_ROWS
+proxy_quote_financial_gate: 5_OF_6_COHORTS_2020_XLI_55_OF_69
+m_top_pick_changes: 5_OF_6
+local_tests: 76_PASS
+
+已交付兩個歷史截面與原 M 排名。正式原始價量關卡尚未通過。唯一下一步由 C_AIStock_11 先核 2020 XLI 八個缺價對象的合法未調整日線與退出權益。本輪 Writer 已停止。2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42489703459)
