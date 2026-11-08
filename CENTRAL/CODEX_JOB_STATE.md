@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-m-sec-extractor-second-snapshot-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 6c989a2b0d797ef308642e26586b16175812b9c2
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 6c989a2b0d797ef308642e26586b16175812b9c2
 task_path: RESULTS/us-m-sec-extractor-second-snapshot-20261109/TASK.md
 report_path: RESULTS/us-m-sec-extractor-second-snapshot-20261109/REPORT.md
 work_class: L3
@@ -50,3 +50,10 @@ automatic_routing_enabled: false
 no_paid_no_trade_no_leverage_no_short_no_crossrepo_no_model_adoption: true
 
 新工單僅GitHub發布等待使用者原C11 Codex輸入do job。不能將舊native receipt冒充新原生受理；C11收到後先fresh核 HEAD/INPUT SHA/STATE/TASK，真實接手並同步RUNNING，才驗2025同規則SEC抽取。2026封存，正式SIP gate不變。
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bc65-8bb6-73a3-a7dd-cee00dda735e
+native_turn_started_at: 2026-11-08T18:22:14+00:00
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+read_thread 核對原 C_AIStock_11 本機回合 inProgress，發布 HEAD 976b7b3、同 INPUT、STATE、TASK 及前案 Writer 停止。實際模型與 effort 為 UNKNOWN。

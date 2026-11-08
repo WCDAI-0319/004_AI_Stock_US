@@ -1,10 +1,10 @@
 # us-m-sec-extractor-second-snapshot-20261109
 
 task_id: us-m-sec-extractor-second-snapshot-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -41,3 +41,12 @@ Validate the SEC original-filing revenue/CFO/CAPEX period-and-tag extraction rul
 | Evidence and decision | C11 coordinator | New report/TASK/STATE/CI evidence only | Coverage, label failure cases, scope, one next gate, writer stopped |
 
 2016 warmup, 2017–2025 research, 2026 SEALED. Do not rerun CFTC, G, old CTA, rejected SIP/QuantConnect/Alpaca access, previous 2020 sensitivities or full wallet. No payments, external credentials, real trades, 002/003 edits, official model adoption/Champion/FREEZE/LIVE. SEC sources may be read under existing legal access; do not assume portal 403 means an original accounting value is absent. Formal SIP raw OHLCV remains NOT_PASSED. New published input stays immutable; only user do job in original C11 thread establishes native execution.
+
+accepted_input_blob_sha: 6c989a2b0d797ef308642e26586b16175812b9c2
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bc65-8bb6-73a3-a7dd-cee00dda735e
+native_turn_started_at: 2026-11-08T18:22:14+00:00
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+read_thread 核對原 C_AIStock_11 本機回合 inProgress，發布 HEAD 976b7b3、同 INPUT、STATE、TASK 及前案 Writer 停止。實際模型與 effort 為 UNKNOWN。
