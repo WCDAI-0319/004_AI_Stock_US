@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-08｜**2020 XLI 缺價補查 DECISION_READY（PARTIAL_SOURCE_LIMITED）。** 八檔均驗 20 日 CTA 綜合 HLCV 與 NYSE 場地 OHLCV。混合價量＋財報覆蓋 63/69，URI 仍居首。發行人權益條款均已核，綜合開盤及券商實際到帳仍待驗。2026 封存。 [報告](../RESULTS/us-2020-xli-missing-ohlcv-exits-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-08｜**M 歷史母體遷移 DECISION_READY（正式資料受限）。** 兩截面共 343 筆披露持股列完成當時身分對照。原 M 首名六組中有五組改變。2020 年 XLI 的價量與可比財報代理覆蓋 55/69，低於 80%。合法未調整價量與退出權益仍待核，本輪 Writer 已停止，2026 封存。 [報告](../RESULTS/us-m-historical-universe-quality-migration-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-08｜**M 衛星池工單 DECISION_READY。** 核對原九檔 324 個發行人季及兩個歷史開盤截面，確認 CAPEX 口徑與退市行情會影響可選分母。唯一建議為先重建當時可投資池再驗品質遷移。本輪未發布下一工單，2026 封存。 [報告](../RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。

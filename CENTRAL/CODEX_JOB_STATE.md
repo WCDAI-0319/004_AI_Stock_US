@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-2020-xli-missing-ohlcv-exits-20261108
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,9 +22,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 09a2fd5d64c284925d768d77af7798b4d1150a15
 success_gate: 2020_XLI_RAW_PRICE_AND_EXIT_RIGHTS_DECISION_READY
 predecessor_task_id: us-m-historical-universe-quality-migration-20261108
 predecessor_status: DECISION_READY
@@ -44,7 +42,7 @@ capital_usd: 100000
 automatic_routing_enabled: false
 no_paid_no_live_no_short_no_leverage_no_crossrepo: true
 
-本工單僅GitHub已發布、尚未原生執行；等使用者原C_AIStock_11 Codex對話 `do job`，C11核新的INPUT blob與TASK，取得真native receipt後同步RUNNING。查八檔的合法免費未調整20日OHLCV/權益，只交來源範圍決策，不跑全期績效、不自動升策略。前案成果、CFTC負例保持不變。
+本工單於 GitHub 發布後由原 C_AIStock_11 受理。範圍限八檔固定歷史視窗的價量與退出權益查核。
 
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1bb98-5c73-7af3-8667-f6b87a32eae4
@@ -52,3 +50,22 @@ native_turn_started_at: 2026-11-08T14:38:07+00:00
 native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
 
 原 C_AIStock_11 已於宿主接到 Do job。read_thread 核實此本機回合 inProgress，並核對發布提交 2d241c7、INPUT blob、原 TASK 與前案已停止 Writer。實際模型與 effort 為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42491521238
+research_executed: true
+research_checkpoint_report_blob_sha: 3e30f38988c756f69ea3e2371f4d0e6984a60bb5
+decision_gate: 2020_XLI_RAW_PRICE_AND_EXIT_RIGHTS_DECISION_READY
+result_scope: PARTIAL_SOURCE_LIMITED
+mixed_quote_financial_coverage: 63_OF_69
+cta_hlcv_evidence: 8_OF_8_WITH_20_SESSIONS
+nyse_only_ohlcv_evidence: 8_OF_8_WITH_20_SESSIONS
+formal_consolidated_ohlcv_gate: NOT_PASSED
+issuer_corporate_action_terms: 8_OF_8
+actual_broker_entitlements_and_credit_timing: RIGHTS_UNKNOWN
+m_leader: URI_UNCHANGED
+local_tests: 78_PASS
+
+已驗 CTA 綜合 HLCV、NYSE 場地 OHLCV 與八檔退出條款，混合診斷 63/69，URI 首名維持。下一步由 C_AIStock_11 用免費雲端可得的單一 SIP 來源驗同一 2020 XLI 視窗，先核 RTN 與舊 IR。正式原始行情關卡待驗，本輪 Writer 已停止，2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42491521238)
