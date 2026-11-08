@@ -1,0 +1,43 @@
+# us-institutional-flow-g-reentry-20261108
+
+task_id: us-institutional-flow-g-reentry-20261108
+status: PUBLISHED_AWAIT_NATIVE_DO
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+writer_stopped: true
+repo: WCDAI-0319/004_AI_Stock_US
+branch: main
+executor: C_AIStock_11
+writer: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+input_path: CENTRAL/CODEX_INPUT.md
+input_blob_sha: d5c9481caabc05041af10ae27da39b545af37cfd
+state_path: CENTRAL/CODEX_JOB_STATE.md
+report_path: RESULTS/us-institutional-flow-g-reentry-20261108/REPORT.md
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+predecessor_task_id: us-gim-exit-reentry-timing-20261108
+predecessor_status: DECISION_READY_NEGATIVE
+predecessor_writer_stopped: true
+predecessor_task_blob_sha: f72791e4d291598caa757d0150bfd15cd5286ed0
+predecessor_completion_sha: 557de18b1ee94eff922ffc7e0e024d12ce4e515c
+completion_sha: null
+research_budget_twd: 0
+success_gate: US_INSTITUTIONAL_FLOW_G_REENTRY_DECISION_READY
+
+## User hypothesis
+US G entered too late, even improved early-exit/staged-reentry 13.04% CAGR still lags no-G 17.41%. Test if institutionally led inflows can allow early partial G exposure before existing risk recovery confirmation. This is not a guaranteed trading signal; US lacks a TWSE foreign net buy daily tape.
+
+## Evidence and staged research
+| Package | Owner | Input/Scope | Acceptance |
+|---|---|---|---|
+| CFTC COT + ETF issuer primary point-in-time releases | C11 or verified read-only source helper | US free primary 2017-2025, observed date vs published time | Real coverage, legal source, missing/lags, no use of unannounced Tuesday positions |
+| Volume/participation proxy and existing G false alarms | C11 or verified read-only diagnostic helper | US time-aligned G windows, 2020/2022/2025 false recovery | Distinguish price proxy vs institutional flow, incremental signal vs G |
+| Limited preregistered G flow early-reentry × exit 2×2 | C11 only shared account Writer | Existing 70/30 M/I fixed, 2017-2025 funded USD100000, broker A/B & costs | Annual/CAGR/MDD/return capture/trades, no hindsight or new fourth module |
+| Reconcile, negative cases, source/CI & final | C11 coordinator | This TASK/REPORT and new relevant code only | Complete supported interval or quantified legitimate data blocker; next science decision |
+
+Reuse predecessor historical G timing 19 windows/50 wallet experiments and 2017–2025 cost settings, no re-run of unrelated papers. Source gap blocks only affected truth assertions; not necessary to create fee services or paid data. **2026 OOS SEALED**, no paid feeds, live trading, borrowing/shorting, strategy Freeze/Champion/adoption, broker credentials, modification of003/002. Native followup in original C11 Codex thread after user do job; publish≠native started. Keep accepted sha, requested vs observed, sole Writer, original and failed results.
