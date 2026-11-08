@@ -1,10 +1,10 @@
-# 004｜M 衛星股票池：成長能力、歷史選股偏差與可擴充性審查
+# 004 M｜歷史可投資母體 × 固定品質評分遷移驗證
 
-task_id: us-m-satellite-pool-bias-scale-audit-20261108
+task_id: us-m-historical-universe-quality-migration-20261108
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
-task_type: bounded_research_audit
+task_type: bounded_research
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -17,26 +17,26 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/TASK.md
-report_path: RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md
-predecessor_task_id: us-institutional-flow-g-reentry-20261108
-predecessor_status: DECISION_READY_NEGATIVE
+task_path: RESULTS/us-m-historical-universe-quality-migration-20261108/TASK.md
+report_path: RESULTS/us-m-historical-universe-quality-migration-20261108/REPORT.md
+predecessor_task_id: us-m-satellite-pool-bias-scale-audit-20261108
+predecessor_status: DECISION_READY
 predecessor_writer_stopped: true
 
-使用者 2026-11-08 明確要求：Read → GitHub派工 → 使用者回原C_AIStock_11 Codex對話自行 `do job`。**本單僅完成004衛星池成長能力、歷史選股偏差與擴充性的有界線研究審查，提出下一個有證據支持的M研究方向；不做新的全面M最佳化回測，不自動發布下一個任務。**
+使用者 2026-11-08 已明示「請派工 004」，承接已讀的 `us-m-satellite-pool-bias-scale-audit-20261108` 的唯一優先方向：**先重建 2020/01/30 與 2025/11/28 兩個固定歷史截面的 XLK/XLI/XLU 可投資母體，使用完全相同的原 M 評分，比較原九檔固定池、同期適格動態候選的排名/選入/退出差異，判斷母體品質遷移是否值得展開全期策略研究。** 此輪只是一個有界線的科學驗證，不改當期正式投資名單、G/I訊號或70/30目標，不擅自跑新完整版2017–2025優化回測。
 
-## 前案必須精確復用，不得重跑
-- `us-institutional-flow-g-reentry-20261108` 真實 DECISION_READY_NEGATIVE、writer_stopped=true、CFTC 522週、86個買力配對、71本機測試/CI成功；加CFTC讓前案G CAGR 13.04%→12.73%，相對無G長抱17.41%。不得重跑CFTC、改寫其既有任務或再次調參。
-- `RESULTS/us-gim-satellite-defense-matched-20261108/REPORT.md` 的固定2016年底九檔池：半導體NVDA/INTC/MU、工業GE/BA/LMT、公用事業NEE/EXC/DUK。2017–2025受限代理CAGR：同池等權16.70%，M品質17.43%，固定流動性首名19.86%，QQQ20.76%。同步剔除GE/EXC後M相對同池等權優勢由+0.73pp反轉至-0.38pp；九檔未包含退市，只有單一2017歷史cohort，當前不能聲稱擴展到整個歷史美股仍有alpha。
-- SEC/XBRL原有324發行人季度：147可選、129非正自由現金流、48缺可比財報；NEE合併資本支出缺可核欄，GE/EXC分拆權益無正式逐項入帳。先沿舊程式/來源證據查，**只處理足以改變M結論的差異**。
-- G只管市場總曝險、I只管公司/產業事件、M只管基本面品質/成長/現金流/估值；Allocation/Trading不是新增投資判斷。70%核心ETF／30%衛星是正常研究基準，不得變更正式名單或比例。
+## 必須繼承前案實證、嚴禁重跑
+- 前案 `us-m-satellite-pool-bias-scale-audit-20261108` 於GitHub已 DECISION_READY 且 writer_stopped:true，324個原發行人季度檢查、73本機測試與CI；過去 M 品質年化17.43%、同池等權16.70%、固定流動性首名19.87%、QQQ長抱20.76%，均為已知固定九檔的2017–2025受限代理結果。剔除GE/EXC後M相對等權差由+0.73pp翻轉為−0.38pp。這些結果及其相關檔案原位保存不重算。
+- 原CFTC 522週/86配對帳戶負結果、G退場/再入50組、富邦買力81組與既有43組也不能重跑或更改；2017–2025研究、2016暖機、2026封存。只精確消費舊M評分與既有來源，例如 `RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md`、`AUDIT.json`、`SOURCES.json`、`DESIGN.md`、`tools/audit_m_satellite_pool.py` 及前案SEC SIC/ETF holdings/交易價來源。
+- 一開始就分開：母體可用性/選入分布（可審）、連續美元帳戶總回報或alpha（本任務**尚未獲授權證明**）。不能把九檔或兩個截面之選股強度當成正式可交易全期CAGR。
 
-## 四個工作包（同一C11主Writer/計算者）
-A｜**基本面成長能力**：用當時可得的SEC原件/已保存季度XBRL，審查九檔的營收成長率及加速、盈利/自由現金流品質、資本支出、估值訊號的PIT覆蓋、缺值和產業差異；至少分半導體/工業/公用事業。以最小原件核實NEE、GE、EXC等足以影響M排序/報酬的問題，對公司行動做上/下界敏感度，不為單一資料缺口停止其它判斷。不可拿今天的財報補2017歷史空值。
-B｜**歷史選股偏差**：明列2016固定九檔的原選取分母、被排除/失敗公司、倖存者偏差、ticker↔CIK/ETF歷史成分、IPO/退市/分拆、遲發布財報與每季候選缺漏；以最少兩個不同年份、事前固定的歷史截面（優先復用已保存2017/2020/2023/2025其中兩到四個）驗證當時能否選到相同類型成長股和原池可移植性。不能以今日贏家逆推歷史候選，也不要求全市場36季Top5研究。
-C｜**可擴充性**：用現有免費合法歷史ETF/SEC/價格來源測最小可重現的「當時合格股票候選集」之資料覆蓋、API可取得/授權/發布時間/完整性、必要資料增量、預估處理成本及審核難度。與固定九檔作材料性比較；分類 NOW_USABLE/PROXY_ONLY/PIT_BLOCKED/RIGHTS_BLOCKED/UNKNOWN。新資料不能以今天的ETF成分當舊成分，未證費率及實際股票權益仍保持代理。
-D｜**下一個M研究方向**：基於A–C已實證結果提出最多三個真正不同的M機制候選（如成長加速×FCF轉折、品質×估值交互、當期可投資母體中的品質遷移），附可得PIT/獨立alpha論點/反例/資料工作量/驗收門檻和退出條件；推薦**唯一優先候選**並精確指出下一個可發布工單的範圍。可作小規模事前界定的覆蓋/診斷試驗，不在本輪做完整2017–2025新模型CAGR最佳化，也不自升下一階段。
+## 本工單有限工作
+1. **鎖定日期、母體與原 M。** 在讀任何新截面績效以前，先把兩個決策截面2020-01-30及2025-11-28、XLK/XLI/XLU當時最晚已公開的ETF成分與SEC filing-time SIC/ticker↔CIK/股別/上市可交易性、20個完整交易日價量、原模型對應的季度「同accession同期間」營收年增、累計CFO-CAPEX、估值代理和原本不可選判準寫入新 `DESIGN.md`、待比較清單和來源hash。**M評分公式、正FCF門檻、權重、缺值規則保持原值**。2020/2025只能用各自決策前實際已公布資料，不可拿ETF報告期日期充當披露時間；確認2019/12/05 N-CSR可用於2020/1，而2025/12/05 N-CSR不可用於2025/11/28。前日收盤後才發布的資訊依交易時鐘處理。
+2. **真實可投資分母與資格漏損。** 沿前案報告的三類候選分母2020為半導體70/航太15/電力46，2025為70/19/43（均為歷史SIC代理，不是已核全市場ETF成分）重建當時有證據的「可投資」「可觀測」「可排名」三層。釐清ETF成分及其申報日期與上述SIC子母體是否不同，不能偷把航太SIC樣本稱完整XLI。按前案審查閾值：ETF披露持股→歷史CIK/證券身分映射至少90%、20日價量+可比財報覆蓋至少80%，並逐產業列實際分子/分母。退市/收購公司 ACIA/AJRD/AGR 必須以當時已在池身份保留、缺價保持缺價；不以未有完整Stooq連續行情而移除，對是否會影響排名做材料性界定。若樣本日期ETF成分/來源不符，分別標可評和不能聲稱處，不為湊覆蓋率回填事後成分。
+3. **同規則對比「原固定九檔」與「歷史動態合格母體」。** 在每個截面產出可審核排名表：選入者、未入原因、缺值、當時 first-seen、原 M 分數、原九檔與動態池重疊/替換、產業及集中度。用相同M、同資料截止日比同池等權與固定流動性首名的**截面選擇差異**；可做固定資料上的小型排序穩健性/局部成本容量測試，**不允許**用其後漲幅去挑選候選或直接算成正式alpha。不補不真實的單一M財報缺口，不自創新M因子。NEE的公用事業合併CAPEX與GE/EXC權益保持具名不確定，不按0補。
+4. **研究門檻及下一個科學決策。** 判斷上述兩個截面是否在身分90%／可用價量+財報80%、能理解退市/分拆風險、合法免費來源和無嚴重PIT前視的條件下構成可重複候選形成；量化候選數、股別/身份/價格缺漏、每個排名翻轉的材料性，列出哪個最小額外來源解鎖全2017–2025季度無前視調整。若通過：提出**下一份需另派工才可做的**2017–2025連續帳戶 M品質遷移配對研究設計，與原固定9/同池等權/流動性首名/SPY/QQQ、成本和退市權益用相同口徑；若不通過：準確回報哪個分母、PIT、退市行情或公司行動阻擋 alpha認證，以及最小有價值的差額，不假裝通過。
+5. **交付/終止**：新 `RESULTS/us-m-historical-universe-quality-migration-20261108/REPORT.md`、`DESIGN.md`、具日期來源manifest、兩截面逐檔候選/排名證據、測試/CI/commit/readback的可審核摘要。完整比較 `ORIGINAL_STATIC_NINE` vs `HISTORIC_ELIGIBLE_COHORT` 的資格、M排名及覆蓋，至少說清是否可計算以及差距。成功門檻 `M_HISTORICAL_UNIVERSE_MIGRATION_DECISION_READY`：兩截面審查達可下結論，產生資料通過/受限的科學決策與唯一下一研究提案；不需要為避免留UNKNOWN而假造假設。局部來源被擋只阻擋受影響正式結論，其餘已可核項仍執行至有價值決策點，不無限重跑搜尋。
 
-## 完成與權限
-2016暖機、2017–2025歷史研究、初始USD100000連續無借款/無放空帳務、原70/30、富邦25bps/side及滑價情境保持，2026嚴格SEALED。提出有證據支持的M決策點，不是自動採納Champion/FREEZE/LIVE或提高衛星曝險。原報告與負結果保持不變。報告 `RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md` 列逐產業/逐年（有合法來源則計算）資料完整度、來源PIT日期/證券身份、樣本偏差與敏感度、候選池擴大可行性、最多三個M候選+一個首選及科學停損條件，保留本次來源hash、DESIGN、局部程式/測試/CI。沒有可核資料則說清楚具體缺口，不造無偏alpha。
-僅C11可寫004 Repo與共用帳務。最多兩個確實可用、原生身份/配置相容的唯讀助手，分PIT身份、財報/分拆診斷；否則單線。先讀當前HEAD/INPUT/STATE/TASK，真實原生受理後一次同步RUNNING與native receipt，才能做研究。發布本身不代表宿主執行。requested L3/SOL_HIGH，observed依實際回執；L4/5需具體原因，L6封印。**不付費、不交易、不存敏感資料、不改002/003、不重跑CFTC、不擅自採納正式策略、不得解封2026**。達到 `M_POOL_AUDIT_DECISION_READY` 或確切受限結論後停止，回報結果/一個下一步/接球人。
+## 組織與不可跨越護欄
+原C_AIStock_11唯一004 Repo Writer/共享帳本計算者；由使用者在**原Codex對話 do job**後才有原生受理。開始先 fresh 核GitHub HEAD/INPUT blob/STATE/TASK與前案 writer_stopped，保存真 native receipt/accepted_input_sha並一次同步 RUNNING；本發布不能代替原生接手。若原生宿主真可查有配置相容唯讀helper，可分①ETF/CIK身份+退市資料及②SEC財報/20日價量PIT兩包，主C11統整和唯一寫入；不能盲spawn或把文件當已派出。主work_class L3 SOL_HIGH是requested而非observed，L4/5需具體理由、L6封印。
+只改004本task/必要局部來源與測試；002/003不修改；沒有實盤/券商帳戶/憑證/付款/付費資料/高頻交易/槓桿/放空/實際持倉改動；2026 holdout全封存。70%核心ETF＋30%衛星、USD100000單一現金帳、富邦牌告佣金25bps/side及滑價成本口徑、GIM唯一三決策模組保持研究基準；不自動Champion、Freeze、LIVE、不變更正式投資核准清單。完成後停止Writer並回報結果/下一步/接球人。
