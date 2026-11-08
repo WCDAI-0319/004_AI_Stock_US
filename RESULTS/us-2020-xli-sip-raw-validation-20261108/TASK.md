@@ -1,10 +1,10 @@
 # us-2020-xli-sip-raw-validation-20261108
 
 task_id: us-2020-xli-sip-raw-validation-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -38,3 +38,12 @@ success_gate: SIP_RAW_SOURCE_GATE_DECISION_READY
 | 4. Entitlement, license, source and report decision | C11 | Tested source version, hashes, rights UNKNOWN, test and CI evidence, one next step |
 
 Re-use prior fixed CTA/NYSE 8-name audit and issuer rights, preserve original reports. Neither 63/69 mixed audit coverage nor having a 20-day NYSE-only Open proves consolidated SIP OHLCV; free cloud access unverified. No full 2017–2025 M wallet backtest, no rerun CFTC/G, no strategy promotion, no 002/003 writes, no payment, external secrets, live trade, leverage or shorts, no 2026 data. Only the original C_AIStock_11 Codex thread can admit this job after user do job. Native receipt and accepted SHA required before execution; HEAD, STATE and TASK must be synchronized, single Writer.
+
+accepted_input_blob_sha: 9e99009dcb6d0838b9f231065348a3dae6813e6c
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bbb1-102b-75e2-b3b9-d3ff79b22ef4
+native_turn_started_at: 2026-11-08T15:05:06+00:00
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+宿主已把 Do job 交給原 C_AIStock_11。read_thread 核實本機原生回合 inProgress，並核對發布 HEAD 0a2f84f、INPUT blob、同 TASK 與前案已停止 Writer。主模型及 effort 的觀測值為 UNKNOWN。
