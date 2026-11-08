@@ -1,18 +1,18 @@
 # Codex Job State
 
 task_id: us-gim-cross-sector-blind-audit-20261108
-status: BLOCKED_NATIVE
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
-executor_intended: C_AIStock_11
-writer_intended: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+executor: C_AIStock_11
+writer: C_AIStock_11
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 31ac65d876f9a2903d86b389e5a768cde9f1d17d
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 31ac65d876f9a2903d86b389e5a768cde9f1d17d
 task_path: RESULTS/us-gim-cross-sector-blind-audit-20261108/TASK.md
 report_path: RESULTS/us-gim-cross-sector-blind-audit-20261108/REPORT.md
 work_class: L3
@@ -23,10 +23,10 @@ observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 success_gate: GIM_CROSS_SECTOR_INCREMENTAL_VALUE_DECISION_READY
 completion_sha: null
-native_thread_id: UNKNOWN_FOR_THIS_TASK
-native_turn_id: UNKNOWN_FOR_THIS_TASK
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1b996-46b6-7e90-89aa-703337b8e8cb
 ci: NOT_RUN
-research_evidence_grade: NOT_STARTED
+research_evidence_grade: SAMPLING_REGISTERED
 gim_cross_sector_research_executed: false
 gim_cross_sector_alpha_established: false
 research_budget_twd: 0
@@ -52,15 +52,9 @@ predecessor_report_blob_sha: 67453af1147b2add28f3ec5e45149d746da3d80b
 predecessor_writer_stopped: true
 predecessor_decision: DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED
 
-native_reuse_decision: REUSE_PRIOR_C_AISTOCK_11_PREFERRED_BUT_HOST_NOT_VERIFIED
-native_reuse_basis: PREDECESSOR_DONE_WRITER_STOPPED_THREAD_ID_KNOWN
-native_observed_config_compatible: UNKNOWN
-native_agent_idle_and_mapping_compatible: UNKNOWN
-native_followup_tool_available: false
-native_spawn_tool_available: false
+native_reuse_decision: VERIFIED_ORIGINAL_THREAD_ACTIVE_TURN
 automatic_routing_enabled: false
-spawn_reason: NONE_NO_BLIND_SPAWN
-next_native_action: HOST_ONLY_REUSE_OR_EXPLICITLY_ADMIT_C_AISTOCK_11_WITH_NATIVE_RECEIPT
-native_blocker: GITHUB_CONTENTS_COMMIT_NOT_NATIVE_CODEX_FOLLOWUP_AND_HOST_ADAPTER_NOT_AVAILABLE_IN_CURRENT_TOOL_SESSION
 
-本STATE僅記錄使用者明確批准下個實質研究點，已將新工單發布到main並指向新INPUT。**尚無原生Codex接受或執行回執**，不得稱為RUNNING或已分派Agent。回到宿主採同一舊thread原生受理時，fresh核新INPUT的blob與TASK/STATE，填真實日期、thread、turn、accepted SHA及觀測model/effort。前案已完成內容僅以原TASK/REPORT及以上predecessor字段引用，不重寫歷史。
+原生 read_thread 回讀此使用者 Do 與 inProgress，hostId=local，未重派。觀測模型／effort 保留 UNKNOWN。
+
+native_turn_started_at: 2026-11-08T05:16:35+00:00

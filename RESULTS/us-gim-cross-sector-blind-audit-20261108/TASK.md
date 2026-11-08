@@ -4,12 +4,12 @@ task_id: us-gim-cross-sector-blind-audit-20261108
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 task_type: research
-status: BLOCKED_NATIVE
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
-executor_intended: C_AIStock_11
-writer_intended: C_AIStock_11
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
+executor: C_AIStock_11
+writer: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 work_class: L3
 requested_main_profile: SOL_HIGH
@@ -69,3 +69,11 @@ report_path: RESULTS/us-gim-cross-sector-blind-audit-20261108/REPORT.md
 - **Coordinator/唯一 Repo Writer/唯一帳本**：沿原C_AIStock_11，同一004原生執行緒優先重用。原本前案已`DECISION_READY, writer_stopped:true`，適合考慮原host `followup_task`，但實際宿主Agent狀態、可用followup工具、完整observed model/effort和mapping權限**目前未由這個發布端驗證**。不得把此文件當派工receipt。
 - 可拆的兩個**唯讀工作包**：①I跨產業原件/PIT/負案例抽樣；②M財報/ETF持股與免費OHLCV/公司行動盤點；Coordinator整合G、事件及唯一帳務。先確認同一資料不重讀及host有真可分工Agent才分派；否則主Writer單線跑。無需3個agent互相改同一組檔案。每名實際agent需正確身份、配置、scope、receipt與回收；不可假派。
 - 原生工具未連線、automatic_routing_enabled=false，**本發布僅能把完整新工單寫到main，初始`BLOCKED_NATIVE`。** 只有宿主真實受理後，在本TASK/STATE附真thread, tool receipt, observed model等證據，才可改`NATIVE_ACCEPTED/RUNNING`。用戶不需為一般研究階段反覆GO；本次Go授權到本工單的下一個決策點，但不繞過原生接手。
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+
+native_turn_id: 01a1b996-46b6-7e90-89aa-703337b8e8cb
+
+accepted_input_blob_sha: 31ac65d876f9a2903d86b389e5a768cde9f1d17d
+
+native_turn_started_at: 2026-11-08T05:16:35+00:00
