@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-m-historical-universe-quality-migration-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: d87db957b7b5110a9223c0b7eb3b4109bab1b24e
-accepted_input_blob_sha: null
+accepted_input_blob_sha: d87db957b7b5110a9223c0b7eb3b4109bab1b24e
 task_path: RESULTS/us-m-historical-universe-quality-migration-20261108/TASK.md
 report_path: RESULTS/us-m-historical-universe-quality-migration-20261108/REPORT.md
 work_class: L3
@@ -47,3 +47,9 @@ automatic_routing_enabled: false
 no_paid_no_trade_no_leverage_no_short_no_model_adoption_no_crossrepo_writes: true
 
 GitHub已發布新工單，但本次 native_codex_started=false；等待使用者到原 C_AIStock_11 Codex thread 執行 do job。C11核最新HEAD與本INPUT SHA及TASK後，真native受理並在同TASK/STATE同步RUNNING，不能沿用前案native receipt/完成事件。研究僅兩個固定歷史截面和原M排名，禁止自動展開全歷史回測或正式採納。
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb7c-5db3-7460-b6bf-aea3d18fbfe9
+native_turn_started_at: 2026-11-08T14:07:32+00:00
+
+宿主 send_message_to_thread 收到 Do job，來源執行緒 01a1bb50-37cd-7114-9f8b-ed48f2b3a005。原生 read_thread 核對 local C_AIStock_11 及此次 inProgress。主模型與 effort 實際值 UNKNOWN。

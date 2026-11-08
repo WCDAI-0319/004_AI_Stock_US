@@ -1,10 +1,10 @@
 # us-m-historical-universe-quality-migration-20261108
 
 task_id: us-m-historical-universe-quality-migration-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -43,3 +43,11 @@ Read exact fixed INPUT for boundaries. Retain all predecessor and CFTC/G results
 
 ## Native handoff
 This GitHub publication is not Codex admission. User starts original C_AIStock_11 Codex with `do job`; after fresh INPUT/STATE/TASK HEAD readback, C11 saves real native receipt/accepted INPUT SHA, updates RUNNING before work, and at the evidence-backed decision gate stops Writer and publishes truthful status/test/CI. Reuse old agent; no blind helper spawn.
+
+accepted_input_blob_sha: d87db957b7b5110a9223c0b7eb3b4109bab1b24e
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb7c-5db3-7460-b6bf-aea3d18fbfe9
+native_turn_started_at: 2026-11-08T14:07:32+00:00
+
+宿主 send_message_to_thread 收到 Do job，來源執行緒 01a1bb50-37cd-7114-9f8b-ed48f2b3a005。原生 read_thread 核對 local C_AIStock_11 及此次 inProgress。主模型與 effort 實際值 UNKNOWN。
