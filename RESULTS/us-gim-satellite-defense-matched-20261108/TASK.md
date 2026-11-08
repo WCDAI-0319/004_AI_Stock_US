@@ -1,10 +1,10 @@
 # us-gim-satellite-defense-matched-20261108
 
 task_id: us-gim-satellite-defense-matched-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 writer: C_AIStock_11
 executor: C_AIStock_11
@@ -42,3 +42,11 @@ research_budget_twd: 0
 | 整合、必要測試及決策 | C11唯一 Writer | 本TASK/REPORT及必要碼 | 同池對照、負結果和下一決策點 |
 
 原生開工時：核 HEAD、已發布INPUT blob、STATE和本TASK，採 reuse-first 規範，存本次真native tool/target/thread/accepted_at；初始一次同步RUNNING而後研究。無host capability不得聲稱派出或自動spawn。可在同一已受理TASK做到上述真實研究決策點，不每個內部checkpoint重問。禁止超範圍修改、費用/真實股票交易、2026性能使用、跨003/002與自動Champion。
+
+accepted_input_blob_sha: 6a918a3a7c3c92a9846facf2893f8318fb194e16
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1ba31-109e-78a1-b886-b51ad78d5e6c
+native_turn_started_at: 2026-11-08T08:05:40+00:00
+
+原生 read_thread 核對 local C_AIStock_11、Do 與 inProgress，沿原 thread 執行。觀測 model／effort 仍 UNKNOWN。
