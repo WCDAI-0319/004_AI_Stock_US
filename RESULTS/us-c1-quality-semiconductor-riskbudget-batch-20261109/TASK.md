@@ -1,10 +1,15 @@
 # us-c1-quality-semiconductor-riskbudget-batch-20261109
 
 task_id: us-c1-quality-semiconductor-riskbudget-batch-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd83-5fc9-7320-8f7c-5059dbb27632
+native_started_utc: 2026-11-08T23:34:26.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+accepted_input_blob_sha: b50447a56c0d6e6f7e0e013bc0b47abd356a99cd
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -52,3 +57,7 @@ success_gate: US_C1_NEW_THESIS_QUALITY_CHIP_G_RISKBUDGET_MULTYEAR_DECISION_READY
 ## 固定財務／授權與真原生執行
 研究2016暖機、2017–2025、2026 SEALED，USD100000全額複利、無外部入提款、無借款/放空/槓桿，常態70%QQQ核心+30%衛星，不付費/不交易/不採納正式名單或Champion/Freeze/LIVE，不動002/003/總表/已終止風控或外部帳號資料。只有G/I/M產生投資判斷：本次G固定風險預算、M ETF品質/產業選擇，I沒有新觸發；Allocation/Trading只做權重、成交、交割，不產生擇時。
 原C11唯一Writer/唯一美元帳本計算者，thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`，GitHub發布不等於native接受。使用者在原C11 `do job` 後C11先核最新HEAD/INPUT/STATE/TASK/DESIGN、原Writer停止，再真同步RUNNING方可研究。若宿主可原生驗證，最多2位唯讀helper分別核基金歷史/回測; 主帳本/Repo只有C11一位Writer，不新設代理/平行Writer。研究最高EXPLORATORY_PROXY或RETROSPECTIVE_CONDITIONAL，正式SIP/富邦個人費率及股息稅負仍UNKNOWN。
+
+## 原生受理回執
+
+宿主讀回原 C_AIStock_11 的本回合 inProgress。已核發布 HEAD、INPUT／STATE／TASK／DESIGN 及前案 Writer 停止。原發布文字保留作歷史，實際模型與 effort 為 UNKNOWN。
