@@ -1,10 +1,10 @@
 # us-v3-goal-driven-batch-research-20261109
 
 task_id: us-v3-goal-driven-batch-research-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -27,7 +27,7 @@ predecessor_task_blob_sha: 7d2679204e86e014ba61914bae8cdb0ca2e0fede
 predecessor_completion_sha: 25cd5d659eabf99171a92e68c576b6f15a326a85
 research_budget_twd: 0
 scope_resume_authorization: THIS_SINGLE_TASK_ONLY
-completion_sha: null
+completion_sha: 73afeef30f10ba63fac2bc2666d20041f680b997
 success_gate: US_V3_BATCH_RESEARCH_AND_ROADMAP_ALIGNMENT_DECISION_READY
 
 - **預計交付**：本單一次交付(1)004發布前Roadmap Alignment Gate的欄位硬檢查、回歸測試及手工語意判定證據；(2)目標導向Roadmap v3.0及CENTRAL入口順序一致化；(3)一份有新計算/新實驗的2017–2025多年度70/30核心＋衛星×G防禦／再入場配對研究報告，含同成本年度NAV、CAGR、MDD、至少一個新的可重現候選與控制組、資料可信度及候選淘汰判斷。若資料確實阻擋新比較，仍要交可重播的未受阻全期基準和具體阻塞對該比較的量化材料性，不能只交文件、CI或單股補洞。
@@ -59,3 +59,21 @@ native_turn_id: 01a1bcd3-140c-79c0-a780-baa904d16c1d
 native_turn_started_at: 2026-11-08T20:21:52.000Z
 
 原 C_AIStock_11 本機回合 inProgress，含使用者直接輸入 DO。已核發布 HEAD 25ffee7、INPUT／STATE／TASK、前案 Writer 已停止及發布前 v2.2／R2 R3 對齊證據。實際模型及 effort 為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42520308798
+research_executed: true
+decision_gate: US_V3_BATCH_RESEARCH_AND_ROADMAP_ALIGNMENT_DECISION_READY
+validation_result: EXPLORATORY_PROXY_NEGATIVE_CANDIDATE_DECISION
+research_checkpoint_report_blob_sha: de6fe7ceed8791767451b36ab5ff7632a9df2754
+research_checkpoint_metrics_blob_sha: 5c182867e49d65223100cd5f7671ed1f68b2c881
+metrics_sha256: 56cbf101328775ce6da9d327f4c04ccd58ddacd7497e20ffccfa74aae0268a3a
+full_ledgers_sha256: 7d0623741dc6ba234a3a09dccab605abbee6bc96284805dc69e929eb836a5d42
+paired_accounts: 19
+sessions_per_account: 2262
+research_phase: C1
+local_tests: 104_PASS
+
+已交預先登錄之同成本 2017–2025 年度帳戶比較、兩個新候選的負決策、Roadmap v3.0 與發布前草稿檢查。正式 SIP 仍未通過，2026 封存。原 C_AIStock_11 結束本工單，限定恢復授權用畢，後續研究及派工暫停。若再獲授權，優先用第二個可核歷史衛星池驗證 M 配對的樣本依賴。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42520308798)

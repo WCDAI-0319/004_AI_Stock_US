@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-v3-goal-driven-batch-research-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,9 +22,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 73afeef30f10ba63fac2bc2666d20041f680b997
 success_gate: US_V3_BATCH_RESEARCH_AND_ROADMAP_ALIGNMENT_DECISION_READY
 predecessor_task_id: us-2025-xli-odfl-sec-comparable-20261109
 predecessor_status: DECISION_READY
@@ -57,3 +55,21 @@ native_turn_id: 01a1bcd3-140c-79c0-a780-baa904d16c1d
 native_turn_started_at: 2026-11-08T20:21:52.000Z
 
 原 C_AIStock_11 本機回合 inProgress，含使用者直接輸入 DO。已核發布 HEAD 25ffee7、INPUT／STATE／TASK、前案 Writer 已停止及發布前 v2.2／R2 R3 對齊證據。實際模型及 effort 為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42520308798
+research_executed: true
+decision_gate: US_V3_BATCH_RESEARCH_AND_ROADMAP_ALIGNMENT_DECISION_READY
+validation_result: EXPLORATORY_PROXY_NEGATIVE_CANDIDATE_DECISION
+research_checkpoint_report_blob_sha: de6fe7ceed8791767451b36ab5ff7632a9df2754
+research_checkpoint_metrics_blob_sha: 5c182867e49d65223100cd5f7671ed1f68b2c881
+metrics_sha256: 56cbf101328775ce6da9d327f4c04ccd58ddacd7497e20ffccfa74aae0268a3a
+full_ledgers_sha256: 7d0623741dc6ba234a3a09dccab605abbee6bc96284805dc69e929eb836a5d42
+paired_accounts: 19
+sessions_per_account: 2262
+research_phase: C1
+local_tests: 104_PASS
+
+已交預先登錄之同成本 2017–2025 年度帳戶比較、兩個新候選的負決策、Roadmap v3.0 與發布前草稿檢查。正式 SIP 仍未通過，2026 封存。原 C_AIStock_11 結束本工單，限定恢復授權用畢，後續研究及派工暫停。若再獲授權，優先用第二個可核歷史衛星池驗證 M 配對的樣本依賴。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42520308798)

@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-09｜**Roadmap v3.0 C1 批次研究已結案，後續研究與派工暫停。** 本單完成 19 組 2017–2025 配對。原品質 70/30 長抱年化 17.41%，淺防禦 15.92%，分散品質 17.05%。兩個新候選均不晉級。本單限定恢復已結束，正式 SIP 日線仍待驗收，2026 繼續封存。 [報告](../RESULTS/us-v3-goal-driven-batch-research-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-09｜**004 暫停研究及派工。** 依使用者指示，004 等待使用者明確恢復後再啟動後續工作。ODFL 工單已結案、Writer 已停止，URI 尚未派工。既有成果保留，2026 繼續封存。
 
 2026-11-09｜**2025 XLI ODFL 財報補核 DECISION_READY。** ODFL 自由現金流 690.582 百萬美元，初步 M 第 50/72。混合覆蓋由 75/79 升至 76/79，PAYX 仍居首。正式 SIP 日線待驗收，2026 封存。 [報告](../RESULTS/us-2025-xli-odfl-sec-comparable-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
