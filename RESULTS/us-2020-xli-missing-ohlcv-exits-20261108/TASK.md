@@ -1,0 +1,43 @@
+# us-2020-xli-missing-ohlcv-exits-20261108
+
+task_id: us-2020-xli-missing-ohlcv-exits-20261108
+status: PUBLISHED_AWAIT_NATIVE_DO
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+writer_stopped: true
+repo: WCDAI-0319/004_AI_Stock_US
+branch: main
+executor: C_AIStock_11
+writer: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+input_path: CENTRAL/CODEX_INPUT.md
+input_blob_sha: 0ffc4f7b4500eea2b79c6c44d392a507dc3ab602
+state_path: CENTRAL/CODEX_JOB_STATE.md
+report_path: RESULTS/us-2020-xli-missing-ohlcv-exits-20261108/REPORT.md
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+predecessor_task_id: us-m-historical-universe-quality-migration-20261108
+predecessor_status: DECISION_READY
+predecessor_writer_stopped: true
+predecessor_task_blob_sha: b9f3d008daf5108343de4ffa62884ada496eaaea
+predecessor_completion_sha: 51d917ae7cbd9d232578dce1c002710fb3698fc0
+completion_sha: null
+research_budget_twd: 0
+success_gate: 2020_XLI_RAW_PRICE_AND_EXIT_RIGHTS_DECISION_READY
+
+## Mission
+Audit the 8 historical XLI 2020-01-30 securities with missing previous 20 full session *unadjusted* OHLCV and associated exit or merger rights: ARNC, RTN, UTX, FBHS, IR, INFO, NLSN, KSU. Use historical issuer and ticker/CIK identity. This is the single missing source step from the predecessor 55/69 quote+financial proxy coverage; six cohorts still fail formal unadjusted data gate. Read predecessor `RANKINGS.json`, `SOURCES.json` and `REPORT.md` but do not modify them.
+
+## Bounded work packages
+| Work | Owner | Writes | Acceptance |
+|---|---|---|---|
+| Source legality and historical identities | C11 with optional verified read-only helper | New result evidence only | URL, license, PIT clock, symbol/CIK/market, 8-row status |
+| Free genuine historical 20-day unadjusted OHLCV | C11 sole writer | New source manifest + local ignored raw if licensed | Daily coverage, nonadjusted vs adjusted, close/volume, 2020/1/30 eligibility, evidence or explicit no-legal-source |
+| Corporate actions/exit claims | C11 sole writer | New task events only | SEC dated 8-K/8937/cash-stock rights, missing tagged UNKNOWN, no future ticker substitution |
+| Audit decision and next scientific gate | C11 coordinator | New TASK/REPORT/DESIGN and exact tests | Honest 55/69 revision, what changes old M rank, whether formal gate passes, one smallest next step |
+
+No historical full-wallet 2017-2025 model optimization, no rerun G/CFTC, no upgrade M or automatic new dispatch. 2026 SEALED, 002/003 unchanged, no payment, broker login, real orders, leverage, short or Champion/Freeze/LIVE. Input fixed after publication. Actual C11 native thread user `do job` is required, after which C11 saves accepted SHA and native evidence to STATE+TASK before substantive work. Close only with a verifiable report and STOPPED Writer.
