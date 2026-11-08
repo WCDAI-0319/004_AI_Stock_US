@@ -1,10 +1,10 @@
 # us-c1-second-pit-satellite-pool-m-crosscohort-20261109
 
 task_id: us-c1-second-pit-satellite-pool-m-crosscohort-20261109
-status: RUNNING
+status: DECISION_READY_SOURCE_LIMITED
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -25,7 +25,7 @@ predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
 predecessor_task_blob_sha: c65254f642dbf88f519a9108040412b16495ac8a
 predecessor_completion_sha: 73afeef30f10ba63fac2bc2666d20041f680b997
-completion_sha: null
+completion_sha: f9813b24bd97d8a7e9791f387bf872eb0fe001a3
 success_gate: US_C1_SECOND_PIT_COHORT_M_MATCHED_PERFORMANCE_DECISION_READY
 
 - **預計交付**：同一工單完成 2020/01/30 當時已披露 XLK 半導體／XLI 工業／XLU 公用事業「第二歷史衛星母體」與原 2016 固定九檔，在共同合法可比較的多年度區間（優先 2020/01/31–2025/12/31；不足部分必須標示起訖及覆蓋）的 M 選股跨池配對績效。以同一 USD100,000、核心70%/衛星30%、同費率/交易/日曆及可知公司行動計算，交出原 M 與第二池 M、同池等權、同池流動性/產業ETF 對照的逐年 NAV/報酬、CAGR、MDD、成本/換手、現金/集中度與相對差；另列跨池選股、ETF替代、存活者/權息缺口敏感度，以及「M增量能否跨母體成立」可核PASS/FAIL/資料受限決策。禁止只交單股排名/coverage/財報補洞；若完整跨池報酬被已證缺口阻擋，必須用可用的足夠長合法配對樣本給出量化結果，逐項量化缺口影響是否足以翻轉跨池結論，未達推論資格則明確NO-GO。
@@ -53,3 +53,23 @@ native_turn_started_at: 2026-11-08T20:51:37.000Z
 native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
 
 原 C_AIStock_11 本機回合 inProgress，收到指定本工單的 Do job。已核對發布 HEAD e71c7d2、INPUT／STATE／TASK、Roadmap v3.0 C1 及前案 Writer 已停止。實際模型與 effort 為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42523071430
+research_executed: true
+decision_gate: US_C1_SECOND_PIT_COHORT_M_MATCHED_PERFORMANCE_DECISION_READY
+validation_result: RETROSPECTIVE_CONDITIONAL
+full_cohort_decision: C1_CROSSPOOL_UNIDENTIFIABLE_NO_GO
+M_advance_to_C2: NO
+research_checkpoint_report_blob_sha: 865455fd5741d08795854cc3c8d934bee853ecf5
+research_checkpoint_metrics_blob_sha: f842ef9780c18917a9862bf011e35e409f9b6b54
+metrics_sha256: f030d2d6b2d49ac1089d17e7770a123885375563e00c6fbd44a0f318681c999b
+local_ledger_sha256: 171e581468f1e96f62444e8a114ae78880f02bed15b59501a604b9d0d5e10c8a
+matched_accounts: 30
+sessions_per_account: 1488
+proxy_2020_cohort: 101_OF_111
+local_tests: 110_PASS
+
+2020 子池 M 年化 16.78%，高於同池等權與流動性。原九檔 M 同窗 17.70%，排除 GE／EXC 後降至 15.94%，跨池差翻轉。完整 111 檔未能驗收益與退出權益，保留 C1 NO-GO。原 C_AIStock_11 結束本工單，限定恢復授權用畢，後續研究及派工暫停。若再獲授權，優先驗可核權益及成交證據的完整歷史衛星母體。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42523071430)
