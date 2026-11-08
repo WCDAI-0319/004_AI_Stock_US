@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-2020-xli-missing-ohlcv-exits-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 0ffc4f7b4500eea2b79c6c44d392a507dc3ab602
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 0ffc4f7b4500eea2b79c6c44d392a507dc3ab602
 task_path: RESULTS/us-2020-xli-missing-ohlcv-exits-20261108/TASK.md
 report_path: RESULTS/us-2020-xli-missing-ohlcv-exits-20261108/REPORT.md
 work_class: L3
@@ -45,3 +45,10 @@ automatic_routing_enabled: false
 no_paid_no_live_no_short_no_leverage_no_crossrepo: true
 
 本工單僅GitHub已發布、尚未原生執行；等使用者原C_AIStock_11 Codex對話 `do job`，C11核新的INPUT blob與TASK，取得真native receipt後同步RUNNING。查八檔的合法免費未調整20日OHLCV/權益，只交來源範圍決策，不跑全期績效、不自動升策略。前案成果、CFTC負例保持不變。
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb98-5c73-7af3-8667-f6b87a32eae4
+native_turn_started_at: 2026-11-08T14:38:07+00:00
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+原 C_AIStock_11 已於宿主接到 Do job。read_thread 核實此本機回合 inProgress，並核對發布提交 2d241c7、INPUT blob、原 TASK 與前案已停止 Writer。實際模型與 effort 為 UNKNOWN。

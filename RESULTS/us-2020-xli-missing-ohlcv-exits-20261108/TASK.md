@@ -1,10 +1,10 @@
 # us-2020-xli-missing-ohlcv-exits-20261108
 
 task_id: us-2020-xli-missing-ohlcv-exits-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -41,3 +41,12 @@ Audit the 8 historical XLI 2020-01-30 securities with missing previous 20 full s
 | Audit decision and next scientific gate | C11 coordinator | New TASK/REPORT/DESIGN and exact tests | Honest 55/69 revision, what changes old M rank, whether formal gate passes, one smallest next step |
 
 No historical full-wallet 2017-2025 model optimization, no rerun G/CFTC, no upgrade M or automatic new dispatch. 2026 SEALED, 002/003 unchanged, no payment, broker login, real orders, leverage, short or Champion/Freeze/LIVE. Input fixed after publication. Actual C11 native thread user `do job` is required, after which C11 saves accepted SHA and native evidence to STATE+TASK before substantive work. Close only with a verifiable report and STOPPED Writer.
+
+accepted_input_blob_sha: 0ffc4f7b4500eea2b79c6c44d392a507dc3ab602
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb98-5c73-7af3-8667-f6b87a32eae4
+native_turn_started_at: 2026-11-08T14:38:07+00:00
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+原 C_AIStock_11 已於宿主接到 Do job。read_thread 核實此本機回合 inProgress，並核對發布提交 2d241c7、INPUT blob、原 TASK 與前案已停止 Writer。實際模型與 effort 為 UNKNOWN。
