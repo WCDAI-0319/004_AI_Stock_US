@@ -1,7 +1,7 @@
 # us-c1-quality-semiconductor-riskbudget-batch-20261109
 
 task_id: us-c1-quality-semiconductor-riskbudget-batch-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -9,7 +9,7 @@ native_turn_id: 01a1bd83-5fc9-7320-8f7c-5059dbb27632
 native_started_utc: 2026-11-08T23:34:26.000Z
 native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
 accepted_input_blob_sha: b50447a56c0d6e6f7e0e013bc0b47abd356a99cd
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -34,7 +34,7 @@ predecessor_completion_sha: 7b51e0fad54a6555f3c34da7f6f5f4ef57b4795f
 predecessor_task_blob_sha: f2bd12fc2dbf24b703b6c98be6eedbf1a1ea92d2
 research_budget_twd: 0
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-completion_sha: null
+completion_sha: 050317e55e4e7d0e66e420c34e64e2ed4be219ed
 success_gate: US_C1_NEW_THESIS_QUALITY_CHIP_G_RISKBUDGET_MULTYEAR_DECISION_READY
 
 - **預計交付**：本張同單收斂原M111完整母體/G減碼順序/I固定20日/G BIL-SHY停泊已淘汰結論，按同commit預先凍結的三個經濟機制（M品質因子QUAL、M半導體產業SOXX、G根據2016已完成交易日設定的衛星固定逆波動率風險預算）與E/F交互，在2017–2025 USD100000不間斷70%QQQ/30%衛星同成本帳本交全年度NAV/報酬、CAGR、MDD、費用、換手、總曝險/集中與反彈、Beta/因子歸因、0/10/25bps敏感度、各臂KEEP/REJECT/SOURCE_LIMITED及Pareto、目前最強可信基準。QUAL/SOXX需核2016以前ETF真身份、當期規則、合法價量/股息；資料若受限仍交可算A/A2/D多年配對及材料性限制/明確No-Go，不得只補coverage、改文檔或重跑舊負例。
@@ -61,3 +61,25 @@ success_gate: US_C1_NEW_THESIS_QUALITY_CHIP_G_RISKBUDGET_MULTYEAR_DECISION_READY
 ## 原生受理回執
 
 宿主讀回原 C_AIStock_11 的本回合 inProgress。已核發布 HEAD、INPUT／STATE／TASK／DESIGN 及前案 Writer 停止。原發布文字保留作歷史，實際模型與 effort 為 UNKNOWN。
+
+## 結案與驗收
+
+ci: SUCCESS
+research_executed: true
+decision_gate: REJECT_C1_ETF_MECHANISM
+mechanism_qual: REJECT
+mechanism_soxx: REJECT_ADVANCEMENT_RETAIN_RETROSPECTIVE_RISK_COMPARATOR
+mechanism_fixed_inverse_vol: REJECT
+interaction_e: REJECT
+interaction_f: REJECT
+research_evidence_class: EXPLORATORY_PROXY_AND_RETROSPECTIVE_CONDITIONAL
+report_blob_sha: 5dfc1bf37f79b59d0bc38e16874d0adbf4f5e813
+metrics_blob_sha: 5b42b48a8ac66361b10e949e2c49ed9924c4d1f7
+sources_blob_sha: 439b2ed7af818b3b5ad1fbdcf34cb849c6469328
+metrics_sha256: 0b5ae7170a9ce52f547558cbb391c8ba7778fa9c1588d8be2c948c2eac5c6c8b
+local_ledger_sha256: b3b26d674f2429f48cfeeeccad2f781b8f36a27351ffcc024035298745deb480
+ci_head_sha: 050317e55e4e7d0e66e420c34e64e2ed4be219ed
+ci_run_id: 42536794198
+local_tests: 127_PASS
+
+27 組各 2,262 日。QUAL、固定逆波動及 E/F 未改善同資本對照。SOXX C 年化 22.43%、最大回撤 −38.39%，為本批最高報酬，但風險調整後不晉級，保留作事後產業曝險對照。保留 QQQ 與原 70/30 長抱作可信基準。正式 SIP、實際券商入帳及完整日別穿透待核。C11 本工單 Writer 停止，004 C1 仍由總管接續。2026 封存。

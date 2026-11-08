@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-quality-semiconductor-riskbudget-batch-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -28,9 +28,24 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 050317e55e4e7d0e66e420c34e64e2ed4be219ed
+ci: SUCCESS
+research_executed: true
+decision_gate: REJECT_C1_ETF_MECHANISM
+mechanism_qual: REJECT
+mechanism_soxx: REJECT_ADVANCEMENT_RETAIN_RETROSPECTIVE_RISK_COMPARATOR
+mechanism_fixed_inverse_vol: REJECT
+interaction_e: REJECT
+interaction_f: REJECT
+research_evidence_class: EXPLORATORY_PROXY_AND_RETROSPECTIVE_CONDITIONAL
+report_blob_sha: 5dfc1bf37f79b59d0bc38e16874d0adbf4f5e813
+metrics_blob_sha: 5b42b48a8ac66361b10e949e2c49ed9924c4d1f7
+sources_blob_sha: 439b2ed7af818b3b5ad1fbdcf34cb849c6469328
+metrics_sha256: 0b5ae7170a9ce52f547558cbb391c8ba7778fa9c1588d8be2c948c2eac5c6c8b
+local_ledger_sha256: b3b26d674f2429f48cfeeeccad2f781b8f36a27351ffcc024035298745deb480
+ci_head_sha: 050317e55e4e7d0e66e420c34e64e2ed4be219ed
+ci_run_id: 42536794198
+local_tests: 127_PASS
 success_gate: US_C1_NEW_THESIS_QUALITY_CHIP_G_RISKBUDGET_MULTYEAR_DECISION_READY
 predecessor_task_id: us-c1-g-defensive-parking-carry-matched-20261109
 predecessor_status: DECISION_READY_NEGATIVE
@@ -59,4 +74,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-原 C11 已原生受理。本工單單一 Writer，2017–2025，2026 封存。
+27 組各 2,262 日。QUAL、固定逆波動及 E/F 未改善同資本對照。SOXX C 年化 22.43%、最大回撤 −38.39%，為本批最高報酬，但風險調整後不晉級，保留作事後產業曝險對照。保留 QQQ 與原 70/30 長抱作可信基準。正式 SIP、實際券商入帳及完整日別穿透待核。C11 本工單 Writer 停止，004 C1 仍由總管接續。2026 封存。
