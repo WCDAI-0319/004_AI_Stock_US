@@ -1,46 +1,39 @@
 # Codex Job State
 
-task_id: us-gim-70130-decision-checkpoint-20261108
-status: DECISION_READY
-publication_status: NATIVE_ACCEPTED
+task_id: us-gim-cross-sector-blind-audit-20261108
+status: BLOCKED_NATIVE
+publication_status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
-executor: C_AIStock_11
-writer: C_AIStock_11
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
 writer_stopped: true
-native_codex_started: true
+native_codex_started: false
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: bc7ee5f88ae918314ef5651a4520a856c1e3bcb9
-accepted_input_blob_sha: bc7ee5f88ae918314ef5651a4520a856c1e3bcb9
-task_path: RESULTS/us-gim-70130-decision-checkpoint-20261108/TASK.md
-report_path: RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md
+input_blob_sha: 31ac65d876f9a2903d86b389e5a768cde9f1d17d
+accepted_input_blob_sha: null
+task_path: RESULTS/us-gim-cross-sector-blind-audit-20261108/TASK.md
+report_path: RESULTS/us-gim-cross-sector-blind-audit-20261108/REPORT.md
 work_class: L3
 requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-success_gate: GIM_EVENT_TO_ALLOCATION_DECISION_READY
-completion_sha: 8ee23f9e9141ca7f099a30fdb3fa3588b9ceea02
-gim_event_decision_replay_executed: true
-gim_oos_alpha_certified: false
-gim_decision_checkpoint_ready: true
-ci: SEE_GITHUB_ACTIONS_FOR_PUBLISHED_COMMIT
-next_native_action: Decision checkpoint reached. Further full-universe claims require data admission; next research scope is recorded in REPORT.md.
-
-predecessor_task_id: us-cb-dual-sleeve-factorial-20261108
-predecessor_status: RESEARCH_CHECKPOINT
-predecessor_writer_stopped: true
-predecessor_native_codex_started: true
-predecessor_input_blob_sha: a296882254582bc2e2e3009aac86771c792f70ca
-predecessor_report_blob_sha: 32d0ddbcee44b32820b47a262896141c7bae156e
-predecessor_checkpoint_at: 2026-11-08T02:53:27Z
-predecessor_research_evidence_grade: PARTIAL_EVIDENCE
-predecessor_completion_sha: null
-
-user_approval: 2026-11-08_OK_DISPATCH_TO_NEXT_DECISION_POINT
-architecture: ONLY_G_I_M_DECISION_MODULES_ALLOCATION_TRADING_ARE_DOWNSTREAM_COMPUTATION
+success_gate: GIM_CROSS_SECTOR_INCREMENTAL_VALUE_DECISION_READY
+completion_sha: null
+native_thread_id: UNKNOWN_FOR_THIS_TASK
+native_turn_id: UNKNOWN_FOR_THIS_TASK
+ci: NOT_RUN
+research_evidence_grade: NOT_STARTED
+gim_cross_sector_research_executed: false
+gim_cross_sector_alpha_established: false
+research_budget_twd: 0
+user_approval: 2026-11-08_GO_NEXT_AFTER_GIM_DECISION_READY
+architecture: ONLY_G_I_M_DECISION_MODULES_ALLOCATION_TRADING_DOWNSTREAM
 G: MARKET_RISK_TOTAL_EXPOSURE_DEFENSE_REENTRY
-I: ISSUER_INDUSTRY_NEWS_EVENT_POLICY_INFORMATION
+I: ISSUER_INDUSTRY_EVENTS_PIT_AND_REVIEW
 M: FUNDAMENTAL_QUALITY_AND_VALUATION
 normal_sleeves: CORE_ETF_70_SATELLITE_GROWTH_30
 research_capital_usd: 100000
@@ -48,18 +41,26 @@ research_span: 2017-2025
 warmup: 2016
 holdout: 2026_SEALED
 aspirational_net_cagr_goal: STRICTLY_GREATER_THAN_50_PERCENT
-research_budget_twd: 0
 no_live_no_payment_no_leverage_no_shorting: true
 
-原 C_AIStock_11 同一原生執行緒完成窄池 GIM 決策研究。可驗證資訊進入配置、模擬委託與帳務，整體增量報酬仍待盲樣本。2026 封存與原 INPUT 維持。
+predecessor_task_id: us-gim-70130-decision-checkpoint-20261108
+predecessor_status: DECISION_READY
+predecessor_completion_sha: 8ee23f9e9141ca7f099a30fdb3fa3588b9ceea02
+predecessor_native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+predecessor_latest_verified_native_turn_id: 01a1b971-8be7-7093-98f5-7f882f66104f
+predecessor_report_blob_sha: 67453af1147b2add28f3ec5e45149d746da3d80b
+predecessor_writer_stopped: true
+predecessor_decision: DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED
 
+native_reuse_decision: REUSE_PRIOR_C_AISTOCK_11_PREFERRED_BUT_HOST_NOT_VERIFIED
+native_reuse_basis: PREDECESSOR_DONE_WRITER_STOPPED_THREAD_ID_KNOWN
+native_observed_config_compatible: UNKNOWN
+native_agent_idle_and_mapping_compatible: UNKNOWN
+native_followup_tool_available: false
+native_spawn_tool_available: false
+automatic_routing_enabled: false
+spawn_reason: NONE_NO_BLIND_SPAWN
+next_native_action: HOST_ONLY_REUSE_OR_EXPLICITLY_ADMIT_C_AISTOCK_11_WITH_NATIVE_RECEIPT
+native_blocker: GITHUB_CONTENTS_COMMIT_NOT_NATIVE_CODEX_FOLLOWUP_AND_HOST_ADAPTER_NOT_AVAILABLE_IN_CURRENT_TOOL_SESSION
 
-research_checkpoint_report_blob_sha: 67453af1147b2add28f3ec5e45149d746da3d80b
-
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a1b952-5280-7ef3-b7f7-55202b49a130
-native_turn_started_at: 2026-11-08T04:02:22Z
-
-latest_verified_native_turn_id: 01a1b971-8be7-7093-98f5-7f882f66104f
-
-本輪結論為 DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED。詳見同一工單報告。
+本STATE僅記錄使用者明確批准下個實質研究點，已將新工單發布到main並指向新INPUT。**尚無原生Codex接受或執行回執**，不得稱為RUNNING或已分派Agent。回到宿主採同一舊thread原生受理時，fresh核新INPUT的blob與TASK/STATE，填真實日期、thread、turn、accepted SHA及觀測model/effort。前案已完成內容僅以原TASK/REPORT及以上predecessor字段引用，不重寫歷史。
