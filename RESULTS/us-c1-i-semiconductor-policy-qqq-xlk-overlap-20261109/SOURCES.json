@@ -1,0 +1,140 @@
+{
+  "accepted_input_blob": "2206288b94ffb9d20faab75552bcafbeb741947a",
+  "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+  "archived_ledger_sha256": "781165ac0b0a680e5da7d94d141940af199cbe66868dae727aac158c28248e55",
+  "archived_metrics_sha256": "e21d71ae1ae3fb16c9640d3a21bc2520f3032741d788eb822e4b03f053b78d75",
+  "archived_sources_sha256": "86c6ee7aae32d7e9760b567e35037af7a95c4bd73533b22b79360d8b67394c13",
+  "bank_calendar_sha256": {
+    "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+    "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+    "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+    "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+    "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+    "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+    "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+    "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+    "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+  },
+  "checked_on": "2026-11-09 Asia/Taipei",
+  "data_cost_twd": 0,
+  "design_blob": "1ef290568279b680911b36a7d68a63c216c46d0f",
+  "events": [
+    {
+      "action": "TRIGGER",
+      "evidence": "EDGAR acceptance; Aug 26 government notification was private.",
+      "expected_session": "2022-09-01",
+      "id": "A100_H100",
+      "minute_et": "17:00:22",
+      "published_et": "2022-08-31",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/0001045810-22-000146-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm"
+      ]
+    },
+    {
+      "action": "TRIGGER",
+      "evidence": "Official release, unknown minute. Monday is a shared ETF trading session.",
+      "expected_session": "2022-10-10",
+      "id": "BIS_2022",
+      "minute_et": null,
+      "published_et": "2022-10-07",
+      "urls": [
+        "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
+      ]
+    },
+    {
+      "action": "TRIGGER",
+      "evidence": "New chip thresholds and anti-circumvention controls. Announcement precedes effectiveness.",
+      "expected_session": "2023-10-18",
+      "id": "BIS_2023",
+      "minute_et": null,
+      "published_et": "2023-10-17",
+      "urls": [
+        "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-semiconductor-manufacturing-equipment"
+      ]
+    },
+    {
+      "action": "MONITOR",
+      "evidence": "Existing IC notification applicability and manufacturing-component licensing clarified; no separately identified new advanced-chip restriction under the frozen rule.",
+      "expected_session": "2024-04-05",
+      "id": "BIS_2024_CLARIFICATION",
+      "minute_et": null,
+      "published_et": "2024-04-04",
+      "urls": [
+        "https://www.bis.gov/press-release/commerce-releases-clarifications-export-control-rules-restrict-prcs-access-advanced-computing"
+      ]
+    },
+    {
+      "action": "TRIGGER",
+      "evidence": "00637 expressly records Jan 10 public inspection. The final 00636 PDF separately carries Jan 13 08:45 filing and Jan 15 publication. Jan 10 clock minute is unknown; delay sensitivity evaluates Jan 14 execution as if only Jan 13 were usable.",
+      "expected_session": "2025-01-13",
+      "id": "AI_DIFFUSION",
+      "minute_et": null,
+      "published_et": "2025-01-10",
+      "urls": [
+        "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00637.pdf",
+        "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00636.pdf"
+      ]
+    },
+    {
+      "action": "TRIGGER",
+      "evidence": "EDGAR acceptance, not the private Apr 9 notice. New H20 licensing.",
+      "expected_session": "2025-04-16",
+      "id": "H20",
+      "minute_et": "17:22:59",
+      "published_et": "2025-04-15",
+      "urls": [
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/0001045810-25-000082-index.htm",
+        "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm"
+      ]
+    },
+    {
+      "action": "CLOSE",
+      "evidence": "Non-enforcement applies only to Diffusion; H20 independently retains its original 20-session study window.",
+      "expected_session": "2025-05-14",
+      "id": "AI_DIFFUSION",
+      "minute_et": null,
+      "published_et": "2025-05-13",
+      "urls": [
+        "https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens"
+      ]
+    }
+  ],
+  "evidence_class": "EXPLORATORY_PROXY",
+  "holdout": "2026_SEALED",
+  "market_basis": "Archived adjusted Stooq opening/close proxies. Raw SIP, separate dividend postings and actual broker fills not certified.",
+  "negative_controls": [
+    "CEG PJM capacity auction",
+    "CEG Calpine acquisition",
+    "ordinary NVIDIA earnings"
+  ],
+  "preregistration_commit": "1bd338292928d823a6e49e494c8e91107f5b66a8",
+  "prior_official_raw_receipts": {
+    "CIK0001045810.json": {
+      "sha256": "db787ea656392c0442099ee6498a978e5b0bfba2c14e47a68dda393ddaff0375",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    "bis-rescission.html": {
+      "sha256": "d7f0ef153cd57bab21a5497a71fb7c434744cb2998ea6a8b9250626d02eb8dc8",
+      "url": "https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens"
+    },
+    "ceg-calpine.html": {
+      "sha256": "69bf1ac15ee02be6e391581846586e7cb5d4e244206b4cc2c2a0babf14dd70f6",
+      "url": "https://www.constellationenergy.com/news/2025/constellation-to-acquire-calpine-creates-americas-leading-producer-of-clean-and-reliable-energy-to-meet-growing-demand-for-customers-and-communities.html"
+    },
+    "fr-ai-diffusion.pdf": {
+      "sha256": "0ec0f7fc1016b9654ea0559819e821d1baee1814efe1e0048a10d5df9230f86c",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00636.pdf"
+    },
+    "fr-correction.pdf": {
+      "sha256": "1f2af5255a825d0a436a76e60c21371c7b6417c52287d4e8b1ba2c23724404e0",
+      "url": "https://public-inspection.federalregister.gov/2025-00637.pdf"
+    },
+    "nvda-earnings.html": {
+      "sha256": "94df3a84a6711e03c3a321384690af405f739f4e137156ab607b8085040a7d26",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025"
+    }
+  },
+  "sensitivity": "One additional market session for every action, then same 20-session duration. No same-day lookahead.",
+  "task_id": "us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109"
+}
