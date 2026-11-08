@@ -1,0 +1,79 @@
+{
+  "cik": "0000052988",
+  "current_cfo_status": "CONTINUING_CFO_UNKNOWN",
+  "current_margin_status": "FCF_MARGIN_UNKNOWN",
+  "cutoff_utc": "2025-11-28T14:30:00+00:00",
+  "fy2025_sensitivity_only": {
+    "cfo_usd_thousands_bounds": [
+      686678,
+      686778
+    ],
+    "fcf_usd_thousands_bounds": [
+      607446,
+      607546
+    ],
+    "margin_bounds": [
+      "0.05049517518312674468026563738",
+      "0.05050348788502668751381467147"
+    ]
+  },
+  "gate": "J_CONTINUING_FCF_SCOPE_DECISION_READY",
+  "published_baseline_parity": {
+    "2020": {
+      "coverage": [
+        69,
+        69
+      ],
+      "j_fcf_usd": -502413000,
+      "sha256": "8790a400d57945943151ffef3db08d07f4c1dd24718c555ac3ca40866e7ad494"
+    },
+    "2025": {
+      "coverage": [
+        75,
+        79
+      ],
+      "j_ranked": false,
+      "leader": "PAYX",
+      "sha256": "d980af36ed162284bdc0120503b3b8276b322ad5fd691243398e98c4d440fe2e",
+      "top_five": [
+        "PAYX",
+        "UBER",
+        "TDG",
+        "GE",
+        "ROL"
+      ]
+    }
+  },
+  "status": "DECISION_READY_LIMITED",
+  "years": {
+    "2024": {
+      "consolidated_capex_usd_thousands": 121114,
+      "consolidated_cfo_usd_thousands": 1054673,
+      "consolidated_fcf_usd_thousands": 933559,
+      "continuing_capex_usd_thousands": 108047,
+      "continuing_cfo_usd_thousands": 825728,
+      "continuing_fcf_margin": "0.06240193737190722046135181460",
+      "continuing_fcf_usd_thousands": 717681,
+      "continuing_revenue_usd_thousands": 11500941,
+      "implied_discontinued_cfo_usd_thousands": 228945,
+      "period": [
+        "2023-09-30",
+        "2024-09-27"
+      ]
+    },
+    "2025": {
+      "consolidated_capex_usd_thousands": 79232,
+      "consolidated_cfo_usd_thousands": 686704,
+      "consolidated_fcf_usd_thousands": 607472,
+      "continuing_capex_usd_thousands": 79232,
+      "continuing_cfo_usd_thousands": null,
+      "continuing_fcf_margin": null,
+      "continuing_fcf_usd_thousands": null,
+      "continuing_revenue_usd_thousands": 12029783,
+      "period": [
+        "2024-09-28",
+        "2025-09-26"
+      ]
+    }
+  }
+}

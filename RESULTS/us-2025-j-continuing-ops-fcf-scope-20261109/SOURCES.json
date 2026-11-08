@@ -1,0 +1,103 @@
+{
+  "cutoff_utc": "2025-11-28T14:30:00Z",
+  "accepted_input_blob": "2f6d636e88c07b17e4f97d0dc7bb85fea03469bf",
+  "unit": "USD thousands; CAPEX as positive cash outflow",
+  "sec_10k": {
+    "cik": "0000052988",
+    "currency": "USD",
+    "accession": "0001628280-25-053316",
+    "available_at_or_before_utc": "2025-11-20T12:03:08Z",
+    "url": "https://www.sec.gov/Archives/edgar/data/52988/000162828025053316/jec-20250926.htm",
+    "filing_index": "https://www.sec.gov/Archives/edgar/data/52988/000162828025053316/0001628280-25-053316-index.html",
+    "sections": [
+      "Item 7, Liquidity and Capital Resources: CFO and rounded continuing CFO decline",
+      "F-3 consolidated statements of earnings, continuing revenue",
+      "F-8 consolidated statements of cash flows, consolidated CFO, investing and financing",
+      "Note 14, F-48–49, selected discontinued cash-flow components"
+    ],
+    "fy2025_continuing_cfo_decline_rounded": 139000,
+    "decline_rounding_increment": 100,
+    "years": {
+      "2024": {
+        "period": [
+          "2023-09-30",
+          "2024-09-27"
+        ],
+        "continuing_revenue": 11500941,
+        "consolidated_cfo": 1054673,
+        "consolidated_capex": 121114,
+        "discontinued_capex": 13067,
+        "asset_disposals_investing": 6187,
+        "spin_distribution_financing": -495307,
+        "discontinued_depreciation": 16245,
+        "discontinued_amortization": 56839,
+        "discontinued_deferred_taxes": -106424
+      },
+      "2025": {
+        "period": [
+          "2024-09-28",
+          "2025-09-26"
+        ],
+        "continuing_revenue": 12029783,
+        "consolidated_cfo": 686704,
+        "consolidated_capex": 79232,
+        "discontinued_capex": 0,
+        "asset_disposals_investing": 2332,
+        "spin_distribution_financing": 70000,
+        "discontinued_depreciation": 0,
+        "discontinued_amortization": 0,
+        "discontinued_deferred_taxes": 4235
+      }
+    },
+    "extracted_instance_check": "Same accession extracted XBRL XML. Web viewer does not support text/xml. Direct fetch returned HTTP 403."
+  },
+  "fy2024_issuer_bridge": {
+    "cik": "0000052988",
+    "currency": "USD",
+    "period": [
+      "2023-09-30",
+      "2024-09-27"
+    ],
+    "available_at_or_before_utc": "2025-08-31T23:59:59Z",
+    "date_basis": "August 2025 deck, month-end used as conservative availability bound",
+    "url": "https://s205.q4cdn.com/384284279/files/doc_presentation/2025/08/Jacobs-Investor-Presentation-August-2025.pdf",
+    "location": "Slide 47, Reconciliation of Free Cash Flow from Continuing Operations",
+    "continuing_cfo": 825728,
+    "continuing_capex": 108047,
+    "continuing_fcf": 717681,
+    "corroboration": "https://s205.q4cdn.com/384284279/files/doc_presentations/2025/Nov/26/Jacobs-Investor-Presentation-November-2025.pdf"
+  },
+  "fy2025_issuer_conflict": {
+    "date": "2025-11-20",
+    "url": "https://www.sec.gov/Archives/edgar/data/52988/000162828025053313/jfy2025q4earningsrelease.htm",
+    "slides": "https://s205.q4cdn.com/384284279/files/doc_financials/2025/q4/Q4-FY2025-Earnings-Presentation.pdf",
+    "years": {
+      "2024": {
+        "cfo": 1054673,
+        "capex": 121114,
+        "fcf": 933559
+      },
+      "2025": {
+        "cfo": 686704,
+        "capex": 79232,
+        "fcf": 607472
+      }
+    },
+    "finding": "Continuing label in definition; annual reconciliation matches the consolidated table for both years. No exact FY2025 continuing bridge admitted."
+  },
+  "companyfacts_check": {
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000052988.json",
+    "snapshot_sha256": "f4d6183a3c6bfbb1d47ce5ee74c8ea91057fb3bf4e7ca8c5525ce2365509cf89",
+    "finding": "Existing snapshot lacks FY2024/FY2025 facts for NetCashProvidedByUsedInOperatingActivitiesContinuingOperations. Entity-level CompanyFacts alone does not exclude dimensional disclosures."
+  },
+  "baseline": {
+    "2020": {
+      "path": "RESULTS/us-2020-xli-six-sec-m-comparables-20261109/AUDIT.json",
+      "sha256": "8790a400d57945943151ffef3db08d07f4c1dd24718c555ac3ca40866e7ad494"
+    },
+    "2025": {
+      "path": "RESULTS/us-m-sec-extractor-second-snapshot-20261109/AUDIT.json",
+      "sha256": "d980af36ed162284bdc0120503b3b8276b322ad5fd691243398e98c4d440fe2e"
+    }
+  }
+}
