@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-08｜**架構更正：004只設G/I/M三個決策模組。** Allocation/Trading是GIM的下游配置/委託計算，不新增第四/第五層，不獨立選股、不產生擇時投資訊號。G市場總曝險、I個股重大資訊、M基本面品質；先做GIM事件與風險判斷，再計70/30權重及交易可行性。已同步 [Roadmap v2.2](../RESEARCH_ROADMAP.md)、[SPEC](SPEC.md)、[GIM候選](../MODEL/CANDIDATES/US_GIMA_INFORMATION_FIRST_V0.1.md)。只是研究定義更正，未啟動新原生Codex、未定版或交易。
+
 2026-11-08｜使用者新增 **G/I/M/Allocation決策責任**：G＝市場整體曝險/防禦/恢復，I＝公司與產業重大資訊事件（政策、選舉、資料中心投資等）及ETF間接曝險，M＝逐股基本面品質，Allocation＝70%核心ETF/30%衛星配置與跨層限制，另設Trading控制價格進出。研究重點改成**事件真正進入持倉建議**（首次可得時間→確認/預期→事件關聯→限額→覆核），不僅新聞摘要；個股I事件不能以單一標題強迫全市場Red。 [Roadmap v2.1](../RESEARCH_ROADMAP.md) · [GIMA設計候選](../MODEL/CANDIDATES/US_GIMA_INFORMATION_FIRST_V0.1.md)。這是設計研究、非回測完成/正式採納，舊原生Codex RESEARCH_CHECKPOINT與2026封存均不變。
 
 2026-11-08｜**最新版004 Roadmap已重新定義**：正常配置70%長期核心ETF＋30%成長衛星，由004提名／使用者核准；不強制每日交易，重大風險採多訊號主動防禦及退場／重新進場。**2017–2025連續可交易、扣費後CAGR嚴格>50%列為研究高目標，而非已達成績效或保證**，不得犧牲PIT/OOS/成本真實性、無借款無放空、2026封存。短線B高頻ETF輪動及全市場Top5×30不再為主線前置；優先R2/R3同池防禦與再進場研究，再驗衛星成長貢獻。詳見 [現行Roadmap](../RESEARCH_ROADMAP.md)與 [SPEC](SPEC.md)。此次只更新研究方向，現行Codex研究checkpoint保留、未原生派新工單、未採納Champion/LIVE。
