@@ -1,10 +1,10 @@
 # us-2025-xli-odfl-sec-comparable-20261109
 
 task_id: us-2025-xli-odfl-sec-comparable-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -40,3 +40,12 @@ At 2025-11-28 XLI PIT snapshot, audit ONLY ODFL CIK 0000878927 SEC contemporaneo
 | 4 Tests/decision | New REPORT/DESIGN/SOURCES/test and completed STATE/TASK | Source hash, old 2020 and 2025 J parity, CI status, next one decision |
 
 No full-wallet backtest, no prior J investigation repeat, no CTA source re-download or old SIP/QuantConnect/Alpaca repeat, no G/CFTC research, no market 2026 data, no fees or trading, no changes to 002/003 or Champion/FREEZE/LIVE. Existing 2025 rank is already historically exposed. User must start native original C11 thread with do job; this GitHub publication is not Codex admission. Requested L3 SOL_HIGH does not prove observed runtime.
+
+accepted_input_blob_sha: 25083e916e23fb42ccc346984864a9498aeac2e4
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bc82-15b0-70f2-8fa9-4de5fb509872
+native_turn_started_at: 2026-11-08T18:53:24.000Z
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+原 C_AIStock_11 本機回合 inProgress，已核對發布 HEAD 89a2b65、INPUT、STATE、TASK 及前案 Writer 結束證據。實際模型與 effort 仍為 UNKNOWN。

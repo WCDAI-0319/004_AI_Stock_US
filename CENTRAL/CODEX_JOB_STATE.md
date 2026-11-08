@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-2025-xli-odfl-sec-comparable-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 25083e916e23fb42ccc346984864a9498aeac2e4
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 25083e916e23fb42ccc346984864a9498aeac2e4
 task_path: RESULTS/us-2025-xli-odfl-sec-comparable-20261109/TASK.md
 report_path: RESULTS/us-2025-xli-odfl-sec-comparable-20261109/REPORT.md
 work_class: L3
@@ -52,4 +52,9 @@ normal_budget: CORE_ETF_70_SATELLITE_30
 automatic_routing_enabled: false
 no_paid_no_live_no_short_no_leverage_no_crossrepo_no_model_adoption: true
 
-GitHub新工單已發布但未原生受理。使用者到原 C11 Codex thread 輸入do job，C11讀HEAD及本INPUT SHA/STATE/TASK，保存真native receipt並同步RUNNING後才做ODFL 2025原SEC同期間財報核讀。前案J仍待未來另核，此單不繞過其缺口。
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bc82-15b0-70f2-8fa9-4de5fb509872
+native_turn_started_at: 2026-11-08T18:53:24.000Z
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+原 C_AIStock_11 本機回合 inProgress，已核對發布 HEAD 89a2b65、INPUT、STATE、TASK 及前案 Writer 結束證據。實際模型與 effort 仍為 UNKNOWN。
