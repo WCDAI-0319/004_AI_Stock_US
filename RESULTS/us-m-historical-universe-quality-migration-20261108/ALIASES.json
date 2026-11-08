@@ -1,0 +1,78 @@
+{
+  "2020-01-30|Jack Henry & Associates, Inc.": {
+    "ticker": "JKHY",
+    "cik": "0000779152",
+    "source": "https://www.sec.gov/Archives/edgar/data/779152/000077915220000002/0000779152-20-000002-index.htm"
+  },
+  "2020-01-30|VeriSign, Inc.": {
+    "ticker": "VRSN",
+    "cik": "0001014473",
+    "source": "https://www.sec.gov/Archives/edgar/data/1014473/000162465119000022/0001624651-19-000022-index.htm"
+  },
+  "2020-01-30|AO Smith Corp.": {
+    "ticker": "AOS",
+    "cik": "0000091142",
+    "source": "https://www.sec.gov/Archives/edgar/data/91142/000009114219000051/0000091142-19-000051-index.htm"
+  },
+  "2020-01-30|Wabtec Corp.": {
+    "ticker": "WAB",
+    "cik": "0000943452",
+    "source": "https://www.sec.gov/Archives/edgar/data/943452/000120919120000213/0001209191-20-000213-index.htm"
+  },
+  "2020-01-30|JB Hunt Transport Services, Inc.": {
+    "ticker": "JBHT",
+    "cik": "0000728535",
+    "source": "https://www.sec.gov/Archives/edgar/data/728535/000156218020000594/0001562180-20-000594-index.htm"
+  },
+  "2025-11-28|VeriSign Inc": {
+    "ticker": "VRSN",
+    "cik": "0001014473",
+    "source": "https://www.sec.gov/Archives/edgar/data/1014473/000120481625000045/0001204816-25-000045-index.htm"
+  },
+  "2025-11-28|A O Smith Corp": {
+    "ticker": "AOS",
+    "cik": "0000091142",
+    "source": "https://www.sec.gov/Archives/edgar/data/91142/000009114225000145/0000091142-25-000145-index.htm"
+  },
+  "2025-11-28|JB Hunt Transport Services Inc": {
+    "ticker": "JBHT",
+    "cik": "0000728535",
+    "source": "https://www.sec.gov/Archives/edgar/data/728535/000208475725000001/0002084757-25-000001-index.htm"
+  },
+  "2025-11-28|Ingersoll Rand Inc": {
+    "ticker": "IR",
+    "cik": "0001699150",
+    "source": "https://www.sec.gov/Archives/edgar/data/1699150/000114036125032246/0001140361-25-032246-index.htm"
+  },
+  "2020-01-30|Xerox Holdings Corp.": {
+    "ticker": "XRX",
+    "cik": "0001770450",
+    "filed": "2019-11-06",
+    "accession": "0001770450-19-000014",
+    "source": "https://www.sec.gov/Archives/edgar/data/1770450/000177045019000014/xrxcombined-93019x10q.htm",
+    "sic": "3577",
+    "sic_accepted_et": "2019-11-06 16:46:23",
+    "sic_source": "https://www.sec.gov/Archives/edgar/data/1770450/000177045019000014/0001770450-19-000014-index-headers.html"
+  },
+  "2020-01-30|Robert Half International, Inc.": {
+    "ticker": "RHI",
+    "cik": "0000315213",
+    "filed": "2019-11-12",
+    "accession": "0000315213-19-000013",
+    "source": "https://www.sec.gov/Archives/edgar/data/315213/000031521319000013/R1.htm"
+  },
+  "2020-01-30|AES Corp.": {
+    "ticker": "AES",
+    "cik": "0000874761",
+    "filed": "2019-11-06",
+    "accession": "0000874761-19-000056",
+    "source": "https://www.sec.gov/Archives/edgar/data/874761/000087476119000056/q32019form10-q.htm"
+  },
+  "2025-11-28|Textron Inc": {
+    "ticker": "TXT",
+    "cik": "0000217346",
+    "filed": "2025-10-23",
+    "accession": "0000217346-25-000077",
+    "source": "https://www.sec.gov/Archives/edgar/data/217346/000021734625000077/txt-20250927.htm"
+  }
+}

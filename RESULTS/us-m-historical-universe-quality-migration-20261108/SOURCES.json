@@ -1,0 +1,1393 @@
+{
+  "companyfacts_receipts": {
+    "0000002488": {
+      "bytes": 3732993,
+      "local_sha256": "f525fe030867758dcc264f07a789c4fd849566f4eb5f26c6418df90dc0779763",
+      "raw_sha256": "4c29484ff062a77b0dde3a0d0b3439f807ccd2d44f9b568a52b5eabbc2b2464c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json"
+    },
+    "0000004127": {
+      "bytes": 3243173,
+      "local_sha256": "a05f1f84fb7b7c2050b3f9a74a695f5d4230053f6ec098ddcfcfea089a10c760",
+      "raw_sha256": "fe97017d523d23be63ebcc6d002d596ff7e1e00e89944976731ca27b8303c1b8",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004127.json"
+    },
+    "0000004281": {
+      "bytes": 5023129,
+      "local_sha256": "d43748eb524a680e9d6a6193ca8c9e0b8e15deb067851a1c9e914ea92564951c",
+      "raw_sha256": "efb7515e04b3b23ecffca457a089bee7d554020bd6bb4e6aad539b9637ba1ec5",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000004281.json"
+    },
+    "0000004904": {
+      "directory": "us-m-satellite-pool-bias-scale-audit-20261108",
+      "local_sha256": "398b15993fad2edf64cb5e4d7b7be26c2f37e86f8aad3576c09a5a14391c5f31",
+      "status": "ARCHIVED"
+    },
+    "0000006201": {
+      "bytes": 3454589,
+      "local_sha256": "e52fd46e001defd75a677ff82000f1d199fd9e4ac6203b01d17a61c58cb7fd25",
+      "raw_sha256": "57ab99cb72b28b57c1ae035a687bc1bf9c3cedcf872d599409534047904fa0a7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006201.json"
+    },
+    "0000006281": {
+      "directory": "us-m-satellite-pool-bias-scale-audit-20261108",
+      "local_sha256": "9c8ac4296e7e983d23e4d7c5af9162d6e1684a8afecba0290c53ef8359c7d8f8",
+      "status": "ARCHIVED"
+    },
+    "0000006951": {
+      "bytes": 4552943,
+      "local_sha256": "3f1e35d161fc8d0080eb22199039ee39ce3ce7c268c8bd09775427e18df0b488",
+      "raw_sha256": "65ecfedd5bfd3768d30286b52badee080c655cc8d1077524bdb6ca8928380fa7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006951.json"
+    },
+    "0000008670": {
+      "bytes": 4946996,
+      "local_sha256": "0d183ac64410bcd09cff3cb81eb57231e8d9e44f491fe5d66751acbbe2a2a87b",
+      "raw_sha256": "07750ac1435f5c4569011de779d0c4e42bd293b9355eba6b28d62fac77c68a6d",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000008670.json"
+    },
+    "0000012927": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d",
+      "status": "ARCHIVED"
+    },
+    "0000018230": {
+      "bytes": 5937122,
+      "local_sha256": "67cf67baf08a4f6da18c7da9763e4001daa6350fe96664f2089ffd5bad92f4b5",
+      "raw_sha256": "0fe50d57bf90ee91f2997ca309353b4b86c2adc192ba9c469623ea7c2f52cfb7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000018230.json"
+    },
+    "0000026172": {
+      "bytes": 4946653,
+      "local_sha256": "dfc697a4318ebda5a88eb1705ef4b2c5a0423cb71cca4752812bbfc9002ac865",
+      "raw_sha256": "1ed2cf4f4734876ae16db0f19431cf8e0d62534b76d10443ac6428753b111449",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000026172.json"
+    },
+    "0000027904": {
+      "bytes": 3414070,
+      "local_sha256": "cbba19d2c1eeed30a3be6c5dcd029e441d5b02c52c82ca992136b5ab088012a7",
+      "raw_sha256": "08a05d5964c562d66d720308669e646ae9c84b3cacb5b467c59b9db1947e04ba",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json"
+    },
+    "0000029905": {
+      "bytes": 4994645,
+      "local_sha256": "02bdfb38d52d29cda52a4fa9b858f1e57c7d2a2664ef8d177b65c7790463d35c",
+      "raw_sha256": "8390be6428f137ceedf65142a76a027053c178f806f7dec9ab88375404378cb2",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000029905.json"
+    },
+    "0000030625": {
+      "bytes": 4125714,
+      "local_sha256": "97876b21150daf870ac5ed044ad5fc9c12715a067d78fd38df5bbb188dce0373",
+      "raw_sha256": "15d9bf9d4170b9ba6bdd023a56bd0c545c50d2b9df1bda840beb8a4a61a9f4a2",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000030625.json"
+    },
+    "0000032604": {
+      "bytes": 3674500,
+      "local_sha256": "f66d291f28ecbb3f046c8330b98c4315261724c5a1d343a97c2526ff11fad261",
+      "raw_sha256": "195bcbf29fba4dfc4715c44e24c71f9da3bbca9c4d04f1166fd3a9ec661df27b",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000032604.json"
+    },
+    "0000033185": {
+      "bytes": 3680945,
+      "local_sha256": "9e9792a852d753cd86f0831475a3858df66028b74370cedd06dda1d546d974f6",
+      "raw_sha256": "fa133e3ed2ee80a4aee1b4d0377dc8dfe7d245533c3b9a9fab2a71df6f5a43d7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000033185.json"
+    },
+    "0000040533": {
+      "bytes": 3681573,
+      "local_sha256": "39d923020263dfffd55d1e0ac0aa30314c87dc32eaa9a4844dc3eb8bb04b8a4a",
+      "raw_sha256": "83cb3ecff7ec6855f24d2198a1ae9e4e4963bf61c4d6af223a88db413eb15afa",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040533.json"
+    },
+    "0000040545": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216",
+      "status": "ARCHIVED"
+    },
+    "0000040888": {
+      "directory": "us-m-satellite-pool-bias-scale-audit-20261108",
+      "local_sha256": "ff9e75545256d73c46d4a56bdbf7f0279d3bc42d640527a3b37f68ffe924b309",
+      "status": "ARCHIVED"
+    },
+    "0000048898": {
+      "bytes": 3860102,
+      "local_sha256": "003a52976b3e41252464f97259dc7805008f0e9e3b17b78cdb68d7cc5da93233",
+      "raw_sha256": "f000f6d6d946646ac30f474ba7936c0fe09f588082cdace8379a79ad15903e2f",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000048898.json"
+    },
+    "0000049826": {
+      "bytes": 3568817,
+      "local_sha256": "acc8834515bc34464706ea98124ac281f9933546b8e4ed0999b6886c4eb5d696",
+      "raw_sha256": "849bbcb9ef5868b505ee92e7e87e427eced4fced4dbb4db6d931fc507a581833",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000049826.json"
+    },
+    "0000050863": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+      "status": "ARCHIVED"
+    },
+    "0000052988": {
+      "bytes": 4350229,
+      "local_sha256": "f4d6183a3c6bfbb1d47ce5ee74c8ea91057fb3bf4e7ca8c5525ce2365509cf89",
+      "raw_sha256": "de8c69f98fd5a68a912ec3d765f1f4d086bb0e5ca1ebc9fef2b80358c9b28343",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000052988.json"
+    },
+    "0000054480": {
+      "bytes": 2617984,
+      "local_sha256": "d1d592da281ba0f0d083c29bfece4f38b44e99bb3e16c9f3108df22e3953bd5d",
+      "raw_sha256": "d1d592da281ba0f0d083c29bfece4f38b44e99bb3e16c9f3108df22e3953bd5d",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000054480.json"
+    },
+    "0000062996": {
+      "bytes": 4415173,
+      "local_sha256": "df56f9f4f4d77f8d991a81606fb9768004e5fc07890ed4a05647c09cbf360090",
+      "raw_sha256": "96b6d405e5298e6a07a80226ef655717a09ce3a41cac07bf97a1fc994f36937a",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000062996.json"
+    },
+    "0000065984": {
+      "bytes": 4823074,
+      "local_sha256": "01f5e9c31f1ad646fe958a94939bd05cb8f4e9a3ac2bd1aec8500a97826cd9cb",
+      "raw_sha256": "3cdbcdab9c4a521e3553beabfe831051557f6e8d8ca564305e945f1a6da04a7c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000065984.json"
+    },
+    "0000066740": {
+      "bytes": 5302901,
+      "local_sha256": "d8a121882d226823eef69c19388d951536ac2b1f6895ffd1d721a83f362d0215",
+      "raw_sha256": "f386e2155c94359b4e3f3a688c4b1d008d8082be0f87279cea40c15d6a04d209",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000066740.json"
+    },
+    "0000072331": {
+      "bytes": 3296476,
+      "local_sha256": "4de2f482d51b44beaf094d2e674819e8970981b29d17c8dafea54139c72b78dc",
+      "raw_sha256": "9782d1eab6bdd78c49f6ab6de3749a577fe54cd33d3afd29bd105474f124eb2e",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072331.json"
+    },
+    "0000072741": {
+      "bytes": 3792139,
+      "local_sha256": "4176df5c5b5fa7a6906fca7c90863482290d49dea042f521697801f1b0719a5e",
+      "raw_sha256": "e188d2e3ec734e7bf2f7e3a2e3d8480ccb2e9ea02ac405e33bc2bc16b6680ad5",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072741.json"
+    },
+    "0000072903": {
+      "bytes": 4385058,
+      "local_sha256": "b1c53772fda41acca94541bc7ab5207a19890e078d0d0c91e945a6540a7792cf",
+      "raw_sha256": "485b042553a1813247b9ec918659b1138e814c97a6394fb89a581e22c6fe2799",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000072903.json"
+    },
+    "0000075362": {
+      "bytes": 3178123,
+      "local_sha256": "dca013407bd8e8eb82abb4b4276e3dc4c8589baecd9caa86fce2452523e1ae3d",
+      "raw_sha256": "175b5d91142bbefcd93dde4e72eba7c09cad99aaadb2fdce31da70a4a91b87f0",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000075362.json"
+    },
+    "0000076334": {
+      "bytes": 4000233,
+      "local_sha256": "110ba565b1633e5f1a79e24f66143ee2ebeb4ff3ffcdf638e5ffe5f08027ef85",
+      "raw_sha256": "a5cfe8c9b3de17b8376cab3fa20a3b8645511ae2b313aeefa17592a74d336390",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000076334.json"
+    },
+    "0000077360": {
+      "bytes": 4915302,
+      "local_sha256": "57d000f5d6317629ccdc93dd9de6be0bd89749acdd31599036ceac73ee6c641c",
+      "raw_sha256": "718bdaaaa4dbb773f15f8beb0bbfb4ec85f7c58095a6688bb6ee80faa362dd5f",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000077360.json"
+    },
+    "0000084839": {
+      "bytes": 3041851,
+      "local_sha256": "be8df963ca8373127663a2ea587b244324bb8a70a8bfd9e3a49602f358e2fc6b",
+      "raw_sha256": "51d2c2a13616dc72cb7a0bb899210968f61b9febc70ff619b2cf97048abbcdd7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000084839.json"
+    },
+    "0000091142": {
+      "bytes": 3122422,
+      "local_sha256": "0a2752896382c5255d5d1aed7cf614183fc2fc61c1be62f314a19bb135202e1e",
+      "raw_sha256": "a58dd019da32e0aaa23572a3ccdcd48bf625533ef33d74c1de7d440142d43f86",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091142.json"
+    },
+    "0000091440": {
+      "bytes": 4377135,
+      "local_sha256": "f7478736b7c7ccba8eb1fdec041c06ed927f2429f5282af80230e5bba61a09d0",
+      "raw_sha256": "a58d7ce09df62f8347063499fb4484e1f43d66f393882a7bfd0ca2664b3395f7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000091440.json"
+    },
+    "0000092122": {
+      "bytes": 4190929,
+      "local_sha256": "43ad0a2a8d17666013eca0857222bba34c69cf35ac66660b5331d54ecdeb413f",
+      "raw_sha256": "8a5eaa0e10d41a4bc087833509ed5f2e2983630e9d33d9151d8a9157551febc3",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092122.json"
+    },
+    "0000092380": {
+      "bytes": 4141215,
+      "local_sha256": "712f567bca2446bc686f6390c95c965e6a12c62d2bb4272949b4ff5c5ba20a89",
+      "raw_sha256": "1d6503344364d624931047a53450e85a668b6f7f7b94295c24ee624320756033",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json"
+    },
+    "0000093556": {
+      "bytes": 5185960,
+      "local_sha256": "2c6b8f8decff423c0212ac6a9efbda65a2989ad22e4e57f2167d3c5891c5ef6a",
+      "raw_sha256": "396b3d84f5494a6498c8e3c15fcf819cd8a2c9d9fdb86204f96fe285109f68e5",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000093556.json"
+    },
+    "0000097476": {
+      "bytes": 3695696,
+      "local_sha256": "52c8e162b2e8d97924963067f36391205ac46ffcb2274249e4819aff83c86266",
+      "raw_sha256": "5ac0e3044f2368fe3dcce665440317bda9ce766feb27fd382e563593192ee80d",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097476.json"
+    },
+    "0000100517": {
+      "bytes": 3611217,
+      "local_sha256": "b49f439b0c3d33c5de0b00ee28c71de986ccff8bb7aed39afc4e345c2fe4157e",
+      "raw_sha256": "101840ea02f81817974e0ef31a52eb7ad0f28185ec8057063f9f103b5a9471e0",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json"
+    },
+    "0000100885": {
+      "bytes": 3648879,
+      "local_sha256": "daf30ce2425eee40d77d43cf6edb4800536269e05ef598283d9d30df54f63994",
+      "raw_sha256": "0ad87b2eccbaeb0c2685e9aa7de2d79142b3885986a3a94ee64de2e3eb1b5d6f",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100885.json"
+    },
+    "0000101829": {
+      "bytes": 5188829,
+      "local_sha256": "1b58571985f985b29e67b9eb7b8639eb78256d82292ec6701cd29b7677895dd3",
+      "raw_sha256": "24494083f9c3c39826a9fe6ce29da4dcd4777701e72c59b507e8e2dd15d15ed5",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000101829.json"
+    },
+    "0000105634": {
+      "bytes": 3660049,
+      "local_sha256": "1a0f530bc60b3e9ae2be008acd711976589858a075ecceb774a23628c5a1d33d",
+      "raw_sha256": "2ab9e9658f3209dfc07ca67cf10cf02930f5208e01d300b09ca76eb7afcd585c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000105634.json"
+    },
+    "0000202058": {
+      "bytes": 4328750,
+      "local_sha256": "723c8667eb549241a7a1066dec73c8e39beaa195e6de498cf6cd919d9d2b09c7",
+      "raw_sha256": "1ad218fa34b3618900cbe3758bb0efce217de5260bbcf0a7f43f26dbf2f278c0",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000202058.json"
+    },
+    "0000217346": {
+      "bytes": 3636552,
+      "local_sha256": "1cc286b1ca30f8acde793a3a33db65e66bc2f6aaee1f90fa6d4c3322b983ab22",
+      "raw_sha256": "00e3e23a2dcdf24f16701cef75d6bff63b120fc48bc0db447cf9c8d6d3b0a727",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000217346.json"
+    },
+    "0000277135": {
+      "bytes": 3675161,
+      "local_sha256": "9d7b8d1fbcdc167725fb4026cf27fad2f51f1a823df08361f3b8ec647ecf1507",
+      "raw_sha256": "217f8d4a86e2f8ff0294333b4b77d13befd9317c7fefe6b9bda53b5bc2f821ac",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277135.json"
+    },
+    "0000277948": {
+      "bytes": 3003526,
+      "local_sha256": "f7e639aeba6a2f553b434e6f53c7a84a38a6f2a02e0b9bf65d20e680496889c7",
+      "raw_sha256": "59e87be010209bd73b7ca64b02c3be02b607eafd0b899c4fc33f733c308fabfa",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000277948.json"
+    },
+    "0000315189": {
+      "bytes": 5244762,
+      "local_sha256": "4300b21637de24e23b20c9ce4957e8d5b34b002bee2424db325423dae261bbf7",
+      "raw_sha256": "b845478ca3e2c2a83471cfb92524b33d83ec47fd3c1c68614f3f2487f1606b6c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json"
+    },
+    "0000315213": {
+      "bytes": 2662730,
+      "local_sha256": "dc5fd060b18ab83a6b9a140ba60918592baff15865a1342401cb71a124336666",
+      "raw_sha256": "ec5d5e41f05b26c4971fc30671a1c1cb140a7e86af6b89a1bc1d63ca46aaba42",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315213.json"
+    },
+    "0000352541": {
+      "bytes": 3390873,
+      "local_sha256": "25138339b499b8dbb3cbbb747c1f0b0a26fd9c7bd12afcc59917c23282015d18",
+      "raw_sha256": "2eee728dad8e851ef616fdf1c725bc0a0002cbc44ce1c7e50c184f5fa1ca69de",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000352541.json"
+    },
+    "0000702165": {
+      "bytes": 3119195,
+      "local_sha256": "a0cf9121e7e69aba8cdc35d323feb0126b5ac9dd98f017fabe8a74c90f16a3dd",
+      "raw_sha256": "1e39cce9e1272a8703da3a11c2df8133f844bedd381ae72257d2f6aef6934c8c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000702165.json"
+    },
+    "0000715957": {
+      "bytes": 5612067,
+      "local_sha256": "0ed34cbbef8aa1fbe9bc8e5210e9fc17443842bf61abfee61db4fbfae55b9c69",
+      "raw_sha256": "09d685b457ae23698c3e2bf5beb0cd3540b905a2008f6b6008282d23f6cc59ec",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000715957.json"
+    },
+    "0000723125": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "162439f31208eaf4cd1a33939d80fd40479a559735b9488d32ac43d5516ff7bf",
+      "status": "ARCHIVED"
+    },
+    "0000723254": {
+      "bytes": 3494822,
+      "local_sha256": "45623c31a4af88277313ad9951277283f8f3a07ac6528924c6858d6485307843",
+      "raw_sha256": "676c90f6d174ea10925855beffde187c19954cb8efec5116fafc7c309368b989",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json"
+    },
+    "0000723531": {
+      "bytes": 3497237,
+      "local_sha256": "b58b8c762e32508ae9cfcf2bb04620231980084dfbba1312d08c7ea02e3e11b4",
+      "raw_sha256": "c14cf3666260c537a546e8e471039bf0b28c1cf9200eb2a1365668647b8c8328",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723531.json"
+    },
+    "0000728535": {
+      "bytes": 2406166,
+      "local_sha256": "6f8deb44001d94dbd82ce9ea75a415b04416348fb063802ed43a70087bd46ba1",
+      "raw_sha256": "485ba42ec13e72c37aec5b7d83b50bfef69044f84aacf9c38f6da366fe800762",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000728535.json"
+    },
+    "0000731802": {
+      "bytes": 3515882,
+      "local_sha256": "1849ff8bf0fb9d975f20caae749334f1a7f9d75cefcc40849c579d26c46c7904",
+      "raw_sha256": "ab9c90cd4e4c4de311ef879fbf83d7cf62e705d22ca5f00276635bfbee0407ca",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731802.json"
+    },
+    "0000743316": {
+      "bytes": 2865002,
+      "local_sha256": "efae69b08e92eb7bed77eeba600d3037fed146da000ae27b303fd3b71e94b13c",
+      "raw_sha256": "efae69b08e92eb7bed77eeba600d3037fed146da000ae27b303fd3b71e94b13c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000743316.json"
+    },
+    "0000743988": {
+      "bytes": 2906918,
+      "local_sha256": "62fcb59614af1313d1deab35ff28784316791521a38d6816c8f9000ea3a355a0",
+      "raw_sha256": "62fcb59614af1313d1deab35ff28784316791521a38d6816c8f9000ea3a355a0",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000743988.json"
+    },
+    "0000746515": {
+      "bytes": 3213507,
+      "local_sha256": "d584100ed502763c7b9da250339726cc456b442d60df330aaff6961cf15b2934",
+      "raw_sha256": "0deec8f0c84f8a47f24c5fe90ba109246a42ad09319e5316f8b627580bdef4b9",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000746515.json"
+    },
+    "0000753308": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954",
+      "status": "ARCHIVED"
+    },
+    "0000764622": {
+      "bytes": 4188439,
+      "local_sha256": "8981badb7f8b3ea27d5af2aed71f1c06b772c68029b5813d567768577363f0d5",
+      "raw_sha256": "2bbd6ff6824e75117f2214df4da5d0cbf8c9d69206b3f97174581d4c6e62c074",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000764622.json"
+    },
+    "0000766421": {
+      "bytes": 3717368,
+      "local_sha256": "4725cb9c131016a1be085ba8c0212f9b9ef32531bee38fa2195987ca06844dd5",
+      "raw_sha256": "46c2057ddb6290b13125e085d8969ee3106e8ae8320a563ae2fed718f2e27f76",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000766421.json"
+    },
+    "0000773840": {
+      "bytes": 4625988,
+      "local_sha256": "054f756cbdd5a675ce3031f29f7a7849103edfbdc4f5cb9875d4d02492a59547",
+      "raw_sha256": "ef98dc309c39aebcf0b47b11a618b20d812b226b0c709bc4ef7f838e803aab68",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000773840.json"
+    },
+    "0000783325": {
+      "bytes": 4267666,
+      "local_sha256": "0fd1408e42a6f006d3a8b80711b986fdc42a72dc0c1a84a83652a858621056d9",
+      "raw_sha256": "d3ff040c70074e8d98a9333971011f615dd6576fdfab79ead478f175d410d6fc",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000783325.json"
+    },
+    "0000788784": {
+      "bytes": 4181384,
+      "local_sha256": "5b5f497df07b1496cc1074a69f15aff28d5320ca6af90249b793e75be1fc4b55",
+      "raw_sha256": "d63a70dfd11f43969b625bc9a89f64fdd855e05c6e31abfe2d4ad4c01d77d288",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000788784.json"
+    },
+    "0000811156": {
+      "bytes": 3902213,
+      "local_sha256": "c6d0732641e20cec63c01eff94e6d7f774bac8c79270f87ae9a2269ba0c5bdb7",
+      "raw_sha256": "7e3f60918eb21168e7a5bbbd2815db917cd3d5ae41202df9440aa6bcd45f767c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000811156.json"
+    },
+    "0000815556": {
+      "bytes": 2726074,
+      "local_sha256": "c0bc4258ac883b3af9820026f7602bd935a75573036d058d1a58d626562d7d16",
+      "raw_sha256": "4b49d6f2199b5a4a558d808ddd14e97773606885631f81e1b6a5c8c93d9f75da",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815556.json"
+    },
+    "0000823768": {
+      "bytes": 3754995,
+      "local_sha256": "20c866502b1bb643bb62d26031af9a622d15c90bc73123c76037600607cb3c9e",
+      "raw_sha256": "f1319453df01c540de4ef887d12cc466fe215a75ba581da2c8020c2ef3586aa2",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000823768.json"
+    },
+    "0000827052": {
+      "bytes": 4059817,
+      "local_sha256": "3f00a57ae8ad915429b890cd42b0d7228725dc5ed14920d1a4148c0db9ab3ca8",
+      "raw_sha256": "09629d6d15fe1dd4e4fb03cda6a1d0efbacdf4e835c56b6db35491cd27f80809",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827052.json"
+    },
+    "0000827054": {
+      "bytes": 4365661,
+      "local_sha256": "9534a778cfa346bfbb1431462d2cf2f9e2c9b1b0d7ed253e1ad67270e28c7ecb",
+      "raw_sha256": "c6af8d449e954a6864ce1f968885d311f2cb2fd8c30558aa00dd28843e7cbc57",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000827054.json"
+    },
+    "0000832101": {
+      "bytes": 3960254,
+      "local_sha256": "822b4532901adbc54b251336c12403690729d5853feb9fb6d899bf66a4ebecbf",
+      "raw_sha256": "9e6a0ba7a9e03f23fc37937badab1fa02b1c00f4dc3574f8a99a12ea6c55774b",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000832101.json"
+    },
+    "0000833444": {
+      "bytes": 4969977,
+      "local_sha256": "e7ae2752774a974d59140429de03f417ab338ac2eb6e4aa4cb0b703927d70f6a",
+      "raw_sha256": "3c0ad147e5626029fe80ae5e25c85c43cb27a4b1f2d620a8e1b4e6e896fd910f",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000833444.json"
+    },
+    "0000874761": {
+      "bytes": 6266170,
+      "local_sha256": "280653d183191fe7fb45ba9532d093c0a8fd1867d6d8753df33ea826e19e282d",
+      "raw_sha256": "007d8a1840ff2a0a646147c52c93f9656713e9b0475789497ed678f3bbbc7cb0",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874761.json"
+    },
+    "0000878927": {
+      "bytes": 2309821,
+      "local_sha256": "3925459697c227bd29bdb5d7d9a38ecec28cebb54a7ac58c4460a076a291b9d4",
+      "raw_sha256": "4913d926755a3f9f843db8ed171ef3e223a89d0ee3b9319f437387886151cee4",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000878927.json"
+    },
+    "0000882835": {
+      "bytes": 3476396,
+      "local_sha256": "a686ed36c824b77b47f95e06e872021bb89482d3eb18872515306e7613bf0a26",
+      "raw_sha256": "ece9f67c61024d8355401cb9145e7f787215cb5d7d7f765b11c25e2c27b61121",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000882835.json"
+    },
+    "0000900075": {
+      "bytes": 3512701,
+      "local_sha256": "74d116a2c2c83ed15715651c23293f659f79a41a28d9880bb0134735f05eb5a2",
+      "raw_sha256": "d8c1f5ac87b382d000a16a94a38f90e45df83a739f56328bf6310362b86ce06f",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000900075.json"
+    },
+    "0000922224": {
+      "bytes": 4983953,
+      "local_sha256": "cf3942359ffc044c619fd8e515742af1970bf45046fc44098d9e7dffdac3d794",
+      "raw_sha256": "39e8ec896ba6f9d6ffae55e9c8d4449a5cd7bd7d5471cca5f57d78dc362c3dd5",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000922224.json"
+    },
+    "0000936340": {
+      "bytes": 5013393,
+      "local_sha256": "66acb261f57feef33f666debc709479eea9b9bf76c1e7e9a049f1cca84f0ed8f",
+      "raw_sha256": "f35763759debdf4c5c3f30325dddb98d7c76e2b341a3bbccfae32e732c823fb8",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000936340.json"
+    },
+    "0000936468": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5",
+      "status": "ARCHIVED"
+    },
+    "0000943452": {
+      "bytes": 4216888,
+      "local_sha256": "7b686557532fde6acfa6fe745f8b6b0434ec52bfba29ede57dd62228571d5539",
+      "raw_sha256": "0eb026df94883da614dc2dca61103a361bc47302f407a4eb5ca03f02c3c63fc6",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000943452.json"
+    },
+    "0001002910": {
+      "directory": "us-m-satellite-pool-bias-scale-audit-20261108",
+      "local_sha256": "0f9243ea2ca8fbd18b24515cc32d3b14e86322531cfbba40b91ebcd581c30f7b",
+      "status": "ARCHIVED"
+    },
+    "0001004980": {
+      "bytes": 3313889,
+      "local_sha256": "05f8b9ee92f9a14d154ba013e489f820ae06140afeba1475dde7e4235d5bd893",
+      "raw_sha256": "d93dbac689a7ffa7aee181522d98656237d07e111cb17eaaaab910dd66b56b3c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001004980.json"
+    },
+    "0001013871": {
+      "bytes": 5098815,
+      "local_sha256": "f199fe9b2c2b0d4bc8f2872c91e8e93cb531b68483a860d534de587ec17b28da",
+      "raw_sha256": "90bcbf661c8612f3a286e2d87589fe437a2d3401ed5815956b6ed115c084c410",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001013871.json"
+    },
+    "0001024478": {
+      "bytes": 4112455,
+      "local_sha256": "1869ba14d5d0ed6f6721d12879b5e546efcd55f9db8a35f6c6bc7f8c89e60959",
+      "raw_sha256": "3a514cb5eea60c9984f6597cd4eafdc6500a57af0307461f00d4f2dccfaa1446",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001024478.json"
+    },
+    "0001031296": {
+      "bytes": 4500092,
+      "local_sha256": "52e8bfeb545e9c99e79af795f832c0bc90f115080dc0f11771e1385d031f2408",
+      "raw_sha256": "3c032f349ac4260e1e9db9975c79010b2ae9b690edd6f1a95322586742c1605e",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001031296.json"
+    },
+    "0001032208": {
+      "bytes": 5087076,
+      "local_sha256": "e75881b5cdf2a03f0f634b5d276f448159b1da89a7a8922425d814a6899ac9b3",
+      "raw_sha256": "f7e87ebb996c534892ab4c214373b88cb828346e2a732371a209b3bec01b49af",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001032208.json"
+    },
+    "0001037868": {
+      "bytes": 3687087,
+      "local_sha256": "9c47031c047ac01666c31aceede598df1713cb082162745037ee98e2353eb53d",
+      "raw_sha256": "2a59f9c4bd594be0ded41ae348191981a1c20f9fb946a13cb9e859a7d32770f7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001037868.json"
+    },
+    "0001043277": {
+      "bytes": 3300144,
+      "local_sha256": "3ad5fdfc54f44e648a7a1c17591bd41ea6635e3be53baef10bff69ce1cbcf7d9",
+      "raw_sha256": "724c395e56039da1faf5ed15859f2df924a756c654abe07ff2c4192e9be1b6d7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001043277.json"
+    },
+    "0001045810": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
+      "status": "ARCHIVED"
+    },
+    "0001047122": {
+      "bytes": 3120980,
+      "local_sha256": "a3086079559f294ed7b2942f13f278e48f446a3a9660f5977d79212c88b75089",
+      "raw_sha256": "a3086079559f294ed7b2942f13f278e48f446a3a9660f5977d79212c88b75089",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001047122.json"
+    },
+    "0001047862": {
+      "bytes": 4202160,
+      "local_sha256": "19782fdaa387e76b8f0fa4ca1c9f71621e6f02421ebef752859ba4ce9a760900",
+      "raw_sha256": "08e4d176b8d6b9ab617ca70545aa07da2b0df7224519a72015c7fdc96f0ea7ae",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001047862.json"
+    },
+    "0001048911": {
+      "bytes": 3584572,
+      "local_sha256": "f719478c9575391807f422557db0a0d6218aadffe35f8f5db5c33d2c5fa28161",
+      "raw_sha256": "2d6033b0ba4434bb71d5eb31f4e118ebff1f1152e181694d4aac8efd258816b8",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048911.json"
+    },
+    "0001050915": {
+      "bytes": 4806254,
+      "local_sha256": "ef0b8a704329a3134aed12b33235de963cacb54dda8ee1eda376f92a94a3189c",
+      "raw_sha256": "3209aeb6ae940090ef8f4908a9c1c057b4e2d1ed747f602207de61785878a868",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001050915.json"
+    },
+    "0001060391": {
+      "bytes": 4947725,
+      "local_sha256": "f30f2ec38ff881b70948e065904795597777c58067a6b064465517f8d4e82d8a",
+      "raw_sha256": "9496c83cf52613db5e8668ca4c0d01862df32e104d52a78bd2c180f046e23d5e",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001060391.json"
+    },
+    "0001067701": {
+      "bytes": 2842057,
+      "local_sha256": "1651ad93bbfd57b6a7ae3bb0d4ba8f42c459507b28ff940a9d1dd64176b5627b",
+      "raw_sha256": "79e2ce1d675e620c256486b2f00c9601f2ea80ee3943dc56cfe5ab6677794ccb",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067701.json"
+    },
+    "0001069183": {
+      "bytes": 3444635,
+      "local_sha256": "b931b7c28d73d19549cf68108d20f5fdfa65ff6bf253dc5c72b0b58bd9331812",
+      "raw_sha256": "26c59c6d23e394a33f8f3c4d7e9a9a7e57974900fe18ee90dd9b045ac0c03abc",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069183.json"
+    },
+    "0001069202": {
+      "bytes": 4377911,
+      "local_sha256": "ec00688423e3682509a6b0a565eb746a6bcff7642536fc9433ed2572648341be",
+      "raw_sha256": "abc8d16c9593f72f2188411880a614a7a9abfbae98aab207f7f2cacf2f96b5d6",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069202.json"
+    },
+    "0001090727": {
+      "bytes": 4058489,
+      "local_sha256": "2e1f44e43084d02e26717de6411918d631a1ca64198f268adf118cf37b330663",
+      "raw_sha256": "fae9ab510b51d90a294d7a1e769c35012ef39127d87ecd36ed99ea60146dce1e",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001090727.json"
+    },
+    "0001097864": {
+      "bytes": 4689499,
+      "local_sha256": "61d97673b40bcd81039693f29661fa562b25894887a28b93a8590b983dad49d1",
+      "raw_sha256": "034ea39734b6dc0a8ec0d32e5356e54cb827a07e5c6fde67aca515c39a0b6881",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001097864.json"
+    },
+    "0001109357": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "ef3c1307410a62e1ab5b578fd3fece7a0a2fb431b8e0af8227be6d23df3328c2",
+      "status": "ARCHIVED"
+    },
+    "0001111711": {
+      "bytes": 4994597,
+      "local_sha256": "61eea16ff0207e52762b50e4e59ecd35822933fb255bfad47d0090928971ae8d",
+      "raw_sha256": "aa6789c8777e9f58597c2067c40f459b2ab871f5de77691368f8c5bd9dee8258",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001111711.json"
+    },
+    "0001111928": {
+      "bytes": 3597790,
+      "local_sha256": "aacdc0a9152658f4745fce52056d6844b80fbd1c55ca8ea832d76df606300eea",
+      "raw_sha256": "2c73e559b504d9324af29f6bf02a392d77c43dbcf42f36d2f47ea6f649ecfb77",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001111928.json"
+    },
+    "0001130310": {
+      "bytes": 4247126,
+      "local_sha256": "9a99f0a99c20e011e0787e935dea4350f8fcf686c8aa2e877fa15170876feba7",
+      "raw_sha256": "c8c789fb5a1d3d93597f2ef22738086bba6d36fa68ef1e2eb6a3fa368a82d399",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001130310.json"
+    },
+    "0001133421": {
+      "bytes": 3696685,
+      "local_sha256": "cc853d282448f16e0419be9f9f6c4aa8a6bf152ae862c2c152d76e6eb611c6c0",
+      "raw_sha256": "4b2d23018cc5e052fe2453ec6c8607d0bf198997ee6a77cf1fd7eaf4b361cd2f",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001133421.json"
+    },
+    "0001260221": {
+      "bytes": 3329571,
+      "local_sha256": "f485d629a0028f7bc7615a41d529fc163ecfedb9fc3f4c98d77399573a36c884",
+      "raw_sha256": "74a8d46bf913c5464b41d705af26fc749725d4375dec095885d3053603bdd9d9",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001260221.json"
+    },
+    "0001274494": {
+      "bytes": 4777912,
+      "local_sha256": "4c11b6e9fb1e1b7f330211adf3523477ee72823da057849b231144ae5895e1c9",
+      "raw_sha256": "f06c3b11399700b05057db8a105b3417c4503c2a4db88d2f67e115f7f20d5244",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001274494.json"
+    },
+    "0001280452": {
+      "bytes": 3578783,
+      "local_sha256": "c73d3e609e1bdbbf55a834a7145aa5808a4464f7da0b0ff3dbebed9f0c37146d",
+      "raw_sha256": "40108f7c8e34dc73f41152eed82cd4326c115ed44b56dc1f1c2411018f7f6608",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001280452.json"
+    },
+    "0001316835": {
+      "bytes": 2876190,
+      "local_sha256": "800e03b9714738c014d37ce08078d33f1a884735c47ff6bec94e2ca1e69bf88d",
+      "raw_sha256": "ae5b12c9c15e4b1094188854d29a01e3dafbc1e9140fd7197ab568461339547b",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001316835.json"
+    },
+    "0001326160": {
+      "directory": "us-gim-satellite-defense-matched-20261108",
+      "local_sha256": "1e94bb53863e9fef2f5554a229aa7e0ebc197e06c759b5879db6137d8f1b1b3d",
+      "status": "ARCHIVED"
+    },
+    "0001336920": {
+      "bytes": 4095747,
+      "local_sha256": "35a418fd3ee5437fee04f244e35c96bf806dfa62cd950be2633a710082e0c43b",
+      "raw_sha256": "d9c65470cd9e859454f4753563d7567e7e0d59d700ca92156fee2b72e5a18ff0",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001336920.json"
+    },
+    "0001383312": {
+      "bytes": 3713104,
+      "local_sha256": "7d9e7018afb3f5dda547aeac7632e0e1f07b7edd03a8150912a09bdb3a661c2a",
+      "raw_sha256": "d8bbb40eb99ba7d4f5e64ed90dd98038a7562398a95351f2d02227c3391db2bf",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001383312.json"
+    },
+    "0001410636": {
+      "bytes": 3937163,
+      "local_sha256": "208f94cad476f776e58f467bc52c60c736ff3b0a973c4f8f3ec643d79ef7a9fa",
+      "raw_sha256": "4e6cceeeacd74fb03ced2b13209a913336a001826722cec211b9cd742db904af",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001410636.json"
+    },
+    "0001413447": {
+      "bytes": 2803742,
+      "local_sha256": "dcb8a16bc7759c2cecc8372af8eaf082f305bac2006df25e69e28a617f6d64a3",
+      "raw_sha256": "1993126ee402d59f6b21eaf43559a9b86dc6b62db080fc2d771542a89d0e4d86",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001413447.json"
+    },
+    "0001442145": {
+      "bytes": 4767015,
+      "local_sha256": "19d90f0cd2f7235165709450312968216f6b7dccaacb2b1afbd038c78a581042",
+      "raw_sha256": "0d742f95fa1dc7bc670e899eaa682eda2550dea9be39c5a822af934f2b32ab39",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001442145.json"
+    },
+    "0001466258": {
+      "bytes": 4422637,
+      "local_sha256": "4a4b6e27f8cd675db0ebcb57fa99eca132eb090cb0b0f47f41f3ec31f1238e41",
+      "raw_sha256": "de22dd94633abf600208e753e8143de51ee3c7f5962fec12b65a27171a2e2859",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001466258.json"
+    },
+    "0001474735": {
+      "bytes": 3560797,
+      "local_sha256": "7fdcc91f318b2cd6866e6842d3570cdb096712724e7864119baecf79134126f9",
+      "raw_sha256": "b1dfa4d14c2e3dc30589fcfb096903c3f869b867a38b28a3cf8aa5057c1ea9e3",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001474735.json"
+    },
+    "0001492633": {
+      "bytes": 3107214,
+      "local_sha256": "85837c95d725d8025b264f20f7d17d35a6e291ff530fa97e4c6fbcd179a47b99",
+      "raw_sha256": "3b8d610ef21a87e95c82035dabefe26c2d6ff7ec7e33d7a414e316f7c3a3eef7",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001492633.json"
+    },
+    "0001501585": {
+      "bytes": 3050359,
+      "local_sha256": "20899bbbf8cd195f3c3e743ee76a47b09ca578280d6099ff5904a80bf654cc91",
+      "raw_sha256": "09121cdf98f002a6e7d6a9049eb5f8061e5b0ec5e16e158c89eea09f193738f8",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001501585.json"
+    },
+    "0001519751": {
+      "bytes": 3430925,
+      "local_sha256": "3e4ad933583e131cd456170cfb8655945d47bb05eb35812fb07c2d2d0516c633",
+      "raw_sha256": "0508de10970d0574f27925144cab94c3ed882c15b9b54c8db7695a64de9a530f",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001519751.json"
+    },
+    "0001524472": {
+      "bytes": 4017441,
+      "local_sha256": "d6ab83fb37486b215090ec33b1f5c9098273cd69fe61b20f08cdcd2341901ae4",
+      "raw_sha256": "9c8d47831be36e140ebd9dc9e987f4dd3f1b81ef8668e4a01427338fc029df4b",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001524472.json"
+    },
+    "0001543151": {
+      "bytes": 2189366,
+      "local_sha256": "9084039183ef56691887ec1282260f0703c025eb51c6edfc0b50398d7a49fbbf",
+      "raw_sha256": "0bab135a40ee6e9c564e1eab82b9951bce782bdaa4cb13eacdc091f251ed8529",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json"
+    },
+    "0001551182": {
+      "bytes": 2977595,
+      "local_sha256": "7d1c3b36db5afca2b10ed4e053ab101c295c7d490f5acc3ff937ac04289961fe",
+      "raw_sha256": "c1ef3cbb7cc1226ff23bdd5c364f0923c23121844efb9d82d188fe2a667b2761",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551182.json"
+    },
+    "0001579241": {
+      "bytes": 2963649,
+      "local_sha256": "047ee2230b579f59e786974d85be65c010ac40a1c4f71ab52709882723ae7b25",
+      "raw_sha256": "c20f19d1f86a5b090d2b6aaea7535d73d798313b49a695deafd630e85d2cc704",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001579241.json"
+    },
+    "0001590955": {
+      "bytes": 2391465,
+      "local_sha256": "b8fb9c7fb8c6051f10767399b344bfc86d3fb51a881749558178c13b7f6c532a",
+      "raw_sha256": "1349735a7d6fd6b36ccdf1eec5766623d622b5c83742e9bc82121fbef10984cf",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001590955.json"
+    },
+    "0001598014": {
+      "bytes": 1356322,
+      "local_sha256": "063a3c2d5a94860e499923eb4ebd14571d6bdd53712507036b98444b8cb887be",
+      "raw_sha256": "e9f869649bdc42a8b4f10fe4276f07cf42016a66fe976475966630d5f8696088",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001598014.json"
+    },
+    "0001604778": {
+      "bytes": 2624201,
+      "local_sha256": "13486ec93a99376a65fbf7c85b3c898c61a5f972640c5a08864c6e085f1e7456",
+      "raw_sha256": "077161694facd4d21a7f526a97360591e1a5139f3e8779eb0354e51110c459e8",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001604778.json"
+    },
+    "0001634997": {
+      "directory": "us-m-satellite-pool-bias-scale-audit-20261108",
+      "local_sha256": "b0364e7c7922de94e47733ca44d2ed22fea1f4040338ff57c991a08910bf17d0",
+      "status": "ARCHIVED"
+    },
+    "0001651235": {
+      "directory": "us-m-satellite-pool-bias-scale-audit-20261108",
+      "local_sha256": "ffa54ba14a5eab2623aae3bf65532dfca549e363fa261f111301cfa550655f27",
+      "status": "ARCHIVED"
+    },
+    "0001659166": {
+      "bytes": 2570593,
+      "local_sha256": "e9373543c42b4f7e6e4029c89b4fd99c7cb8932f55c860697ce866781088cb27",
+      "raw_sha256": "1f3171bbb098c949b52fbf53a65e476d349ef85d60f1b12b4fc4f722e072184e",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001659166.json"
+    },
+    "0001692819": {
+      "bytes": 2587779,
+      "local_sha256": "692e08c3ef03e30b99fbda1ad94ce086e6ed0293208c0252d16477f6f3dad293",
+      "raw_sha256": "c0484a20916438410181975f561d3f9307116cdf096c4c6abd386cdd7228e1e1",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001692819.json"
+    },
+    "0001699150": {
+      "bytes": 2677658,
+      "local_sha256": "53c14f8e16f5e88c3a256f6bb4eeb7b61d0d790a74f2aba5bf7f052650b6061d",
+      "raw_sha256": "5b52a2c88f1aae1e9d12cb551ede19f92fc59581267c82b30528a2c3141a0ba9",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001699150.json"
+    },
+    "0001711269": {
+      "bytes": 2092477,
+      "local_sha256": "432b69764f9f134d45fa4cff9bf2fdf0083840b20f2f713d7a0a98d08cda8023",
+      "raw_sha256": "307342a0a7d889af23eae44a88cfb33e984796cc11320de68af7f078da1c46e2",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001711269.json"
+    },
+    "0001725057": {
+      "bytes": 1887033,
+      "local_sha256": "71b225077727b9c4202c66a9b11e40a44d2c8cc4beb4bdee82b2f4313eb23edf",
+      "raw_sha256": "71b225077727b9c4202c66a9b11e40a44d2c8cc4beb4bdee82b2f4313eb23edf",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001725057.json"
+    },
+    "0001730168": {
+      "bytes": 2351559,
+      "local_sha256": "0d55e255f52717f24fdf243c75925b4215c64b0b475de3cf2ee829d02c34aa9c",
+      "raw_sha256": "3bdb6644c12addf1e63c4dc861008d7804fbf3d3f5aa6eb9b97f72c0e89a7adf",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json"
+    },
+    "0001770450": {
+      "bytes": 2462862,
+      "local_sha256": "779e7f5196cd2507e12ad2c0e63fd1e131bbe58a858936f94be8deb1dbcb5c7c",
+      "raw_sha256": "fc4228f7d5699f67fe00f79b1d1871d64579f435f295828431d68da7928b3fd1",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001770450.json"
+    },
+    "0001781335": {
+      "bytes": 1913902,
+      "local_sha256": "a55c97b9243b46d9f9ecec8390b90eff67f29c83558f1a372fff16e18879db27",
+      "raw_sha256": "e1ef2765cab170993e8edeab60c457a6bedd8e650f28562ad6897a1a5f905072",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001781335.json"
+    },
+    "0001783180": {
+      "bytes": 2014322,
+      "local_sha256": "bd96f96a825506f3cbdfb22c2cd44444b62d8bbbd0180a661308f02a9744006e",
+      "raw_sha256": "29bbfcd8eeb00a5f1cdbb1dcc87a23b8a9fd5e19327297a2c9cb044aa61842ef",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001783180.json"
+    },
+    "0001868275": {
+      "bytes": 1466762,
+      "local_sha256": "996ae0a3a8503f440be7a27d0d76eeb9decb87aa161bb286444c56fbcd5e8fa8",
+      "raw_sha256": "a8687375ee9f368b8d024f1541f8aafbb4f082c1f0b27dfea8abf79fa7e16a08",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json"
+    },
+    "0001967680": {
+      "bytes": 685564,
+      "local_sha256": "a98201dda4626265ac4955a496d24050a3471ef21d45d1f995fc5f8f864e1f77",
+      "raw_sha256": "cea924f6c24f5a777d601a032963b4199cffa50c351b153b4d1ccb88eff75c10",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001967680.json"
+    },
+    "0001996810": {
+      "bytes": 780393,
+      "local_sha256": "1923cd2360750f55b887467a4e4ce3fc74ea5f27781892509f372f446a7f725d",
+      "raw_sha256": "1f824563aae3bc13d97f82cb379cf644d9bdc2c1e10fa12493f7dfb626cbdfce",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001996810.json"
+    }
+  },
+  "design_commit": "dfb8a26c25b64d5fddf55013467ccdf1ecbc4025",
+  "direct_transport_attempts": {
+    "XLI.xml": {
+      "status": "HTTP Error 403: Forbidden",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036825031986/primary_doc.xml"
+    },
+    "XLK.xml": {
+      "status": "HTTP Error 403: Forbidden",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036825032038/primary_doc.xml"
+    },
+    "XLU.xml": {
+      "status": "HTTP Error 403: Forbidden",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036825031933/primary_doc.xml"
+    },
+    "ncsr-2019.html": {
+      "status": "HTTP Error 403: Forbidden",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312519307136/d818899dncsr.htm"
+    },
+    "nport-2025q4.zip": {
+      "status": "HTTP Error 403: Forbidden",
+      "url": "https://www.sec.gov/files/structureddata/data/form-n-port-data-sets/2025q4_nport.zip"
+    }
+  },
+  "fund_submission_index": {
+    "eligible_filings": {
+      "2020-01-30": [
+        {
+          "acceptanceDateTime": "2019-12-05T19:02:11.000Z",
+          "accessionNumber": "0001193125-19-307136",
+          "filingDate": "2019-12-05",
+          "form": "N-CSR",
+          "primaryDocument": "d818899dncsr.htm",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:36.000Z",
+          "accessionNumber": "0001752724-19-166370",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:32.000Z",
+          "accessionNumber": "0001752724-19-166366",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:32.000Z",
+          "accessionNumber": "0001752724-19-166365",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:30.000Z",
+          "accessionNumber": "0001752724-19-166364",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:30.000Z",
+          "accessionNumber": "0001752724-19-166363",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:28.000Z",
+          "accessionNumber": "0001752724-19-166361",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:28.000Z",
+          "accessionNumber": "0001752724-19-166359",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:25.000Z",
+          "accessionNumber": "0001752724-19-166357",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:24.000Z",
+          "accessionNumber": "0001752724-19-166356",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:12:21.000Z",
+          "accessionNumber": "0001752724-19-166353",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        },
+        {
+          "acceptanceDateTime": "2019-11-18T20:09:57.000Z",
+          "accessionNumber": "0001752724-19-166259",
+          "filingDate": "2019-11-18",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2019-09-30"
+        }
+      ],
+      "2025-11-28": [
+        {
+          "acceptanceDateTime": "2025-11-26T15:35:04.000Z",
+          "accessionNumber": "0001410368-25-032038",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:25:22.000Z",
+          "accessionNumber": "0001410368-25-032006",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:19:52.000Z",
+          "accessionNumber": "0001410368-25-031990",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:18:19.000Z",
+          "accessionNumber": "0001410368-25-031986",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:16:05.000Z",
+          "accessionNumber": "0001410368-25-031975",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:12:52.000Z",
+          "accessionNumber": "0001410368-25-031966",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:08:45.000Z",
+          "accessionNumber": "0001410368-25-031954",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:05:32.000Z",
+          "accessionNumber": "0001410368-25-031941",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:03:47.000Z",
+          "accessionNumber": "0001410368-25-031933",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:03:11.000Z",
+          "accessionNumber": "0001410368-25-031929",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T15:01:38.000Z",
+          "accessionNumber": "0001410368-25-031925",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:53:45.000Z",
+          "accessionNumber": "0001410368-25-031900",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:53:44.000Z",
+          "accessionNumber": "0001410368-25-031899",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:52:44.000Z",
+          "accessionNumber": "0001410368-25-031893",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:52:04.000Z",
+          "accessionNumber": "0001410368-25-031887",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:51:42.000Z",
+          "accessionNumber": "0001410368-25-031884",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:51:29.000Z",
+          "accessionNumber": "0001410368-25-031881",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:51:18.000Z",
+          "accessionNumber": "0001410368-25-031879",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:51:01.000Z",
+          "accessionNumber": "0001410368-25-031874",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:50:50.000Z",
+          "accessionNumber": "0001410368-25-031872",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:50:37.000Z",
+          "accessionNumber": "0001410368-25-031870",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        },
+        {
+          "acceptanceDateTime": "2025-11-26T14:50:22.000Z",
+          "accessionNumber": "0001410368-25-031867",
+          "filingDate": "2025-11-26",
+          "form": "NPORT-P",
+          "primaryDocument": "xslFormNPORT-P_X01/primary_doc.xml",
+          "reportDate": "2025-09-30"
+        }
+      ]
+    },
+    "raw_sha256": "79fbf194fc3ec23e0b2926a85e81da41096f5f7f5dda891742274ea6970eb9fe",
+    "url": "https://data.sec.gov/submissions/CIK0001064641.json"
+  },
+  "input_sha256": {
+    "2019q4_form345.zip": "df28aa75bf703f0c202c59d94046e84e8e082a97a49965a4b66149d3184e540c",
+    "2020q1_form345.zip": "3c3bc3fefa4dbe32cb68f052ac4ea32cae16099bb2b104a0bd8d242465e004a8",
+    "2025q3_form345.zip": "9c57f272b7230500771f661bc1fe181527ed6b76a6f45d23a910c7fc7e9fcfa4",
+    "2025q4_form345.zip": "6af26a68f5834eab96dff2c568530d9213638d3e6c9d1256e4f6c9f8af1d2d28",
+    "ALIASES.json": "a31d31a2760fa1684d650c835872953d07f65ce7af51fdd639101384fcc0ebed",
+    "CANDIDATE_ELIGIBILITY_AUDIT.csv": "0c68130db12b5699d6f426cb2973ddee989e222145ad13f9f7d29827d44f63b1",
+    "HOLDINGS.txt": "94d885e70109ceed973aa14284c4e8a94189a8ec4e41d0ab1e5669b2e96a967d",
+    "SEC_SIC_OBSERVATIONS.csv": "52712e7458e52616eb5cc0aee6c825e207c6ec66799f6e102e87a9b52b109ea4",
+    "d_us_txt.zip": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "historical-directory-snapshots.csv": "360bdc48a1123a20cba81d59ade4c77da907e65b364a9231e605505509afc907",
+    "replay.json": "9977168216c9100cff770d547a3f2ca2509286375cca4f6e95845dec61e9f1ee"
+  },
+  "methodology": {
+    "financial": "SEC CompanyFacts local receipt stripped to filings through 2025; issuer facts used only if filed before decision",
+    "paid_cost_twd": 0,
+    "price": "Private Stooq adjusted close and volume proxy, 20 complete SPY trading sessions before decision, not admitted raw OHLCV",
+    "public_rankings": "No per-security price or turnover values"
+  },
+  "official_rendered_tables": [
+    {
+      "accepted_et": "2019-12-05T14:02:11-05:00",
+      "accession": "0001193125-19-307136",
+      "basis": "SEC rendered N-CSR common stock rows reconcile to printed totals",
+      "common_stock_rows": [
+        68,
+        69,
+        28
+      ],
+      "common_stock_value_usd": [
+        "22367400940",
+        "9789768147",
+        "11272729448"
+      ],
+      "decision": "2020-01-30",
+      "funds": [
+        "XLK",
+        "XLI",
+        "XLU"
+      ],
+      "report_date": "2019-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312519307136/d818899dncsr.htm"
+    },
+    {
+      "accepted_et": "2025-11-26T10:35:04-05:00",
+      "accession": "0001410368-25-032038",
+      "basis": "SEC rendered NPORT-P Part C EC rows",
+      "common_stock_rows": [
+        68
+      ],
+      "common_stock_value_usd": [
+        "90160722547.42"
+      ],
+      "decision": "2025-11-28",
+      "excluded_rows": {
+        "derivative": 1,
+        "short_term": 3
+      },
+      "funds": [
+        "XLK"
+      ],
+      "report_date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036825032038/0001410368-25-032038-index.htm"
+    },
+    {
+      "accepted_et": "2025-11-26T10:18:19-05:00",
+      "accession": "0001410368-25-031986",
+      "basis": "SEC rendered NPORT-P Part C EC rows",
+      "common_stock_rows": [
+        79
+      ],
+      "common_stock_value_usd": [
+        "23836840966.69"
+      ],
+      "decision": "2025-11-28",
+      "excluded_rows": {
+        "derivative": 1,
+        "short_term": 3
+      },
+      "funds": [
+        "XLI"
+      ],
+      "report_date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036825031986/0001410368-25-031986-index.htm"
+    },
+    {
+      "accepted_et": "2025-11-26T10:03:47-05:00",
+      "accession": "0001410368-25-031933",
+      "basis": "SEC rendered NPORT-P Part C EC rows",
+      "common_stock_rows": [
+        31
+      ],
+      "common_stock_value_usd": [
+        "21251774902.52"
+      ],
+      "decision": "2025-11-28",
+      "excluded_rows": {
+        "derivative": 1,
+        "short_term": 3
+      },
+      "funds": [
+        "XLU"
+      ],
+      "report_date": "2025-09-30",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000141036825031933/0001410368-25-031933-index.htm"
+    }
+  ],
+  "rejected_later_fund_report": {
+    "accession": "0001193125-25-308890",
+    "filed": "2025-12-05",
+    "reason": "after decision cutoff"
+  },
+  "replay": {
+    "identical_pythonhashseeds": [
+      17,
+      71
+    ],
+    "local_audit_sha256": "65604408e3324e2e653e2ed25416492e9318b50d452978b90449358406a33943",
+    "public_rankings_sha256": "da1418807f14eb8f543af316ce8253e90d8d12c911dbdad213976faf4264d8d7"
+  }
+}
