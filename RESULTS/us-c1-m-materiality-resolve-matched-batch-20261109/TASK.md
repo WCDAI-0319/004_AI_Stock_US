@@ -1,10 +1,10 @@
 # us-c1-m-materiality-resolve-matched-batch-20261109
 
 task_id: us-c1-m-materiality-resolve-matched-batch-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -47,3 +47,12 @@ Roadmap blob SHA before publication: `165b845c080df7bcaeaa791baabed127d85d8b9f`.
 
 ## 固定限制
 零預算；2017–2025研究，2020–2025同窗，2026 SEALED；USD100,000、70%核心ETF+30%衛星、無真實交易/槓桿/借貸/放空，不付費、不改002/003/Champ/FREEZE/LIVE/正式名單，正式SIP及富邦實際公司權益/成本仍待驗。C11在原native thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a` 輸入do job才接手；GitHub發布不代表已native執行。最多2個真實原生唯讀helper，C11唯一Writer/帳本計算者。
+
+accepted_input_blob_sha: fbf320ef869080bdf4676818426a69fda16ed1a8
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd0e-0b98-7df0-a312-11dddb783883
+native_turn_started_at: 2026-11-08T21:26:16.000Z
+native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
+
+原 C_AIStock_11 本機回合 inProgress，收到指定本工單的 Do job。已核對發布 HEAD 43f496f、INPUT／STATE／TASK、Roadmap v3.0 C1 及前案 Writer 已停止。實際模型與 effort 為 UNKNOWN。

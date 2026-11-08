@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-m-materiality-resolve-matched-batch-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: fbf320ef869080bdf4676818426a69fda16ed1a8
-accepted_input_blob_sha: null
+accepted_input_blob_sha: fbf320ef869080bdf4676818426a69fda16ed1a8
 task_path: RESULTS/us-c1-m-materiality-resolve-matched-batch-20261109/TASK.md
 report_path: RESULTS/us-c1-m-materiality-resolve-matched-batch-20261109/REPORT.md
 work_class: L3
@@ -51,4 +51,9 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-本工單在已核918cd48／前案完整結案後發布，等待原C11原生 do job；並未代表已實際計算。使用者已要求004按既有授權持續由總管讀回推進，**不可在每張工單結案時將整體004研究重新標成PAUSED**。C11結束本TASK時如實停止唯一Writer，研究總狀態維持 ACTIVE_C1_COORDINATOR_CONTROLLED；新TASK仍由總管根據最新Roadmap Gate與當期狀態發布，不由C11不經讀回自動派工。
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd0e-0b98-7df0-a312-11dddb783883
+native_turn_started_at: 2026-11-08T21:26:16.000Z
+native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
+
+原 C_AIStock_11 本機回合 inProgress，收到指定本工單的 Do job。已核對發布 HEAD 43f496f、INPUT／STATE／TASK、Roadmap v3.0 C1 及前案 Writer 已停止。實際模型與 effort 為 UNKNOWN。
