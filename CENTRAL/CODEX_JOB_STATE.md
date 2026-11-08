@@ -1,18 +1,22 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-g-defensive-parking-carry-matched-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 68333fa6052d5cb04c6dbbfa135e4d0ee6c8ddf1
-accepted_input_blob_sha: null
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd66-923a-7162-ab80-1eb057fcd7dd
+native_started_utc: 2026-11-08T23:02:58.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+accepted_input_blob_sha: 68333fa6052d5cb04c6dbbfa135e4d0ee6c8ddf1
 task_path: RESULTS/us-c1-g-defensive-parking-carry-matched-20261109/TASK.md
 design_path: RESULTS/us-c1-g-defensive-parking-carry-matched-20261109/DESIGN.md
 design_blob_sha: fd9410e5d8151ad878b32a14295156110c611d8f
@@ -55,4 +59,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-本GitHub派工只發布新C1研究及同commit事前設計，尚未原生接手／未執行。前案00aeea3已完成、舊C11 Writer停止、CI屬上一研究提交568490d而非結案commit的新run。原生do job須先核本INPUT／STATE／TASK／DESIGN與前案及唯一Writer，執行本單C1新配對，完成後只停止本Writer、不暫停004整體研究，總管保留續派主責。
+原 C11 已原生受理，本工單單一 Writer。2017–2025，2026 封存。

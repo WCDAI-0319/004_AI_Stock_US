@@ -1,10 +1,15 @@
 # us-c1-g-defensive-parking-carry-matched-20261109
 
 task_id: us-c1-g-defensive-parking-carry-matched-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd66-923a-7162-ab80-1eb057fcd7dd
+native_started_utc: 2026-11-08T23:02:58.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+accepted_input_blob_sha: 68333fa6052d5cb04c6dbbfa135e4d0ee6c8ddf1
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -51,3 +56,7 @@ success_gate: US_C1_G_DEFENSIVE_PARKING_CARRY_MATCHED_DECISION_READY
 
 ## 原生執行、分工
 原C11 thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a` 唯一Repo Writer、同帳本計算者。GitHub發布不代表C11已原生受理；使用者在原C11原生輸入 `do job`，C11核HEAD及INPUT/STATE/TASK/DESIGN hash、前案Writer實停後才同步RUNNING並執行。最多2位可原生驗證獨立唯讀helper（BIL/SHY合法價格/配息、帳戶與機會成本審核），無合適宿主就C11單線，不另外啟平行Writer。
+
+## 原生受理回執
+
+宿主讀回原 C_AIStock_11 的本回合 inProgress。已核發布 HEAD、INPUT／STATE／TASK／DESIGN 及前案 Writer 停止。原發布文字留作歷史，實際模型與 effort 為 UNKNOWN。
