@@ -1,10 +1,10 @@
 # us-gim-exit-reentry-timing-20261108
 
 task_id: us-gim-exit-reentry-timing-20261108
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -26,7 +26,7 @@ predecessor_writer_stopped: true
 predecessor_task_blob_sha: fb6a3acd9c29963e5270ab2fd0eca02e96df7295
 success_gate: EXIT_REENTRY_TIMING_DECISION_READY
 research_budget_twd: 0
-completion_sha: null
+completion_sha: 557de18b1ee94eff922ffc7e0e024d12ce4e515c
 
 ## User question
 為什麼 004 的 G 防禦沒有帶來更高複利？使用者提出「退場延遲，止跌/回升後仍不敢重新進場」的假說。要拆出：訊號第一可得、G判定、委託成交、真正減倉與重新投入之間的時序，計算損失與可改善性，不能以事後峰谷直接定交易日。
@@ -55,3 +55,13 @@ native_turn_id: 01a1bb12-c337-73b1-a965-7489d531ed20
 native_turn_started_at: 2026-11-08T12:12:11+00:00
 
 原生 read_thread 核對 local C_AIStock_11、Do、inProgress。主模型與 effort 實際值 UNKNOWN。
+
+research_checkpoint_report_blob_sha: 7c669a1fe4cee5a31dc681ee910f0e5ee24f07ac
+local_tests: 67_PASS
+a_b_archived_controls_exact: 4
+original_defense_windows_audited: 19
+timing_replay_accounts: 50
+
+早退與分段再入改善舊 G 的成本後複利及最大回撤，所有預登錄條件下仍落後無 G 長抱的複利。維持研究負結果。C_AIStock_11 已完成並停止此工單研究寫入。2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42479696210)

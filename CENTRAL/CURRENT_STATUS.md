@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-08｜**G 退場與再入工單 DECISION_READY_NEGATIVE。** 原 C_AIStock_11 完成 19 個原防禦窗診斷與 50 個配對帳戶。早退與分段再入使 B 年化由 11.33% 提高至 13.04%，仍落後長抱 17.41%。2026 封存。 [報告](../RESULTS/us-gim-exit-reentry-timing-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-08｜**富邦買力 × GIM 配對工單 DECISION_READY。** 原 C_AIStock_11 完成 43 個前案帳戶稽核及 81 個券商情境。在途款減少資金不足買單，未扭轉 G 防禦的複利折損。C 按既有目標再配置的增量有限。歷史實際買力仍 UNKNOWN，2026 封存。 [報告](../RESULTS/us-fubon-buyingpower-gim-replay-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-08｜**衛星品質與市場防禦配對工單 DECISION_READY。** 2017–2025 小池 43 個連續代理帳戶已重跑。品質選股增量不穩健，這組 G 防禦未改善複利。保留 QQQ／SPY 長抱基準，I 留作發行人風險限額，2026 封存。 [報告](../RESULTS/us-gim-satellite-defense-matched-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
