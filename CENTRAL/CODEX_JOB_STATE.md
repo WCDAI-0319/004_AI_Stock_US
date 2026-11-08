@@ -1,26 +1,22 @@
 # Codex Job State — Current 2026-11-09
 
-task_id: us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109
-status: DECISION_READY_NEGATIVE
-publication_status: NATIVE_ACCEPTED
+task_id: us-c1-g-defensive-parking-carry-matched-20261109
+status: PUBLISHED_AWAIT_NATIVE_DO
+publication_status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
 writer_stopped: true
-native_codex_started: true
+native_codex_started: false
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 2206288b94ffb9d20faab75552bcafbeb741947a
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a1bd4b-12f4-7e31-8b63-76d11049b0a9
-native_started_utc: 2026-11-08T22:32:56.000Z
-native_source_thread_id: 01a1bd37-87aa-71fb-8a5b-e92b62cce0df
-accepted_input_blob_sha: 2206288b94ffb9d20faab75552bcafbeb741947a
-task_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/TASK.md
-design_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/DESIGN.md
-design_blob_sha: 1ef290568279b680911b36a7d68a63c216c46d0f
-report_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/REPORT.md
+input_blob_sha: 68333fa6052d5cb04c6dbbfa135e4d0ee6c8ddf1
+accepted_input_blob_sha: null
+task_path: RESULTS/us-c1-g-defensive-parking-carry-matched-20261109/TASK.md
+design_path: RESULTS/us-c1-g-defensive-parking-carry-matched-20261109/DESIGN.md
+design_blob_sha: fd9410e5d8151ad878b32a14295156110c611d8f
+report_path: RESULTS/us-c1-g-defensive-parking-carry-matched-20261109/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -28,31 +24,21 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: 568490dcbecf1f4b73ebe6d911e8a34046498738
-ci: SUCCESS
-research_executed: true
-decision_gate: REJECT_C1_I_ETF_OVERLAP
-research_evidence_class: EXPLORATORY_PROXY
-report_blob_sha: 570a4faa272a4f7a56872bf419c7ddbc6e37552e
-metrics_blob_sha: 6d5dcdb81ea0e64976623dad803ccba2a86b4eed
-sources_blob_sha: d79d7ef606c395da51d227a89c1c83f734bfb2d6
-metrics_sha256: 0337d5398b06e07e2f4d6318d331025d9af3d5fe0a8e95562fccd3632c828e17
-local_ledger_sha256: 5575d0b7280a40a9745caef2ef435ccf9925b8e53b0052bdea1e30320ed4e16a
-ci_head_sha: 568490dcbecf1f4b73ebe6d911e8a34046498738
-ci_run_id: 42531742308
-local_tests: 123_PASS
-success_gate: US_C1_I_SEMI_QQQ_XLK_EVENT_PREANNOUNCED_MATCHED_DECISION_READY
-predecessor_task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
+completion_sha: null
+ci: NOT_RUN
+research_executed: false
+success_gate: US_C1_G_DEFENSIVE_PARKING_CARRY_MATCHED_DECISION_READY
+predecessor_task_id: us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109
 predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
-predecessor_completion_sha: 5909b1fee7e0853c72afe231ab5a57e7a0bb89e9
-predecessor_input_blob_sha: f63084c83220b0624ff57509c028102fcd185a64
-predecessor_state_blob_sha: 4a4901041813a9be16d936786a2c72acc2c1d9a6
-predecessor_task_blob_sha: 47e9f6edac23d153f230b7ac75ac39cf5a6b962a
-roadmap_alignment_publisher_review: PASS_DIRECT_C1_I_MULTYEAR_RETURN
+predecessor_completion_sha: 568490dcbecf1f4b73ebe6d911e8a34046498738
+predecessor_input_blob_sha: 2206288b94ffb9d20faab75552bcafbeb741947a
+predecessor_state_blob_sha: 082f5be04e2fb585a772ba6731f00b56252c099a
+predecessor_task_blob_sha: 3f31aac72b50c9fc84eeec40872b0fb108cd3293
+roadmap_alignment_publisher_review: PASS_DIRECT_C1_G_PARKING_MULTYEAR_RETURN
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
-roadmap_alignment_contract_sha: 0df3c6d7a57c07058ad6c76013a89448b7a835db
-preregistered_design_sha: 1ef290568279b680911b36a7d68a63c216c46d0f
+roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
+preregistered_design_sha: fd9410e5d8151ad878b32a14295156110c611d8f
 preregistered_design_before_new_outcomes: true
 research_phase: C1
 research_window: 2017-2025
@@ -69,4 +55,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-五個確認事件，23 組各 2,262 日。5／10 pp 減碼均落後無 I 及提前日期對照，三種滑價均未翻轉。事件日實際穿透與正式 SIP 尚未核證。原 C11 本單停止寫入，004 維持總管接續。2026 封存。
+本GitHub派工只發布新C1研究及同commit事前設計，尚未原生接手／未執行。前案00aeea3已完成、舊C11 Writer停止、CI屬上一研究提交568490d而非結案commit的新run。原生do job須先核本INPUT／STATE／TASK／DESIGN與前案及唯一Writer，執行本單C1新配對，完成後只停止本Writer、不暫停004整體研究，總管保留續派主責。
