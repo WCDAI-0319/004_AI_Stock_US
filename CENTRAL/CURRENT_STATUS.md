@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-08｜**004下一輪「跨產業GIM事件/反例與最小PIT資料驗證」已正式發布GitHub，但宿主原生接手尚待確認（BLOCKED_NATIVE）**。使用者「Go next」批准由原C_AIStock_11承接已達DECISION_READY的GIM事件至配置研究，優先兩個非醫藥產業、事前抽樣事件與中性/錯警對照、ETF穿透/基本面/原價及公司行動、G/G+I/G+M/G+I+M同帳本淨效益、事件增量維護。這是新身份工單[us-gim-cross-sector-blind-audit-20261108](../RESULTS/us-gim-cross-sector-blind-audit-20261108/TASK.md)，[原生STATE](CODEX_JOB_STATE.md)標`PUBLISHED_NOT_ADMITTED / BLOCKED_NATIVE`，不假稱Codex已啟動。前案[報告](../RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md)仍為`DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED`，2026封存、禁止實單/付費、無自動Champion均保留。
+
 2026-11-08｜**GIM 窄池決策點 DECISION_READY。** 原 C_AIStock_11 已用禮來與 XLV 公開持股快照重播同帳本、完成 I 發行人曝險、事件解除及誤報對照，並比較三種防禦配置。SPY 防禦代理落後長抱複利。結論為 DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED，研究可擴至可核證的小池，2026 保持封存。 [報告](../RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md) · [現行 STATE](CODEX_JOB_STATE.md)。
 
 2026-11-08｜**架構更正：004只設G/I/M三個決策模組。** Allocation/Trading是GIM的下游配置/委託計算，不新增第四/第五層，不獨立選股、不產生擇時投資訊號。G市場總曝險、I個股重大資訊、M基本面品質；先做GIM事件與風險判斷，再計70/30權重及交易可行性。已同步 [Roadmap v2.2](../RESEARCH_ROADMAP.md)、[SPEC](SPEC.md)、[GIM候選](../MODEL/CANDIDATES/US_GIMA_INFORMATION_FIRST_V0.1.md)。只是研究定義更正，未啟動新原生Codex、未定版或交易。
