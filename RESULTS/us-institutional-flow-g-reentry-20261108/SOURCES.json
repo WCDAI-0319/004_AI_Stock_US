@@ -1,0 +1,130 @@
+{
+  "prerun_design": "d58dc12c3a766823150bccdfefc78cbb8572daf7",
+  "predecessor_commit": "557de18b1ee94eff922ffc7e0e024d12ce4e515c",
+  "inherited_sources": "../us-gim-exit-reentry-timing-20261108/SOURCES.json",
+  "predecessor_ledger_sha256": "94f02ae42122f35431cb809cf385fcb96b9162e60f1f3695dbb0667f3b3600fb",
+  "warmup": 2016,
+  "research": "2017–2025",
+  "holdout": "2026_SEALED",
+  "budget_twd": 0,
+  "archived_inputs": {
+    "cot.csv": {
+      "url": "https://publicreporting.cftc.gov/resource/gpe5-46if.csv?%24select=cftc_contract_market_code%2Creport_date_as_yyyy_mm_dd%2Copen_interest_all%2Casset_mgr_positions_long%2Casset_mgr_positions_short%2Clev_money_positions_long%2Clev_money_positions_short&%24where=report_date_as_yyyy_mm_dd+between+%272016-01-01T00%3A00%3A00%27+and+%272025-12-31T23%3A59%3A59%27+and+cftc_contract_market_code+in+%28%2713874A%27%2C%27209742%27%2C%2713874%2B%27%2C%2720974%2B%27%29&%24limit=2500&%24order=report_date_as_yyyy_mm_dd%2Ccftc_contract_market_code",
+      "sha256": "8a2db0978b1e8459bdbeae017f7264c7e50dd46a266831c1b81cbda7c0df36cc",
+      "bytes": 163061,
+      "purpose": "CFTC"
+    },
+    "ivv.html": {
+      "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf",
+      "sha256": "3b62acae5fb67d1ecdd1be99a2e082b27df1e2a4b1b37aaa30ef8e5bfcd84adc",
+      "bytes": 2983317,
+      "purpose": "negative ETF probe"
+    },
+    "tff-2016.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2016.zip",
+      "sha256": "e8570bcd83df5c3e25aca61a59985001db83a8299a25943525c8d109ffc94a15",
+      "bytes": 365403,
+      "purpose": "CFTC"
+    },
+    "tff-2017.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2017.zip",
+      "sha256": "e6e2dd537efcc57cdd6cdcc4e45e567fd47e65d8afc8369d8383bf09195ae7f5",
+      "bytes": 395830,
+      "purpose": "CFTC"
+    },
+    "tff-2018.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2018.zip",
+      "sha256": "6843d130a25a17c6248df67463810f02077ef4eeafdd629299d21c18f5125e40",
+      "bytes": 458570,
+      "purpose": "CFTC"
+    },
+    "tff-2019.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2019.zip",
+      "sha256": "631b31880d513072aa50d63117c896184dd35db3cc8fcdd6debd80197ee7a661",
+      "bytes": 454803,
+      "purpose": "CFTC"
+    },
+    "tff-2020.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2020.zip",
+      "sha256": "c90d98d94db708772d669f263fb8061c75f8a7f681ba231fb21247e5c9798e6b",
+      "bytes": 430721,
+      "purpose": "CFTC"
+    },
+    "tff-2021.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2021.zip",
+      "sha256": "5c929991038c70ae2501661b6d442b9e784d3c29d3166ceac2e21b45ac93d56a",
+      "bytes": 466549,
+      "purpose": "CFTC"
+    },
+    "tff-2022.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2022.zip",
+      "sha256": "94c9c1fdee9dfbe377a09923ddfe26b88d3460605dd076081f221ad367d88601",
+      "bytes": 494559,
+      "purpose": "CFTC"
+    },
+    "tff-2023.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2023.zip",
+      "sha256": "43c3dbdd4d01fceefad5e457003751cdc0974c7cf46097b322e26e9e2fe44d7a",
+      "bytes": 506931,
+      "purpose": "CFTC"
+    },
+    "tff-2024.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2024.zip",
+      "sha256": "3f00585741a7cf76c207df640951d644dd91ff22a1106b38ca37a2469c765637",
+      "bytes": 563591,
+      "purpose": "CFTC"
+    },
+    "tff-2025.zip": {
+      "url": "https://www.cftc.gov/files/dea/history/fut_fin_txt_2025.zip",
+      "sha256": "2ea0cda6395f7dd6501c27422be3763e1f2f5b41b768cfd36b871f092a07d438",
+      "bytes": 627068,
+      "purpose": "CFTC"
+    },
+    "announcements.html": {
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm",
+      "sha256": "7890b6c80dc85ff50aa9e9b17d8de39a285464beca0e0dc9d37add37e9507d9c",
+      "bytes": 125508,
+      "purpose": "CFTC"
+    },
+    "schedule.html": {
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm",
+      "sha256": "231f45852b761df6484c62f20eb08faa59f49e62771ae57a5f00d854d5b23814",
+      "bytes": 48424,
+      "purpose": "CFTC"
+    },
+    "shutdown-2019.html": {
+      "url": "https://www.cftc.gov/PressRoom/PressReleases/7864-19",
+      "sha256": "92f8b3a052961d2eedc8ba8ee55d0c6b0f4ebc51dbb86d5ddd93458a559017cd",
+      "bytes": 37089,
+      "purpose": "CFTC"
+    },
+    "ivv-2017-01-03.csv": {
+      "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund&asOfDate=2017-01-03",
+      "sha256": "a377269c9f4f327ab4fdcb8c8a43106dc8d396aa37e65c0ee744d34e1a1cafae",
+      "bytes": 2304099,
+      "purpose": "negative ETF probe"
+    },
+    "ivv-2020-03-23.csv": {
+      "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund&asOfDate=2020-03-23",
+      "sha256": "66f75ec372e27f0517195c726f0413c25bf1ef1431726e71ef120954c3836fd4",
+      "bytes": 2304099,
+      "purpose": "negative ETF probe"
+    },
+    "ivv-2022-06-17.csv": {
+      "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund&asOfDate=2022-06-17",
+      "sha256": "d2a9c6853525029b9b06d43b1dc27b55e1f5b955b1f27bddc08572e7d272e712",
+      "bytes": 2304099,
+      "purpose": "negative ETF probe"
+    },
+    "ivv-2025-04-08.csv": {
+      "url": "https://www.ishares.com/us/products/239726/ishares-core-sp-500-etf/1467271812596.ajax?fileType=csv&fileName=IVV_holdings&dataType=fund&asOfDate=2025-04-08",
+      "sha256": "fedd536ae25bf0775667b11cc500529f49a6699ae7ec5e5ce608a241489754e4",
+      "bytes": 2304099,
+      "purpose": "negative ETF probe"
+    }
+  },
+  "local_output_sha256": {
+    "ledger.json": "f8db18bcdc772056470999efe91cd94e1013b5afbcab5365071714aaefe8855f",
+    "metrics.json": "0102d95c9fa76c9941f4a6e565c7bce1a8bda6c881830fbcd78199c148bf94f6"
+  }
+}
