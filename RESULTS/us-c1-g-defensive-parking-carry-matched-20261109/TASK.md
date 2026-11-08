@@ -1,7 +1,7 @@
 # us-c1-g-defensive-parking-carry-matched-20261109
 
 task_id: us-c1-g-defensive-parking-carry-matched-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -9,7 +9,7 @@ native_turn_id: 01a1bd66-923a-7162-ab80-1eb057fcd7dd
 native_started_utc: 2026-11-08T23:02:58.000Z
 native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
 accepted_input_blob_sha: 68333fa6052d5cb04c6dbbfa135e4d0ee6c8ddf1
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -34,7 +34,7 @@ predecessor_completion_sha: 568490dcbecf1f4b73ebe6d911e8a34046498738
 predecessor_task_blob_sha: 3f31aac72b50c9fc84eeec40872b0fb108cd3293
 research_budget_twd: 0
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-completion_sha: null
+completion_sha: 7b51e0fad54a6555f3c34da7f6f5f4ef57b4795f
 success_gate: US_C1_G_DEFENSIVE_PARKING_CARRY_MATCHED_DECISION_READY
 
 - **預計交付**：2017–2025連續USD100000同帳戶直接比較A無G長抱、G現金零收益、G+BIL及G+SHY防禦停泊，G原有風險訊號及股票目標曝險完全一致；交事前登錄、逐年NAV/報酬、CAGR/MDD、費用/票數/交割現金、停泊資產收益及2020/2022危機反彈錯失與真實買回延後，並判斷短天期carry／1–3年久期是否真正抵銷已證G現金拖累。BIL/SHY資料若合法不足，仍須交可驗的同窗帳本或有界不可交易3月國庫券利率合成對照、量化材料性與來源受限NO-GO，而非只有coverage或補數。
@@ -60,3 +60,21 @@ success_gate: US_C1_G_DEFENSIVE_PARKING_CARRY_MATCHED_DECISION_READY
 ## 原生受理回執
 
 宿主讀回原 C_AIStock_11 的本回合 inProgress。已核發布 HEAD、INPUT／STATE／TASK／DESIGN 及前案 Writer 停止。原發布文字留作歷史，實際模型與 effort 為 UNKNOWN。
+
+## 結案與驗收
+
+ci: SUCCESS
+research_executed: true
+decision_gate: REJECT_C1_G_DEFENSE_PARKING
+research_evidence_class: EXPLORATORY_PROXY
+report_blob_sha: 236b850fe6abfdb60f5ddb4a8157d5c058f5e1fa
+metrics_blob_sha: 5c27eb6bce85c15c4d7155c0bff40a7b51857651
+sources_blob_sha: f0dabf51c024a2e8e50c25b4d1ababbd1e9ae9b8
+metrics_sha256: 6dc703c3b0dd83d53978fe1bd10332898199518ec5744933f299925be2f29321
+local_ledger_sha256: edca40918e8a955fb607d808c57b000014049c29948e94aca963f15933b2fa90
+local_journal_sha256: a65cca1b78b7c7e0e5d2634591b0a8cfdf85cb6b0a4331096b83f607cbe9770b
+ci_head_sha: 7b51e0fad54a6555f3c34da7f6f5f4ef57b4795f
+ci_run_id: 42533930613
+local_tests: 124_PASS
+
+18 組各 2,262 日，主滑價零息 G0 17.54%、BIL 17.40%、SHY 17.41%。三種滑價兩支 ETF 均落後 G0，回撤也較深；調價損益不足以抵銷交易成本。正式 SIP、個人配息稅與實際券商入帳未驗。原 C11 本工單 Writer 停止，004 C1 仍由總管接續。2026 封存。

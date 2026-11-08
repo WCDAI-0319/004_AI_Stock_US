@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-09｜**C1_ACTIVE_COORDINATOR_CONTINUATION。** G 防禦停泊工單已結案。18 組各 2,262 日，零息現金年化 17.54%，BIL／SHY 17.40%／17.41%。兩者扣費後均落後現金，三種滑價都不保留。C11 本單 Writer 停止，004 由總管接續，2026 封存。 [報告](../RESULTS/us-c1-g-defensive-parking-carry-matched-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-09｜**C1_ACTIVE_COORDINATOR_CONTINUATION。** I 半導體出口工單已結案，23 組各 2,262 日。無 I 年化 19.29%，減 XLK 5／10 個百分點分別 19.17%／19.06%，皆落後無 I 與日期對照，回撤略深。淘汰固定 20 日假說。事件日穿透仍未知，2026 封存。原 C11 本單停止，004 C1 由總管接續。 [報告](../RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-09｜**C1_ACTIVE_COORDINATOR_CONTINUATION。** G 核心／衛星減碼優先工單已結案。26 組各 2,262 日，QQQ 核心衛星先減年化 17.87%、回撤 −30.55%，全期勝另外兩組但後段及回撤不支持穩健晉級。C11 Writer 停止，004 C1 維持 `ACTIVE_C1_COORDINATOR_CONTROLLED`。2026 封存。 [報告](../RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
