@@ -20,6 +20,7 @@ from CODE.gim_satellite_inputs import (
 )
 from tools.evaluate_watchlist_timing import LOCAL, ROOT, load_prices
 from tools.replay_gim_events import digest
+from tools.replay_gim_satellite import identity_gate
 from tools.replay_fubon_buying_power import PREVIOUS_SHA, plain
 
 
@@ -252,7 +253,8 @@ def main():
     initial = PIT / "q1-2017/PROXY_2017Q1_CANDIDATE_AUDIT.csv"
     sic_file = PIT / "SEC_SIC_OBSERVATIONS.csv"
     eligibility = PIT / "CANDIDATE_ELIGIBILITY_AUDIT.csv"
-    files = [initial,sic_file,ARCHIVE,*PRIOR.glob("CIK*.json")]
+    files = [initial,sic_file,ARCHIVE,*sorted(PRIOR.glob("CIK*.json")),
+             *sorted(PRIOR.glob("identity-*.csv"))]
     for file in files:
         if digest(file) != original["input_sha256"][file.name]:
             raise ValueError(f"archived input mismatch: {file.name}")
@@ -261,7 +263,12 @@ def main():
                       key=lambda r:r["accepted_at_et"])
     sics = {r["cik"]:r["sic"] for r in sic_rows}
     selection = cohort(initial,sic_file)
-    if {fund:[r["symbol"] for r in values] for fund,values in selection.items()} != original["pool"]:
+    raw_gate = {r["symbol"]: identity_gate(PRIOR/f"identity-{r['symbol']}.csv")
+                for values in selection.values() for r in values}
+    if raw_gate != original["gate"]:
+        raise ValueError("starting raw-price gate mismatch")
+    if {fund:[r["symbol"] for r in values if raw_gate[r["symbol"]]]
+            for fund,values in selection.items()} != original["pool"]:
         raise ValueError("fixed cohort mismatch")
     r_by_symbol = {r["symbol"]:financial_records(PRIOR/f"CIK{r['issuer_cik']}.json")
                    for values in selection.values() for r in values}
@@ -290,7 +297,7 @@ def main():
     receipts = json.loads((OUT/"sec-receipts.json").read_text(encoding="utf-8"))
     slices = historical_slices(groups,original,receipts)
     events = action_exposure(original)
-    summary = dict(disclosed_all_funds=len(rows), initial={fund:baseline_gate(
+    summary = dict(disclosed_all_funds=len(rows), nine_name_raw_start_gate=raw_gate, initial={fund:baseline_gate(
         [r for r in rows if r["fund"] == fund],sics,fund) for fund in SECTORS}, financial=totals,
         issuer_quarters=fiscal_rows,slices=slices,sec_receipts=receipts,
         actions=events,reference_cases={key:original["cases"][key]["metrics"] for key in
