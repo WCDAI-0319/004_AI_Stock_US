@@ -1,10 +1,10 @@
 # us-m-satellite-pool-bias-scale-audit-20261108
 
 task_id: us-m-satellite-pool-bias-scale-audit-20261108
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -25,7 +25,7 @@ predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
 predecessor_task_blob_sha: 555b6e25d3acbe737427d245471494370439d73e
 predecessor_completion_sha: daa262547239b81f78019ea3c7dcda75b1a16f0c
-completion_sha: null
+completion_sha: 589134a6cfb80b652ed2ea8c95fd4cbc40c7ad05
 research_budget_twd: 0
 success_gate: M_POOL_AUDIT_DECISION_READY
 
@@ -48,3 +48,13 @@ native_turn_id: 01a1bb66-e27d-7fa0-941b-0bc94b9164cb
 native_turn_started_at: 2026-11-08T13:44:04+00:00
 
 宿主 send_message_to_thread 收到 Do job 004，來源執行緒 01a1bb50-37cd-7114-9f8b-ed48f2b3a005。原生 read_thread 核對 local C_AIStock_11 及此次 inProgress。主模型與 effort 實際值 UNKNOWN。
+
+research_checkpoint_report_blob_sha: 41fbebe345eac43a2777f5003957912289db309e
+decision_gate: M_POOL_AUDIT_DECISION_READY
+local_tests: 73_PASS
+issuer_quarters_verified: 324
+dated_snapshot_issuer_observations: 18
+
+已定位 CAPEX 口徑、重組及退市樣本偏差。唯一後續方向為以相同 M 評分驗證當時可投資母體中的品質遷移；本輪尚未發布該工單。C_AIStock_11 已完成並停止此工單研究寫入。2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42487229100)

@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-08｜**M 衛星池工單 DECISION_READY。** 核對原九檔 324 個發行人季及兩個歷史開盤截面，確認 CAPEX 口徑與退市行情會影響可選分母。唯一建議為先重建當時可投資池再驗品質遷移。本輪未發布下一工單，2026 封存。 [報告](../RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-08｜**機構部位與 G 再入工單 DECISION_READY_NEGATIVE。** 已核對 522 週官方 CFTC 部位，完成 86 個買力與時序配對帳戶。提前回補可發生，但扣成本後未建立複利增量。ETF 逐日首發申贖未准入，2026 封存。 [報告](../RESULTS/us-institutional-flow-g-reentry-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-08｜**G 退場與再入工單 DECISION_READY_NEGATIVE。** 原 C_AIStock_11 完成 19 個原防禦窗診斷與 50 個配對帳戶。早退與分段再入使 B 年化由 11.33% 提高至 13.04%，仍落後長抱 17.41%。2026 封存。 [報告](../RESULTS/us-gim-exit-reentry-timing-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
