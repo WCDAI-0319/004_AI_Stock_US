@@ -1,20 +1,20 @@
 # Codex Job State — Current 2026-11-09
 
-task_id: us-v3-goal-driven-batch-research-20261109
-status: DECISION_READY_NEGATIVE
-publication_status: NATIVE_ACCEPTED
+task_id: us-c1-second-pit-satellite-pool-m-crosscohort-20261109
+status: PUBLISHED_AWAIT_NATIVE_DO
+publication_status: PUBLISHED_NOT_ADMITTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
 writer_stopped: true
-native_codex_started: true
+native_codex_started: false
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 92f3740b958ae31e6cf0683ff2c4b5d15478a9ec
-accepted_input_blob_sha: 92f3740b958ae31e6cf0683ff2c4b5d15478a9ec
-task_path: RESULTS/us-v3-goal-driven-batch-research-20261109/TASK.md
-report_path: RESULTS/us-v3-goal-driven-batch-research-20261109/REPORT.md
+input_blob_sha: 0e300bdcfef0a52b799a3dd67e88546552ef5f9e
+accepted_input_blob_sha: null
+task_path: RESULTS/us-c1-second-pit-satellite-pool-m-crosscohort-20261109/TASK.md
+report_path: RESULTS/us-c1-second-pit-satellite-pool-m-crosscohort-20261109/REPORT.md
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -22,54 +22,33 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: 73afeef30f10ba63fac2bc2666d20041f680b997
-success_gate: US_V3_BATCH_RESEARCH_AND_ROADMAP_ALIGNMENT_DECISION_READY
-predecessor_task_id: us-2025-xli-odfl-sec-comparable-20261109
-predecessor_status: DECISION_READY
+completion_sha: null
+ci: NOT_RUN
+research_executed: false
+success_gate: US_C1_SECOND_PIT_COHORT_M_MATCHED_PERFORMANCE_DECISION_READY
+predecessor_task_id: us-v3-goal-driven-batch-research-20261109
+predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
-predecessor_completion_sha: 25cd5d659eabf99171a92e68c576b6f15a326a85
-predecessor_input_blob_sha: 25083e916e23fb42ccc346984864a9498aeac2e4
-predecessor_state_blob_sha: ecc9425e9f4b84fda27b6311ce766bc83fbadb27
-predecessor_task_blob_sha: 7d2679204e86e014ba61914bae8cdb0ca2e0fede
-predecessor_held_2026: true
-predecessor_odfl_probe: DONE_NO_RERUN
-roadmap_alignment_prepublication: PASS_PUBLISHER_REVIEW
-roadmap_alignment_baseline_roadmap_sha: f25ee00830382156b982e5e53cd4760d9a5fe0ef
-roadmap_alignment_baseline_contract_sha: baff05180df7381e13cfe35bd2afcce3a126d476
-roadmap_alignment_current_stage: V2_2_R2_R3_DIRECT_MATCHED_MULTIYEAR_OUTPUT
-roadmap_alignment_future_v3_not_used_for_publication: true
-scope_resume_authorization: THIS_TASK_ONLY
-task_delivery_bundle: DISPATCH_CHECK_ROADMAP_V3_NEW_MULTIYEAR_RESEARCH
-research_span: 2017-2025
-warmup: 2016
+predecessor_completion_sha: 73afeef30f10ba63fac2bc2666d20041f680b997
+predecessor_input_blob_sha: 92f3740b958ae31e6cf0683ff2c4b5d15478a9ec
+predecessor_state_blob_sha: 59c085cf60a7a9a87d6f559cf9b53dce741d33d2
+predecessor_task_blob_sha: c65254f642dbf88f519a9108040412b16495ac8a
+roadmap_alignment_publisher_review: PASS_C1_DIRECT_RESEARCH_DELIVERY
+roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
+roadmap_alignment_contract_sha: 0df3c6d7a57c07058ad6c76013a89448b7a835db
+roadmap_alignment_gate: TWO_REQUIRED_FIELDS_STRUCTURAL_AND_SEMANTIC_PUBLISHER_PASS
+research_phase: C1
+research_window: 2017-2025
+new_pool_asof: 2020-01-30
+matched_window_target: 2020-01-31_to_2025-12-31
 holdout: 2026_SEALED
 research_capital_usd: 100000
 normal_budget: CORE_ETF_70_SATELLITE_30
+research_budget_twd: 0
+scope_resume_authorization: THIS_SINGLE_TASK_ONLY
 formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 automatic_routing_enabled: false
-no_paid_no_trade_no_short_no_leverage_no_crossrepo_no_model_adoption: true
+no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a1bcd3-140c-79c0-a780-baa904d16c1d
-native_turn_started_at: 2026-11-08T20:21:52.000Z
-
-原 C_AIStock_11 本機回合 inProgress，含使用者直接輸入 DO。已核發布 HEAD 25ffee7、INPUT／STATE／TASK、前案 Writer 已停止及發布前 v2.2／R2 R3 對齊證據。實際模型及 effort 為 UNKNOWN。
-
-ci: SUCCESS
-ci_run_id: 42520308798
-research_executed: true
-decision_gate: US_V3_BATCH_RESEARCH_AND_ROADMAP_ALIGNMENT_DECISION_READY
-validation_result: EXPLORATORY_PROXY_NEGATIVE_CANDIDATE_DECISION
-research_checkpoint_report_blob_sha: de6fe7ceed8791767451b36ab5ff7632a9df2754
-research_checkpoint_metrics_blob_sha: 5c182867e49d65223100cd5f7671ed1f68b2c881
-metrics_sha256: 56cbf101328775ce6da9d327f4c04ccd58ddacd7497e20ffccfa74aae0268a3a
-full_ledgers_sha256: 7d0623741dc6ba234a3a09dccab605abbee6bc96284805dc69e929eb836a5d42
-paired_accounts: 19
-sessions_per_account: 2262
-research_phase: C1
-local_tests: 104_PASS
-
-已交預先登錄之同成本 2017–2025 年度帳戶比較、兩個新候選的負決策、Roadmap v3.0 與發布前草稿檢查。正式 SIP 仍未通過，2026 封存。原 C_AIStock_11 結束本工單，限定恢復授權用畢，後續研究及派工暫停。若再獲授權，優先用第二個可核歷史衛星池驗證 M 配對的樣本依賴。
-
-[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42520308798)
+GitHub新工單已發布，C11 原生未受理也未開始。使用者最新授權只針對本工單，並明確要求第二歷史衛星池跨池M配對收益/樣本依賴結論；禁用單股補洞作主進度。待C11 do job後核驗本次INPUT SHA及前工單停止，實際受理/執行狀態才可由唯一Writer更新，結案後恢復研究暫停。

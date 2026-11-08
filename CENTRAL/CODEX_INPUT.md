@@ -1,10 +1,10 @@
-# 004｜一張工單完成派工契約防偏航 + 目標導向 Roadmap v3.0 + 跨年度批次研究
+# 004 C1｜第二歷史衛星母體 × M 跨池配對績效與樣本依賴決策
 
-task_id: us-v3-goal-driven-batch-research-20261109
+task_id: us-c1-second-pit-satellite-pool-m-crosscohort-20261109
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
-task_type: bounded_integrated_governance_roadmap_and_research
+task_type: bounded_cross_cohort_substantive_research
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -17,43 +17,35 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/us-v3-goal-driven-batch-research-20261109/TASK.md
-report_path: RESULTS/us-v3-goal-driven-batch-research-20261109/REPORT.md
-predecessor_task_id: us-2025-xli-odfl-sec-comparable-20261109
-predecessor_status: DECISION_READY
+task_path: RESULTS/us-c1-second-pit-satellite-pool-m-crosscohort-20261109/TASK.md
+report_path: RESULTS/us-c1-second-pit-satellite-pool-m-crosscohort-20261109/REPORT.md
+predecessor_task_id: us-v3-goal-driven-batch-research-20261109
+predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
 scope_resume_authorization: THIS_SINGLE_TASK_ONLY
 
-- **預計交付**：本單一次交付(1)004發布前Roadmap Alignment Gate的欄位硬檢查、回歸測試及手工語意判定證據；(2)目標導向Roadmap v3.0及CENTRAL入口順序一致化；(3)一份有新計算/新實驗的2017–2025多年度70/30核心＋衛星×G防禦／再入場配對研究報告，含同成本年度NAV、CAGR、MDD、至少一個新的可重現候選與控制組、資料可信度及候選淘汰判斷。若資料確實阻擋新比較，仍要交可重播的未受阻全期基準和具體阻塞對該比較的量化材料性，不能只交文件、CI或單股補洞。
-- **Roadmap 對應**：發布前 v2.2 的 R2「70/30基準」與 R3「同標的防禦 vs 不防禦」：本單必須直接交付新增或重新公平配對的2017–2025跨年共用帳戶比較（逐年NAV、CAGR、MDD、換手／交易成本、反彈錯失）；R4「進攻衛星品質選股」則以同資本品質選法對照提供可核增量。先前受限池/固定九檔與G負結果是已知基準，不是本單交付；僅在本單拿到新量化差值/基準或確定證明該基準無法重算並量化關鍵阻塞時才符合Roadmap。本單所做的v3.0改版不能反過來做為本單PASS理由。
-roadmap_alignment_publisher_review: PASS_ON_PREPUBLICATION_V2.2_R2_R3
-roadmap_alignment_current_reference: RESEARCH_ROADMAP.md@f25ee00830382156b982e5e53cd4760d9a5fe0ef
-roadmap_alignment_note: v3_rewrite_is_NOT_basis_for_this_task_PASS
+- **預計交付**：同一工單完成 2020/01/30 當時已披露 XLK 半導體／XLI 工業／XLU 公用事業「第二歷史衛星母體」與原 2016 固定九檔，在共同合法可比較的多年度區間（優先 2020/01/31–2025/12/31；不足部分必須標示起訖及覆蓋）的 M 選股跨池配對績效。以同一 USD100,000、核心70%/衛星30%、同費率/交易/日曆及可知公司行動計算，交出原 M 與第二池 M、同池等權、同池流動性/產業ETF 對照的逐年 NAV/報酬、CAGR、MDD、成本/換手、現金/集中度與相對差；另列跨池選股、ETF替代、存活者/權息缺口敏感度，以及「M增量能否跨母體成立」可核PASS/FAIL/資料受限決策。禁止只交單股排名/coverage/財報補洞；若完整跨池報酬被已證缺口阻擋，必須用可用的足夠長合法配對樣本給出量化結果，逐項量化缺口影響是否足以翻轉跨池結論，未達推論資格則明確NO-GO。
+- **Roadmap 對應**：Roadmap v3.0 當前 C1「跨年度同帳戶策略候選實證」：前案19組 2017–2025固定九檔品質/淺防禦已證實選股優勢不穩（GE/EXC移除會翻轉）；本單直接交付 **第二個有PIT來源的歷史候選母體×相同市場期間的M選股配對帳戶績效**，解除 C1 中「固定九檔來源/分拆偏差使M跨樣本是否有效無法判斷」的已證研究阻塞，決定 M 是否繼續進 C2/需淘汰。2020/01/30歷史XLK/XLI/XLU申報持股與2016固定九檔來源已存；對照組同一實際可比較區間，不能拿2017–2019績效冒充2020才能上市/納入的標的。即使結果為負或資料受限，須提交足以支持C1保留/淘汰/NO-GO的量化跨池結論；下一張可能做什麼不能替本單通過。
 
-## User mandate and ordering
-使用者最新明確決議：「下一張單一起處理 派工契約修正 + Roadmap 修正 + 實質研究」。本單合併實做，不能拆成三張新工單或只寫改版計畫。使用者先前要求004暫停研究，本次**僅授權此張新工單**在原 C_AIStock_11 Codex原生 do job 後恢復執行，不是長期自動開新研究任務。
+## 原則及接續
+使用者已明確授權「Go next，請派工」：限本張恢復004 C1實質研究，不解除上輪「其他後續研究/派工暫停」。只向原 C_AIStock_11 的 `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a` 發布 GitHub Input；真正原生執行需使用者在原Codex呼叫 do job，並由C11核最新HEAD/INPUT blob/STATE/TASK與前Writer停止證據才可同步 RUNNING。不要把發布視為執行，沿既有唯一Writer/真實原生回執規則。
+先讀最新 `RESEARCH_ROADMAP.md` v3.0、`CENTRAL/SPEC.md`、`CENTRAL/DISPATCH_CONTRACT.md`、`CENTRAL/CURRENT_STATUS.md`、STATE/TASK；前案 `RESULTS/us-v3-goal-driven-batch-research-20261109/{REPORT.md,DESIGN.md,METRICS.json,SOURCES.json}` 已提供 19 組固定九檔及兩個負候選。復用前案公平帳本與雜湊，不可重新跑CFTC、舊G、已被拒的Alpaca/QuantConnect採集、ODFL/J/URI單股補洞。當期唯一主線是 **M跨歷史母體的實際收益對照**，不可降為補更多排名或資料覆蓋率。
 
-**本單順序**：原生接手與鎖定公開前v2.2 R2/R3直接交付 → 必要的最小發布前檢查與測試 → Roadmap v3.0最小重寫（保留所有研究限制） → 立即使用可用既有資料做真正跨年度多策略比較，研究期間不可被治理工作佔滿 → 同一成果/測試/CI/決策點一次收尾。不得卡在單股或單日補資料，也不得在前兩項完成後停下要求另派研究。
+## 一、PIT第二歷史衛星池：時間合法的設計
+- 載入已有 `RESULTS/us-m-historical-universe-quality-migration-20261108/{REPORT.md,RANKINGS.json,SOURCES.json}`、`RESULTS/us-2020-xli-six-sec-m-comparables-20261109/`、`RESULTS/us-2020-xli-missing-ohlcv-exits-20261108/`。2020/01/30 PIT開盤截面原有 XLK 半導體14、XLI工業69、XLU公用事業28（歷史披露基礎），**這是2020候選池而非2017全期候選池**。原2016九檔 NVDA/INTC/MU、GE/BA/LMT、NEE/EXC/DUK 作原始對照，須只在兩池都有資格且可比較的同一2020起區間配對。2025/11/28截面可作另一個 PIT 名單遷移/持續性診斷，但**不能用來提早挑選2020/2017標的**。
+- 預註冊公平研究規格，與既有原 M 品質分數（營收同比成長×自由現金流率/正FCF資格）保持可比。候選池可依已知缺口材料性收斂，但不可事後按贏家/退市結果挑股票；用現存時點成分和原報告完整分母/拒入原因，必須保留基金行業和 ETF fallback。2020同窗固定候選池與真正每季 P-I-T 動態調整分開命名：沒有逐次當期公開新母體就只能叫 `2020_ASOF_FROZEN_COHORT_CONDITIONAL`，不能假稱全年動態選股。次級研究可以採已驗2025/11/28截面，但該截面不具2020–2025的前視選股權。
+- 同三袖套各10%且核心 SPY70%或與前案完全一致的同口徑核心；原 M 首名、第二池 M 首名、同池可交易候選等權、同池流動性首名、產業ETF fallback，以及SPY/QQQ長抱作基準。別因名單差異同時改 G/成本/配置：**本輪先G/I固定或關閉，只辨認 M與母體效應**。進出場/資金按照同一既存富邦模擬時鐘、T+3/T+2/T+1及合法已交割買力。
+- 2020 cohort 可能有 RTN/UTX/ARNC/FBHS/舊IR/INFO/NLSN/KSU 等後續退出；已有公司權益事件但跨境入帳尚 UNKNOWN。優先選不受權益缺口污染的足夠長相同配對窗口，或將已知併購換股和未核現金影響用單獨敏感度/最壞上下界標示。不可把現今ticker/存活股反填2020，不能用現價調整推定已付股息/可交易開盤；不可將缺價填0或默默排除輸家。
 
-## 1｜派工契約與發布前檢查（只做既定兩欄）
-- 既有 `CENTRAL/DISPATCH_CONTRACT.md` 已有 Roadmap Alignment Gate 兩欄與人工 PASS/FAIL，**不重建治理**。在現有最合適的入口（優先既有 `tools/governance.py` 或最小可測的發布前 helper）補**下一張工單**的只讀欄位結構檢查：TASK首個 `##` 前 `- **預計交付**：...` 及 `- **Roadmap 對應**：...` 各一次、非空；必要時核新task與原INPUT scope/當前ROADMAP版本；缺欄/空白/重複時 FAIL；已完整則標 `PUBLISHER_SEMANTIC_REVIEW_REQUIRED`，不把字面非空當語意PASS。正式 GitHub 手工發布需依同一契約由發布者判斷「本單交付直接完成當前階段部分或驗證/解除已證阻塞」，不能拿後續任務過關、不能臨時改Roadmap為了自己通過。可參考003相同效果但**不得修改/讀入003正式金融資料或代碼**；最小新測試涵蓋能PASS、只改文檔、單股無材料性、僅承諾下一單、確有已核阻塞的負結果、重複/空白欄位。保持所有原派工/原生回執/Writer生命週期不變，不覆寫舊工單；此本案 TASK兩欄已在派工發布前按舊v2.2完成人工檢查。
-- 這是用戶唯一新增的治理要求，不擴充審批鏈/Agent層/模板欄位；如果存量工具目前沒有發布前程式入口，只加最小可呼叫唯讀檢查並明示手工GitHub發布無法由本機函式強制，勿假稱覆蓋所有客戶端。
+## 二、實質驗收（不以coverage或單股診斷取代）
+- **時間/收益資料 Gate**：先用現存合法可計算的歷史股票/ETF報價、企業行動和財報 P-I-T，查2020/01/30後跨年可比較窗口。不要先要求全體111檔全期正式SIP來阻擋代理研究。明確登錄每年可觀測日期、候選可排名、可成交證據層級、未觀測/退市/出場機制，以及對NAV材料性。
+- **直接執行跨池配對**：優先在2020/01/31–2025/12/31共同區間完成完整多年度同帳戶重播，逐年NAV/報酬、CAGR/MDD、期末資產、同成本/現金/換手/集中度、M vs matched ETF/等權/流動性及原固定池差。若正式全期受未證權益/開盤所限，先執行已有資料可證的多年度代理配對與受影響股票的區間/成本敏感度，不得以「等資料完善」拒絕所有研究。2020–2025與原2017–2025結果**不可直接比CAGR差**，需把原池同一2020起區間截出、用同資金時點重置公平比較；重置只限獨立配對帳戶，不得將它串接成既有2017年連續帳戶。
+- **至少回答四個問題**：（a）M在新池相對同池等權/流動性/產業ETF是否有正淨增量？（b）2016固定9池與2020當期池選擇差是否使2020同窗CAGR/MDD/終值顯著改變？（c）在剔除/保留分拆公司、退市缺失、財報缺口的有界情境下，結果是否翻轉？（d）所得證據能否支持將M進入C2（而非只是beta、倖存者效應或事後池）？
+- **資料實在不足**：不得虛構長期績效或不合法抓取禁用資料；交合法最長多年度可比子區間的實算、時間覆蓋、最小可觀察分母及missing-not-at-random/權益價值上下界。若無任何足以比較 M 增量的合法同窗，應直接交 `C1_CROSSPOOL_UNIDENTIFIABLE_NO_GO`，有數字證據說明「哪些缺口可翻轉哪個結論」、不得聲稱完成跨池配對或繼續單股補洞。完整 C1 跨池正/負結果必須有真正的配對帳本，若未能計算則誠實 `SOURCE_LIMITED`。
+- 最終 `RESULTS/us-c1-second-pit-satellite-pool-m-crosscohort-20261109/REPORT.md`、`DESIGN.md`、`SOURCES.json`、聚合 `METRICS.json`、必要可重播研究程式與回歸測試，明列資料期間、時點母體、原始/調整價格語義、所有控制組的相同起訖日與交易成本、年度收益表、CAGR/MDD、候選篩選/淘汰結論與是否已解除固定九檔樣本依賴。原始版權受限行情不得提交公開GitHub；原來源/雜湊/權利限制保留。研究報告用 `EXPLORATORY_PROXY` 或 `RETROSPECTIVE_CONDITIONAL`，不能宣稱 `FORMAL_VALIDATED`（正式SIP仍未通過）。不重算2026。
 
-## 2｜Roadmap v3.0 與入口對齊（快速可執行）
-- 將 `RESEARCH_ROADMAP.md` 改為可執行目標導向v3.0，`CENTRAL/ROADMAP.md` 保留為簡短權威入口並與v3.0一致，必要時**僅**調整 `CENTRAL/SPEC.md` 的過時指向文字而不改實際金融約束；保留舊 v2.2 歷史/來源的連結，不造新的策略採納。
-- 003式工作方式：使用者固定目標與硬護欄；C11可以自行設計、選擇、比較並淘汰2–4種具本質差異的研究假說（選股M／G市場風險與再進場／I重大事件／配置交互），不必先把G/I/M各自做完，也不必先補完整全美股資料；**G市場曝險、I個股重大事件、M基本面品質是唯一決策模組**，Allocation/Trading只是帳務/權重/成交計算，非第四/第五訊號。
-- 簡化成決策導向階段：當前C0既有基準與缺口盤點→C1跨年度同帳戶策略候選批次實證（本單直接交付v2.2 R2/R3的一部分，並視數據驗R4）→C2公平交互消融與復原→C3樣本外/成本/公司行動認證及候選鎖定→C4 2026只在正式FREEZE後獨立評估→C5紙上建議／實盤另授權。R0–R8保留歷史映射與未完成事項，避免兩套同時宣稱當前階段。**本單發布時仍依v2.2 R2/R3通過 Alignment Gate，不能以本單編輯的v3.0回頭幫自己過關**。
-- 主目標維持2017–2025同一USD100,000、現金複利、不入出金、不借款/不放空、2016暖機、扣公開佣金25bps/side及明示滑價/其他費、對照SPY/QQQ與70/30、CAGR>50%雄心而非假定已達、MDD和年度穩健性、常態70%核心ETF+30%衛星、2026封存、候選不能自動變正式名單、實盤/LIVE不可自動開啟。
-- 訂出偏航護欄：**當期研究工單的量化交付本身**推進當前階段；資料修補只有直接解除已證明會影響目前批次比較的阻塞才獨立值得做，否則收在同一批研究內；CI/測試數/coverage上升不等於策略進展。不重新開排程、治理表、審批鏈或變成逐股修復。
+## 三、工單收斂與分工
+C11唯一 Repo Writer 與唯一共用帳戶計算/決策者；若宿主可驗同配置且確實能並行，最多2位唯讀helper：一位查歷史成分/退市與法人行動材料性，一位獨立驗原M vs ETF基準/成本配對。否則C11單線，禁止假稱原生分派。若看似有4+任務仍整合為**一張**TASK，在同一工單內順序完成，不能衍生一張張新資料補洞任務。回報結果／下一步／接球人，研究完成須在現有STATE與原TASK記真終態、Writer停止/完成SHA/CI真實狀況。除下一次使用者再明確授權外，004後續仍暫停研究及自動派工。
 
-## 3｜同單完成真正的研究（不得只做計畫）
-- **優先盤點、復用而不重跑舊負例**：在開始前核已保存 `us-cb-dual-sleeve-factorial-20261108` 2017–2025受限ETF同帳本（包括各70/30、80/20等）、`us-gim-satellite-defense-matched-20261108` 固定九檔品質 vs長抱及G負效益、`us-gim-exit-reentry-timing-20261108`、`us-institutional-flow-g-reentry-20261108` CFTC負結果及 `us-m-historical-universe-quality-migration-20261108` 舊2020/2025 PIT身份診斷。以上結果只作引用或現有快取/基線，**不能重做CFTC、舊G時序、已失敗外部源、逐股J/ODFL/URI補洞**。
-- **發現候選**：C11自主提出 **至少兩種與已知失敗方案有機制區別** 的全期/跨年研究候選，選股品質的延伸（如多標的分散/品質遷移）與防禦/再入或不同同曝險配置至少涵蓋兩類；不強制某一模型公式。先註冊研究假說、當時可得資料/交易時鐘、可支援的股票池和對照組，再看結果，不以2026回報或2025勝家調2017歷史。
-- **必須交真正的新數字**：使用已合法可用的004研究資料/現有回測程式，至少完成**一組以前沒有做過的2017–2025多年度同本金配對策略實測**，在資產池/成交/成本/時間完全匹配下對比70/30長抱、SPY/QQQ與含G的防禦變體或同曝險衛星選股對照。每年度報策略與基準報酬、全期CAGR/MDD/期末NAV、主要成交成本、平均現金/曝險、重大下跌和反彈時的退出與恢復損益；至少一個研究候選 vs 相同市場曝險或相同衛星預算的消融對照，說明改善來自M選股/G防禦/現金或僅beta。若同資料不足以合法支持整段年度新候選，只能在現有可比子期間做真計算並**同時**提交已能重播的2017–2025被動/舊候選matched全期參考、期間缺口量化及「這個確證阻塞對當前R2/R3實際比較的影響」，不能把只有單股結果/欄位整理當成完成。任務達到明確資料/範圍阻塞時以 `DECISION_READY_SOURCE_LIMITED` 如實結案，不宣稱已完成全期新候選。不可用事後存活股票列表冒充當期動態選股alpha。
-- **候選快速淘汰**：至少兩個候選都應有可檢證結果或有界的確證阻塞，做固定資料條件的風險/報酬/成本排行；不達50%明說、不能為追50%偷偷換成本、時段、存續池或用槓桿，失敗的結果保留。績效聲明分 `EXPLORATORY_PROXY` / `RETROSPECTIVE_CONDITIONAL` / `FORMAL_VALIDATED`，只在可信度足夠才使用後者。研究不得把既有已知失敗的CFTC或小池G變體改名當新實驗。所需三次及更多跨模組交互採同資金帳、不是串接年化與年度最佳。
-- **交付**：單一 `RESULTS/us-v3-goal-driven-batch-research-20261109/REPORT.md` + `DESIGN.md` + `SOURCES.json`/manifest +必要程式與回歸測試（含費率/交割/資金、PIT、2017–2025日期、無2026、前案SHA／成果不變），表格列每年/策略CAGR/MDD、數據可信度、與基準差異、候選淘汰及下一個有證據的方向。對已有研究成果只引用原報告與SHA；新研究與舊結果明確標示，不重跑大量無關測試、只跑相關測試與可用CI。不可因整理v3版本而免交上述研究表。
-
-## 原生執行及授權紅線
-- 原 C_AIStock_11 thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a` 唯一Repo Writer、回測帳本計算者與整合者；如真正有原生可查且同級/身份相容的Agent可分兩個唯讀包（歷史PIT資料與benchmark/舊成果獨立核驗），但不要盲 spawn，寫入/共用回測只能由C11。工作可拆，但此單**不拆新task**，三項交付同TASK/STATE閉環。
-- 發布後須由使用者在原 C11 Codex對話輸入 `do job`。C11 fresh核GitHub HEAD/INPUT blob SHA/STATE/TASK，確認前案Writer停止及本次使用者有限恢復授權，真native receipt與accepted sha同步RUNNING後才改檔或研究。發布者不能宣稱已原生執行。若當前runtime不符合requested model/effort，按原政策判斷，不擅自升L4/L5/L6。
-- 沿用RESEARCH_ROADMAP v2.2與SPEC所有既定研究護欄，2026 SEALED，不改002/003、任何真資產/實盤委託、私人憑證、付費來源、券商權限及已完成工單、後台自動排程；研究結案只向本主討論回報結果/下一步/接球人，不自動發新單、不自動Champion/Freeze/LIVE。CI通過≠市場Alpha成立。
+## Fixed financial/safety constraints
+零預算；2016暖機、2017–2025研究邊界、2026_SEALED；同一USD100000已交割本金、無入出金/借貸/放空/槓桿；常態70%核心ETF＋30%成長衛星；富邦公開25bps/side情境、滑價另列及分項SEC賣出費與交割；無實單/無LIVE/無付費新帳號/無權限更動/無Champion/Freeze或跨002/003寫入。
