@@ -126,3 +126,17 @@ python -m tools.replay_cb_factorial DATA/local/us-stooq-browser-acquisition-2026
 ```
 
 行情 SHA-256 `cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8`。結果摘要 SHA-256 `a64023fc540e58bb3b9d7adc2ff5c2e054de4cb4df7eeb31b6ee263d0e5acce8`。獨立核帳 SHA-256 `d3af5e471d46950f21b52accaa7925fbf38e2d97a58b44983ec2cf3bc798bc01`。目前為 `PARTIAL_EVIDENCE`。原 C_AIStock_11 可沿這套實帳驗證使用者核准的 C 清單及具歷史身分與財報的 B 個股子池。
+
+## GIM 歷史事件閉環試驗：SVB Financial
+
+這是 2023 年公開資料的單一案例，檢查消息能否及時進入決策。模擬前提是假設投資者持有 SIVB，實際持倉與成交紀錄均為 UNKNOWN。
+
+| 時點（美東） | 當時可得證據 | I 模組候選判斷 |
+|---|---|---|
+| 2023-03-08 17:16:05 | SEC 受理公司 8-K。公司披露出售約 210 億美元可供出售證券，預計稅後損失約 18 億美元，並提出股票和可轉換優先股融資。 | 已確認證券出售及預估損失，融資是提案。對 SIVB 暫停新增部位，啟動流動性與資本狀況覆核。 |
+| 2023-03-09 開盤前 | 上述 SEC 文件已公開。 | 可將暫停加碼和減碼候選交給 GIM 審查。是否成交、價格及數量均待獨立驗證。 |
+| 2023-03-10 08:35:18 | Nasdaq 公布 SIVB 暫停交易。 | Trading 標記不可執行，保留未成交部位及待復牌／權益處置。 |
+
+受理時間是此案例可核對的公開時間上界，其他渠道可能更早發布。3 月 9 日只是依已完成交易日規則推得的下一個決策時點，未實測持倉、下單或成交。停牌公告的精確發布時間未核，08:35:18 是公告所列的停牌生效時間。 [SEC 受理時間](https://www.sec.gov/Archives/edgar/data/719739/000119312523064680/0001193125-23-064680-index.htm) · [公司公告](https://www.sec.gov/Archives/edgar/data/719739/000119312523064680/d430920dex991.htm) · [Nasdaq 停牌公告](https://ir.nasdaq.com/news-releases/news-release-details/nasdaq-halts-svb-financial-group)
+
+此事件的 I 判斷限於公司資本與流動性風險。G 的整體市場狀態須以同期市場證據獨立判斷。M 須用當時可得財報重新評估，不能以事件直接改寫財務品質。ETF 是否持有 SIVB 及其當時權重尚未核實，間接曝險保持 UNKNOWN。這是一筆事件流程審計，尚不足以估計 I 的歷史增量或完成 GIM 回測。
