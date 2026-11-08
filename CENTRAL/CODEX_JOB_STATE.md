@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -24,9 +24,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 5909b1fee7e0853c72afe231ab5a57e7a0bb89e9
 success_gate: US_C1_G_CORE_SAT_PRIORITY_MATCHED_DECISION_READY
 predecessor_task_id: us-c1-m-materiality-resolve-matched-batch-20261109
 predecessor_status: DECISION_READY_SOURCE_LIMITED
@@ -61,3 +59,23 @@ native_turn_started_at: 2026-11-08T22:00:41.000Z
 native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
 
 原 C_AIStock_11 本機回合 inProgress，收到指定工單的 Do job。已核發布 HEAD a2149d1、INPUT／STATE／TASK／事前 DESIGN、Roadmap v3.0 C1 與前案 Writer 停止。實際模型及 effort 為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42528658006
+research_executed: true
+decision_gate: US_C1_G_CORE_SAT_PRIORITY_MATCHED_DECISION_READY
+validation_result: EXPLORATORY_PROXY
+c1_decision: REJECT_C1_G_SLEEVE_PRIORITY
+next_dispatch_owner: COORDINATOR
+research_checkpoint_report_blob_sha: 1ceaa9f10cbe43b3b0ed3ed516815d39213f60e4
+research_checkpoint_metrics_blob_sha: d4a8b9dc73a74cdbc7e0cce7792a8a47ac47c6a8
+metrics_sha256: e21d71ae1ae3fb16c9640d3a21bc2520f3032741d788eb822e4b03f053b78d75
+local_ledger_sha256: 781165ac0b0a680e5da7d94d141940af199cbe66868dae727aac158c28248e55
+frozen_G_path_sha256: 56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7
+matched_accounts: 26
+sessions_per_account: 2262
+local_tests: 118_PASS
+
+QQQ 核心衛星優先全期年化 17.87%，高於等比例 17.54% 與核心優先 17.37%，但後段略落後、最大回撤亦較深。全期差主要來自袖套組成。保留數字，淘汰穩健優先假說。C11 結束本工單，004 C1 維持 ACTIVE_C1_COORDINATOR_CONTROLLED，由總管依派工契約接球。2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42528658006)
