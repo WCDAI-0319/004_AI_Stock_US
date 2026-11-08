@@ -4,10 +4,10 @@ task_id: us-gim-cross-sector-blind-audit-20261108
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 task_type: research
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 executor: C_AIStock_11
 writer: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -77,3 +77,9 @@ native_turn_id: 01a1b996-46b6-7e90-89aa-703337b8e8cb
 accepted_input_blob_sha: 31ac65d876f9a2903d86b389e5a768cde9f1d17d
 
 native_turn_started_at: 2026-11-08T05:16:35+00:00
+
+completion_sha: 8d3d34d3a813b6f6d5d5d6b5954a0b153bb07269
+
+research_checkpoint_report_blob_sha: 24a0e90a71ac80c8fe70546fbf26f24b3993b9f4
+
+已完成四件事先抽樣、同帳戶交互與事件狀態測試。I 保留為個股風險控制，跨事件報酬增量未成立。

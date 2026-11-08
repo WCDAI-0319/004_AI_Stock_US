@@ -1,13 +1,13 @@
 # Codex Job State
 
 task_id: us-gim-cross-sector-blind-audit-20261108
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,12 +22,12 @@ requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
 success_gate: GIM_CROSS_SECTOR_INCREMENTAL_VALUE_DECISION_READY
-completion_sha: null
+completion_sha: 8d3d34d3a813b6f6d5d5d6b5954a0b153bb07269
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1b996-46b6-7e90-89aa-703337b8e8cb
-ci: NOT_RUN
-research_evidence_grade: SAMPLING_REGISTERED
-gim_cross_sector_research_executed: false
+ci: SEE_GITHUB_ACTIONS_FOR_PUBLISHED_COMMIT
+research_evidence_grade: DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED
+gim_cross_sector_research_executed: true
 gim_cross_sector_alpha_established: false
 research_budget_twd: 0
 user_approval: 2026-11-08_GO_NEXT_AFTER_GIM_DECISION_READY
@@ -58,3 +58,7 @@ automatic_routing_enabled: false
 原生 read_thread 回讀此使用者 Do 與 inProgress，hostId=local，未重派。觀測模型／effort 保留 UNKNOWN。
 
 native_turn_started_at: 2026-11-08T05:16:35+00:00
+
+research_checkpoint_report_blob_sha: 24a0e90a71ac80c8fe70546fbf26f24b3993b9f4
+
+已完成四件事先抽樣、同帳戶交互與事件狀態測試。I 保留為個股風險控制，跨事件報酬增量未成立。
