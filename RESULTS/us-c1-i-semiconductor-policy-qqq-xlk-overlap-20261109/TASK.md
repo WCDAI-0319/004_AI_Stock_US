@@ -1,10 +1,15 @@
 # us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109
 
 task_id: us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd4b-12f4-7e31-8b63-76d11049b0a9
+native_started_utc: 2026-11-08T22:32:56.000Z
+native_source_thread_id: 01a1bd37-87aa-71fb-8a5b-e92b62cce0df
+accepted_input_blob_sha: 2206288b94ffb9d20faab75552bcafbeb741947a
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -53,3 +58,7 @@ success_gate: US_C1_I_SEMI_QQQ_XLK_EVENT_PREANNOUNCED_MATCHED_DECISION_READY
 本次僅發布GitHub工單，**不代表C11已執行**。原native thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`，用戶到原C11輸入 `do job`；C11先核最新HEAD、INPUT/STATE/TASK/DESIGN與前Writer停止，依契約同步native RUNNING，再執行研究；唯一Repo Writer/單帳戶計算者。最多2位宿主真實可查且範圍不重疊的唯讀helpers，無原生工具就單線，禁止假spawn。
 
 零預算，2016暖機、2017–2025研究、2026_SEALED；單帳戶USD100000、70%核心ETF/30%衛星、無借款槓桿放空，不付費、不改權限、不實單、不碰002/003或停止的正式風控、不可自動Champion/Freeze/LIVE或改正式名單。富邦單邊25bps僅公開佣金情境，滑價/監管費分項，正式SIP/權益券商實收未知；研究不得冒稱真實淨績效。
+
+## 原生受理回執
+
+宿主讀回原 C_AIStock_11 回合 inProgress，既有 INPUT／TASK／DESIGN 與前案停止證據已核。原發布文字為歷史紀錄。實際模型與 effort 為 UNKNOWN。

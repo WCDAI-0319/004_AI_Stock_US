@@ -1,18 +1,22 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 2206288b94ffb9d20faab75552bcafbeb741947a
-accepted_input_blob_sha: null
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd4b-12f4-7e31-8b63-76d11049b0a9
+native_started_utc: 2026-11-08T22:32:56.000Z
+native_source_thread_id: 01a1bd37-87aa-71fb-8a5b-e92b62cce0df
+accepted_input_blob_sha: 2206288b94ffb9d20faab75552bcafbeb741947a
 task_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/TASK.md
 design_path: RESULTS/us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109/DESIGN.md
 design_blob_sha: 1ef290568279b680911b36a7d68a63c216c46d0f
@@ -55,4 +59,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-目前只有GitHub發布，尚未原生受理或計算。使用者授權總管沿現有C1研究接續，原C11已completed/idle。此TASK完成後只停止本次唯一Writer，不得將整體004設PAUSED；由總管讀回合法成果後按原兩欄Gate選下單。所有事件最高為已曝光樣本探索／代理證據，2026封存。
+原 C11 本機回合已受理。現行工單單一 Writer，2017–2025 研究，2026 封存。
