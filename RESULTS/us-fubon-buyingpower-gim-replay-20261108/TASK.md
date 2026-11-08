@@ -1,10 +1,10 @@
 # us-fubon-buyingpower-gim-replay-20261108
 
 task_id: us-fubon-buyingpower-gim-replay-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -42,3 +42,11 @@ research_budget_twd: 0
 **特別 guard**：已成交賣單與未成交意圖必分；早盤買單不能使用稍後賣出的回款；today-sold可用只依有效成交時間；扣除同一在途款已圈存及費用，防重複購買力；客戶賣款T+2入帳不等於交易市場T+1；2017–2025依實際可證歷史條款分級。若歷史券商在途規則無法證明，僅研究情境與上下界，不稱實盤已可成交或真淨CAGR。GIM三模組唯一投資決策，Allocation/Trading只落實，不能偷增擇時訊號。
 
 開始時：原C11由native host驗同工單、原執行緒與當前requested完整配置；先記本次accepted_input_blob_sha及native receipt並同步RUNNING，後做研究；不存在真工具則標 BLOCKED_NATIVE，不能用Git commit冒充。完成附REPORT、測試指令/exit、CI、內容hash、原A對照/新B/C結果、科學決策及 Writer 停止事實。保持原INPUT bytes。禁止跨002/003、實單、金融權限、資料費、2026解封及自動Champion。
+
+accepted_input_blob_sha: 28702a5b3f72fd20cd2035b1c1db77d347d73a0e
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bac6-235b-70c2-92de-71721770f02e
+native_turn_started_at: 2026-11-08T10:48:29+00:00
+
+原生 read_thread 核對 local C_AIStock_11、Do job 與 inProgress。觀測 model／effort 仍 UNKNOWN。

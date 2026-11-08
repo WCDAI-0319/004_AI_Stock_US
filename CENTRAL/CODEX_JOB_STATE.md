@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-fubon-buyingpower-gim-replay-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 28702a5b3f72fd20cd2035b1c1db77d347d73a0e
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 28702a5b3f72fd20cd2035b1c1db77d347d73a0e
 task_path: RESULTS/us-fubon-buyingpower-gim-replay-20261108/TASK.md
 report_path: RESULTS/us-fubon-buyingpower-gim-replay-20261108/REPORT.md
 work_class: L3
@@ -47,4 +47,9 @@ current_customer_sell_credit: T_PLUS_2
 no_short_no_leverage_no_payment_no_live: true
 automatic_routing_enabled: false
 
-此為新工單正式GitHub發布，未受理未執行。等待使用者在既有C_AIStock_11的Codex原生thread `do job`，由C11核最新HEAD/INPUT/STATE/TASK與宿主受理回執，先原生認領、記時間及身份，再開始實作。前案DECISION_READY、舊報告、程式/來源hash原位保留，對前案研究限於新版本候選對照。
+已於原生 C_AIStock_11 接受使用者 Do job。前案DECISION_READY、舊報告、程式/來源hash原位保留，對前案研究限於新版本候選對照。
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bac6-235b-70c2-92de-71721770f02e
+native_turn_started_at: 2026-11-08T10:48:29+00:00
+
+原生 read_thread 核對 local C_AIStock_11、Do job 與 inProgress。觀測 model／effort 仍 UNKNOWN。
