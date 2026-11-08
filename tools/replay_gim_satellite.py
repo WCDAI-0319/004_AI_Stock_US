@@ -119,7 +119,8 @@ def identity_gate(path):
             and date(2017, 1, 3) in rows)
 
 
-def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate, *, execution=None, weight_builder=None, cap_allocator=None):
+def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate, *, execution=None,
+           weight_builder=None, cap_allocator=None, weight_schedule=None):
     weights_for = target_weights if weight_builder is None else weight_builder
     book = CashLedger(CAPITAL, sessions) if execution is None else execution.book
     fees = [ZERO, ZERO]
@@ -140,6 +141,8 @@ def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate, *, 
             target = weights_for(variant, pool, quarters[day])
         scaled = ({s: w * cap for s, w in target.items()} if cap_allocator is None
                   else cap_allocator(target, cap))
+        if weight_schedule is not None:
+            scaled = weight_schedule(day, scaled)
         inside_event = issuer_gate and I_START <= day <= I_END
         if inside_event and "NVDA" in scaled:
             scaled["NVDA"] = min(scaled["NVDA"], max(ZERO, D(".08") - scaled["SPY"] * NVDA_IN_SPY))

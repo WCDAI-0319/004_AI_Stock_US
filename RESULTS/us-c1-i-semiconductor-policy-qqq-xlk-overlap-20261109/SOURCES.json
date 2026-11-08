@@ -135,6 +135,8 @@
       "id": "A100_H100",
       "minute_et": "17:00:22",
       "published_et": "2022-08-31",
+      "raw_sha256": null,
+      "receipt_sha256": "8e51614cd2fd5d2419d9e801acae54b0f29be3bfe7ca834eefc601301a2bf2c6",
       "urls": [
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/0001045810-22-000146-index.htm",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm"
@@ -147,6 +149,8 @@
       "id": "BIS_2022",
       "minute_et": null,
       "published_et": "2022-10-07",
+      "raw_sha256": "dd3df2742691e84317ee12a50dc3dd7e29d75c3db3f653e9191b28cce8daad23",
+      "receipt_sha256": "5d5235cc730acab976be15981c073128be857eb00c36f56e07b1637aaf9e0a09",
       "urls": [
         "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples"
       ]
@@ -158,19 +162,25 @@
       "id": "BIS_2023",
       "minute_et": null,
       "published_et": "2023-10-17",
+      "raw_sha256": "3403a8cad98ea8a808c04fb9c686c33a30ff5179a8d94cd5ca6245adbcdd37cd",
+      "receipt_sha256": "a3c677e5dc79e8d77d8533974a1e1af0458f2858369c6ceaed7450039deb4a4b",
       "urls": [
         "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-semiconductor-manufacturing-equipment"
       ]
     },
     {
       "action": "MONITOR",
-      "evidence": "Existing IC notification applicability and manufacturing-component licensing clarified; no separately identified new advanced-chip restriction under the frozen rule.",
+      "earlier_primary_public_filing_et": "2024-03-29 16:15",
+      "evidence": "Existing IC notification applicability and manufacturing-component licensing clarified; no separately identified new advanced-chip restriction under the frozen rule. The Federal Register footer records filing on Mar 29 at 16:15 ET. Apr 4 is the fixed BIS release/effective-date monitor and neither version starts a trade.",
       "expected_session": "2024-04-05",
       "id": "BIS_2024_CLARIFICATION",
       "minute_et": null,
       "published_et": "2024-04-04",
+      "raw_sha256": "9c27e5291301460d118347fcfdab93d33c2a2373a4d8d48e3907338f3c8b29b4",
+      "receipt_sha256": "fbfd9b93e20ca0795197aa5cd66d6b1c76d4a6248f86224b092ec587730b11d7",
       "urls": [
-        "https://www.bis.gov/press-release/commerce-releases-clarifications-export-control-rules-restrict-prcs-access-advanced-computing"
+        "https://www.bis.gov/press-release/commerce-releases-clarifications-export-control-rules-restrict-prcs-access-advanced-computing",
+        "https://www.govinfo.gov/content/pkg/FR-2024-04-04/pdf/2024-07004.pdf"
       ]
     },
     {
@@ -180,6 +190,8 @@
       "id": "AI_DIFFUSION",
       "minute_et": null,
       "published_et": "2025-01-10",
+      "raw_sha256": null,
+      "receipt_sha256": "a8b4beabe5dcbe2178a56f74ae557fe04c75713631734b026f4ffc8987c6e362",
       "urls": [
         "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00637.pdf",
         "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00636.pdf"
@@ -192,6 +204,8 @@
       "id": "H20",
       "minute_et": "17:22:59",
       "published_et": "2025-04-15",
+      "raw_sha256": null,
+      "receipt_sha256": "a2d848bd39ff77734634cc652e2a88d8d8eec730516ffac1e87a67a48f439121",
       "urls": [
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/0001045810-25-000082-index.htm",
         "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm"
@@ -204,19 +218,289 @@
       "id": "AI_DIFFUSION",
       "minute_et": null,
       "published_et": "2025-05-13",
+      "raw_sha256": "96dafe4472dcb185f027b3ca48942d07581021958436b9c8e51a58f23a056290",
+      "receipt_sha256": "bc60191f57de29b86de1065dd443ed65f96a98dee67ed46ece24dd806c505ae2",
       "urls": [
         "https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens"
       ]
     }
   ],
   "evidence_class": "EXPLORATORY_PROXY",
+  "exchange_calendar_crosscheck": {
+    "url": "https://www.nasdaqtrader.com/content/technicalsupport/2022tradingcalendar.pdf",
+    "verified_session": "2022-10-10"
+  },
+  "holdings": {
+    "QQQ_2021Q3": {
+      "accepted_et": "2021-12-29 10:24:30",
+      "basis": "NVIDIA value / fund net assets",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/1067839/000119312521368691/0001193125-21-368691-index.htm",
+      "holdings_url": "https://www.sec.gov/Archives/edgar/data/1067839/000119312521368691/d211991dn30b2.htm",
+      "net_assets_usd": 182464659939,
+      "nvda_fraction_of_net_assets": "0.03710967715207805339552744766",
+      "nvda_value_usd": 6771204622,
+      "raw_sha256": null,
+      "read_path": "Official EDGAR document and filing index rendered in browser tool",
+      "receipt_sha256": "fb8758298f15007c9bfce4dc69309ce18f0bb0c859d9688b4053c1e9fdd1e561",
+      "report_date": "2021-09-30",
+      "ticker": "QQQ"
+    },
+    "QQQ_2022Q3": {
+      "accepted_et": "2022-12-28 17:39:30",
+      "basis": "NVIDIA value / fund net assets",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/1067839/000119312522313828/0001193125-22-313828-index.htm",
+      "holdings_url": "https://www.sec.gov/Archives/edgar/data/1067839/000119312522313828/d385116dn30b2.htm",
+      "net_assets_usd": 147796267963,
+      "nvda_fraction_of_net_assets": "0.02547334010451815727760576349",
+      "nvda_value_usd": 3764864600,
+      "raw_sha256": null,
+      "read_path": "Official EDGAR document and filing index rendered in browser tool",
+      "receipt_sha256": "5d8b9285ea8b95835ab088ba4acf3b0a11c1f15c2a690c3cdfa17d13c55abc48",
+      "report_date": "2022-09-30",
+      "ticker": "QQQ"
+    },
+    "QQQ_2023Q3": {
+      "accepted_et": "2023-12-28 11:16:55",
+      "basis": "NVIDIA value / fund net assets",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/1067839/000119312523304771/0001193125-23-304771-index.htm",
+      "holdings_url": "https://www.sec.gov/Archives/edgar/data/1067839/000119312523304771/d538532dn30b2.htm",
+      "net_assets_usd": 196578985110,
+      "nvda_fraction_of_net_assets": "0.04341737088643574592926129895",
+      "nvda_value_usd": 8534942705,
+      "raw_sha256": null,
+      "read_path": "Official EDGAR document and filing index rendered in browser tool",
+      "receipt_sha256": "5ceef31399ec6247cd9a727ae0ee81bbb6a78a1cf9041986f75f11ca296f7b9d",
+      "report_date": "2023-09-30",
+      "ticker": "QQQ"
+    },
+    "QQQ_2024Q3": {
+      "accepted_et": "2024-12-27 11:43:10",
+      "basis": "NVIDIA value / fund net assets",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/1067839/000119312524285734/0001193125-24-285734-index.htm",
+      "holdings_url": "https://www.sec.gov/Archives/edgar/data/1067839/000119312524285734/d876223dn30b2.htm",
+      "net_assets_usd": 294439690667,
+      "nvda_fraction_of_net_assets": "0.07598412600664872304941396225",
+      "nvda_value_usd": 22372742557,
+      "raw_sha256": null,
+      "read_path": "Official EDGAR document and filing index rendered in browser tool",
+      "receipt_sha256": "206c7fa881e2f8c6eb2339689415d45f204a6ac216e82eba2288353adc8806bc",
+      "report_date": "2024-09-30",
+      "ticker": "QQQ"
+    },
+    "XLK_2022Q2": {
+      "accepted_et": "2022-08-26 13:23:42",
+      "basis": "NVIDIA value / fund net assets",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/1064641/000175272422197023/0001752724-22-197023-index.html",
+      "holdings_url": "https://www.sec.gov/Archives/edgar/data/1064641/000175272422197023/NPORT_J911_97274588_0622.htm",
+      "net_assets_usd": 37924184219,
+      "nvda_fraction_of_net_assets": "0.04523169964828400202429678004",
+      "nvda_value_usd": 1715375310,
+      "raw_sha256": null,
+      "read_path": "Official EDGAR document and filing index rendered in browser tool",
+      "receipt_sha256": "a955a990d1f49d0b943c8acef6a8813653fc54743df7cbee5675c3b6f3273cb1",
+      "report_date": "2022-06-30",
+      "ticker": "XLK",
+      "xli_xlu_direct_nvda_snapshot": "No NVIDIA position listed in the XLI/XLU sections of the same consolidated schedule. No daily position or derivatives certification."
+    },
+    "XLK_2023Q2": {
+      "accepted_et": "2023-08-28 16:32:50",
+      "basis": "NVIDIA value / fund net assets",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/1064641/000175272423196474/0001752724-23-196474-index.html",
+      "holdings_url": "https://www.sec.gov/Archives/edgar/data/1064641/000175272423196474/NPORT_J918_43411246_0623.htm",
+      "net_assets_usd": 49964142640,
+      "nvda_fraction_of_net_assets": "0.04671510380589210486650712196",
+      "nvda_value_usd": 2334080110,
+      "raw_sha256": null,
+      "read_path": "Official EDGAR document and filing index rendered in browser tool",
+      "receipt_sha256": "01c9c15d0590b97e987c87fdf7f111268dc5391591961da8da15fd7e712379df",
+      "report_date": "2023-06-30",
+      "ticker": "XLK",
+      "xli_xlu_direct_nvda_snapshot": "No NVIDIA position listed in the XLI/XLU sections of the same consolidated schedule. No daily position or derivatives certification."
+    },
+    "XLK_2024Q3": {
+      "accepted_et": "2024-12-04 11:07:48",
+      "basis": "reported top holding weight, rounded to 0.1 percentage point",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/1064641/000119312524270452/0001193125-24-270452-index.htm",
+      "holdings_url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312524270452/d870399dncsr.htm",
+      "net_assets_usd": null,
+      "nvda_fraction_of_net_assets": "0.127",
+      "nvda_value_usd": 8870828287,
+      "raw_sha256": null,
+      "read_path": "Official EDGAR document and filing index rendered in browser tool",
+      "receipt_sha256": "93b408c45008849eacd65011cfce9bf0316b4945061dc86886cb2608a828adad",
+      "report_date": "2024-09-30",
+      "ticker": "XLK"
+    },
+    "XLK_2024Q4": {
+      "accepted_et": "2025-02-27 12:20:02",
+      "basis": "NVIDIA value / fund net assets",
+      "filing_index": "https://www.sec.gov/Archives/edgar/data/1064641/000175272425043813/0001752724-25-043813-index.htm",
+      "holdings_url": "https://www.sec.gov/Archives/edgar/data/1064641/000175272425043813/NPORT_J912_66194365_1224.htm",
+      "net_assets_usd": 72673115854,
+      "nvda_fraction_of_net_assets": "0.1343258968641386030862394293",
+      "nvda_value_usd": 9761881465,
+      "raw_sha256": null,
+      "read_path": "Official EDGAR document and filing index rendered in browser tool",
+      "receipt_sha256": "648a05dd7e099692761a000872f25555dbf369405cd8c792e69f15e07f02745e",
+      "report_date": "2024-12-31",
+      "ticker": "XLK",
+      "xli_xlu_direct_nvda_snapshot": "No NVIDIA position listed in the XLI/XLU sections of the same consolidated schedule. No daily position or derivatives certification."
+    }
+  },
+  "holdings_by_decision": {
+    "A100_H100/TRIGGER": {
+      "combined_qqq_xlk_nvda_a": "0.03049994397128303757929889136",
+      "combined_qqq_xlk_nvda_b": "0.02823835898886883747808405236",
+      "combined_qqq_xlk_nvda_c": "0.02597677400645463737686921336",
+      "direct_xlk_nvda_removed_b": "0.002261584982414200101214839002",
+      "direct_xlk_nvda_removed_c": "0.004523169964828400202429678004",
+      "holdings_receipts": [
+        "QQQ_2021Q3",
+        "XLK_2022Q2"
+      ],
+      "publication_age_days": [
+        245,
+        5
+      ],
+      "snapshot_asof_age_days": [
+        335,
+        62
+      ],
+      "timing_grade": "PRE_EVENT_FILING_STALE_EVENT_DAY_UNKNOWN"
+    },
+    "AI_DIFFUSION/CLOSE": {
+      "combined_qqq_xlk_nvda_a": "0.06662147789106796644321371651",
+      "combined_qqq_xlk_nvda_b": "0.05990518304786103628890174504",
+      "combined_qqq_xlk_nvda_c": "0.05318888820465410613458977358",
+      "direct_xlk_nvda_removed_b": "0.006716294843206930154311971465",
+      "direct_xlk_nvda_removed_c": "0.01343258968641386030862394293",
+      "holdings_receipts": [
+        "QQQ_2024Q3",
+        "XLK_2024Q4"
+      ],
+      "publication_age_days": [
+        137,
+        75
+      ],
+      "snapshot_asof_age_days": [
+        225,
+        133
+      ],
+      "timing_grade": "PRE_EVENT_FILING_STALE_EVENT_DAY_UNKNOWN"
+    },
+    "AI_DIFFUSION/TRIGGER": {
+      "combined_qqq_xlk_nvda_a": "0.06588888820465410613458977358",
+      "combined_qqq_xlk_nvda_b": "0.05953888820465410613458977358",
+      "combined_qqq_xlk_nvda_c": "0.05318888820465410613458977358",
+      "direct_xlk_nvda_removed_b": "0.00635",
+      "direct_xlk_nvda_removed_c": "0.01270",
+      "holdings_receipts": [
+        "QQQ_2024Q3",
+        "XLK_2024Q3"
+      ],
+      "publication_age_days": [
+        14,
+        37
+      ],
+      "snapshot_asof_age_days": [
+        102,
+        102
+      ],
+      "timing_grade": "PRE_EVENT_FILING_STALE_EVENT_DAY_UNKNOWN"
+    },
+    "BIS_2022/TRIGGER": {
+      "combined_qqq_xlk_nvda_a": "0.03049994397128303757929889136",
+      "combined_qqq_xlk_nvda_b": "0.02823835898886883747808405236",
+      "combined_qqq_xlk_nvda_c": "0.02597677400645463737686921336",
+      "direct_xlk_nvda_removed_b": "0.002261584982414200101214839002",
+      "direct_xlk_nvda_removed_c": "0.004523169964828400202429678004",
+      "holdings_receipts": [
+        "QQQ_2021Q3",
+        "XLK_2022Q2"
+      ],
+      "publication_age_days": [
+        282,
+        42
+      ],
+      "snapshot_asof_age_days": [
+        372,
+        99
+      ],
+      "timing_grade": "PRE_EVENT_FILING_STALE_EVENT_DAY_UNKNOWN"
+    },
+    "BIS_2023/TRIGGER": {
+      "combined_qqq_xlk_nvda_a": "0.02250284845375192058097474664",
+      "combined_qqq_xlk_nvda_b": "0.02016709326345731533764939054",
+      "combined_qqq_xlk_nvda_c": "0.01783133807316271009432403444",
+      "direct_xlk_nvda_removed_b": "0.002335755190294605243325356098",
+      "direct_xlk_nvda_removed_c": "0.004671510380589210486650712196",
+      "holdings_receipts": [
+        "QQQ_2022Q3",
+        "XLK_2023Q2"
+      ],
+      "publication_age_days": [
+        293,
+        50
+      ],
+      "snapshot_asof_age_days": [
+        382,
+        109
+      ],
+      "timing_grade": "PRE_EVENT_FILING_STALE_EVENT_DAY_UNKNOWN"
+    },
+    "BIS_2024_CLARIFICATION/MONITOR": {
+      "combined_qqq_xlk_nvda_a": "0.03506367000109423263713362146",
+      "combined_qqq_xlk_nvda_b": "0.03272791481079962739380826536",
+      "combined_qqq_xlk_nvda_c": "0.03039215962050502215048290926",
+      "direct_xlk_nvda_removed_b": "0.002335755190294605243325356098",
+      "direct_xlk_nvda_removed_c": "0.004671510380589210486650712196",
+      "holdings_receipts": [
+        "QQQ_2023Q3",
+        "XLK_2023Q2"
+      ],
+      "publication_age_days": [
+        98,
+        220
+      ],
+      "snapshot_asof_age_days": [
+        187,
+        279
+      ],
+      "timing_grade": "PRE_EVENT_FILING_STALE_EVENT_DAY_UNKNOWN"
+    },
+    "H20/TRIGGER": {
+      "combined_qqq_xlk_nvda_a": "0.06662147789106796644321371651",
+      "combined_qqq_xlk_nvda_b": "0.05990518304786103628890174504",
+      "combined_qqq_xlk_nvda_c": "0.05318888820465410613458977358",
+      "direct_xlk_nvda_removed_b": "0.006716294843206930154311971465",
+      "direct_xlk_nvda_removed_c": "0.01343258968641386030862394293",
+      "holdings_receipts": [
+        "QQQ_2024Q3",
+        "XLK_2024Q4"
+      ],
+      "publication_age_days": [
+        109,
+        47
+      ],
+      "snapshot_asof_age_days": [
+        197,
+        105
+      ],
+      "timing_grade": "PRE_EVENT_FILING_STALE_EVENT_DAY_UNKNOWN"
+    }
+  },
+  "holdings_retrieval": "SEC submissions endpoints returned HTTP 403 for both CIKs. EDGAR filing pages read using official documents through web; raw bytes unavailable for those fund pages. Receipt hashes identify normalized extracted facts, not raw document bytes.",
+  "holdings_scope": "Latest primary snapshots verified in this task, not an exhaustive publication history. Only direct NVIDIA is attributed. A complete point-in-time census of all covered exporters, derivatives, and actual event-day fund holdings is UNKNOWN. No later holding used as pre-event.",
   "holdout": "2026_SEALED",
+  "local_ledger_sha256": "5575d0b7280a40a9745caef2ef435ccf9925b8e53b0052bdea1e30320ed4e16a",
   "market_basis": "Archived adjusted Stooq opening/close proxies. Raw SIP, separate dividend postings and actual broker fills not certified.",
+  "metrics_sha256": "0337d5398b06e07e2f4d6318d331025d9af3d5fe0a8e95562fccd3632c828e17",
   "negative_controls": [
     "CEG PJM capacity auction",
     "CEG Calpine acquisition",
     "ordinary NVIDIA earnings"
   ],
+  "pre_outcomes_clock_commit": "ff44cc6",
   "preregistration_commit": "1bd338292928d823a6e49e494c8e91107f5b66a8",
   "prior_official_raw_receipts": {
     "CIK0001045810.json": {
@@ -244,6 +528,10 @@
       "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025"
     }
   },
+  "replay_seeds": [
+    17,
+    71
+  ],
   "sensitivity": "One additional market session for every action, then same 20-session duration. No same-day lookahead.",
   "task_id": "us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109"
 }
