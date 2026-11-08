@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-i-semiconductor-policy-qqq-xlk-overlap-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -28,9 +28,19 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 568490dcbecf1f4b73ebe6d911e8a34046498738
+ci: SUCCESS
+research_executed: true
+decision_gate: REJECT_C1_I_ETF_OVERLAP
+research_evidence_class: EXPLORATORY_PROXY
+report_blob_sha: 570a4faa272a4f7a56872bf419c7ddbc6e37552e
+metrics_blob_sha: 6d5dcdb81ea0e64976623dad803ccba2a86b4eed
+sources_blob_sha: d79d7ef606c395da51d227a89c1c83f734bfb2d6
+metrics_sha256: 0337d5398b06e07e2f4d6318d331025d9af3d5fe0a8e95562fccd3632c828e17
+local_ledger_sha256: 5575d0b7280a40a9745caef2ef435ccf9925b8e53b0052bdea1e30320ed4e16a
+ci_head_sha: 568490dcbecf1f4b73ebe6d911e8a34046498738
+ci_run_id: 42531742308
+local_tests: 123_PASS
 success_gate: US_C1_I_SEMI_QQQ_XLK_EVENT_PREANNOUNCED_MATCHED_DECISION_READY
 predecessor_task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
 predecessor_status: DECISION_READY_NEGATIVE
@@ -59,4 +69,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-原 C11 本機回合已受理。現行工單單一 Writer，2017–2025 研究，2026 封存。
+五個確認事件，23 組各 2,262 日。5／10 pp 減碼均落後無 I 及提前日期對照，三種滑價均未翻轉。事件日實際穿透與正式 SIP 尚未核證。原 C11 本單停止寫入，004 維持總管接續。2026 封存。
