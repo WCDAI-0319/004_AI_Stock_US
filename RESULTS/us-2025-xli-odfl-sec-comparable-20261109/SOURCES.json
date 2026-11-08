@@ -1,0 +1,150 @@
+{
+  "cutoff": "2025-11-28T14:30:00Z",
+  "accepted_input_blob": "25083e916e23fb42ccc346984864a9498aeac2e4",
+  "design_blob": "bdf89009b95d1a9f5fa9d3e23c05642588716d70",
+  "filing": {
+    "cik": "0000878927",
+    "ticker": "ODFL",
+    "venue": "Q",
+    "mapping": "UNIQUE_NAME",
+    "accessionNumber": "0001193125-25-268415",
+    "form": "10-Q",
+    "filingDate": "2025-11-06",
+    "acceptanceDateTime": "2025-11-06T15:55:40+00:00",
+    "reportDate": "2025-09-30",
+    "primaryDocument": "odfl-20250930.htm",
+    "period_type": "YTD_9M",
+    "current_period": [
+      "2025-01-01",
+      "2025-09-30"
+    ],
+    "prior_period": [
+      "2024-01-01",
+      "2024-09-30"
+    ],
+    "fields": {
+      "revenue": {
+        "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax",
+        "label": "Revenue from operations",
+        "section": "Condensed Statements of Operations, p. 3; Note 1",
+        "unit": "USD",
+        "scale": 3,
+        "scope": "CONSOLIDATED",
+        "periods": [
+          [
+            "2025-01-01",
+            "2025-09-30"
+          ],
+          [
+            "2024-01-01",
+            "2024-09-30"
+          ]
+        ],
+        "contexts": [
+          "issuer:2025-01-01/2025-09-30",
+          "issuer:2024-01-01/2024-09-30"
+        ],
+        "displayed_signed": [
+          "4189093",
+          "4428981"
+        ]
+      },
+      "cfo": {
+        "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+        "label": "Net cash provided by operating activities",
+        "section": "Condensed Statements of Cash Flows, p. 5",
+        "unit": "USD",
+        "scale": 3,
+        "scope": "CONSOLIDATED",
+        "periods": [
+          [
+            "2025-01-01",
+            "2025-09-30"
+          ],
+          [
+            "2024-01-01",
+            "2024-09-30"
+          ]
+        ],
+        "contexts": [
+          "issuer:2025-01-01/2025-09-30",
+          "issuer:2024-01-01/2024-09-30"
+        ],
+        "displayed_signed": [
+          "1059840",
+          "1258224"
+        ]
+      },
+      "capex": {
+        "tag": "us-gaap:PaymentsToAcquireProductiveAssets",
+        "label": "Purchase of property and equipment",
+        "section": "Condensed Statements of Cash Flows, p. 5, investing activities",
+        "unit": "USD",
+        "scale": 3,
+        "scope": "CONSOLIDATED",
+        "periods": [
+          [
+            "2025-01-01",
+            "2025-09-30"
+          ],
+          [
+            "2024-01-01",
+            "2024-09-30"
+          ]
+        ],
+        "contexts": [
+          "issuer:2025-01-01/2025-09-30",
+          "issuer:2024-01-01/2024-09-30"
+        ],
+        "displayed_signed": [
+          "369258",
+          "600399"
+        ]
+      }
+    },
+    "index": "https://www.sec.gov/Archives/edgar/data/878927/000119312525268415/0001193125-25-268415-index.htm",
+    "original": "https://www.sec.gov/Archives/edgar/data/878927/000119312525268415/odfl-20250930.htm",
+    "read_evidence": "SEC rendered 10-Q and filing index read. Extracted iXBRL instance unavailable via web XML viewer and returned HTTP 403 on direct request. Tags and values corroborated by archived SEC CompanyFacts with exact accession and periods. contexts are semantic issuer-period keys, not literal XML IDs.",
+    "excluded_cashflows_usd_thousands": {
+      "asset_sale_proceeds_investing": [
+        10915,
+        16150
+      ],
+      "net_investing_cash": [
+        -358243,
+        -584249
+      ],
+      "md_and_a_current_net_capex": 358343
+    },
+    "capex_sign": "cash-flow statement shows negative outflows; XBRL payments and model deduction use positive magnitudes"
+  },
+  "companyfacts": {
+    "path": "DATA/local/us-m-historical-universe-quality-migration-20261108/CIK0000878927.json",
+    "sha256": "3925459697c227bd29bdb5d7d9a38ecec28cebb54a7ac58c4460a076a291b9d4",
+    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000878927.json"
+  },
+  "local_migration": {
+    "path": "DATA/local/us-m-historical-universe-quality-migration-20261108/migration.json",
+    "sha256": "65604408e3324e2e653e2ed25416492e9318b50d452978b90449358406a33943"
+  },
+  "published": {
+    "rankings": {
+      "path": "RESULTS/us-m-historical-universe-quality-migration-20261108/RANKINGS.json",
+      "sha256": "da1418807f14eb8f543af316ce8253e90d8d12c911dbdad213976faf4264d8d7"
+    },
+    "audit_2025": {
+      "path": "RESULTS/us-m-sec-extractor-second-snapshot-20261109/AUDIT.json",
+      "sha256": "d980af36ed162284bdc0120503b3b8276b322ad5fd691243398e98c4d440fe2e"
+    },
+    "audit_2020": {
+      "path": "RESULTS/us-2020-xli-six-sec-m-comparables-20261109/AUDIT.json",
+      "sha256": "8790a400d57945943151ffef3db08d07f4c1dd24718c555ac3ca40866e7ad494"
+    },
+    "audit_j": {
+      "path": "RESULTS/us-2025-j-continuing-ops-fcf-scope-20261109/AUDIT.json",
+      "sha256": "766faa3f6efa3528fbb639004c81d2cbe1b3e0b638e54229bdc8496b86a9b18f"
+    }
+  },
+  "rendered_fields_sha256": "f8c573a05b48fe0bbe30dfc2b6cf3cda18d85e790063386da132a06675d3e87d",
+  "quote_panel_sha256": "243c51c7aad6dd3c320c7efbfc384b45d85c976fc5c7a9f7785bc4cad1b4f24e"
+}
