@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: f63084c83220b0624ff57509c028102fcd185a64
-accepted_input_blob_sha: null
+accepted_input_blob_sha: f63084c83220b0624ff57509c028102fcd185a64
 task_path: RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/TASK.md
 design_path: RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/DESIGN.md
 design_blob_sha: c9feed53cf496472f25a27104b1d18feb8efb487
@@ -55,4 +55,9 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_trade_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-此為已發布 GitHub工單，原生尚未受理。已按 v3.0 C1／Spec／兩欄派工契約、a996ced前案Writer停止讀回核對。設計已與派工一同預登錄，C11接手前須讀回同時發布的DESIGN與INPUT SHA。C11 do job 後才可真實改RUNNING／開始研究；結案僅關閉本TASK／Writer，004整體保持 ACTIVE_C1_COORDINATOR_CONTROLLED，由總管讀回後按同契約續辦。
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd2d-8d60-7622-bbb1-67ef0c3e1a03
+native_turn_started_at: 2026-11-08T22:00:41.000Z
+native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
+
+原 C_AIStock_11 本機回合 inProgress，收到指定工單的 Do job。已核發布 HEAD a2149d1、INPUT／STATE／TASK／事前 DESIGN、Roadmap v3.0 C1 與前案 Writer 停止。實際模型及 effort 為 UNKNOWN。

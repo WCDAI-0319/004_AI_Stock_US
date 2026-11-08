@@ -1,10 +1,10 @@
 # us-c1-g-core-etf-sleeve-priority-matched-20261109
 
 task_id: us-c1-g-core-etf-sleeve-priority-matched-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -52,3 +52,12 @@ success_gate: US_C1_G_CORE_SAT_PRIORITY_MATCHED_DECISION_READY
 原C11唯一 Writer、唯一同帳戶計算者，原 native thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`；GitHub發布≠Codex受理。執行需C11原生do job與同 INPUT／DESIGN SHA核驗，更新真STATE/RUNNING，方得研究。最多2位真實宿主可驗且獨立的唯讀代理（ETF資料／回測驗收），不得共享Writer或自行創建另一TASK。
 
 2016暖機、2017–2025研究、2026 SEALED；單帳戶USD100,000，全額複利，零預算，無借貸、槓桿、放空、真實委託，公開富邦25bps/side＋已列滑價非實收證明，研究最高EXPLORATORY_PROXY，無自動Champion/FREEZE/LIVE、正式持倉替換、無修改002/003。結案只停本TASK的Writer，004仍 ACTIVE_C1_COORDINATOR_CONTROLLED，由總管讀回後依原授權續派。
+
+accepted_input_blob_sha: f63084c83220b0624ff57509c028102fcd185a64
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd2d-8d60-7622-bbb1-67ef0c3e1a03
+native_turn_started_at: 2026-11-08T22:00:41.000Z
+native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
+
+原 C_AIStock_11 本機回合 inProgress，收到指定工單的 Do job。已核發布 HEAD a2149d1、INPUT／STATE／TASK／事前 DESIGN、Roadmap v3.0 C1 與前案 Writer 停止。實際模型及 effort 為 UNKNOWN。
