@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-institutional-flow-g-reentry-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: d5c9481caabc05041af10ae27da39b545af37cfd
-accepted_input_blob_sha: null
+accepted_input_blob_sha: d5c9481caabc05041af10ae27da39b545af37cfd
 task_path: RESULTS/us-institutional-flow-g-reentry-20261108/TASK.md
 report_path: RESULTS/us-institutional-flow-g-reentry-20261108/REPORT.md
 work_class: L3
@@ -46,3 +46,9 @@ no_cross_repo_writes_no_paid_no_leverage_no_short: true
 automatic_routing_enabled: false
 
 本工單已發布待原C_AIStock_11真Do與原生受理。首次受理依原 INPUT SHA 及同TASK 同步RUNNING，不沿用舊completion/receipt冒充本次。前案保留所有退場/重入負結果。注意美股無台股式每日外資買賣超，CFTC每週延後資料和可驗ETF流量不可拿觀測日充公布日。
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb39-f402-7060-933e-ebf7918d3d84
+native_turn_started_at: 2026-11-08T12:54:59+00:00
+
+原生 read_thread 核對 local C_AIStock_11、Do、inProgress。主模型與 effort 實際值 UNKNOWN。

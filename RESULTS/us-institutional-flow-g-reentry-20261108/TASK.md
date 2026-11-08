@@ -1,10 +1,10 @@
 # us-institutional-flow-g-reentry-20261108
 
 task_id: us-institutional-flow-g-reentry-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -41,3 +41,11 @@ US G entered too late, even improved early-exit/staged-reentry 13.04% CAGR still
 | Reconcile, negative cases, source/CI & final | C11 coordinator | This TASK/REPORT and new relevant code only | Complete supported interval or quantified legitimate data blocker; next science decision |
 
 Reuse predecessor historical G timing 19 windows/50 wallet experiments and 2017–2025 cost settings, no re-run of unrelated papers. Source gap blocks only affected truth assertions; not necessary to create fee services or paid data. **2026 OOS SEALED**, no paid feeds, live trading, borrowing/shorting, strategy Freeze/Champion/adoption, broker credentials, modification of003/002. Native followup in original C11 Codex thread after user do job; publish≠native started. Keep accepted sha, requested vs observed, sole Writer, original and failed results.
+
+accepted_input_blob_sha: d5c9481caabc05041af10ae27da39b545af37cfd
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb39-f402-7060-933e-ebf7918d3d84
+native_turn_started_at: 2026-11-08T12:54:59+00:00
+
+原生 read_thread 核對 local C_AIStock_11、Do、inProgress。主模型與 effort 實際值 UNKNOWN。
