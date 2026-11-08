@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-2025-j-continuing-ops-fcf-scope-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 2f6d636e88c07b17e4f97d0dc7bb85fea03469bf
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 2f6d636e88c07b17e4f97d0dc7bb85fea03469bf
 task_path: RESULTS/us-2025-j-continuing-ops-fcf-scope-20261109/TASK.md
 report_path: RESULTS/us-2025-j-continuing-ops-fcf-scope-20261109/REPORT.md
 work_class: L3
@@ -50,3 +50,10 @@ automatic_routing_enabled: false
 no_paid_no_trade_no_model_adoption_no_crossrepo: true
 
 本次僅GitHub工單發布，尚未獲原生C11受理。使用者會在原C_AIStock_11 Codex thread輸入 do job；C11先fresh讀本INPUT blob/STATE/TASK/HEAD和前案完成證據，真native receipt後才同步RUNNING與研究。本案只處理2025/J持續營運CFO／CAPEX同範圍資料，不能重做2020財報/已拒來源或完整策略回測。
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bc73-a55e-7e23-9e64-4900d79aaa75
+native_turn_started_at: 2026-11-08T18:37:38+00:00
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+read_thread 核對原 C_AIStock_11 本機回合 inProgress、發布 HEAD 510e2df、同 INPUT、STATE、TASK 與前案 Writer 停止。實際模型及 effort 為 UNKNOWN。

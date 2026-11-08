@@ -1,10 +1,10 @@
 # us-2025-j-continuing-ops-fcf-scope-20261109
 
 task_id: us-2025-j-continuing-ops-fcf-scope-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -40,3 +40,12 @@ Validate 2025-11-28 Jacobs/J historical continuing-operations CFO and CAPEX in i
 | 4. Regression and science checkpoint | C11 | 2020 negative FCF parity, 2025 base parity, tests/CI/source hashes, one bounded next step |
 
 No full backtest or CFTC/G, no old CTA and failed-SIP provider re-search, no price Open prerequisite, 2026 sealed, 002/003 untouched. Formal SIP Raw OHLCV gate NOT_PASSED irrespective of accounting evidence; PRELIMINARY_M_RANKING_ONLY. No pay/trade/leverage/short/broker credentials/Champion/Freeze/LIVE. Native execution begins only after user do job in original C11 Codex thread, then correct accepted SHA and true receipt saved to TASK/STATE; single Writer; work stops at decision gate.
+
+accepted_input_blob_sha: 2f6d636e88c07b17e4f97d0dc7bb85fea03469bf
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bc73-a55e-7e23-9e64-4900d79aaa75
+native_turn_started_at: 2026-11-08T18:37:38+00:00
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+read_thread 核對原 C_AIStock_11 本機回合 inProgress、發布 HEAD 510e2df、同 INPUT、STATE、TASK 與前案 Writer 停止。實際模型及 effort 為 UNKNOWN。
