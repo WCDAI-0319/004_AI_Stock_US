@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-second-pit-satellite-pool-m-crosscohort-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 0e300bdcfef0a52b799a3dd67e88546552ef5f9e
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 0e300bdcfef0a52b799a3dd67e88546552ef5f9e
 task_path: RESULTS/us-c1-second-pit-satellite-pool-m-crosscohort-20261109/TASK.md
 report_path: RESULTS/us-c1-second-pit-satellite-pool-m-crosscohort-20261109/REPORT.md
 work_class: L3
@@ -51,4 +51,9 @@ cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 automatic_routing_enabled: false
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-GitHub新工單已發布，C11 原生未受理也未開始。使用者最新授權只針對本工單，並明確要求第二歷史衛星池跨池M配對收益/樣本依賴結論；禁用單股補洞作主進度。待C11 do job後核驗本次INPUT SHA及前工單停止，實際受理/執行狀態才可由唯一Writer更新，結案後恢復研究暫停。
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bcee-5016-7ec2-8a42-3fcf96926fe2
+native_turn_started_at: 2026-11-08T20:51:37.000Z
+native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
+
+原 C_AIStock_11 本機回合 inProgress，收到指定本工單的 Do job。已核對發布 HEAD e71c7d2、INPUT／STATE／TASK、Roadmap v3.0 C1 及前案 Writer 已停止。實際模型與 effort 為 UNKNOWN。
