@@ -1,35 +1,35 @@
-# 004｜GIM 核心ETF70%＋衛星30%｜資訊到持倉決策實證（到下一個使用者決策點）
+# 004 GIM｜跨產業事件／偽警報與品質資料延續實證｜前案DECISION_READY後新工單
 
-task_id: us-gim-70130-decision-checkpoint-20261108
+task_id: us-gim-cross-sector-blind-audit-20261108
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
-executor: C_AIStock_11
-writer: C_AIStock_11
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+status: BLOCKED_NATIVE
 publication_status: PUBLISHED_NOT_ADMITTED
 native_codex_started: false
+writer_stopped: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-task_path: RESULTS/us-gim-70130-decision-checkpoint-20261108/TASK.md
-report_path: RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md
+task_path: RESULTS/us-gim-cross-sector-blind-audit-20261108/TASK.md
+report_path: RESULTS/us-gim-cross-sector-blind-audit-20261108/REPORT.md
 work_class: L3
 requested_main_profile: SOL_HIGH
-success_gate: GIM_EVENT_TO_ALLOCATION_DECISION_READY
-predecessor_task_id: us-cb-dual-sleeve-factorial-20261108
-predecessor_status: RESEARCH_CHECKPOINT
+requested_model: gpt-6.1-sol
+requested_reasoning: high
+success_gate: GIM_CROSS_SECTOR_INCREMENTAL_VALUE_DECISION_READY
+predecessor_task_id: us-gim-70130-decision-checkpoint-20261108
+predecessor_status: DECISION_READY
+predecessor_completion_sha: 8ee23f9e9141ca7f099a30fdb3fa3588b9ceea02
+predecessor_report_blob_sha: 67453af1147b2add28f3ec5e45149d746da3d80b
 predecessor_writer_stopped: true
-predecessor_input_blob_sha: a296882254582bc2e2e3009aac86771c792f70ca
-predecessor_report_blob_sha: 32d0ddbcee44b32820b47a262896141c7bae156e
 
-使用者「Ok 派工到下個決策點」正式批准004從舊80/20 C+B ETF輪動研究**切換到Roadmap v2.2真正GIM實證**，沿原生Codex既有thread接手，到 `GIM_EVENT_TO_ALLOCATION_DECISION_READY` 才停止，研究允許合法資料取得/更改程式/測試/commit/push及自主追查來源失敗，不需中途一般GO。舊accepted TASK/REPORT、predecessor歷史保留不能竄改；新Input是獨立task，不是把舊受理指令原地改名。
+使用者 2026-11-08「Go next」，承接已達真實DECISION_READY的原GIM第一輪。**本任務有權在004 Repo內沿原 C_AIStock_11研究到下一個具有真實證據的決策點**：免費窄池、跨非醫藥產業至少2類、至少4個事先抽樣而非事後選贏家的事件/負對照、事件首次可得/解除與ETF間接持股PIT，對照 G/G+I/G+M/G+I+M 並在同一帳本實算，補必要OHLCV/公司行動/M基本面估值及事件增量更新/過期處理。普通缺檔、某一候選失敗或中途checkpoint，不是交還使用者重問GO的理由。
 
-**唯G／I／M三個投資判斷模組**：G=市場整體曝險上限/重大防禦退場/恢復；I=個股/產業消息與政策/事件確認程度、實際持股及ETF間接暴露、需要重新評估的時間；M=個股基本面品質/成長/財務健康/估值（**不是技術動能**）。GIM形成決策後，Allocation僅將GIM決定的風險與品質意圖轉為70/30核心ETF／衛星個股可行權重；Trading/Settlement僅將權重/狀態轉為可執行股數/價格/費率/交割及no-trade理由；**不得形成第四、第五個獨立策略判斷**。近期選舉與資料中心風險須讓I有事件→曝險→投資決策的可稽核接口，不只是早晚報新聞摘要。避免原美股風險七池眾多缺數據來源與002 GIM未驗證參數的同樣問題。
+**GIM唯一三個投資決策模組**：G控制市場整體可投入曝險/防禦/恢復；I控制個股/產業事件與新聞、來源證據/影響機制/已確認程度及覆核；M控制逐股基本面品質、成長/FCF/估值。Allocation與Trading只有下游數學約束、配置、成交委託/買力/交割核帳，不是第四/第五決策層。常態核心ETF70%、成長衛星30%，危機可縮曝險。禁止使用今日知名贏家自動回填2017並聲稱當時可選；研究用受限股票池標RETROSPECTIVE_CONDITIONAL。**G原SPY 126D+VIX25防禦已顯著輸長抱，勿微調重啟**；已驗LLY/XLV/SVB原件與結果不做重複出差。
 
-**本次只交一次具體下個決策點，但必有真實可回放證據**：
-A. 不重做已完成SVB 2023-03-08 SEC→3/9盤前→3/10停牌事件；沿既有原證據，在2017–2025另取>=1件不同類重大消息與>=1件對照/偽警報，保留首次可知時間/官方source、事件狀態、影響ETF/公司、持續更新/結案、對持股的增/減碼/持有*理由*。2026選舉／資料中心案例可作**事後已曝光流程測試**，不能用于歷史調參或2026 OOS alpha聲明。
-B. G用最小可持續市場資料來源驗危機曝險/退出/重入，M用已發布時點基本面財報對研究小池驗品質；不要要求全部67指標或全部美股PIT才啟動可得的部分。缺資料維持UNKNOWN、不造來源。
-C. 用實際事件時間點與至少5個G×I×M情境（G綠但個股I嚴重、G紅M佳、I過期/未確認、G恢復而I未解除、ETF+衛星同票重疊）做**可測試決策輸出**：GIM持倉許可與曝險→Allocation權重→Trading買賣/未成/不買，真的出一份before/after表、程式diff、測試及唯一帳戶買力/交割/富邦佣金/滑價情境驗算。不只交架構敘述。
-D. 以固定可比資料做G、G+I、G+M、G+I+M對照及I×M、G×I交叉；真PIT歷史新聞或財報缺口嚴重則限小池/事件窗的**數字材料性研究**，不能假稱全期2017–2025已驗50% CAGR。比較錯過反彈、過度恐慌減碼、交易費、誤報漏報和時間優勢；不要因追求>50%偷偷上槓桿/事後擇勝者。
+原 `RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md` 結論 `DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED`，不得把短窗模擬盈利視為正式可重複Alpha。本輪新增事件需先定樣本/來源選取規則，包含落空、未實現、誤判案例；明示資料可得的時間點，政策提案≠法規生效。所有模組和無I組別同一目標資產池、交易成本、假設及可成交代理，對照短窗和可行的連續帳戶；不可把短窗獨立重置湊CAGR。資料不足就量化受限/失敗及最小下一路線，不得虛構股價/SEC/ETF穿透/意圖/成交。真實2026仍 SEALED，使用者已曝光的2026新聞只作非績效流程示範，絕不用來挑參；2016暖機、2017–2025研究，USD100000，富邦25bps/side公開情境及滑價敏感度，不能依個人費率未知宣稱正式淨績效。CAGR>50%仍研究志向非已達成。無實盤/付款/槓桿/放空/自動Champion、Freeze、LIVE，僅改004。
 
-必交 `RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md`：**結論優先**，明確回答GIM決策閉環已真驗/未驗、I的獨立增量是否證實、M資訊可得性、真數字CAGR/MDD僅在因果可比時列、資料/維護現況、最小可信研究路徑與需要使用者的下一個**單一決策**。成果與代碼必commit/push，有SHA/CI證據；達證據門檻則 `DECISION_READY` + Writer停止；不達且認證阻擋則 `EVIDENCE_BLOCKED_WITH_CONCRETE_OPTIONS`，說明兩條可以選的可實施路徑，仍交所有獨立成果。不可把單一SVB研究算完成GIM。
+**先讀`AGENTS.md`、`CENTRAL/DISPATCH_CONTRACT.md`、`CENTRAL/AI_RUNTIME_LEVELS.json`與前案REPORT，再讀新`TASK.md`。** 必交新 `REPORT.md`、事件原件與時間戳、代碼+測試+hash、G×I×M含反例的數字帳務、資料可維護性及下一個單一使用者決策。達門檻可標 `DECISION_READY` 並writer_stopped；不可交無證據的設計備忘錄替代研究。此發布端無原生followup/spawn工具，automatic_routing_enabled=false，**GitHub內容保存不是原生受理**。受理需由宿主重用既有thread時附native receipt/配置/實際時間，才更改 STATE，勿偽裝已在執行。
 
-沿原`C_AIStock_11`當前mapping一位主Writer／一位唯一帳戶整合者。原生宿主真的有可重用且配置核對完成的Agent時，最多兩名唯讀：I來源/事件、G+M最小時點材料；主Agent整合互動/回測。一切真實agent跟進與model、receipt必由宿主回報，不能因GitHub commit宣稱已原生接手；沒原生子Agent時主Writer單線跑。富邦一般網路費率25bps/side僅公開情境，USD100000不借款不放空；2016暖機、2017–2025回測、2026封存；使用者核准正式標的，**不得自動Freeze/Champion/LIVE、交易、付費或改002/003**。
+可拆唯讀包2個（①I跨產業來源與抽樣；②M/ETF/PIT/OHLCV），真正配置及宿主可用時才派；總整合、G研究、唯一Repo Writer與帳務仍是C_AIStock_11。無host工具就單線在宿主做，不盲spawn。舊任務資料與狀態保持原歷史。
