@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-m-satellite-pool-bias-scale-audit-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 7ab80f3acf82ea31e58d667b08aada79f55bb09f
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 7ab80f3acf82ea31e58d667b08aada79f55bb09f
 task_path: RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/TASK.md
 report_path: RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md
 work_class: L3
@@ -44,3 +44,9 @@ automatic_routing_enabled: false
 no_payment_no_live_no_leverage_no_short_no_crossrepo: true
 
 僅GitHub派工發布，非原生Codex受理。請原C_AIStock_11於使用者do job後核本次INPUT SHA與同TASK，取得真native receipt、同步STATE/TASK RUNNING後才執行；前案CFTC負結果與成果不得重跑或改寫。完成後提出一個有依據的下一個M研究方向，本輪不得直接跳入下一完整最佳化任務。
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb66-e27d-7fa0-941b-0bc94b9164cb
+native_turn_started_at: 2026-11-08T13:44:04+00:00
+
+宿主 send_message_to_thread 收到 Do job 004，來源執行緒 01a1bb50-37cd-7114-9f8b-ed48f2b3a005。原生 read_thread 核對 local C_AIStock_11 及此次 inProgress。主模型與 effort 實際值 UNKNOWN。

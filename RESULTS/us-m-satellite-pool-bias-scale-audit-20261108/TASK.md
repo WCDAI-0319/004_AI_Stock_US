@@ -1,10 +1,10 @@
 # us-m-satellite-pool-bias-scale-audit-20261108
 
 task_id: us-m-satellite-pool-bias-scale-audit-20261108
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -40,3 +40,11 @@ Audit 004 M satellite pool growth quality, historical cohort selection bias, and
 | 4 Select next M mechanism | C11 coordinator | New task REPORT/DESIGN/state only | Up to 3 mechanism candidates, 1 preferred with controls and stop gate |
 
 Use 2016 warmup, 2017–2025, USD100000 single-account research and normal 70/30 only as unchanged context; 2026 remains SEALED. Preserve previous 43/50/86 G/CFTC results and all frozen research; this is an audit, not a new broad backtest. C11 starts only after user enters `do job` in original thread and native admission is saved in this TASK and STATE with the exact INPUT SHA. No paid sources, live broker, user position changes, other repo writes, implicit model promotion, or new unapproved strategy execution.
+
+accepted_input_blob_sha: 7ab80f3acf82ea31e58d667b08aada79f55bb09f
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bb66-e27d-7fa0-941b-0bc94b9164cb
+native_turn_started_at: 2026-11-08T13:44:04+00:00
+
+宿主 send_message_to_thread 收到 Do job 004，來源執行緒 01a1bb50-37cd-7114-9f8b-ed48f2b3a005。原生 read_thread 核對 local C_AIStock_11 及此次 inProgress。主模型與 effort 實際值 UNKNOWN。
