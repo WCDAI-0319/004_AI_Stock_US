@@ -1,10 +1,10 @@
 # us-2020-xli-sip-raw-validation-20261108
 
 task_id: us-2020-xli-sip-raw-validation-20261108
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -24,7 +24,7 @@ predecessor_task_id: us-2020-xli-missing-ohlcv-exits-20261108
 predecessor_status: DECISION_READY
 predecessor_writer_stopped: true
 predecessor_task_blob_sha: 613926c3a5f6003fbe548f2ada57f2055f4260dc
-completion_sha: null
+completion_sha: 9a7f9312aff01fe576032d4c489902c2f8377a87
 research_budget_twd: 0
 success_gate: SIP_RAW_SOURCE_GATE_DECISION_READY
 
@@ -47,3 +47,21 @@ native_turn_started_at: 2026-11-08T15:05:06+00:00
 native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
 
 宿主已把 Do job 交給原 C_AIStock_11。read_thread 核實本機原生回合 inProgress，並核對發布 HEAD 0a2f84f、INPUT blob、同 TASK 與前案已停止 Writer。主模型及 effort 的觀測值為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42493328948
+research_executed: true
+research_checkpoint_report_blob_sha: 05c30e71051c095a04d2fe0c66b03d0983e40d30
+decision_gate: SIP_RAW_SOURCE_GATE_DECISION_READY
+result_scope: SOURCE_LIMITED
+formal_two_name_gate: NOT_PASSED
+cohort_formal_coverage: NOT_EVALUATED
+new_admitted_sip_rows: 0
+free_cloud_local_export: NOT_PERMITTED
+alternative_probe: ALPACA_HTTP_401
+actual_broker_rights: RIGHTS_UNKNOWN
+local_tests: 78_PASS
+
+已實查雲端權限、官方條款及唯一替代端點。兩檔 SIP 原始資料無准入，69 檔正式覆蓋未評估。C_AIStock_11 在有允許本機研究的零費用 Alpaca 歷史 SIP 權限時才以同兩檔再驗。Writer 已停止，2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42493328948)
