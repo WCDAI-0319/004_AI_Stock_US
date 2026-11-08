@@ -3,7 +3,7 @@
 task_id: us-gim-70130-decision-checkpoint-20261108
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
-status: RESEARCH_CHECKPOINT
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
 writer_stopped: true
@@ -15,7 +15,7 @@ requested_main_profile: SOL_HIGH
 task_path: RESULTS/us-gim-70130-decision-checkpoint-20261108/TASK.md
 report_path: RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md
 success_gate: GIM_EVENT_TO_ALLOCATION_DECISION_READY
-completion_sha: null
+completion_sha: 8ee23f9e9141ca7f099a30fdb3fa3588b9ceea02
 research_budget: NT$0
 predecessor_task_id: us-cb-dual-sleeve-factorial-20261108
 predecessor_status: RESEARCH_CHECKPOINT
@@ -81,7 +81,7 @@ Allocation和Trading不能私設投資訊號（例如獨立均線重新進場訊
 
 原 C_AIStock_11 已開始執行本次事件與權重原型研究，證據尚未達成功門檻。 [報告](REPORT.md)
 
-research_checkpoint_report_blob_sha: f0366b8c323a3fb9061e9dfad239235713796fdd
+research_checkpoint_report_blob_sha: 67453af1147b2add28f3ec5e45149d746da3d80b
 
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1b952-5280-7ef3-b7f7-55202b49a130
@@ -94,3 +94,7 @@ native_turn_started_at: 2026-11-08T04:02:22Z
 首輪 `28d42251e468` 為 `PARTIAL_EVIDENCE`，**不是** `GIM_EVENT_TO_ALLOCATION_DECISION_READY`：目前G防禦配置假說被原型隱含設成核心優先，I的`event_cap`對整個衛星部位施限而非單一issuer，均需交叉比較/按issuer修正及實際持股/ETF穿透驗證。技術證據已併入原 [REPORT](REPORT.md)，不另保留重複的Coordinator審查檔。
 
 **只有達到原決策驗收、實質不可跨越的合法來源／金錢／權限阻擋（附可選方案），或真正的宿主工具／運行資源限制，才可將工單交回使用者作下一步決策。** 一般的缺資料、原型測試完成、資料品質不佳、策略候選落敗、一次push或`PARTIAL_EVIDENCE`，都應作為同一任務內部checkpoint、保留進度後自主選路續行。若宿主有回合邊界，須將未達驗收的同任務續行狀態與下一段精確動作交回可執行流程，**不可聲稱已有使用者決策點或自動背景執行**；沒有原生續行工具時不得偽造續派回執。禁止單憑最低執行分鐘數認定成功。原`CODEX_INPUT.md`已受理版本不改。
+
+latest_verified_native_turn_id: 01a1b971-8be7-7093-98f5-7f882f66104f
+
+本輪結論為 DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED。詳見同一工單報告。

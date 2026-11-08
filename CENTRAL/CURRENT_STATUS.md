@@ -1,6 +1,6 @@
 # 目前狀態
 
-2026-11-08｜**GIM 70/30 下一使用者決策點工單已發布**：使用者授權`us-gim-70130-decision-checkpoint-20261108`繼續至可驗實質checkpoint。要完成至少SVB+另一2017–2025合法時點重大事件+一負例、G與M最小可驗來源、GIM→Allocation/Trading有差異前後測試、G vs G+I vs G+M vs GIM互動材料性和真數字或負結果。上一個C+B工單已停止/保留PARTIAL_EVIDENCE；研究以**G（全市場風險）/I（個股重大事件）/M（基本面）僅三個決策模組**，Allocation/Trading只計算委託為準。**原生C_AIStock_11其後已在同thread受理並完成首輪合成原型，但`RESEARCH_CHECKPOINT`仍未達驗收，Writer已停止；此Chat只能修改GitHub，不能直接呼叫Codex續行**。兩項已核實技術缺口（防禦時先配置核心；I事件限額套整個衛星桶）已整併回原REPORT，原TASK已補正普通研究checkpoint不得提前停工，額外Coordinator審查檔已移除。 [工單](../RESULTS/us-gim-70130-decision-checkpoint-20261108/TASK.md) · [現行STATE](CODEX_JOB_STATE.md)。資料缺口需有可行縮減方案，不准造歷史GIM CAGR>50或解除2026封存。
+2026-11-08｜**GIM 窄池決策點 DECISION_READY。** 原 C_AIStock_11 已用禮來與 XLV 公開持股快照重播同帳本、完成 I 發行人曝險、事件解除及誤報對照，並比較三種防禦配置。SPY 防禦代理落後長抱複利。結論為 DECISION_FLOW_VERIFIED_ALPHA_NOT_ESTABLISHED，研究可擴至可核證的小池，2026 保持封存。 [報告](../RESULTS/us-gim-70130-decision-checkpoint-20261108/REPORT.md) · [現行 STATE](CODEX_JOB_STATE.md)。
 
 2026-11-08｜**架構更正：004只設G/I/M三個決策模組。** Allocation/Trading是GIM的下游配置/委託計算，不新增第四/第五層，不獨立選股、不產生擇時投資訊號。G市場總曝險、I個股重大資訊、M基本面品質；先做GIM事件與風險判斷，再計70/30權重及交易可行性。已同步 [Roadmap v2.2](../RESEARCH_ROADMAP.md)、[SPEC](SPEC.md)、[GIM候選](../MODEL/CANDIDATES/US_GIMA_INFORMATION_FIRST_V0.1.md)。只是研究定義更正，未啟動新原生Codex、未定版或交易。
 
