@@ -58,7 +58,7 @@ Original publication was BLOCKED_NATIVE in this Chat, but the existing Codex thr
 
 原 C_AIStock_11 已開始事件與權重原型研究，證據尚未達成功門檻。
 
-research_checkpoint_report_blob_sha: 3f55591525d5ab4e83908c08a96cbb8f8e75c87c
+research_checkpoint_report_blob_sha: f0366b8c323a3fb9061e9dfad239235713796fdd
 
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1b952-5280-7ef3-b7f7-55202b49a130
