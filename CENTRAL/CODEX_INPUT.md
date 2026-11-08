@@ -1,10 +1,10 @@
-# 004 M｜2025 Jacobs 持續營運 CFO／CAPEX 同範圍 FCF 驗證
+# 004 M｜2025 XLI ODFL 同期 SEC 財報原文補核及初步排名
 
-task_id: us-2025-j-continuing-ops-fcf-scope-20261109
+task_id: us-2025-xli-odfl-sec-comparable-20261109
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
-task_type: bounded_fundamental_scope_audit
+task_type: bounded_fundamental_source_reconciliation
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -17,26 +17,27 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/us-2025-j-continuing-ops-fcf-scope-20261109/TASK.md
-report_path: RESULTS/us-2025-j-continuing-ops-fcf-scope-20261109/REPORT.md
-predecessor_task_id: us-m-sec-extractor-second-snapshot-20261109
+task_path: RESULTS/us-2025-xli-odfl-sec-comparable-20261109/TASK.md
+report_path: RESULTS/us-2025-xli-odfl-sec-comparable-20261109/REPORT.md
+predecessor_task_id: us-2025-j-continuing-ops-fcf-scope-20261109
 predecessor_status: DECISION_READY
 predecessor_writer_stopped: true
 
-使用者 2026-11-09 要求「請派工004」。承接前案 `us-m-sec-extractor-second-snapshot-20261109` 唯一下一步：只查 **2025-11-28盤前 Jacobs Solutions/J（歷史 CIK 0000052988）持續營運 CFO 與 CAPEX 的可核同範圍口徑**，判斷原M中的 FCF margin 是否能合法計算；如資料不足，明確保留 UNKNOWN 並提出一個最小後續科學決策。這是研究資料科學/會計範圍鑑別，不是擴大選股回測。
+使用者2026-11-09「請派工004」，承接原 C11 前案唯一建議：核查 2025/11/28 美股盤前 XLI 母體內 ODFL（Old Dominion Freight Line）的同期財報，判定2025年截至9/30的營收/營運現金流/CAPEX可否用當時已公開 SEC 同申報資料建立原 M 正FCF及可比FCF margin。限定局部原文驗證、原M初步選入與單列排名變化、測試及有證據下一決策，不重跑完整2025母體或2017–2025收益帳。
 
-## 既存關鍵證據與身份
-- `RESULTS/us-m-sec-extractor-second-snapshot-20261109/REPORT.md`、`DESIGN.md`、`SOURCES.json` 與 `AUDIT.json` 已完成固定第二截面2025/11/28 XLI、九份SEC原件、8/9同範圍可比。J的2025財報當期（截至2025-09-26的52週）持續營運營收 USD12,029.783m，2024同期 USD11,500.941m；合併CFO USD686.704m，CAPEX USD79.232m，合併 FCF USD607.472m為**已核正值**，但營收與合併現金流scope不同，因此「持續營運FCF margin」**UNKNOWN**，J不入原M可排名名單；不得以607.472/12,029.783硬算成正式同口徑margin。
-- 2020/J財報合併 FCF 已核 **−USD502.413m**，ECR出售事業價款留在投資活動，不可補成正/混入營運CFO。2020全回歸SHA與前案69/69混合覆蓋維持。2025 XLI混合財報+代理價量75/79，PAYX首名不變。2025已曝光，非新盲OOS。
-- 原2025 J SEC 10-K：`https://www.sec.gov/Archives/edgar/data/52988/000162828025053316/jec-20250926.htm`，請沿前案已保存來源/SEC公開瀏覽頁與accession先查，不重試被拒主文件下載端點。原明示終止營運CAPEX 2025年度0，2024年度13.067m，**不代表終止營運CFO=0**；終止營運淨損、所得稅及其非現金調整需分開。
+## 固定來源與身份
+- 必先讀 Roadmap v2.2、CENTRAL/SPEC.md、STATE/原TASK、前案 J 報告與既存 XLI 排名/稽核，不更動G/I/M三模組配置及正式策略。前案 `us-2025-j-continuing-ops-fcf-scope-20261109` 已 DECISION_READY、C11 writer_stopped=true，CI success，J FY2025持續營運精確CFO/margin UNKNOWN；不因本案補ODFL而順便重新尋找J、QuantConnect、Alpaca或舊失敗來源。
+- ODFL 的歷史普通股身分以原 `RESULTS/us-m-historical-universe-quality-migration-20261108/RANKINGS.json` 核：XLI 2025/11/28、當時 `ODFL`、CIK `0000878927`、venue Q，historical identity `UNIQUE_NAME`。當時待核的原財報 accession `0001193125-25-268415`，原診斷 period 2025-09-30、start 2025-01-01、filed 2025-11-06、status `MISSING_COMPARABLE`；這些只是原索引的候選，不保證原10-Q所需CAPEX/財報tag可配。舊price proxy已在原XLI清單有20個完整sessions，截止 2025/11/26，`raw_20_day_verified:false`，不能把它當官方SIP原始OHLCV。
+- 原 2025/11/28 XLI 當期已報普通股79檔、混合 proxy價量+財報75/79、M首名PAYX、前五PAYX/UBER/TDG/GE/ROL。另三筆DAY/J/URI等仍缺者不在本案；ODFL若首次從缺財報取得完全同口徑可觀測，**僅可能**將混合診斷75/79補至76/79，實際結果必須由真原文/資格確認，不提前宣稱。
+- 2025/11/28 XLI來源為當時11/26已受理的XLI N-PORT，決策截止2025/11/28 09:30 ET（14:30 UTC）；任何當時未公開的後續10-K/10-Q、2026行情、2025/12/05 N-CSR都不准用。前案已暴露這個歷史截面，**不得稱為新 blind OOS**。
 
-## 限定研究包與實證順序
-1. **先驗as-filed本期/同期分類/對帳路徑**：對原2025 J同一 10-K accession 的現金流量表、終止營運附註、sale/disposition及現金流分拆表，核當時已公開時間、accounting scope、CFO合併/持續/終止、CAPEX持續/終止、包括營業/投資現金流的分離，含現金、稅、公司出售/終止營運後結算。只可依原申報明確說明的同期間、同幣別、同合併範圍算；不能把資產出售價款、終止營運收益或一個財報附註中的分部收益視同CFO。
-2. **明確判定可否推導 continuing-CFO**：若直接呈現可核值，或原件明確且足以排除混雜項地拆成 consolidated CFO – discontinued CFO，就列公式及原表列/期間/來源，分別核2025/2024同範圍。如果無法用原申報重建完整本期+同期持續營運 CFO，保持 `CONTINUING_CFO_UNKNOWN` / `FCF_MARGIN_UNKNOWN`，不要猜、用合併比率代替、錯誤從稅後淨利估CFO，或拿終止營運CAPEX為0來證明整體scope匹配。可作有限值域敏感度，但須清楚與已報原值分開，且不得無效翻正2020/J。
-3. **保留原M排序、計算最小條件敏感度**：在無缺值假設下完全復用2025 XLI固定79檔及混合價量資料，不重跑舊九檔來源/整個pool；若J當期同範圍現金流可成立，僅做「J這一列由UNKNOWN→可比較」的M排名局部patch，交資料coverage75/79的新影響、J排位及PAYX是否翻轉，同分與交易資格仍照原M。若無法建立可比margin，J保持不入M可排名，原PAYX/75-79不變，不應偽造選入。2020/J負FCF、原前案完整排序與hash均需原位保持。
-4. **局部回歸/報告**：交 `RESULTS/us-2025-j-continuing-ops-fcf-scope-20261109/REPORT.md` + `DESIGN.md` +合法來源/欄位manifest和最少必要測試，至少涵蓋合併正FCF≠持續營運正FCF、CAPEX 0≠CFO 0、2020 J持續負FCF、2025財務期間/同比、期後公布文件不得入2025/11/28、出售資產收現不得充營業現金、相同歷史CIK。兩種hash seed重現及前案2020/2025原結果parity。記錄文件如遇403或隱藏欄位真正不足，列具體欄位與已查來源，再給一個合法的最小後續行動；不因未知全部停擺。
-5. **完成門檻與科學決策**：`J_CONTINUING_FCF_SCOPE_DECISION_READY`，報(i)能否合法算同範圍2025與2024 FCF margin；(ii) J 的資料資格影響；(iii) 對2025初步M前五/首名與data coverage的增量或否定；(iv)任何限制及下一個單一步驟。沒有完整可比資料仍可結案為 `DECISION_READY_LIMITED`，切勿把實證失敗寫成positive PASS。
+## 四個有限工作包／完整驗收
+1. **先核原SEC申報與first-seen**：以 ODFL CIK 0000878927、2025/11/06 10-Q候選 accession原件核收錄/受理ET/UTC、表/附註/同一 accession、營收同期間本期與前同期、CFO現金流量表、CAPEX支付/購建資產欄、幣別/單位、同財年年初累計、期間start/end、原US-GAAP或公司自訂tag及其真正語義。確認在2025/11/28盤前已公開；禁止跨不同 accession拼數、把季度與YTD混合、把資產出售收現、投資/融資現金當CFO、把null補零、把未核標籤當合格數字。遇直接取得SEC HTML/XML 403，使用已授權的SEC公開瀏覽原文或既有已雜湊CompanyFacts及合法替代同份原申報，記入read evidence，不重複被拒原URL無界搜尋。
+2. **小範圍會計可比性確認**：比營收同比期間、合併範圍、FCF=CFO−CAPEX、收現正負號、任何終止營運或口徑/標籤分類差異。只有同期間可配且具可靠實數時才使 ODFL 進入原M正FCF/排名；若CFO/CAPEX或同範圍營收不可核，標具體 `MISSING_COMPARABLE` / `SCOPE_MISMATCH` 及最小補證，不為凑coverage虛構FCF。公司可能有資本支出與財務季度差異，優先主表及原文披露。
+3. **只做原M單筆patch及回歸**：保留2025 XLI已知79檔身份、先前歷史價量proxy/CTA（不重下載）、原 M 營收同比+FCF margin各名次等權、正FCF及價量門檻、ticker tie-break。只在新 `RESULTS/us-2025-xli-odfl-sec-comparable-20261109` /局部原研究抽取器改 ODFL 的財報狀態；對原75/79、新覆盖、原PAYX/前五/ODFL名次做有數據比較；其他78檔原輸入不得變、既有2020 XLI 69/69及J負FCF −USD502.413m、2025 J同範圍FCF UNKNOWN不得變。禁止報新CAGR、正式alpha或策略採納。
+4. **交付及關卡**：先凍結設計 `DESIGN.md`，交 `RESULTS/us-2025-xli-odfl-sec-comparable-20261109/REPORT.md`、來源/日期/期間/tag/數值/來源hash manifest、必要局部抽取測試與負例（未披露前使用、同季度/YTD、正負FCF、合併/出售口徑、historical CIK/ticker、2025 price SHA及原2020/J 2025/J parity），列測試與CI真結果，兩種hash seed回歸可重播。決策門檻 `ODFL_2025_SEC_COMPARABLES_DECISION_READY`：可以因缺源以 `DECISION_READY_LIMITED` 結案，但必須報原文精確查核結果、影響的0/1檔coverage、PAYX是否變、剩下真正缺口與一個有據下一方向。C11停止Writer並讀回commit，不自動派下一單。
 
-## 非目標及授權
-固定2016暖機／2017–2025研究，2026完全SEALED；沿用70%核心ETF＋30%衛星、USD100000現金帳與富邦一般25bps/side成本情境，無實際券商交易。**正式 SIP Raw OHLCV仍NOT_PASSED**；此會計診斷不依賴其Open，亦不去重試QuantConnect/Alpaca授權失敗或CTA舊敏感度。不得重跑CFTC/G、不可擴大完整2017–2025 CAGR回測、不可改原M/正式策略/Champion/FREEZE/LIVE，不付費、不新增帳戶權限或外部憑證、不修改002/003、不碰2026效益。
-原 C_AIStock_11 是唯一Writer和排序計算者，只在使用者回原native Codex對話 `do job` 後才算正式受理；fresh核 HEAD/INPUT blob/STATE/TASK與前案 Writer停止，保存真native receipt並同步RUNNING才實作。最多一名**真實可用**配置相容的唯讀SEC財務助手，若無宿主能力就單線；requested L3 SOL_HIGH不等於observed model，未知保持UNKNOWN，不自升L4/L5/L6。本輪到上述限定決策點停止，不自己自動發布下份工單。
+## 護欄
+- 不付費、不新增資料權限或帳戶、不接觸私人券商帳密、不交易、不借款放空；固定2016暖機、2017–2025研究，2026 holdout封存；USD100000研究帳、70% ETF核心/30%衛星、富邦公開25bps/side成本研究情境、G/I/M架構不變，002/003完全不寫。
+- 本工單只做初步 M 財報/排序的 `PRELIMINARY_M_RANKING_ONLY`；**FORMAL_SIP_GATE_NOT_PASSED** 固定，不因只取收盤而改正式SIP原始OHLCV結論。不重跑CFTC、G/富邦買力、原J精確CFO找不到的被拒XML、舊CTA敏感度或2020/2025全池績效，不做Champion/Freeze/LIVE。
+- C_AIStock_11是唯一Writer/coordinator；需要原 native Codex thread `do job` 後才算受理。受理前fresh核HEAD/INPUT blob SHA/STATE/TASK與前案writer_stopped，保存真native receipt並在同TASK/STATE同步RUNNING後才寫實質研究。主 L3 SOL_HIGH requested不等於 observed，真模型/effort若不可取即UNKNOWN。此單範圍小，預設單線，不盲 spawn任何helper。
