@@ -25,7 +25,11 @@
   "attribution": "Split observed adjusted bond P&L into lagged DTB3 proxy carry and residual adjusted-price/duration/mark effect. This does not identify cash dividends or actual yield.",
   "buying_power": "Original B_PHASE for stock-only A/G0/benchmarks and stock trading in parking accounts. Parking buys after bank-posted cash is available, last after equity; parking-sale credit ineligible until bank posting.",
   "holdout": "2026_SEALED",
+  "local_journals_sha256": "a65cca1b78b7c7e0e5d2634591b0a8cfdf85cb6b0a4331096b83f607cbe9770b",
+  "local_ledgers_sha256": "edca40918e8a955fb607d808c57b000014049c29948e94aca963f15933b2fa90",
   "market_basis": "Archive annual and fiscal close returns align with reported distribution-inclusive performance at checked years; use adjusted total-return open and close as exploratory proxy. Do not post dividends separately or call adjusted values historical cash/executable SIP; vendor event adjustment and source history are not independently certified for every date.",
+  "metrics_sha256": "6dc703c3b0dd83d53978fe1bd10332898199518ec5744933f299925be2f29321",
+  "pre_outcomes_receipt_commit": "91ffd83",
   "preflight": {
     "bank_calendar_sha256": {
       "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
@@ -138,5 +142,9 @@
   "prior_g_sources": "../us-c1-g-core-etf-sleeve-priority-matched-20261109/SOURCES.json",
   "publication_commit": "869c7139fcab3c05bfca390d1dce4dc53f864395",
   "rate_basis": "Three-month bill secondary market discount basis, previous two completed exchange sessions as-of; ACT/365 synthetic accrual diagnostic only, no intraday cash yield, vintage not validated.",
-  "rate_source": "https://fred.stlouisfed.org/series/DTB3"
+  "rate_source": "https://fred.stlouisfed.org/series/DTB3",
+  "replay_seeds": [
+    17,
+    71
+  ]
 }

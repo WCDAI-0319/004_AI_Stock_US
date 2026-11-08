@@ -72,8 +72,11 @@ def proportional_quantities(wanted, prices, cash):
 
 
 class BrokerExecution:
-    def __init__(self, sessions, bank, mode):
+    def __init__(self, sessions, bank, mode, *, settled_only_asset=None):
         start, recycle, self.dynamic, same_day, self.extra = MODES[mode]
+        if settled_only_asset is not None and self.dynamic:
+            raise ValueError("Settled-only parking needs equity-first execution")
+        self.settled_only_asset = settled_only_asset
         self.book = FubonLedger(CAPITAL, sessions, bank, from_day=start, recycle=recycle, same_day=same_day)
         self.pending_priority = False
         self.priority_batches = []
@@ -82,7 +85,8 @@ class BrokerExecution:
     def rebalance(self, weights, blocked, marks, fees, bps, *, priority, retry):
         book = self.book
         nav = book.nav(marks)
-        wanted = {s: int(nav * weights[s] / marks[s]) - book.positions.get(s, 0) for s in sorted(weights)}
+        sequence = sorted(weights, key=lambda s: (s == self.settled_only_asset, s))
+        wanted = {s: int(nav * weights[s] / marks[s]) - book.positions.get(s, 0) for s in sequence}
         due = settlement_date(book.day, book.settlement_days)
         slip = D(bps) / 10000
         fills, skipped = [], {}
@@ -90,7 +94,9 @@ class BrokerExecution:
         def fill(s, qty, price):
             commission, regulatory = public_fee(abs(qty) * price, qty < 0, section31_rate(due) if qty < 0 else ZERO)
             fee = commission + regulatory
-            book.trade(s, qty, price, fee, fill_id=f"{book.day}-{s}")
+            settled_only = s == self.settled_only_asset
+            book.trade(s, qty, price, fee, fill_id=f"{book.day}-{s}", long_order=settled_only,
+                       proceeds_recyclable=not settled_only)
             fees[0] += fee
             fees[1] += abs(qty) * abs(price - marks[s])
             fills.append(dict(ticker=s, units=qty, fee=fee, settlement=book.dates(book.day, qty < 0)[0], price=price))
@@ -111,7 +117,8 @@ class BrokerExecution:
             allocation = proportional_quantities(demand, prices, book.available)
             self.priority_batches.append(dict(day=book.day, cash=book.available, demand=demand, allocation=allocation))
         for s, qty in demand.items():
-            amount = min(qty, affordable(book.available, prices[s])) if allocation is None else allocation[s]
+            available = book.funds_available(long_order=s == self.settled_only_asset)
+            amount = min(qty, affordable(available, prices[s])) if allocation is None else allocation[s]
             if amount < qty:
                 self.shortages.append(dict(day=book.day, symbol=s, wanted=qty, filled=amount,
                                            bank_available=book.bank_available, available=book.available))

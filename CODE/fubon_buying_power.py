@@ -116,7 +116,8 @@ class FubonLedger:
     def release(self, order_id):
         del self._holds[order_id]
 
-    def trade(self, symbol, shares, price, fee, *, fill_id, long_order=False, currency="USD", market="US"):
+    def trade(self, symbol, shares, price, fee, *, fill_id, long_order=False, currency="USD", market="US",
+              proceeds_recyclable=True):
         if not fill_id or fill_id in self._fill_ids:
             raise ValueError("missing or duplicate fill ID")
         if self.day is None or type(shares) is not int or not shares or not symbol:
@@ -135,7 +136,8 @@ class FubonLedger:
         if shares < 0:
             if movement < ZERO:
                 raise ValueError("sale fee exceeds proceeds")
-            self._sales.append(Sale(fill_id, self.day, market_due, bank_due, movement, self.day >= self.from_day))
+            self._sales.append(Sale(fill_id, self.day, market_due, bank_due, movement,
+                                    proceeds_recyclable and self.day >= self.from_day))
         else:
             if -movement > self.funds_available(long_order=long_order):
                 raise ValueError("insufficient eligible cash or sale proceeds")
