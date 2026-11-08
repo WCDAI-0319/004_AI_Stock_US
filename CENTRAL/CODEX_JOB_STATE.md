@@ -28,7 +28,7 @@ ci: NOT_RUN
 prior_dispatch_blocker: NO_NATIVE_CODEX_FOLLOWUP_TOOL_EXPOSED_IN_CURRENT_CHAT
 native_dispatch_receipt: null
 native_dispatch_thread_status: UNKNOWN
-next_native_action: Original C_AIStock_11 should accept task and run via its existing native thread, not create duplicate writer
+next_native_action: Resume the already native-accepted task in the original C_AIStock_11 thread, after verifying host is idle and preserving the same single Writer; no new task
 
 predecessor_task_id: us-cb-dual-sleeve-factorial-20261108
 predecessor_status: RESEARCH_CHECKPOINT
@@ -54,7 +54,7 @@ aspirational_net_cagr_goal: STRICTLY_GREATER_THAN_50_PERCENT
 research_budget_twd: 0
 no_live_no_payment_no_leverage_no_shorting: true
 
-Dispatch packet has been published in GitHub only. This chat can read and write GitHub files, but no verified native Codex followup_task/spawn_agent/host adapter tool is exposed. Therefore native acceptance, running, observed model, tests and true results are **not claimed**; status stays BLOCKED_NATIVE until actual host receipt appears. Reuse the stopped original Codex thread only after matching genuine host status/config/scope; do not spawn blind duplicate Writers. The checkpoint task requires real event-time evidence with at least one more 2017–2025 case and a non-event/false-positive control, executable GIM→Allocation/Trading before/after tests, minimum G/M data and G+I/G+M/GIM interaction matrix, honest sample-availability and economic limits. It can return DECISION_READY with a bounded case-study negative result if full news PIT is unavailable, never a fabricated full-period 50% alpha. Preserve all predecessor research. No 2026 trading signal parameter tuning or promotion.
+Original publication was BLOCKED_NATIVE in this Chat, but the existing Codex thread subsequently accepted the task and performed its first genuine partial research turn, as recorded in the native_thread/turn fields below. Latest truthful status remains NATIVE_ACCEPTED / RESEARCH_CHECKPOINT / writer_stopped:true / gim_decision_checkpoint_ready:false; there is no evidence of a new resume or completion. This Chat can edit GitHub but cannot invoke native Codex followup_task or inspect its host run state; do not label GitHub updates as executor activity. User requested same task resume to the originally accepted decision gate, not a new task, speculative hard runtime minimum, or intermediate PARTIAL_EVIDENCE stop. The two confirmed engineering gaps (defense allocation implicit core-first; I event_cap applied across the entire satellite sleeve) and the stop-condition audit are now in the same task REPORT/TASK, not a separate review authority. Reuse the same C_AIStock_11 native thread only after verified host state; no blind duplicate Writer. Continue ordinary data investigation, event-time verification, model alternative tests and single-ledger analysis autonomously. Stop only on DECISION_READY or EVIDENCE_BLOCKED_WITH_CONCRETE_OPTIONS with a genuine material blocker. Preserve all predecessor research, 2026 seal, cost/data validity and no-live guard.
 
 原 C_AIStock_11 已開始事件與權重原型研究，證據尚未達成功門檻。
 
