@@ -1,10 +1,10 @@
 # us-v3-goal-driven-batch-research-20261109
 
 task_id: us-v3-goal-driven-batch-research-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -51,3 +51,11 @@ The main new research is package C, not a discretionary future action. Do not cl
 
 ## Native handoff
 GitHub publication alone is not a Codex native receipt. User types `do job` in original C_AIStock_11 thread; C11 freshly checks current HEAD and blob SHA of INPUT/STATE/TASK and predecessor writer stopped, then synchronizes true RUNNING and accepted input SHA before material work. Preserve fixed published INPUT, only new task-specific outputs and authorized research/governance files change. User-authorized resumption applies only to this integrated task, not perpetual autopublishing.
+
+accepted_input_blob_sha: 92f3740b958ae31e6cf0683ff2c4b5d15478a9ec
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bcd3-140c-79c0-a780-baa904d16c1d
+native_turn_started_at: 2026-11-08T20:21:52.000Z
+
+原 C_AIStock_11 本機回合 inProgress，含使用者直接輸入 DO。已核發布 HEAD 25ffee7、INPUT／STATE／TASK、前案 Writer 已停止及發布前 v2.2／R2 R3 對齊證據。實際模型及 effort 為 UNKNOWN。

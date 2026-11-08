@@ -1,18 +1,18 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-v3-goal-driven-batch-research-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 92f3740b958ae31e6cf0683ff2c4b5d15478a9ec
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 92f3740b958ae31e6cf0683ff2c4b5d15478a9ec
 task_path: RESULTS/us-v3-goal-driven-batch-research-20261109/TASK.md
 report_path: RESULTS/us-v3-goal-driven-batch-research-20261109/REPORT.md
 work_class: L3
@@ -52,4 +52,8 @@ cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 automatic_routing_enabled: false
 no_paid_no_trade_no_short_no_leverage_no_crossrepo_no_model_adoption: true
 
-本工單只完成GitHub發布，尚未原生受理。使用者本輪明示在004下一張單合併派工契約修正＋Roadmap修正＋實質研究，僅對本單解除先前暫停，不對未來任何工單/外部付費/正式採納隱含授權。等待使用者於原C11 Codex執行do job，C11真native接手後同TASK／STATE記錄RUNNING，執行本單三項交付直到量化研究決策點並停止Writer。
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bcd3-140c-79c0-a780-baa904d16c1d
+native_turn_started_at: 2026-11-08T20:21:52.000Z
+
+原 C_AIStock_11 本機回合 inProgress，含使用者直接輸入 DO。已核發布 HEAD 25ffee7、INPUT／STATE／TASK、前案 Writer 已停止及發布前 v2.2／R2 R3 對齊證據。實際模型及 effort 為 UNKNOWN。
