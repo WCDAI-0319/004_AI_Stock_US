@@ -1,0 +1,4140 @@
+{
+  "admitted": [
+    {
+      "accession": "0000049826-21-000020",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000049826",
+      "decision_day": "2021-07-01",
+      "fcf_usd": "541000000",
+      "filed": "2021-05-06",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.097893432465923172242874845",
+      "margin": "0.1526523702031602708803611738",
+      "period": "2021-03-31",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-03-31"
+        ],
+        [
+          "2020-01-01",
+          "2020-03-31"
+        ]
+      ],
+      "start": "2021-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "ITW",
+      "values": {
+        "capex": [
+          "68000000",
+          "60000000"
+        ],
+        "cfo": [
+          "609000000",
+          "614000000"
+        ],
+        "revenue": [
+          "3544000000",
+          "3228000000"
+        ]
+      }
+    },
+    {
+      "accession": "0000049826-21-000079",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000049826",
+      "decision_day": "2022-01-03",
+      "fcf_usd": "1566000000",
+      "filed": "2021-10-29",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.184305967688757006264424662",
+      "margin": "0.1453229398663697104677060134",
+      "period": "2021-09-30",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-09-30"
+        ],
+        [
+          "2020-01-01",
+          "2020-09-30"
+        ]
+      ],
+      "start": "2021-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "ITW",
+      "values": {
+        "capex": [
+          "217000000",
+          "168000000"
+        ],
+        "cfo": [
+          "1783000000",
+          "2034000000"
+        ],
+        "revenue": [
+          "10776000000",
+          "9099000000"
+        ]
+      }
+    },
+    {
+      "accession": "0000049826-22-000012",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000049826",
+      "decision_day": "2022-07-01",
+      "fcf_usd": "249000000",
+      "filed": "2022-05-06",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.111455981941309255079006772",
+      "margin": "0.06321401370906321401370906321",
+      "period": "2022-03-31",
+      "periods": [
+        [
+          "2022-01-01",
+          "2022-03-31"
+        ],
+        [
+          "2021-01-01",
+          "2021-03-31"
+        ]
+      ],
+      "start": "2022-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "ITW",
+      "values": {
+        "capex": [
+          "74000000",
+          "68000000"
+        ],
+        "cfo": [
+          "323000000",
+          "609000000"
+        ],
+        "revenue": [
+          "3939000000",
+          "3544000000"
+        ]
+      }
+    },
+    {
+      "accession": "0000900075-21-000014",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000900075",
+      "decision_day": "2021-07-01",
+      "fcf_usd": "397810000",
+      "filed": "2021-05-24",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.157124369911972208266564440",
+      "margin": "0.2046473009407468872837380478",
+      "period": "2021-04-30",
+      "periods": [
+        [
+          "2020-08-01",
+          "2021-04-30"
+        ],
+        [
+          "2019-08-01",
+          "2020-04-30"
+        ]
+      ],
+      "start": "2020-08-01",
+      "status": "ELIGIBLE",
+      "ticker": "CPRT",
+      "values": {
+        "capex": [
+          "364395000",
+          "487730000"
+        ],
+        "cfo": [
+          "762205000",
+          "650968000"
+        ],
+        "revenue": [
+          "1943881000",
+          "1679924000"
+        ]
+      }
+    },
+    {
+      "accession": "0000900075-21-000032",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000900075",
+      "decision_day": "2022-01-03",
+      "fcf_usd": "247844000",
+      "filed": "2021-11-19",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.366296758525314534354234830",
+      "margin": "0.3059303915905062384895301013",
+      "period": "2021-10-31",
+      "periods": [
+        [
+          "2021-08-01",
+          "2021-10-31"
+        ],
+        [
+          "2020-08-01",
+          "2020-10-31"
+        ]
+      ],
+      "start": "2021-08-01",
+      "status": "ELIGIBLE",
+      "ticker": "CPRT",
+      "values": {
+        "capex": [
+          "64696000",
+          "147093000"
+        ],
+        "cfo": [
+          "312540000",
+          "258533000"
+        ],
+        "revenue": [
+          "810132000",
+          "592940000"
+        ]
+      }
+    },
+    {
+      "accession": "0000900075-22-000015",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000900075",
+      "decision_day": "2022-04-01",
+      "fcf_usd": "290348000",
+      "filed": "2022-03-03",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.386472898937247256339201518",
+      "margin": "0.1730742635873323191813027244",
+      "period": "2022-01-31",
+      "periods": [
+        [
+          "2021-08-01",
+          "2022-01-31"
+        ],
+        [
+          "2020-08-01",
+          "2021-01-31"
+        ]
+      ],
+      "start": "2021-08-01",
+      "status": "ELIGIBLE",
+      "ticker": "CPRT",
+      "values": {
+        "capex": [
+          "156200000",
+          "283214000"
+        ],
+        "cfo": [
+          "446548000",
+          "393041000"
+        ],
+        "revenue": [
+          "1677592000",
+          "1209971000"
+        ]
+      }
+    },
+    {
+      "accession": "0000900075-22-000037",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000900075",
+      "decision_day": "2022-07-01",
+      "fcf_usd": "629044000",
+      "filed": "2022-05-25",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.346550020294452180971983367",
+      "margin": "0.2403194152662067679758001141",
+      "period": "2022-04-30",
+      "periods": [
+        [
+          "2021-08-01",
+          "2022-04-30"
+        ],
+        [
+          "2020-08-01",
+          "2021-04-30"
+        ]
+      ],
+      "start": "2021-08-01",
+      "status": "ELIGIBLE",
+      "ticker": "CPRT",
+      "values": {
+        "capex": [
+          "234810000",
+          "364395000"
+        ],
+        "cfo": [
+          "863854000",
+          "762205000"
+        ],
+        "revenue": [
+          "2617533000",
+          "1943881000"
+        ]
+      }
+    },
+    {
+      "accession": "0001037868-22-000009",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0001037868",
+      "decision_day": "2022-04-01",
+      "fcf_usd": "1049786000",
+      "filed": "2022-02-22",
+      "form": "10-K",
+      "fund": "XLI",
+      "growth": "0.221691315187634264010207864",
+      "margin": "0.1892695123459527912487014366",
+      "period": "2021-12-31",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-12-31"
+        ],
+        [
+          "2020-01-01",
+          "2020-12-31"
+        ]
+      ],
+      "start": "2021-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "AME",
+      "values": {
+        "capex": [
+          "110671000",
+          "74199000"
+        ],
+        "cfo": [
+          "1160457000",
+          "1280980000"
+        ],
+        "revenue": [
+          "5546514000",
+          "4540029000"
+        ]
+      }
+    },
+    {
+      "accession": "0001437749-21-010596",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000728535",
+      "decision_day": "2021-07-01",
+      "fcf_usd": "255883000",
+      "filed": "2021-05-03",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.147895104668221074295014175",
+      "margin": "0.09773431535027227251008250485",
+      "period": "2021-03-31",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-03-31"
+        ],
+        [
+          "2020-01-01",
+          "2020-03-31"
+        ]
+      ],
+      "start": "2021-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "JBHT",
+      "values": {
+        "capex": [
+          "108775000",
+          "166814000"
+        ],
+        "cfo": [
+          "364658000",
+          "249163000"
+        ],
+        "revenue": [
+          "2618149000",
+          "2280826000"
+        ]
+      }
+    },
+    {
+      "accession": "0001437749-21-024511",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000728535",
+      "decision_day": "2022-01-03",
+      "fcf_usd": "397132000",
+      "filed": "2021-10-28",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.256911189445421972508454583",
+      "margin": "0.04579827479772136480547219337",
+      "period": "2021-09-30",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-09-30"
+        ],
+        [
+          "2020-01-01",
+          "2020-09-30"
+        ]
+      ],
+      "start": "2021-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "JBHT",
+      "values": {
+        "capex": [
+          "572717000",
+          "559763000"
+        ],
+        "cfo": [
+          "969849000",
+          "910994000"
+        ],
+        "revenue": [
+          "8671331000",
+          "6898921000"
+        ]
+      }
+    },
+    {
+      "accession": "0001437749-22-004457",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000728535",
+      "decision_day": "2022-04-01",
+      "fcf_usd": "276335000",
+      "filed": "2022-02-25",
+      "form": "10-K",
+      "fund": "XLI",
+      "growth": "0.262720886356591705370778595",
+      "margin": "0.02270941335939887093532031010",
+      "period": "2021-12-31",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-12-31"
+        ],
+        [
+          "2020-01-01",
+          "2020-12-31"
+        ]
+      ],
+      "start": "2021-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "JBHT",
+      "values": {
+        "capex": [
+          "947563000",
+          "738545000"
+        ],
+        "cfo": [
+          "1223898000",
+          "1122859000"
+        ],
+        "revenue": [
+          "12168302000",
+          "9636573000"
+        ]
+      }
+    },
+    {
+      "accession": "0001437749-22-010428",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000728535",
+      "decision_day": "2022-07-01",
+      "fcf_usd": "-17553000",
+      "filed": "2022-05-02",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.332463507615494763667002909",
+      "margin": "-0.005031548580686512709440037058",
+      "period": "2022-03-31",
+      "periods": [
+        [
+          "2022-01-01",
+          "2022-03-31"
+        ],
+        [
+          "2021-01-01",
+          "2021-03-31"
+        ]
+      ],
+      "start": "2022-01-01",
+      "status": "NONPOSITIVE_FCF",
+      "ticker": "JBHT",
+      "values": {
+        "capex": [
+          "309338000",
+          "108775000"
+        ],
+        "cfo": [
+          "291785000",
+          "364658000"
+        ],
+        "revenue": [
+          "3488588000",
+          "2618149000"
+        ]
+      }
+    },
+    {
+      "accession": "0001437749-25-013085",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000728535",
+      "decision_day": "2025-07-01",
+      "fcf_usd": "158380000",
+      "filed": "2025-04-25",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "-0.0076796848914113819934164425",
+      "margin": "0.05421388160164743382606647790",
+      "period": "2025-03-31",
+      "periods": [
+        [
+          "2025-01-01",
+          "2025-03-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-03-31"
+        ]
+      ],
+      "start": "2025-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "JBHT",
+      "values": {
+        "capex": [
+          "245812000",
+          "203387000"
+        ],
+        "cfo": [
+          "404192000",
+          "466467000"
+        ],
+        "revenue": [
+          "2921392000",
+          "2944001000"
+        ]
+      }
+    },
+    {
+      "accession": "0001437749-25-023379",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000728535",
+      "decision_day": "2025-10-01",
+      "fcf_usd": "343954000",
+      "filed": "2025-07-24",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "-0.0039355082045095216242655617",
+      "margin": "0.05879984744185601239611848591",
+      "period": "2025-06-30",
+      "periods": [
+        [
+          "2025-01-01",
+          "2025-06-30"
+        ],
+        [
+          "2024-01-01",
+          "2024-06-30"
+        ]
+      ],
+      "start": "2025-01-01",
+      "status": "ELIGIBLE",
+      "ticker": "JBHT",
+      "values": {
+        "capex": [
+          "462291000",
+          "465700000"
+        ],
+        "cfo": [
+          "806245000",
+          "827021000"
+        ],
+        "revenue": [
+          "5849573000",
+          "5872685000"
+        ]
+      }
+    },
+    {
+      "accession": "0001628280-25-029093",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000900075",
+      "decision_day": "2025-07-01",
+      "fcf_usd": "879925000",
+      "filed": "2025-06-03",
+      "form": "10-Q",
+      "fund": "XLI",
+      "growth": "0.111760312441600290925253423",
+      "margin": "0.2498466009873757084677674673",
+      "period": "2025-04-30",
+      "periods": [
+        [
+          "2024-08-01",
+          "2025-04-30"
+        ],
+        [
+          "2023-08-01",
+          "2024-04-30"
+        ]
+      ],
+      "start": "2024-08-01",
+      "status": "ELIGIBLE",
+      "ticker": "CPRT",
+      "values": {
+        "capex": [
+          "481349000",
+          "373104000"
+        ],
+        "cfo": [
+          "1361274000",
+          "1033343000"
+        ],
+        "revenue": [
+          "3521861000",
+          "3167824000"
+        ]
+      }
+    },
+    {
+      "accession": "0001628280-25-042946",
+      "capex_tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "cik": "0000900075",
+      "decision_day": "2025-10-01",
+      "fcf_usd": "1230760000",
+      "filed": "2025-09-26",
+      "form": "10-K",
+      "fund": "XLI",
+      "growth": "0.096802486202515422522961190",
+      "margin": "0.2648528349083421885887498876",
+      "period": "2025-07-31",
+      "periods": [
+        [
+          "2024-08-01",
+          "2025-07-31"
+        ],
+        [
+          "2023-08-01",
+          "2024-07-31"
+        ]
+      ],
+      "start": "2024-08-01",
+      "status": "ELIGIBLE",
+      "ticker": "CPRT",
+      "values": {
+        "capex": [
+          "568990000",
+          "510990000"
+        ],
+        "cfo": [
+          "1799750000",
+          "1472564000"
+        ],
+        "revenue": [
+          "4646958000",
+          "4236823000"
+        ]
+      }
+    }
+  ],
+  "archived_benchmarks": {
+    "benchmark/10/QQQ": {
+      "annualized_gross_turnover": "0.09701415213097988588075589486",
+      "average_available_cash": "80.096848",
+      "average_exposure": "0.9994994115419536535116221055",
+      "average_uninvested_nav_share": "0.0005005884580463464883778945",
+      "final_nav": "284152.496848",
+      "full": {
+        "annual_intercept": 0.026019395196813924,
+        "beta": 1.142285554975573,
+        "cagr": "0.193046114121270234699172920",
+        "mdd": "-0.3510396517556838007274016758",
+        "peak_day": "2021-11-19",
+        "recovery": "2023-12-13",
+        "recovery_days": 405,
+        "trough": "2022-11-03"
+      },
+      "funding_shortage_days": 1,
+      "max_direct_stock_weight": "0E+6",
+      "modeled_cost": {
+        "commission": "249.18",
+        "fees": "249.18",
+        "section31": "0",
+        "slippage": "99.571152"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.001179554026602449,
+          "beta": 1.1072060050401937,
+          "cagr": "0.067725401500010570710022607",
+          "mdd": "-0.3510396517556838007274016758",
+          "peak_day": "2021-11-19",
+          "recovery": null,
+          "recovery_days": null,
+          "trough": "2022-11-03"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.0358636085466841,
+          "beta": 1.2348095334371672,
+          "cagr": "0.328632899849022993557847518",
+          "mdd": "-0.2276115360758041812414584408",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-24",
+          "recovery_days": 77,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 1,
+      "yearly": {
+        "2020": {
+          "nav": "140875.328848",
+          "return": "0.40875328848"
+        },
+        "2021": {
+          "nav": "179474.560848",
+          "return": "0.273995683386459696393978777"
+        },
+        "2022": {
+          "nav": "121033.760848",
+          "return": "-0.3256216353107251147823128953"
+        },
+        "2023": {
+          "nav": "187383.904848",
+          "return": "0.548195342647624509350237620"
+        },
+        "2024": {
+          "nav": "235292.832848",
+          "return": "0.255672588522809541488993146"
+        },
+        "2025": {
+          "nav": "284152.496848",
+          "return": "0.207654705876925351539681846"
+        }
+      }
+    },
+    "benchmark/10/SPY": {
+      "annualized_gross_turnover": "0.1143285624791108583136259779",
+      "average_available_cash": "57.686510",
+      "average_exposure": "0.9995840399394102066817783293",
+      "average_uninvested_nav_share": "0.0004159600605897933182216707",
+      "final_nav": "226730.411510",
+      "full": {
+        "annual_intercept": 1.880216412671636e-17,
+        "beta": 0.9999999999999999,
+        "cagr": "0.148382758058291519252281996",
+        "mdd": "-0.3369657341421543716300671426",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-10",
+        "recovery_days": 140,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 1,
+      "max_direct_stock_weight": "0E+6",
+      "modeled_cost": {
+        "commission": "249.23",
+        "fees": "249.23",
+        "section31": "0",
+        "slippage": "99.593490"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": 0.0,
+          "beta": 1.0,
+          "cagr": "0.071412349342338635290173043",
+          "mdd": "-0.3369657341421543716300671426",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-10",
+          "recovery_days": 140,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.0,
+          "beta": 1.0,
+          "cagr": "0.228316558414939510855367844",
+          "mdd": "-0.1874992104920737113618533023",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-26",
+          "recovery_days": 79,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 1,
+      "yearly": {
+        "2020": {
+          "nav": "116061.486510",
+          "return": "0.1606148651"
+        },
+        "2021": {
+          "nav": "149392.311510",
+          "return": "0.287182475446996581812090044"
+        },
+        "2022": {
+          "nav": "122255.301510",
+          "return": "-0.1816493079577492642278482140"
+        },
+        "2023": {
+          "nav": "154241.101510",
+          "return": "0.261631189853829677083260911"
+        },
+        "2024": {
+          "nav": "192612.001510",
+          "return": "0.248772211974330836066135664"
+        },
+        "2025": {
+          "nav": "226730.411510",
+          "return": "0.177135431502323315429421810"
+        }
+      }
+    },
+    "benchmark/10/sector": {
+      "annualized_gross_turnover": "0.1802663443077851720571541350",
+      "average_available_cash": "334.6686794955645161290322581",
+      "average_exposure": "0.9974657659119564483511218696",
+      "average_uninvested_nav_share": "0.0025342340880435516488781304",
+      "final_nav": "223996.7929148",
+      "full": {
+        "annual_intercept": -0.000406400940066918,
+        "beta": 0.987355614055929,
+        "cagr": "0.146030810880596155677048295",
+        "mdd": "-0.3438871668077554903631390039",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-21",
+        "recovery_days": 151,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 18,
+      "max_direct_stock_weight": "0E+7",
+      "modeled_cost": {
+        "commission": "388.43",
+        "fees": "389.08",
+        "section31": "0.65",
+        "slippage": "155.2730852"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": 0.0015041693932160965,
+          "beta": 0.9956616590105942,
+          "cagr": "0.072659184841311967041766803",
+          "mdd": "-0.3438871668077554903631390039",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-21",
+          "recovery_days": 151,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.0017151721708296088,
+          "beta": 0.9653597635692265,
+          "cagr": "0.221986584498970557000856315",
+          "mdd": "-0.1809565356121229598492390268",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-24",
+          "recovery_days": 77,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 104,
+      "yearly": {
+        "2020": {
+          "nav": "114615.4643937",
+          "return": "0.146154643937"
+        },
+        "2021": {
+          "nav": "146020.4495305",
+          "return": "0.274003035305297067072071049"
+        },
+        "2022": {
+          "nav": "122670.2210481",
+          "return": "-0.1599106738643666786352196259"
+        },
+        "2023": {
+          "nav": "152725.1157028",
+          "return": "0.245005628895991222271482027"
+        },
+        "2024": {
+          "nav": "189012.7834113",
+          "return": "0.237601180012297850863344057"
+        },
+        "2025": {
+          "nav": "223996.7929148",
+          "return": "0.185088060564524255958980158"
+        }
+      }
+    },
+    "conditional_2020/10/equal": {
+      "annualized_gross_turnover": "0.2487405364196540560695240105",
+      "average_available_cash": "6384.943960981599462365591398",
+      "average_exposure": "0.9555302779754197554844624845",
+      "average_uninvested_nav_share": "0.0444697220245802445155375155",
+      "final_nav": "220090.83540683",
+      "full": {
+        "annual_intercept": -0.0009862001660609371,
+        "beta": 0.9675404364733815,
+        "cagr": "0.142628473295767231970065697",
+        "mdd": "-0.3290260361626944504714241199",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-12",
+        "recovery_days": 142,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 0,
+      "max_direct_stock_weight": "0.01465998224743153940915328444",
+      "modeled_cost": {
+        "commission": "534.25",
+        "fees": "538.13",
+        "section31": "3.88",
+        "slippage": "213.58106317"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": 0.0021516738054053524,
+          "beta": 0.9704955091743043,
+          "cagr": "0.072276271058461521349326360",
+          "mdd": "-0.3290260361626944504714241199",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-12",
+          "recovery_days": 142,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.0026477202023199174,
+          "beta": 0.9597627899150711,
+          "cagr": "0.215271111181302145189503964",
+          "mdd": "-0.1782414326246561504039766743",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-10",
+          "recovery_days": 63,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 1030,
+      "yearly": {
+        "2020": {
+          "nav": "116439.86789147",
+          "return": "0.1643986789147"
+        },
+        "2021": {
+          "nav": "147107.31542087",
+          "return": "0.263375835826129410093541371"
+        },
+        "2022": {
+          "nav": "122542.69749527",
+          "return": "-0.1669843396660546823572136154"
+        },
+        "2023": {
+          "nav": "153198.36748067",
+          "return": "0.250163172608333285681404365"
+        },
+        "2024": {
+          "nav": "184576.40983617",
+          "return": "0.204819691433455807780776128"
+        },
+        "2025": {
+          "nav": "220090.83540683",
+          "return": "0.192410425591128357218533824"
+        }
+      }
+    },
+    "conditional_2020/10/liquidity": {
+      "annualized_gross_turnover": "0.3049959883798405226035881790",
+      "average_available_cash": "420.7159595092069892473118280",
+      "average_exposure": "0.9964943530147700926519510840",
+      "average_uninvested_nav_share": "0.0035056469852299073480489160",
+      "final_nav": "224225.2213199",
+      "full": {
+        "annual_intercept": -0.008782890659284818,
+        "beta": 1.0745750082459868,
+        "cagr": "0.146228256362481945292723828",
+        "mdd": "-0.3660811232373169003739806090",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-05",
+        "recovery_days": 135,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 20,
+      "max_direct_stock_weight": "0.1496179058469163799348613879",
+      "modeled_cost": {
+        "commission": "655.78",
+        "fees": "657.14",
+        "section31": "1.36",
+        "slippage": "262.2113801"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.0024364759708607954,
+          "beta": 1.0831619812695084,
+          "cagr": "0.069879241303613889869066939",
+          "mdd": "-0.3660811232373169003739806090",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-05",
+          "recovery_days": 135,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.010886413662723329,
+          "beta": 1.051920389304647,
+          "cagr": "0.225481933332300201188174225",
+          "mdd": "-0.1975201507478163503772361723",
+          "peak_day": "2024-12-04",
+          "recovery": "2025-05-16",
+          "recovery_days": 38,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 113,
+      "yearly": {
+        "2020": {
+          "nav": "119044.1653954",
+          "return": "0.190441653954"
+        },
+        "2021": {
+          "nav": "152295.4149463",
+          "return": "0.279318599449686809744886156"
+        },
+        "2022": {
+          "nav": "121746.3814884",
+          "return": "-0.2005906314951879339984830932"
+        },
+        "2023": {
+          "nav": "158426.8950480",
+          "return": "0.301286273244145007871400943"
+        },
+        "2024": {
+          "nav": "181223.5391600",
+          "return": "0.143893775770162627772463721"
+        },
+        "2025": {
+          "nav": "224225.2213199",
+          "return": "0.237285301673389965815961719"
+        }
+      }
+    },
+    "conditional_2020/10/quality": {
+      "annualized_gross_turnover": "1.123910864687625329388851108",
+      "average_available_cash": "530.1092860147647849462365591",
+      "average_exposure": "0.9928527842419072816763991532",
+      "average_uninvested_nav_share": "0.0071472157580927183236008468",
+      "final_nav": "250404.69961197",
+      "full": {
+        "annual_intercept": 0.012826864277677114,
+        "beta": 1.0443895564828007,
+        "cagr": "0.167822284232588989732359393",
+        "mdd": "-0.3671600121290861218425110198",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-04",
+        "recovery_days": 134,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 24,
+      "max_direct_stock_weight": "0.1655582138151688674167786624",
+      "modeled_cost": {
+        "commission": "2507.97",
+        "fees": "2514.07",
+        "section31": "6.10",
+        "slippage": "1003.08235803"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.01647663099695138,
+          "beta": 1.0652096516791347,
+          "cagr": "0.054857136415831354687500259",
+          "mdd": "-0.3671600121290861218425110198",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-04",
+          "recovery_days": 134,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.051657353969127594,
+          "beta": 0.9885899968418387,
+          "cagr": "0.288934216234362233960772220",
+          "mdd": "-0.1698750140302857403470563545",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 138,
+      "yearly": {
+        "2020": {
+          "nav": "119259.55090517",
+          "return": "0.1925955090517"
+        },
+        "2021": {
+          "nav": "146906.63058547",
+          "return": "0.231822772016672723095704715"
+        },
+        "2022": {
+          "nav": "116833.17390407",
+          "return": "-0.2047113636841825171799370911"
+        },
+        "2023": {
+          "nav": "147966.97889507",
+          "return": "0.266480862846056969853632883"
+        },
+        "2024": {
+          "nav": "209137.08054897",
+          "return": "0.413403734472935707217791773"
+        },
+        "2025": {
+          "nav": "250404.69961197",
+          "return": "0.197323300844955029185379454"
+        }
+      }
+    },
+    "fixed_2016/10/quality": {
+      "annualized_gross_turnover": "0.8325504257606992460832312835",
+      "average_available_cash": "398.8267969756317204301075269",
+      "average_exposure": "0.9949224840208464204060082668",
+      "average_uninvested_nav_share": "0.0050775159791535795939917332",
+      "final_nav": "262300.83402784",
+      "full": {
+        "annual_intercept": 0.026788851963852417,
+        "beta": 0.9898704891302542,
+        "cagr": "0.177019442473022332731021783",
+        "mdd": "-0.3372792337102524114624077580",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-24",
+        "recovery_days": 154,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 16,
+      "max_direct_stock_weight": "0.1718279357358306359531698944",
+      "modeled_cost": {
+        "commission": "1886.39",
+        "fees": "1891.43",
+        "section31": "5.04",
+        "slippage": "754.44201216"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": 0.0037467646954388117,
+          "beta": 0.98686279795805,
+          "cagr": "0.073820855108532908276352449",
+          "mdd": "-0.3372792337102524114624077580",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-24",
+          "recovery_days": 154,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.047990594860377295,
+          "beta": 0.997399859956092,
+          "cagr": "0.286579465635933199053472401",
+          "mdd": "-0.1874144000339868291965862043",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 127,
+      "yearly": {
+        "2020": {
+          "nav": "110615.90028294",
+          "return": "0.1061590028294"
+        },
+        "2021": {
+          "nav": "142013.93756044",
+          "return": "0.283847414315556918974182964"
+        },
+        "2022": {
+          "nav": "123057.63067374",
+          "return": "-0.1334820174155958943635471282"
+        },
+        "2023": {
+          "nav": "158884.48259634",
+          "return": "0.291138808105179170338455127"
+        },
+        "2024": {
+          "nav": "209589.29386964",
+          "return": "0.319130039917869336008395081"
+        },
+        "2025": {
+          "nav": "262300.83402784",
+          "return": "0.251499202010697340170984617"
+        }
+      }
+    }
+  },
+  "classification": "RETROSPECTIVE_CONDITIONAL",
+  "cohort_sizes": [
+    101,
+    111
+  ],
+  "end": "2025-12-31",
+  "exit_audit": {
+    "event_groups": 9,
+    "events": [
+      {
+        "broker_credit_usd": null,
+        "date": "2020-04-01",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLI",
+        "last_observed_quarter": "2020-04-01",
+        "max_10pct_target_usd_at_event": "7795.776384630",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/4281/000110465920043824/tm2015094d1_8k.htm",
+        "terms": "Continuing HWM plus 0.25 new ARNC per old share",
+        "ticker": "ARNC"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2020-04-03",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLI",
+        "last_observed_quarter": "2020-04-01",
+        "max_10pct_target_usd_at_event": "7597.902713330",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/1047122/000119312520097237/d827106d8k.htm",
+        "terms": "2.3348 RTX per RTN share",
+        "ticker": "RTN"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2020-04-03",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLI",
+        "last_observed_quarter": "2020-04-01",
+        "max_10pct_target_usd_at_event": "7597.902713330",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/101829/000119312520097237/nc10010681x2_8k.htm",
+        "terms": "Continues as RTX plus 1 CARR and 0.5 OTIS",
+        "ticker": "UTX"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2020-03-02",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLI",
+        "last_observed_quarter": "2020-01-31",
+        "max_10pct_target_usd_at_event": "9028.050524630",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000089/a8-kdiscontinuedoperat.htm",
+        "terms": "Continuing TT plus about 0.8824 new IR, distinct CIK",
+        "ticker": "IR"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2021-12-14",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLI",
+        "last_observed_quarter": "2021-10-01",
+        "max_10pct_target_usd_at_event": "14383.5619285470",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/54480/000119312521356252/d25745dex991.htm",
+        "terms": "2.884 CP plus USD 90 per share",
+        "ticker": "KSU"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2022-02-28",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLI",
+        "last_observed_quarter": "2022-01-03",
+        "max_10pct_target_usd_at_event": "13603.6655130570",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/1598014/000119312522056012/d315930d8k.htm",
+        "terms": "0.2838 SPGI per share",
+        "ticker": "INFO"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2022-10-12",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLI",
+        "last_observed_quarter": "2022-10-03",
+        "max_10pct_target_usd_at_event": "11054.7556904070",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/1492633/000119312522260583/d407513dex991.htm",
+        "terms": "USD 28 per share at 10/11 completion; 10/12 first inactive session",
+        "ticker": "NLSN"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2022-12-15",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLI",
+        "last_observed_quarter": "2022-10-03",
+        "max_10pct_target_usd_at_event": "12210.7575504070",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://ir.fbin.com/news-releases/news-release-details/fortune-brands-completes-separation-masterbrand",
+        "terms": "Continues as FBIN plus one MBC per share",
+        "ticker": "FBHS"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2021-08-26",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLK",
+        "last_observed_quarter": "2021-07-01",
+        "max_10pct_target_usd_at_event": "13638.6241372770",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm",
+        "terms": "0.6300 ADI per share",
+        "ticker": "MXIM"
+      },
+      {
+        "broker_credit_usd": null,
+        "date": "2022-02-14",
+        "full_cohort_classification": "UNKNOWN_MATERIAL",
+        "fund": "XLK",
+        "last_observed_quarter": "2022-01-03",
+        "max_10pct_target_usd_at_event": "13635.6267730570",
+        "prior_actual_proxy_shares": 0,
+        "same_quarter_shadow_winner": false,
+        "source": "https://www.sec.gov/Archives/edgar/data/743988/000110465922021762/tm226258d1_8k.htm",
+        "terms": "1.7234 AMD per share",
+        "ticker": "XLNX"
+      }
+    ],
+    "known_shadow_event_groups": 0,
+    "required_equal_loss_per_event_original": "0.0121947460468861284818625284",
+    "required_equal_loss_per_event_repaired": "0.0114967226402390079381241947",
+    "spins": [
+      {
+        "broker_credit_usd": null,
+        "effective_session": "2022-02-01",
+        "prior_session": "2022-01-31",
+        "proxy_books": {
+          "conditional_2020": {
+            "marked_nav_share": "0E+4",
+            "proxy_units": 0
+          },
+          "original_nine": {
+            "marked_nav_share": "0E+4",
+            "proxy_units": 0
+          }
+        },
+        "share_ratio": "1/3 CEG",
+        "source": "https://investors.exeloncorp.com/static-files/96e979a6-d649-4a2a-8e43-95bfd34c67b6",
+        "ticker": "EXC"
+      },
+      {
+        "broker_credit_usd": null,
+        "effective_session": "2023-01-04",
+        "prior_session": "2023-01-03",
+        "proxy_books": {
+          "conditional_2020": {
+            "marked_nav_share": "0E+4",
+            "proxy_units": 0
+          },
+          "original_nine": {
+            "marked_nav_share": "0.004340815387402821518372453248",
+            "proxy_units": 8
+          }
+        },
+        "share_ratio": "1/3 GEHC",
+        "source": "https://www.ge.com/news/press-releases/ge-completes-separation-of-ge-healthcare",
+        "ticker": "GE"
+      },
+      {
+        "broker_credit_usd": null,
+        "effective_session": "2024-04-02",
+        "prior_session": "2024-04-01",
+        "proxy_books": {
+          "conditional_2020": {
+            "marked_nav_share": "0E+5",
+            "proxy_units": 0
+          },
+          "original_nine": {
+            "marked_nav_share": "0E+5",
+            "proxy_units": 0
+          }
+        },
+        "share_ratio": "1/4 GEV",
+        "source": "https://www.ge.com/news/press-releases/ge-board-of-directors-approves-spin-off-of-ge-vernova-ge-vernova-and-ge-aerospace-to",
+        "ticker": "GE"
+      }
+    ],
+    "stresses": [
+      {
+        "delta_to_liquidity_usd": "10941.4188439765777485437206",
+        "portfolio_cap": "0.025",
+        "severity": "0.25",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "235166.6401638765777485437206"
+      },
+      {
+        "delta_to_liquidity_usd": "-2039.8927055321257023309376",
+        "portfolio_cap": "0.025",
+        "severity": "0.50",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "222185.3286143678742976690624"
+      },
+      {
+        "delta_to_liquidity_usd": "-26107.6567008635687745303263",
+        "portfolio_cap": "0.025",
+        "severity": "1",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "198117.5646190364312254696737"
+      },
+      {
+        "delta_to_liquidity_usd": "-2039.8927055321257023309376",
+        "portfolio_cap": "0.05",
+        "severity": "0.25",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "222185.3286143678742976690624"
+      },
+      {
+        "delta_to_liquidity_usd": "-26107.6567008635687745303263",
+        "portfolio_cap": "0.05",
+        "severity": "0.50",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "198117.5646190364312254696737"
+      },
+      {
+        "delta_to_liquidity_usd": "-67407.9520406600680795438867",
+        "portfolio_cap": "0.05",
+        "severity": "1",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "156817.2692792399319204561133"
+      },
+      {
+        "delta_to_liquidity_usd": "-26107.6567008635687745303263",
+        "portfolio_cap": "0.10",
+        "severity": "0.25",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "198117.5646190364312254696737"
+      },
+      {
+        "delta_to_liquidity_usd": "-67407.9520406600680795438867",
+        "portfolio_cap": "0.10",
+        "severity": "0.50",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "156817.2692792399319204561133"
+      },
+      {
+        "delta_to_liquidity_usd": "-127828.1089856660449267700000",
+        "portfolio_cap": "0.10",
+        "severity": "1",
+        "shadow_trigger_only_usd": "248817.79635107",
+        "stressed_terminal_usd": "96397.11233423395507323000000"
+      }
+    ]
+  },
+  "filing_candidates": 90,
+  "full_cohort_identification": "UNIDENTIFIABLE",
+  "local_ledger_sha256": "58c798d01f26a59761d29973f14a14982e5de2d9196ba2645657fb511d1a5a4c",
+  "matrix": [
+    {
+      "active_unpriced_count": 2,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-01-31",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": true,
+      "known_rank_margin": 7,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08571428571428571428571428571",
+      "reserved_for_etf_usd": "1428.571428571428571428571429",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "10000.00",
+      "unknown_financial_after": 0,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 0,
+      "winner_after": "AVGO",
+      "winner_before": "AVGO"
+    },
+    {
+      "active_unpriced_count": 8,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-01-31",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": true,
+      "known_rank_margin": 5,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08840579710144927536231884058",
+      "reserved_for_etf_usd": "1159.420289855072463768115942",
+      "shadow_winner": "URI",
+      "target_sleeve_usd": "10000.00",
+      "unknown_financial_after": 0,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 0,
+      "winner_after": "URI",
+      "winner_before": "URI"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-01-31",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.08928571428571428571428571429",
+      "reserved_for_etf_usd": "1071.428571428571428571428571",
+      "shadow_winner": "EVRG",
+      "target_sleeve_usd": "10000.00",
+      "unknown_financial_after": 3,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 3,
+      "winner_after": "EVRG",
+      "winner_before": "EVRG"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-04-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.07142857142857142857142857143",
+      "reserved_for_etf_usd": "2227.364681322857142857142857",
+      "shadow_winner": "XLNX",
+      "target_sleeve_usd": "7795.776384630",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "AVGO",
+      "winner_before": "AVGO"
+    },
+    {
+      "active_unpriced_count": 6,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-04-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08059701492537313432835820896",
+      "reserved_for_etf_usd": "1512.613328361044776119402985",
+      "shadow_winner": "URI",
+      "target_sleeve_usd": "7795.776384630",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "URI",
+      "winner_before": "URI"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-04-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "1670.523510992142857142857143",
+      "shadow_winner": "EVRG",
+      "target_sleeve_usd": "7795.776384630",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "EVRG",
+      "winner_before": "EVRG"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-07-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2056.017340292142857142857143",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "9594.747588030",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 4,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-07-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 3,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08307692307692307692307692308",
+      "reserved_for_etf_usd": "1623.726514897384615384615384",
+      "shadow_winner": "VRSK",
+      "target_sleeve_usd": "9594.747588030",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "VRSK",
+      "winner_before": "VRSK"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-07-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2056.017340292142857142857143",
+      "shadow_winner": "PEG",
+      "target_sleeve_usd": "9594.747588030",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "PEG",
+      "winner_before": "PEG"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-10-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2293.370572900071428571428572",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "10702.3960068670",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 4,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-10-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 4,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08307692307692307692307692308",
+      "reserved_for_etf_usd": "1811.174708854415384615384615",
+      "shadow_winner": "VRSK",
+      "target_sleeve_usd": "10702.3960068670",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "VRSK",
+      "winner_before": "VRSK"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2020-10-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "2675.599001716750",
+      "shadow_winner": "NRG",
+      "target_sleeve_usd": "10702.3960068670",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "NRG",
+      "winner_before": "NRG"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-01-04",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2555.561805110785714285714286",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "11925.9550905170",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 4,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-01-04",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 8,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08307692307692307692307692308",
+      "reserved_for_etf_usd": "2018.238553779800000000000000",
+      "shadow_winner": "VRSK",
+      "target_sleeve_usd": "11925.9550905170",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "VRSK",
+      "winner_before": "VRSK"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-01-04",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 4,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "2981.488772629250",
+      "shadow_winner": "NRG",
+      "target_sleeve_usd": "11925.9550905170",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "NRG",
+      "winner_before": "NRG"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-04-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.07142857142857142857142857143",
+      "reserved_for_etf_usd": "3520.773164010571428571428571",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "12322.7060740370",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "AVGO",
+      "winner_before": "AVGO"
+    },
+    {
+      "active_unpriced_count": 4,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-04-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 7,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08307692307692307692307692308",
+      "reserved_for_etf_usd": "2085.381027913953846153846153",
+      "shadow_winner": "VRSK",
+      "target_sleeve_usd": "12322.7060740370",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "VRSK",
+      "winner_before": "VRSK"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-04-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 4,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2640.579873007928571428571429",
+      "shadow_winner": "NRG",
+      "target_sleeve_usd": "12322.7060740370",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "NRG",
+      "winner_before": "NRG"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-07-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2813.621253946500000000000000",
+      "shadow_winner": "SWKS",
+      "target_sleeve_usd": "13130.2325184170",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 4,
+      "classification": "MATERIAL_DECISION_FLIP",
+      "day": "2021-07-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08769230769230769230769230769",
+      "reserved_for_etf_usd": "1616.028617651323076923076923",
+      "shadow_winner": "CPRT",
+      "target_sleeve_usd": "13130.2325184170",
+      "unknown_financial_after": 4,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "CPRT",
+      "winner_before": "UPS"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-07-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 3,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "3282.558129604250",
+      "shadow_winner": "CMS",
+      "target_sleeve_usd": "13130.2325184170",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "CMS",
+      "winner_before": "CMS"
+    },
+    {
+      "active_unpriced_count": 1,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-10-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08461538461538461538461538462",
+      "reserved_for_etf_usd": "1999.438742657999999999999999",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "12996.3518272770",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 4,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-10-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 5,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08307692307692307692307692308",
+      "reserved_for_etf_usd": "2199.382616923800000000000000",
+      "shadow_winner": "PNR",
+      "target_sleeve_usd": "12996.3518272770",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "PNR",
+      "winner_before": "PNR"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2021-10-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2784.932534416500000000000000",
+      "shadow_winner": "CMS",
+      "target_sleeve_usd": "12996.3518272770",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "CMS",
+      "winner_before": "CMS"
+    },
+    {
+      "active_unpriced_count": 1,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-01-03",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08461538461538461538461538462",
+      "reserved_for_etf_usd": "2260.102009007230769230769230",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "14690.6630585470",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 3,
+      "classification": "MATERIAL_DECISION_FLIP",
+      "day": "2022-01-03",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": true,
+      "known_rank_margin": 7,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.0906250",
+      "reserved_for_etf_usd": "1377.249661738781250",
+      "shadow_winner": "CPRT",
+      "target_sleeve_usd": "14690.6630585470",
+      "unknown_financial_after": 3,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "CPRT",
+      "winner_before": "ALK"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-01-03",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "3147.999226831500000000000000",
+      "shadow_winner": "ETR",
+      "target_sleeve_usd": "14690.6630585470",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "ETR",
+      "winner_before": "ETR"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-04-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08333333333333333333333333333",
+      "reserved_for_etf_usd": "2374.663498842833333333333334",
+      "shadow_winner": "AMD",
+      "target_sleeve_usd": "14247.9809930570",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "AMD",
+      "winner_before": "AMD"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "MATERIAL_DECISION_FLIP",
+      "day": "2022-04-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09206349206349206349206349206",
+      "reserved_for_etf_usd": "1130.792142306111111111111112",
+      "shadow_winner": "CPRT",
+      "target_sleeve_usd": "14247.9809930570",
+      "unknown_financial_after": 3,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "CPRT",
+      "winner_before": "CSX"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-04-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "3053.138784226500000000000000",
+      "shadow_winner": "PPL",
+      "target_sleeve_usd": "14247.9809930570",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "PPL",
+      "winner_before": "PPL"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-07-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08333333333333333333333333333",
+      "reserved_for_etf_usd": "1978.168347969500000000000000",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "11869.0100878170",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "AVGO",
+      "winner_before": "AVGO"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "MATERIAL_DECISION_FLIP",
+      "day": "2022-07-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09206349206349206349206349206",
+      "reserved_for_etf_usd": "941.9849276045238095238095242",
+      "shadow_winner": "CPRT",
+      "target_sleeve_usd": "11869.0100878170",
+      "unknown_financial_after": 3,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "CPRT",
+      "winner_before": "CSX"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-07-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "2967.252521954250",
+      "shadow_winner": "CMS",
+      "target_sleeve_usd": "11869.0100878170",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "CMS",
+      "winner_before": "CMS"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-10-03",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08333333333333333333333333333",
+      "reserved_for_etf_usd": "1853.018473321166666666666667",
+      "shadow_winner": "MCHP",
+      "target_sleeve_usd": "11118.1108399270",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "MCHP",
+      "winner_before": "MCHP"
+    },
+    {
+      "active_unpriced_count": 2,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-10-03",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08730158730158730158730158730",
+      "reserved_for_etf_usd": "1411.823598720888888888888889",
+      "shadow_winner": "UAL",
+      "target_sleeve_usd": "11118.1108399270",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "UAL",
+      "winner_before": "UAL"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2022-10-03",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2382.452322841500000000000000",
+      "shadow_winner": "NRG",
+      "target_sleeve_usd": "11118.1108399270",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "NRG",
+      "winner_before": "NRG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-01-03",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08333333333333333333333333333",
+      "reserved_for_etf_usd": "1947.219565067833333333333334",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "11683.3173904070",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "AVGO",
+      "winner_before": "AVGO"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-01-03",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 8,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09016393442622950819672131148",
+      "reserved_for_etf_usd": "1149.178759712163934426229508",
+      "shadow_winner": "CSX",
+      "target_sleeve_usd": "11683.3173904070",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "CSX",
+      "winner_before": "CSX"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-01-03",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "2503.568012230071428571428572",
+      "shadow_winner": "ETR",
+      "target_sleeve_usd": "11683.3173904070",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "ETR",
+      "winner_before": "ETR"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-04-03",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08333333333333333333333333333",
+      "reserved_for_etf_usd": "2076.728442282833333333333334",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "12460.3706536970",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "AVGO",
+      "winner_before": "AVGO"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-04-03",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09016393442622950819672131148",
+      "reserved_for_etf_usd": "1225.610228232491803278688524",
+      "shadow_winner": "CSX",
+      "target_sleeve_usd": "12460.3706536970",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "CSX",
+      "winner_before": "CSX"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-04-03",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": null,
+      "known_rank_margin": null,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.08214285714285714285714285714",
+      "reserved_for_etf_usd": "2225.066188160178571428571429",
+      "shadow_winner": "ETR",
+      "target_sleeve_usd": "12460.3706536970",
+      "unknown_financial_after": 5,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 5,
+      "winner_after": "ETR",
+      "winner_before": "ETR"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-07-03",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08333333333333333333333333333",
+      "reserved_for_etf_usd": "2289.314816584500000000000000",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "13735.8888995070",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "AVGO",
+      "winner_before": "AVGO"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-07-03",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 9,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09016393442622950819672131148",
+      "reserved_for_etf_usd": "1351.071039295770491803278688",
+      "shadow_winner": "AAL",
+      "target_sleeve_usd": "13735.8888995070",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "AAL",
+      "winner_before": "AAL"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-07-03",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "3433.972224876750",
+      "shadow_winner": "PEG",
+      "target_sleeve_usd": "13735.8888995070",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "PEG",
+      "winner_before": "PEG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-10-02",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.08333333333333333333333333333",
+      "reserved_for_etf_usd": "2137.382074567833333333333334",
+      "shadow_winner": "AVGO",
+      "target_sleeve_usd": "12824.2924474070",
+      "unknown_financial_after": 2,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 2,
+      "winner_after": "AVGO",
+      "winner_before": "AVGO"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-10-02",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09016393442622950819672131148",
+      "reserved_for_etf_usd": "1261.405814499049180327868852",
+      "shadow_winner": "TDG",
+      "target_sleeve_usd": "12824.2924474070",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "TDG",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2023-10-02",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "3206.073111851750",
+      "shadow_winner": "ATO",
+      "target_sleeve_usd": "12824.2924474070",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "ATO",
+      "winner_before": "ATO"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-01-02",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.09166666666666666666666666667",
+      "reserved_for_etf_usd": "1233.058157458916666666666666",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "14796.6978895070",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-01-02",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 11,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09016393442622950819672131148",
+      "reserved_for_etf_usd": "1455.412907164622950819672130",
+      "shadow_winner": "TDG",
+      "target_sleeve_usd": "14796.6978895070",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "TDG",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-01-02",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "3699.174472376750",
+      "shadow_winner": "ATO",
+      "target_sleeve_usd": "14796.6978895070",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "ATO",
+      "winner_before": "ATO"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-04-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.09166666666666666666666666667",
+      "reserved_for_etf_usd": "1457.208170847249999999999999",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "17486.4980501670",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-04-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09016393442622950819672131148",
+      "reserved_for_etf_usd": "1719.983414770524590163934425",
+      "shadow_winner": "TDG",
+      "target_sleeve_usd": "17486.4980501670",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "TDG",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-04-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.06785714285714285714285714286",
+      "reserved_for_etf_usd": "5620.660087553678571428571428",
+      "shadow_winner": "ETR",
+      "target_sleeve_usd": "17486.4980501670",
+      "unknown_financial_after": 9,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 9,
+      "winner_after": "ETR",
+      "winner_before": "ETR"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-07-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": true,
+      "known_rank_margin": 3,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.09166666666666666666666666667",
+      "reserved_for_etf_usd": "1563.843355178916666666666666",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "18766.1202621470",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-07-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 5,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09180327868852459016393442623",
+      "reserved_for_etf_usd": "1538.206578864508196721311475",
+      "shadow_winner": "TDG",
+      "target_sleeve_usd": "18766.1202621470",
+      "unknown_financial_after": 5,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 5,
+      "winner_after": "TDG",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-07-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 0,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "4691.530065536750",
+      "shadow_winner": "ETR",
+      "target_sleeve_usd": "18766.1202621470",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "ETR",
+      "winner_before": "ETR"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-10-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": true,
+      "known_rank_margin": 3,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.09166666666666666666666666667",
+      "reserved_for_etf_usd": "1678.983201095583333333333333",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "20147.7984131470",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-10-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 9,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09016393442622950819672131148",
+      "reserved_for_etf_usd": "1981.750663588229508196721311",
+      "shadow_winner": "TDG",
+      "target_sleeve_usd": "20147.7984131470",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "TDG",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2024-10-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "5036.949603286750",
+      "shadow_winner": "ETR",
+      "target_sleeve_usd": "20147.7984131470",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "ETR",
+      "winner_before": "ETR"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-01-02",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": true,
+      "known_rank_margin": 4,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.09166666666666666666666666667",
+      "reserved_for_etf_usd": "1742.809004574749999999999999",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "20913.7080548970",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-01-02",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 9,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09016393442622950819672131148",
+      "reserved_for_etf_usd": "2057.086038186590163934426229",
+      "shadow_winner": "TDG",
+      "target_sleeve_usd": "20913.7080548970",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "TDG",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-01-02",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.0750",
+      "reserved_for_etf_usd": "5228.427013724250",
+      "shadow_winner": "SO",
+      "target_sleeve_usd": "20913.7080548970",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "SO",
+      "winner_before": "SO"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-04-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.09166666666666666666666666667",
+      "reserved_for_etf_usd": "1693.143159649749999999999999",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "20317.7179157970",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-04-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 7,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.08852459016393442622950819672",
+      "reserved_for_etf_usd": "2331.541400173426229508196722",
+      "shadow_winner": "TDG",
+      "target_sleeve_usd": "20317.7179157970",
+      "unknown_financial_after": 7,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "TDG",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-04-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.06785714285714285714285714286",
+      "reserved_for_etf_usd": "6530.695044363321428571428571",
+      "shadow_winner": "SO",
+      "target_sleeve_usd": "20317.7179157970",
+      "unknown_financial_after": 9,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 9,
+      "winner_after": "SO",
+      "winner_before": "SO"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-07-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": true,
+      "known_rank_margin": 4,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.09166666666666666666666666667",
+      "reserved_for_etf_usd": "1914.534551636416666666666666",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "22974.4146196370",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "MATERIAL_DECISION_FLIP",
+      "day": "2025-07-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09180327868852459016393442623",
+      "reserved_for_etf_usd": "1883.148739314508196721311475",
+      "shadow_winner": "CPRT",
+      "target_sleeve_usd": "22974.4146196370",
+      "unknown_financial_after": 5,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "CPRT",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-07-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 2,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "4923.088847065071428571428572",
+      "shadow_winner": "WEC",
+      "target_sleeve_usd": "22974.4146196370",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "WEC",
+      "winner_before": "WEC"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-10-01",
+      "fund": "XLK",
+      "known_order_robust_to_inserting_unknowns": true,
+      "known_rank_margin": 4,
+      "observed_price_count": 12,
+      "portfolio_target_stock_weight": "0.09166666666666666666666666667",
+      "reserved_for_etf_usd": "2061.797380124749999999999999",
+      "shadow_winner": "NVDA",
+      "target_sleeve_usd": "24741.5685614970",
+      "unknown_financial_after": 1,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 1,
+      "winner_after": "NVDA",
+      "winner_before": "NVDA"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "MATERIAL_DECISION_FLIP",
+      "day": "2025-10-01",
+      "fund": "XLI",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 61,
+      "portfolio_target_stock_weight": "0.09180327868852459016393442623",
+      "reserved_for_etf_usd": "2027.997423073524590163934426",
+      "shadow_winner": "CPRT",
+      "target_sleeve_usd": "24741.5685614970",
+      "unknown_financial_after": 5,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 7,
+      "winner_after": "CPRT",
+      "winner_before": "TDG"
+    },
+    {
+      "active_unpriced_count": 0,
+      "classification": "UNKNOWN_MATERIAL",
+      "day": "2025-10-01",
+      "fund": "XLU",
+      "known_order_robust_to_inserting_unknowns": false,
+      "known_rank_margin": 1,
+      "observed_price_count": 28,
+      "portfolio_target_stock_weight": "0.07857142857142857142857142857",
+      "reserved_for_etf_usd": "5301.764691749357142857142857",
+      "shadow_winner": "WEC",
+      "target_sleeve_usd": "24741.5685614970",
+      "unknown_financial_after": 6,
+      "unknown_financial_among_unpriced": 0,
+      "unknown_financial_before": 6,
+      "winner_after": "WEC",
+      "winner_before": "WEC"
+    }
+  ],
+  "new_accounts": {
+    "0/matched_M": {
+      "annualized_gross_turnover": "0.9917244998041802215834096925",
+      "average_available_cash": "507.6934824663978494623655914",
+      "average_exposure": "0.9934658171943370559544336062",
+      "average_uninvested_nav_share": "0.0065341828056629440455663938",
+      "final_nav": "246879.86821",
+      "full": {
+        "annual_intercept": 0.010550343053896745,
+        "beta": 1.040575588755161,
+        "cagr": "0.165027464887762838219199534",
+        "mdd": "-0.3641693334354809605101916057",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 20,
+      "max_direct_stock_weight": "0.1524731077155642783321728211",
+      "modeled_cost": {
+        "commission": "2220.58",
+        "fees": "2225.95",
+        "section31": "5.37",
+        "slippage": "0.00000"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.010655048713187091,
+          "beta": 1.059213373567081,
+          "cagr": "0.061267030786617474714468256",
+          "mdd": "-0.3641693334354809605101916057",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.04036965643908313,
+          "beta": 0.9907227478655766,
+          "cagr": "0.275348825097460565156024409",
+          "mdd": "-0.1723403720901313604637994965",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 202,
+      "yearly": {
+        "2020": {
+          "nav": "118106.94701",
+          "return": "0.1810694701"
+        },
+        "2021": {
+          "nav": "148699.51651",
+          "return": "0.259024301910113356675783571"
+        },
+        "2022": {
+          "nav": "118913.37561",
+          "return": "-0.2003109465254844358202412557"
+        },
+        "2023": {
+          "nav": "150060.23171",
+          "return": "0.261928954082947675224943520"
+        },
+        "2024": {
+          "nav": "209131.42781",
+          "return": "0.393649905953487215230423557"
+        },
+        "2025": {
+          "nav": "246879.86821",
+          "return": "0.180501040877965017131778746"
+        }
+      }
+    },
+    "0/matched_M_unrepaired": {
+      "annualized_gross_turnover": "0.9786881020589406689984629584",
+      "average_available_cash": "597.8656633803763440860215054",
+      "average_exposure": "0.9929161639565906123804666290",
+      "average_uninvested_nav_share": "0.0070838360434093876195333710",
+      "final_nav": "248224.86731",
+      "full": {
+        "annual_intercept": 0.012027687799881793,
+        "beta": 1.036029978684632,
+        "cagr": "0.166097795882013309669056078",
+        "mdd": "-0.3641693334354809605101916057",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 20,
+      "max_direct_stock_weight": "0.1526495627521901540249532536",
+      "modeled_cost": {
+        "commission": "2179.21",
+        "fees": "2184.66",
+        "section31": "5.45",
+        "slippage": "0.00000"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.012922077988088894,
+          "beta": 1.0532467716422127,
+          "cagr": "0.058603766728449559480654440",
+          "mdd": "-0.3641693334354809605101916057",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.0448434131220265,
+          "beta": 0.9898735773092235,
+          "cagr": "0.280775531058096881332018856",
+          "mdd": "-0.1719816834558778420834275467",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 203,
+      "yearly": {
+        "2020": {
+          "nav": "118106.94701",
+          "return": "0.1810694701"
+        },
+        "2021": {
+          "nav": "146675.72441",
+          "return": "0.241889051603214411121539327"
+        },
+        "2022": {
+          "nav": "118046.13901",
+          "return": "-0.1951896642417271290298309835"
+        },
+        "2023": {
+          "nav": "148989.91071",
+          "return": "0.262132857198986164452275210"
+        },
+        "2024": {
+          "nav": "207440.81951",
+          "return": "0.392314543457719211623252606"
+        },
+        "2025": {
+          "nav": "248224.86731",
+          "return": "0.196605701309591784498827060"
+        }
+      }
+    },
+    "0/matched_equal": {
+      "annualized_gross_turnover": "0.2709520447365086460974777561",
+      "average_available_cash": "6873.581084032258064516129032",
+      "average_exposure": "0.9517232589660321208589102903",
+      "average_uninvested_nav_share": "0.0482767410339678791410897097",
+      "final_nav": "219675.78043",
+      "full": {
+        "annual_intercept": -0.00027039193984502416,
+        "beta": 0.9584186125972592,
+        "cagr": "0.142263991536344467103941360",
+        "mdd": "-0.3258869169501112160145547141",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-12",
+        "recovery_days": 142,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 0,
+      "max_direct_stock_weight": "0.01312984728429251168179106186",
+      "modeled_cost": {
+        "commission": "580.37",
+        "fees": "584.63",
+        "section31": "4.26",
+        "slippage": "0.00000"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": 0.002101882487546057,
+          "beta": 0.9599543427107595,
+          "cagr": "0.071844431594160958481133931",
+          "mdd": "-0.3258869169501112160145547141",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-12",
+          "recovery_days": 142,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.0018627990797714367,
+          "beta": 0.9543910751548089,
+          "cagr": "0.214982178348135479667951053",
+          "mdd": "-0.1784694120266510652991789677",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-12",
+          "recovery_days": 65,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 1055,
+      "yearly": {
+        "2020": {
+          "nav": "115862.01089",
+          "return": "0.1586201089"
+        },
+        "2021": {
+          "nav": "146577.29749",
+          "return": "0.265102308893648099878926588"
+        },
+        "2022": {
+          "nav": "122398.98449",
+          "return": "-0.1649526455599273581613092135"
+        },
+        "2023": {
+          "nav": "152806.58529",
+          "return": "0.248430172249380890267874803"
+        },
+        "2024": {
+          "nav": "184457.56929",
+          "return": "0.207131020825653580050627149"
+        },
+        "2025": {
+          "nav": "219675.78043",
+          "return": "0.190928522345595525655969680"
+        }
+      }
+    },
+    "0/matched_liquidity": {
+      "annualized_gross_turnover": "0.3101625300680857401166424495",
+      "average_available_cash": "478.7427620295698924731182796",
+      "average_exposure": "0.9961174063085495049304325860",
+      "average_uninvested_nav_share": "0.0038825936914504950695674140",
+      "final_nav": "224148.1851",
+      "full": {
+        "annual_intercept": -0.007788037145840383,
+        "beta": 1.0616019456298997,
+        "cagr": "0.146161687650077910062068063",
+        "mdd": "-0.3631944322509308236247448904",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 19,
+      "max_direct_stock_weight": "0.1372403684677089107140064816",
+      "modeled_cost": {
+        "commission": "666.26",
+        "fees": "667.83",
+        "section31": "1.57",
+        "slippage": "0.0000"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.0022108542758100813,
+          "beta": 1.0690661952060423,
+          "cagr": "0.070198398720421202433928330",
+          "mdd": "-0.3631944322509308236247448904",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.009676044802655975,
+          "beta": 1.041910536485458,
+          "cagr": "0.224987301771172145859862520",
+          "mdd": "-0.1941919307502442770249576934",
+          "peak_day": "2024-12-04",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 168,
+      "yearly": {
+        "2020": {
+          "nav": "118267.9917",
+          "return": "0.182679917"
+        },
+        "2021": {
+          "nav": "151092.1266",
+          "return": "0.277540308482299188310305941"
+        },
+        "2022": {
+          "nav": "121852.2119",
+          "return": "-0.1935237484439510165713691133"
+        },
+        "2023": {
+          "nav": "157788.9031",
+          "return": "0.294920302550535810175145454"
+        },
+        "2024": {
+          "nav": "181753.9290",
+          "return": "0.151880299749672320271044460"
+        },
+        "2025": {
+          "nav": "224148.1851",
+          "return": "0.233250837179976450467819048"
+        }
+      }
+    },
+    "0/repaired_full": {
+      "annualized_gross_turnover": "1.135756834623605351541950841",
+      "average_available_cash": "414.1815175067204301075268817",
+      "average_exposure": "0.9935538578881119501734717702",
+      "average_uninvested_nav_share": "0.0064461421118880498265282298",
+      "final_nav": "250250.14605",
+      "full": {
+        "annual_intercept": 0.012102648436680644,
+        "beta": 1.0495054800604653,
+        "cagr": "0.167700427019110711587320460",
+        "mdd": "-0.3675676036489721842334680527",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-04",
+        "recovery_days": 134,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 24,
+      "max_direct_stock_weight": "0.1654163801370111384972276570",
+      "modeled_cost": {
+        "commission": "2560.51",
+        "fees": "2566.52",
+        "section31": "6.01",
+        "slippage": "0.00000"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.012224932155462522,
+          "beta": 1.0725729076283903,
+          "cagr": "0.059656770794089341018003637",
+          "mdd": "-0.3675676036489721842334680527",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-04",
+          "recovery_days": 134,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.04712404955155693,
+          "beta": 0.9878414816369167,
+          "cagr": "0.283007557460358510776848242",
+          "mdd": "-0.1698379570346093622473736313",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 131,
+      "yearly": {
+        "2020": {
+          "nav": "119410.55435",
+          "return": "0.1941055435"
+        },
+        "2021": {
+          "nav": "149656.17065",
+          "return": "0.253290979718159226517316641"
+        },
+        "2022": {
+          "nav": "118388.52965",
+          "return": "-0.2089298480924348039904895161"
+        },
+        "2023": {
+          "nav": "150060.72055",
+          "return": "0.267527529851368502066703385"
+        },
+        "2024": {
+          "nav": "212053.53785",
+          "return": "0.413118216897699682543607512"
+        },
+        "2025": {
+          "nav": "250250.14605",
+          "return": "0.180127191403045954887377985"
+        }
+      }
+    },
+    "10/matched_M": {
+      "annualized_gross_turnover": "0.9929547011901056797804608715",
+      "average_available_cash": "526.7228308631720430107526882",
+      "average_exposure": "0.9933733639178745770638108434",
+      "average_uninvested_nav_share": "0.0066266360821254229361891566",
+      "final_nav": "244781.50487400",
+      "full": {
+        "annual_intercept": 0.009052078950199972,
+        "beta": 1.0410475774169479,
+        "cagr": "0.163347900348266647349905693",
+        "mdd": "-0.3645211749291899429256879337",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 20,
+      "max_direct_stock_weight": "0.1525395723386339782813834867",
+      "modeled_cost": {
+        "commission": "2211.05",
+        "fees": "2216.40",
+        "section31": "5.35",
+        "slippage": "884.32252600"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.012403813084252622,
+          "beta": 1.0598610153487704,
+          "cagr": "0.059427331431226963380853072",
+          "mdd": "-0.3645211749291899429256879337",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.03920221337456255,
+          "beta": 0.9907239079656968,
+          "cagr": "0.273871322095866603253378527",
+          "mdd": "-0.1723246140287322013576895193",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 201,
+      "yearly": {
+        "2020": {
+          "nav": "117857.41285330",
+          "return": "0.178574128533"
+        },
+        "2021": {
+          "nav": "148230.25256520",
+          "return": "0.257708352632055612243266856"
+        },
+        "2022": {
+          "nav": "118313.87055780",
+          "return": "-0.2018237268687179292780304143"
+        },
+        "2023": {
+          "nav": "149153.70273830",
+          "return": "0.260661172144087571288370102"
+        },
+        "2024": {
+          "nav": "207501.31209180",
+          "return": "0.391191155715890777789463374"
+        },
+        "2025": {
+          "nav": "244781.50487400",
+          "return": "0.179662443607619154122845072"
+        }
+      }
+    },
+    "10/matched_M_unrepaired": {
+      "annualized_gross_turnover": "0.9773235970198657438436961702",
+      "average_available_cash": "632.8344577184139784946236559",
+      "average_exposure": "0.9927275341514157545893888152",
+      "average_uninvested_nav_share": "0.0072724658485842454106111848",
+      "final_nav": "246461.71171450",
+      "full": {
+        "annual_intercept": 0.010743059390876613,
+        "beta": 1.0366991931652543,
+        "cagr": "0.164693714548517036604956200",
+        "mdd": "-0.3645211749291899429256879337",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 19,
+      "max_direct_stock_weight": "0.1525112853954706827289610302",
+      "modeled_cost": {
+        "commission": "2165.40",
+        "fees": "2170.77",
+        "section31": "5.37",
+        "slippage": "866.07358550"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.014592154452021106,
+          "beta": 1.053801728639537,
+          "cagr": "0.056848471199153385365992437",
+          "mdd": "-0.3645211749291899429256879337",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.043882655927940155,
+          "beta": 0.9908383667290624,
+          "cagr": "0.279797647846126066054666469",
+          "mdd": "-0.1723380492749506100137820582",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 196,
+      "yearly": {
+        "2020": {
+          "nav": "117857.41285330",
+          "return": "0.178574128533"
+        },
+        "2021": {
+          "nav": "146235.67176440",
+          "return": "0.240784675516533795784873607"
+        },
+        "2022": {
+          "nav": "117476.84071320",
+          "return": "-0.1966608468659636994838102676"
+        },
+        "2023": {
+          "nav": "148078.98676550",
+          "return": "0.260495139863439178729996293"
+        },
+        "2024": {
+          "nav": "205982.99060220",
+          "return": "0.391034576218417864536168047"
+        },
+        "2025": {
+          "nav": "246461.71171450",
+          "return": "0.196514872388048857082407524"
+        }
+      }
+    },
+    "10/matched_M_without_ge_exc": {
+      "annualized_gross_turnover": "0.9853058336775736740248058982",
+      "average_available_cash": "597.7380779576142473118279570",
+      "average_exposure": "0.9930504009732674701084021694",
+      "average_uninvested_nav_share": "0.0069495990267325298915978306",
+      "final_nav": "244597.65476413",
+      "full": {
+        "annual_intercept": 0.008937444024805364,
+        "beta": 1.0409082916431665,
+        "cagr": "0.163200174322716984025080052",
+        "mdd": "-0.3646168599252809018992903042",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 20,
+      "max_direct_stock_weight": "0.1525348088973510915815156212",
+      "modeled_cost": {
+        "commission": "2193.28",
+        "fees": "2198.59",
+        "section31": "5.31",
+        "slippage": "877.20966587"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.01245744103613136,
+          "beta": 1.0600614252269551,
+          "cagr": "0.059382542774111027946217010",
+          "mdd": "-0.3646168599252809018992903042",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.03919118420467158,
+          "beta": 0.989684715268748,
+          "cagr": "0.273604910058381919369668838",
+          "mdd": "-0.1722030419135286310901079356",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 195,
+      "yearly": {
+        "2020": {
+          "nav": "117804.52760903",
+          "return": "0.1780452760903"
+        },
+        "2021": {
+          "nav": "148172.44965603",
+          "return": "0.257782299741357528548296148"
+        },
+        "2022": {
+          "nav": "118299.30002983",
+          "return": "-0.2016106887315963838284863896"
+        },
+        "2023": {
+          "nav": "149157.64542613",
+          "return": "0.260849771626026961380123261"
+        },
+        "2024": {
+          "nav": "207364.04167483",
+          "return": "0.390234078061567359256874170"
+        },
+        "2025": {
+          "nav": "244597.65476413",
+          "return": "0.179556748549907548223685944"
+        }
+      }
+    },
+    "10/matched_equal": {
+      "annualized_gross_turnover": "0.2668483586055431240419237737",
+      "average_available_cash": "6878.721802272607526881720430",
+      "average_exposure": "0.9515309731561112852975284200",
+      "average_uninvested_nav_share": "0.0484690268438887147024715800",
+      "final_nav": "219166.47119653",
+      "full": {
+        "annual_intercept": -0.0006847556844527679,
+        "beta": 0.9585991609525438,
+        "cagr": "0.141815957357799721259627599",
+        "mdd": "-0.3261864683157639584939069716",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-12",
+        "recovery_days": 142,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 0,
+      "max_direct_stock_weight": "0.01315669204911684683158143606",
+      "modeled_cost": {
+        "commission": "570.75",
+        "fees": "574.98",
+        "section31": "4.23",
+        "slippage": "228.23353347"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": 0.0015924168649882702,
+          "beta": 0.9599424357748263,
+          "cagr": "0.071295766313233743728691575",
+          "mdd": "-0.3261864683157639584939069716",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-12",
+          "recovery_days": 142,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.0022763526424467375,
+          "beta": 0.9550802880325936,
+          "cagr": "0.214646644205891423475297778",
+          "mdd": "-0.1788003250784447050885315393",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-12",
+          "recovery_days": 65,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 1049,
+      "yearly": {
+        "2020": {
+          "nav": "115659.05604049",
+          "return": "0.1565905604049"
+        },
+        "2021": {
+          "nav": "146323.92662489",
+          "return": "0.265131600016386278609575713"
+        },
+        "2022": {
+          "nav": "122216.55242029",
+          "return": "-0.1647534669186446381790504449"
+        },
+        "2023": {
+          "nav": "152518.41921709",
+          "return": "0.247935866269529799577223554"
+        },
+        "2024": {
+          "nav": "184029.65062639",
+          "return": "0.206606071391599515345078821"
+        },
+        "2025": {
+          "nav": "219166.47119653",
+          "return": "0.190930213965756188059858731"
+        }
+      }
+    },
+    "10/matched_equal_without_ge_exc": {
+      "annualized_gross_turnover": "0.2695174102272237312748569483",
+      "average_available_cash": "6851.041314914408602150537634",
+      "average_exposure": "0.9516446724761702654286481734",
+      "average_uninvested_nav_share": "0.0483553275238297345713518266",
+      "final_nav": "218333.81478973",
+      "full": {
+        "annual_intercept": -0.0013881191600455703,
+        "beta": 0.9590935952327585,
+        "cagr": "0.141081610972333571220193054",
+        "mdd": "-0.3268369223330288243022153174",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-12",
+        "recovery_days": 142,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 0,
+      "max_direct_stock_weight": "0.01319936896934891641765664031",
+      "modeled_cost": {
+        "commission": "575.07",
+        "fees": "579.21",
+        "section31": "4.14",
+        "slippage": "229.96324027"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": 0.0007470655482284161,
+          "beta": 0.9603922822708212,
+          "cagr": "0.070407484360025579292072498",
+          "mdd": "-0.3268369223330288243022153174",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-12",
+          "recovery_days": 142,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.002861614576872462,
+          "beta": 0.95569023158421,
+          "cagr": "0.214084657483130969894102379",
+          "mdd": "-0.1789340099448711346084593696",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-12",
+          "recovery_days": 65,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 1033,
+      "yearly": {
+        "2020": {
+          "nav": "115549.18189259",
+          "return": "0.1554918189259"
+        },
+        "2021": {
+          "nav": "146080.38128189",
+          "return": "0.264226876289618465514259715"
+        },
+        "2022": {
+          "nav": "121921.57600829",
+          "return": "-0.1653802178061198402996558328"
+        },
+        "2023": {
+          "nav": "152112.64066729",
+          "return": "0.247626922546893363747908360"
+        },
+        "2024": {
+          "nav": "183479.71698209",
+          "return": "0.206209531155323068190549252"
+        },
+        "2025": {
+          "nav": "218333.81478973",
+          "return": "0.189961584751311841095198523"
+        }
+      }
+    },
+    "10/matched_liquidity": {
+      "annualized_gross_turnover": "0.3106862789482235679940274159",
+      "average_available_cash": "480.9516923828629032258064516",
+      "average_exposure": "0.9961905137066224075701683448",
+      "average_uninvested_nav_share": "0.0038094862933775924298316552",
+      "final_nav": "223594.6148482",
+      "full": {
+        "annual_intercept": -0.008266881648125609,
+        "beta": 1.062143725101375,
+        "cagr": "0.145682775309142500198308906",
+        "mdd": "-0.3635405344120212064746190386",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 19,
+      "max_direct_stock_weight": "0.1375724469929865369729440556",
+      "modeled_cost": {
+        "commission": "666.51",
+        "fees": "668.12",
+        "section31": "1.61",
+        "slippage": "266.5012518"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.0028577498414663134,
+          "beta": 1.070177017165038,
+          "cagr": "0.069542292443195228155093036",
+          "mdd": "-0.3635405344120212064746190386",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.009715684610883782,
+          "beta": 1.0409395673396526,
+          "cagr": "0.224707457149819472519672731",
+          "mdd": "-0.1940677922563132734329792177",
+          "peak_day": "2024-12-04",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 167,
+      "yearly": {
+        "2020": {
+          "nav": "118147.5475583",
+          "return": "0.181475475583"
+        },
+        "2021": {
+          "nav": "150899.5516687",
+          "return": "0.277212729229428125758804602"
+        },
+        "2022": {
+          "nav": "121634.7170797",
+          "return": "-0.1939358617396753503572657629"
+        },
+        "2023": {
+          "nav": "157511.1802338",
+          "return": "0.294952493954438075700305903"
+        },
+        "2024": {
+          "nav": "181412.1542753",
+          "return": "0.151741444677278465150551820"
+        },
+        "2025": {
+          "nav": "223594.6148482",
+          "return": "0.232522791768882670485388762"
+        }
+      }
+    },
+    "10/matched_liquidity_without_ge_exc": {
+      "annualized_gross_turnover": "0.3110676639346940889562467779",
+      "average_available_cash": "470.7760245971774193548387097",
+      "average_exposure": "0.9962542102327967940666294731",
+      "average_uninvested_nav_share": "0.0037457897672032059333705269",
+      "final_nav": "223592.1619401",
+      "full": {
+        "annual_intercept": -0.008252909887684718,
+        "beta": 1.0619800295371644,
+        "cagr": "0.145680651023856423121662663",
+        "mdd": "-0.3634533415706261088222335429",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 19,
+      "max_direct_stock_weight": "0.1375702627975002308497598404",
+      "modeled_cost": {
+        "commission": "667.29",
+        "fees": "668.90",
+        "section31": "1.61",
+        "slippage": "266.8260599"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.0028291474017999325,
+          "beta": 1.0699361711706408,
+          "cagr": "0.069567372869832047024459537",
+          "mdd": "-0.3634533415706261088222335429",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.009753245098096833,
+          "beta": 1.040980810420755,
+          "cagr": "0.224675129515084916640463793",
+          "mdd": "-0.1939938726312043695414687730",
+          "peak_day": "2024-12-04",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 172,
+      "yearly": {
+        "2020": {
+          "nav": "118139.1833307",
+          "return": "0.181391833307"
+        },
+        "2021": {
+          "nav": "150885.4309696",
+          "return": "0.277183629645004178473090661"
+        },
+        "2022": {
+          "nav": "121643.0263822",
+          "return": "-0.1938053554904958505033602207"
+        },
+        "2023": {
+          "nav": "157506.0178819",
+          "return": "0.294821598625959740636164272"
+        },
+        "2024": {
+          "nav": "181411.3850573",
+          "return": "0.151774309939856050477366519"
+        },
+        "2025": {
+          "nav": "223592.1619401",
+          "return": "0.232514496647919419953021235"
+        }
+      }
+    },
+    "10/repaired_full": {
+      "annualized_gross_turnover": "1.137624600677094200226326525",
+      "average_available_cash": "410.7106216351276881720430108",
+      "average_exposure": "0.9935488165771393984217933427",
+      "average_uninvested_nav_share": "0.0064511834228606015782066573",
+      "final_nav": "248817.79635107",
+      "full": {
+        "annual_intercept": 0.01116517547273763,
+        "beta": 1.049194651603545,
+        "cagr": "0.166568110346907113479269845",
+        "mdd": "-0.3671600121290861218425110198",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-04",
+        "recovery_days": 134,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 26,
+      "max_direct_stock_weight": "0.1656408522834039587287067977",
+      "modeled_cost": {
+        "commission": "2555.39",
+        "fees": "2561.39",
+        "section31": "6.00",
+        "slippage": "1022.06071893"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.013434743102603083,
+          "beta": 1.0721843063842953,
+          "cagr": "0.058363805021869211075204742",
+          "mdd": "-0.3671600121290861218425110198",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-04",
+          "recovery_days": 134,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.04641683079437326,
+          "beta": 0.9877316508394614,
+          "cagr": "0.282075200310756961253525906",
+          "mdd": "-0.1697617983104125486583421873",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 132,
+      "yearly": {
+        "2020": {
+          "nav": "119259.55090517",
+          "return": "0.1925955090517"
+        },
+        "2021": {
+          "nav": "149386.83642937",
+          "return": "0.252619478234962540828461594"
+        },
+        "2022": {
+          "nav": "117968.20510417",
+          "return": "-0.2103172680817476755698875672"
+        },
+        "2023": {
+          "nav": "149375.54335677",
+          "return": "0.266235620223824168904530134"
+        },
+        "2024": {
+          "nav": "211026.59363357",
+          "return": "0.412725195111438236847729352"
+        },
+        "2025": {
+          "nav": "248817.79635107",
+          "return": "0.179082655255864373972724891"
+        }
+      }
+    },
+    "10/repaired_full_without_ge_exc": {
+      "annualized_gross_turnover": "1.137624600677094200226326525",
+      "average_available_cash": "410.7106216351276881720430108",
+      "average_exposure": "0.9935488165771393984217933427",
+      "average_uninvested_nav_share": "0.0064511834228606015782066573",
+      "final_nav": "248817.79635107",
+      "full": {
+        "annual_intercept": 0.01116517547273763,
+        "beta": 1.049194651603545,
+        "cagr": "0.166568110346907113479269845",
+        "mdd": "-0.3671600121290861218425110198",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-04",
+        "recovery_days": 134,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 26,
+      "max_direct_stock_weight": "0.1656408522834039587287067977",
+      "modeled_cost": {
+        "commission": "2555.39",
+        "fees": "2561.39",
+        "section31": "6.00",
+        "slippage": "1022.06071893"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.013434743102603083,
+          "beta": 1.0721843063842953,
+          "cagr": "0.058363805021869211075204742",
+          "mdd": "-0.3671600121290861218425110198",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-04",
+          "recovery_days": 134,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.04641683079437326,
+          "beta": 0.9877316508394614,
+          "cagr": "0.282075200310756961253525906",
+          "mdd": "-0.1697617983104125486583421873",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 132,
+      "yearly": {
+        "2020": {
+          "nav": "119259.55090517",
+          "return": "0.1925955090517"
+        },
+        "2021": {
+          "nav": "149386.83642937",
+          "return": "0.252619478234962540828461594"
+        },
+        "2022": {
+          "nav": "117968.20510417",
+          "return": "-0.2103172680817476755698875672"
+        },
+        "2023": {
+          "nav": "149375.54335677",
+          "return": "0.266235620223824168904530134"
+        },
+        "2024": {
+          "nav": "211026.59363357",
+          "return": "0.412725195111438236847729352"
+        },
+        "2025": {
+          "nav": "248817.79635107",
+          "return": "0.179082655255864373972724891"
+        }
+      }
+    },
+    "25/matched_M": {
+      "annualized_gross_turnover": "0.9920685398831491218298909184",
+      "average_available_cash": "553.0211627890961021505376344",
+      "average_exposure": "0.9931960972518301644828972083",
+      "average_uninvested_nav_share": "0.0068039027481698355171027917",
+      "final_nav": "242352.750372675",
+      "full": {
+        "annual_intercept": 0.007373039313381573,
+        "beta": 1.0409796395588098,
+        "cagr": "0.161388880794277159171815487",
+        "mdd": "-0.3646664469316891895100718445",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 20,
+      "max_direct_stock_weight": "0.1526974284286068657416278530",
+      "modeled_cost": {
+        "commission": "2193.90",
+        "fees": "2199.20",
+        "section31": "5.30",
+        "slippage": "2193.359597325"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.014687631984159023,
+          "beta": 1.0600041114247971,
+          "cagr": "0.057004574201695828921567361",
+          "mdd": "-0.3646664469316891895100718445",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.03821928306154973,
+          "beta": 0.990084384919643,
+          "cagr": "0.272471550470715123667832225",
+          "mdd": "-0.1723359039177711361642339409",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 197,
+      "yearly": {
+        "2020": {
+          "nav": "117511.333664675",
+          "return": "0.17511333664675"
+        },
+        "2021": {
+          "nav": "147568.992260925",
+          "return": "0.255785188193176057646292753"
+        },
+        "2022": {
+          "nav": "117527.396686175",
+          "return": "-0.2035766126371031412050565669"
+        },
+        "2023": {
+          "nav": "147914.412335175",
+          "return": "0.258552614163149330532270179"
+        },
+        "2024": {
+          "nav": "205609.230900925",
+          "return": "0.390055422287134358718944448"
+        },
+        "2025": {
+          "nav": "242352.750372675",
+          "return": "0.178705592695180386119312886"
+        }
+      }
+    },
+    "25/matched_M_unrepaired": {
+      "annualized_gross_turnover": "0.9783529177770860555585109791",
+      "average_available_cash": "564.1335834902049731182795699",
+      "average_exposure": "0.9932057370604692585929541573",
+      "average_uninvested_nav_share": "0.0067942629395307414070458427",
+      "final_nav": "244062.683455925",
+      "full": {
+        "annual_intercept": 0.00903543107854926,
+        "beta": 1.0371559847897653,
+        "cagr": "0.162769792212830816492052832",
+        "mdd": "-0.3646664469316891895100718445",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 21,
+      "max_direct_stock_weight": "0.1527441071807306095904593351",
+      "modeled_cost": {
+        "commission": "2152.53",
+        "fees": "2157.87",
+        "section31": "5.34",
+        "slippage": "2151.913314075"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.01714794653627907,
+          "beta": 1.0542880169188817,
+          "cagr": "0.054159793800153105419824056",
+          "mdd": "-0.3646664469316891895100718445",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.04302296423778109,
+          "beta": 0.9912003865161501,
+          "cagr": "0.278792029059506611619242754",
+          "mdd": "-0.1723378890055356709066998025",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 194,
+      "yearly": {
+        "2020": {
+          "nav": "117511.333664675",
+          "return": "0.17511333664675"
+        },
+        "2021": {
+          "nav": "145580.377321175",
+          "return": "0.238862438040202547916194359"
+        },
+        "2022": {
+          "nav": "116608.317949425",
+          "return": "-0.1990107451626720538193056274"
+        },
+        "2023": {
+          "nav": "146796.234766675",
+          "return": "0.258883048380330896907673731"
+        },
+        "2024": {
+          "nav": "204120.448549675",
+          "return": "0.390501935380794092387476979"
+        },
+        "2025": {
+          "nav": "244062.683455925",
+          "return": "0.195679733167593981917494018"
+        }
+      }
+    },
+    "25/matched_equal": {
+      "annualized_gross_turnover": "0.2693241270152004382877555819",
+      "average_available_cash": "6858.269559527956989247311828",
+      "average_exposure": "0.9517013780634319250899515719",
+      "average_uninvested_nav_share": "0.0482986219365680749100484281",
+      "final_nav": "218533.998957575",
+      "full": {
+        "annual_intercept": -0.0012394904824565406,
+        "beta": 0.9591569141275968,
+        "cagr": "0.141258372027624915520775676",
+        "mdd": "-0.3266365757964364442627541399",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-12",
+        "recovery_days": 142,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 0,
+      "max_direct_stock_weight": "0.01318699769541136803583955798",
+      "modeled_cost": {
+        "commission": "575.12",
+        "fees": "579.36",
+        "section31": "4.24",
+        "slippage": "574.637972425"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": 0.0008583001860100585,
+          "beta": 0.9609004312888062,
+          "cagr": "0.070546783833562496210882456",
+          "mdd": "-0.3266365757964364442627541399",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-12",
+          "recovery_days": 142,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.0024620275955044,
+          "beta": 0.9545728405237734,
+          "cagr": "0.214301895796803989662012477",
+          "mdd": "-0.1786129896907283458116321089",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-12",
+          "recovery_days": 65,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 1052,
+      "yearly": {
+        "2020": {
+          "nav": "115470.426383225",
+          "return": "0.15470426383225"
+        },
+        "2021": {
+          "nav": "146063.818516475",
+          "return": "0.264945692949259465099055246"
+        },
+        "2022": {
+          "nav": "121967.802963475",
+          "return": "-0.1649690922621068831291836253"
+        },
+        "2023": {
+          "nav": "152143.036557475",
+          "return": "0.247403272509847574514580562"
+        },
+        "2024": {
+          "nav": "183557.803325225",
+          "return": "0.206481791599331324163682195"
+        },
+        "2025": {
+          "nav": "218533.998957575",
+          "return": "0.190545947917995586863555374"
+        }
+      }
+    },
+    "25/matched_liquidity": {
+      "annualized_gross_turnover": "0.3081558601308125211805498173",
+      "average_available_cash": "506.6727369143145161290322581",
+      "average_exposure": "0.9960373471476602923138784590",
+      "average_uninvested_nav_share": "0.0039626528523397076861215410",
+      "final_nav": "222694.39761000",
+      "full": {
+        "annual_intercept": -0.009007611969397184,
+        "beta": 1.0626375799998384,
+        "cagr": "0.144901858833992108217881775",
+        "mdd": "-0.3638702418676180623254741164",
+        "peak_day": "2020-02-19",
+        "recovery": "2020-08-06",
+        "recovery_days": 136,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 20,
+      "max_direct_stock_weight": "0.1369932630842297355828325525",
+      "modeled_cost": {
+        "commission": "659.51",
+        "fees": "661.09",
+        "section31": "1.58",
+        "slippage": "658.88659000"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.0036810665388148246,
+          "beta": 1.0705804225579378,
+          "cagr": "0.068672990641551523752543298",
+          "mdd": "-0.3638702418676180623254741164",
+          "peak_day": "2020-02-19",
+          "recovery": "2020-08-06",
+          "recovery_days": 136,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": -0.010418788135100488,
+          "beta": 1.0416717443793564,
+          "cagr": "0.224028499840861278743955760",
+          "mdd": "-0.1945559108684611411614551431",
+          "peak_day": "2024-12-04",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 172,
+      "yearly": {
+        "2020": {
+          "nav": "117907.90246450",
+          "return": "0.179079024645"
+        },
+        "2021": {
+          "nav": "150553.56051850",
+          "return": "0.276874215990985291827067977"
+        },
+        "2022": {
+          "nav": "121346.94226300",
+          "return": "-0.1939948690347386033614086187"
+        },
+        "2023": {
+          "nav": "157083.62332325",
+          "return": "0.294500054091156955352247119"
+        },
+        "2024": {
+          "nav": "180699.67134925",
+          "return": "0.150340611747937576232750746"
+        },
+        "2025": {
+          "nav": "222694.39761000",
+          "return": "0.232400678690688169361842152"
+        }
+      }
+    },
+    "25/repaired_full": {
+      "annualized_gross_turnover": "1.142154213666632130468921755",
+      "average_available_cash": "417.5795617125504032258064516",
+      "average_exposure": "0.9935755255398020148569909294",
+      "average_uninvested_nav_share": "0.0064244744601979851430090706",
+      "final_nav": "246187.920348775",
+      "full": {
+        "annual_intercept": 0.009346124934003155,
+        "beta": 1.0493533089150335,
+        "cagr": "0.164474933799756549949853287",
+        "mdd": "-0.3669276132297624439817226061",
+        "peak_day": "2020-02-13",
+        "recovery": "2020-08-04",
+        "recovery_days": 134,
+        "trough": "2020-03-23"
+      },
+      "funding_shortage_days": 26,
+      "max_direct_stock_weight": "0.1656234017725288277209124622",
+      "modeled_cost": {
+        "commission": "2546.07",
+        "fees": "2552.04",
+        "section31": "5.97",
+        "slippage": "2545.499961225"
+      },
+      "segments": {
+        "2020-2022": {
+          "annual_intercept": -0.0160397582719642,
+          "beta": 1.0721210882648888,
+          "cagr": "0.055600560741347328854681389",
+          "mdd": "-0.3669276132297624439817226061",
+          "peak_day": "2020-02-13",
+          "recovery": "2020-08-04",
+          "recovery_days": 134,
+          "trough": "2020-03-23"
+        },
+        "2023-2025": {
+          "annual_intercept": 0.045263531985609645,
+          "beta": 0.9884635519992906,
+          "cagr": "0.280790988293878124946720574",
+          "mdd": "-0.1699327528260947910278926348",
+          "peak_day": "2025-02-19",
+          "recovery": "2025-06-03",
+          "recovery_days": 56,
+          "trough": "2025-04-08"
+        }
+      },
+      "tickets": 134,
+      "yearly": {
+        "2020": {
+          "nav": "118887.176996275",
+          "return": "0.18887176996275"
+        },
+        "2021": {
+          "nav": "148673.153643275",
+          "return": "0.250539859718708443867349874"
+        },
+        "2022": {
+          "nav": "117073.202156525",
+          "return": "-0.2125464531583868430135379154"
+        },
+        "2023": {
+          "nav": "147954.337294275",
+          "return": "0.263776291832031859186624222"
+        },
+        "2024": {
+          "nav": "208965.926412275",
+          "return": "0.412367695559005454428643548"
+        },
+        "2025": {
+          "nav": "246187.920348775",
+          "return": "0.178124704709339250677438964"
+        }
+      }
+    }
+  },
+  "sessions": 1488,
+  "start": "2020-01-31"
+}

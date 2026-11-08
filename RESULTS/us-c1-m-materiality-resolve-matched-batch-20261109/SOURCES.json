@@ -1,0 +1,766 @@
+{
+  "accepted_input_blob": "fbf320ef869080bdf4676818426a69fda16ed1a8",
+  "design_commit": "ce61f0929a6b59dbe1729ee1c592b2683ac9f8c4",
+  "prior_task": "us-c1-second-pit-satellite-pool-m-crosscohort-20261109",
+  "prior_metrics_sha256": "f030d2d6b2d49ac1089d17e7770a123885375563e00c6fbd44a0f318681c999b",
+  "prior_local_ledgers_sha256": "171e581468f1e96f62444e8a114ae78880f02bed15b59501a604b9d0d5e10c8a",
+  "batch_rule": "Screen all missing comparable entries; open all non-J company records at the six XLI decisions where simultaneous structural inclusion could change the leader. Do not replace previously admitted inputs. Remaining structurally possible entries unadmitted.",
+  "filings": {
+    "0000049826-21-000020": {
+      "ticker": "ITW",
+      "cik": "0000049826",
+      "decision_day": "2021-07-01",
+      "filing_date": "2021-05-06",
+      "accepted_utc": "2021-05-06T20:43:12.000Z",
+      "form": "10-Q",
+      "primary": "itw-20210331.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/49826/000004982621000020/itw-20210331.htm",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-03-31"
+        ],
+        [
+          "2020-01-01",
+          "2020-03-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "68000000",
+          "60000000"
+        ],
+        "cfo": [
+          "609000000",
+          "614000000"
+        ],
+        "revenue": [
+          "3544000000",
+          "3228000000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 283,
+        "cfo": 280,
+        "revenue": 99
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0000049826-21-000079": {
+      "ticker": "ITW",
+      "cik": "0000049826",
+      "decision_day": "2022-01-03",
+      "filing_date": "2021-10-29",
+      "accepted_utc": "2021-10-28T21:43:03.000Z",
+      "form": "10-Q",
+      "primary": "itw-20210930.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/49826/000004982621000079/itw-20210930.htm",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-09-30"
+        ],
+        [
+          "2020-01-01",
+          "2020-09-30"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "217000000",
+          "168000000"
+        ],
+        "cfo": [
+          "1783000000",
+          "2034000000"
+        ],
+        "revenue": [
+          "10776000000",
+          "9099000000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 283,
+        "cfo": 280,
+        "revenue": 99
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0000049826-22-000012": {
+      "ticker": "ITW",
+      "cik": "0000049826",
+      "decision_day": "2022-07-01",
+      "filing_date": "2022-05-06",
+      "accepted_utc": "2022-05-05T22:55:15.000Z",
+      "form": "10-Q",
+      "primary": "itw-20220331.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/49826/000004982622000012/itw-20220331.htm",
+      "periods": [
+        [
+          "2022-01-01",
+          "2022-03-31"
+        ],
+        [
+          "2021-01-01",
+          "2021-03-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "74000000",
+          "68000000"
+        ],
+        "cfo": [
+          "323000000",
+          "609000000"
+        ],
+        "revenue": [
+          "3939000000",
+          "3544000000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 260,
+        "cfo": 257,
+        "revenue": 98
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0000900075-21-000014": {
+      "ticker": "CPRT",
+      "cik": "0000900075",
+      "decision_day": "2021-07-01",
+      "filing_date": "2021-05-24",
+      "accepted_utc": "2021-05-21T21:36:30.000Z",
+      "form": "10-Q",
+      "primary": "cprt-20210430.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000090007521000014/cprt-20210430.htm",
+      "periods": [
+        [
+          "2020-08-01",
+          "2021-04-30"
+        ],
+        [
+          "2019-08-01",
+          "2020-04-30"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "364395000",
+          "487730000"
+        ],
+        "cfo": [
+          "762205000",
+          "650968000"
+        ],
+        "revenue": [
+          "1943881000",
+          "1679924000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 357,
+        "cfo": 355,
+        "revenue": 172
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0000900075-21-000032": {
+      "ticker": "CPRT",
+      "cik": "0000900075",
+      "decision_day": "2022-01-03",
+      "filing_date": "2021-11-19",
+      "accepted_utc": "2021-11-19T22:14:11.000Z",
+      "form": "10-Q",
+      "primary": "cprt-20211031.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000090007521000032/cprt-20211031.htm",
+      "periods": [
+        [
+          "2021-08-01",
+          "2021-10-31"
+        ],
+        [
+          "2020-08-01",
+          "2020-10-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "64696000",
+          "147093000"
+        ],
+        "cfo": [
+          "312540000",
+          "258533000"
+        ],
+        "revenue": [
+          "810132000",
+          "592940000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 344,
+        "cfo": 342,
+        "revenue": 172
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0000900075-22-000015": {
+      "ticker": "CPRT",
+      "cik": "0000900075",
+      "decision_day": "2022-04-01",
+      "filing_date": "2022-03-03",
+      "accepted_utc": "2022-03-02T22:48:53.000Z",
+      "form": "10-Q",
+      "primary": "cprt-20220131.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000090007522000015/cprt-20220131.htm",
+      "periods": [
+        [
+          "2021-08-01",
+          "2022-01-31"
+        ],
+        [
+          "2020-08-01",
+          "2021-01-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "156200000",
+          "283214000"
+        ],
+        "cfo": [
+          "446548000",
+          "393041000"
+        ],
+        "revenue": [
+          "1677592000",
+          "1209971000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 357,
+        "cfo": 355,
+        "revenue": 172
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0000900075-22-000037": {
+      "ticker": "CPRT",
+      "cik": "0000900075",
+      "decision_day": "2022-07-01",
+      "filing_date": "2022-05-25",
+      "accepted_utc": "2022-05-25T21:14:22.000Z",
+      "form": "10-Q",
+      "primary": "cprt-20220430.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000090007522000037/cprt-20220430.htm",
+      "periods": [
+        [
+          "2021-08-01",
+          "2022-04-30"
+        ],
+        [
+          "2020-08-01",
+          "2021-04-30"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "234810000",
+          "364395000"
+        ],
+        "cfo": [
+          "863854000",
+          "762205000"
+        ],
+        "revenue": [
+          "2617533000",
+          "1943881000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 358,
+        "cfo": 356,
+        "revenue": 172
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001037868-22-000009": {
+      "ticker": "AME",
+      "cik": "0001037868",
+      "decision_day": "2022-04-01",
+      "filing_date": "2022-02-22",
+      "accepted_utc": "2022-02-22T18:58:32.000Z",
+      "form": "10-K",
+      "primary": "ame-20211231.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1037868/000103786822000009/ame-20211231.htm",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-12-31"
+        ],
+        [
+          "2020-01-01",
+          "2020-12-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "110671000",
+          "74199000"
+        ],
+        "cfo": [
+          "1160457000",
+          "1280980000"
+        ],
+        "revenue": [
+          "5546514000",
+          "4540029000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 1287,
+        "cfo": 1285,
+        "revenue": 1098
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001437749-21-010596": {
+      "ticker": "JBHT",
+      "cik": "0000728535",
+      "decision_day": "2021-07-01",
+      "filing_date": "2021-05-03",
+      "accepted_utc": "2021-05-03T17:56:52.000Z",
+      "form": "10-Q",
+      "primary": "jbht20210331_10q.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774921010596/jbht20210331_10q.htm",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-03-31"
+        ],
+        [
+          "2020-01-01",
+          "2020-03-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "108775000",
+          "166814000"
+        ],
+        "cfo": [
+          "364658000",
+          "249163000"
+        ],
+        "revenue": [
+          "2618149000",
+          "2280826000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 343,
+        "cfo": 340,
+        "revenue": 182
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001437749-21-024511": {
+      "ticker": "JBHT",
+      "cik": "0000728535",
+      "decision_day": "2022-01-03",
+      "filing_date": "2021-10-28",
+      "accepted_utc": "2021-10-28T18:55:19.000Z",
+      "form": "10-Q",
+      "primary": "jbht20210930_10q.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774921024511/jbht20210930_10q.htm",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-09-30"
+        ],
+        [
+          "2020-01-01",
+          "2020-09-30"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "572717000",
+          "559763000"
+        ],
+        "cfo": [
+          "969849000",
+          "910994000"
+        ],
+        "revenue": [
+          "8671331000",
+          "6898921000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 376,
+        "cfo": 373,
+        "revenue": 191
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001437749-22-004457": {
+      "ticker": "JBHT",
+      "cik": "0000728535",
+      "decision_day": "2022-04-01",
+      "filing_date": "2022-02-25",
+      "accepted_utc": "2022-02-25T20:53:19.000Z",
+      "form": "10-K",
+      "primary": "jbht20211231_10k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774922004457/jbht20211231_10k.htm",
+      "periods": [
+        [
+          "2021-01-01",
+          "2021-12-31"
+        ],
+        [
+          "2020-01-01",
+          "2020-12-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "947563000",
+          "738545000"
+        ],
+        "cfo": [
+          "1223898000",
+          "1122859000"
+        ],
+        "revenue": [
+          "12168302000",
+          "9636573000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 1772,
+        "cfo": 1770,
+        "revenue": 1662
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001437749-22-010428": {
+      "ticker": "JBHT",
+      "cik": "0000728535",
+      "decision_day": "2022-07-01",
+      "filing_date": "2022-05-02",
+      "accepted_utc": "2022-05-02T19:10:35.000Z",
+      "form": "10-Q",
+      "primary": "jbht20220331_10q.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774922010428/jbht20220331_10q.htm",
+      "periods": [
+        [
+          "2022-01-01",
+          "2022-03-31"
+        ],
+        [
+          "2021-01-01",
+          "2021-03-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "309338000",
+          "108775000"
+        ],
+        "cfo": [
+          "291785000",
+          "364658000"
+        ],
+        "revenue": [
+          "3488588000",
+          "2618149000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 348,
+        "cfo": 345,
+        "revenue": 187
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001437749-25-013085": {
+      "ticker": "JBHT",
+      "cik": "0000728535",
+      "decision_day": "2025-07-01",
+      "filing_date": "2025-04-25",
+      "accepted_utc": "2025-04-25T16:50:26.000Z",
+      "form": "10-Q",
+      "primary": "jbht20250331_10q.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774925013085/jbht20250331_10q.htm",
+      "periods": [
+        [
+          "2025-01-01",
+          "2025-03-31"
+        ],
+        [
+          "2024-01-01",
+          "2024-03-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "245812000",
+          "203387000"
+        ],
+        "cfo": [
+          "404192000",
+          "466467000"
+        ],
+        "revenue": [
+          "2921392000",
+          "2944001000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 373,
+        "cfo": 370,
+        "revenue": 197
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001437749-25-023379": {
+      "ticker": "JBHT",
+      "cik": "0000728535",
+      "decision_day": "2025-10-01",
+      "filing_date": "2025-07-24",
+      "accepted_utc": "2025-07-24T15:58:24.000Z",
+      "form": "10-Q",
+      "primary": "jbht20250630_10q.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774925023379/jbht20250630_10q.htm",
+      "periods": [
+        [
+          "2025-01-01",
+          "2025-06-30"
+        ],
+        [
+          "2024-01-01",
+          "2024-06-30"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "462291000",
+          "465700000"
+        ],
+        "cfo": [
+          "806245000",
+          "827021000"
+        ],
+        "revenue": [
+          "5849573000",
+          "5872685000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 394,
+        "cfo": 391,
+        "revenue": 195
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001628280-25-029093": {
+      "ticker": "CPRT",
+      "cik": "0000900075",
+      "decision_day": "2025-07-01",
+      "filing_date": "2025-06-03",
+      "accepted_utc": "2025-06-03T20:50:23.000Z",
+      "form": "10-Q",
+      "primary": "cprt-20250430.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000162828025029093/cprt-20250430.htm",
+      "periods": [
+        [
+          "2024-08-01",
+          "2025-04-30"
+        ],
+        [
+          "2023-08-01",
+          "2024-04-30"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "481349000",
+          "373104000"
+        ],
+        "cfo": [
+          "1361274000",
+          "1033343000"
+        ],
+        "revenue": [
+          "3521861000",
+          "3167824000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 371,
+        "cfo": 369,
+        "revenue": 175
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    },
+    "0001628280-25-042946": {
+      "ticker": "CPRT",
+      "cik": "0000900075",
+      "decision_day": "2025-10-01",
+      "filing_date": "2025-09-26",
+      "accepted_utc": "2025-09-26T20:33:59.000Z",
+      "form": "10-K",
+      "primary": "cprt-20250731.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/900075/000162828025042946/cprt-20250731.htm",
+      "periods": [
+        [
+          "2024-08-01",
+          "2025-07-31"
+        ],
+        [
+          "2023-08-01",
+          "2024-07-31"
+        ]
+      ],
+      "values_usd": {
+        "capex": [
+          "568990000",
+          "510990000"
+        ],
+        "cfo": [
+          "1799750000",
+          "1472564000"
+        ],
+        "revenue": [
+          "4646958000",
+          "4236823000"
+        ]
+      },
+      "statement_line_locators": {
+        "capex": 1952,
+        "cfo": 1949,
+        "revenue": 1805
+      },
+      "scope": "CONSOLIDATED_STATEMENT_VALUES_CONFIRMED"
+    }
+  },
+  "actions": {
+    "ARNC": {
+      "date": "2020-04-01",
+      "fund": "XLI",
+      "terms": "Continuing HWM plus 0.25 new ARNC per old share",
+      "source": "https://www.sec.gov/Archives/edgar/data/4281/000110465920043824/tm2015094d1_8k.htm"
+    },
+    "RTN": {
+      "date": "2020-04-03",
+      "fund": "XLI",
+      "terms": "2.3348 RTX per RTN share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1047122/000119312520097237/d827106d8k.htm"
+    },
+    "UTX": {
+      "date": "2020-04-03",
+      "fund": "XLI",
+      "terms": "Continues as RTX plus 1 CARR and 0.5 OTIS",
+      "source": "https://www.sec.gov/Archives/edgar/data/101829/000119312520097237/nc10010681x2_8k.htm"
+    },
+    "IR": {
+      "date": "2020-03-02",
+      "fund": "XLI",
+      "terms": "Continuing TT plus about 0.8824 new IR, distinct CIK",
+      "source": "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000089/a8-kdiscontinuedoperat.htm"
+    },
+    "KSU": {
+      "date": "2021-12-14",
+      "fund": "XLI",
+      "terms": "2.884 CP plus USD 90 per share",
+      "source": "https://www.sec.gov/Archives/edgar/data/54480/000119312521356252/d25745dex991.htm"
+    },
+    "INFO": {
+      "date": "2022-02-28",
+      "fund": "XLI",
+      "terms": "0.2838 SPGI per share",
+      "source": "https://www.sec.gov/Archives/edgar/data/1598014/000119312522056012/d315930d8k.htm"
+    },
+    "NLSN": {
+      "date": "2022-10-12",
+      "fund": "XLI",
+      "terms": "USD 28 per share at 10/11 completion; 10/12 first inactive session",
+      "source": "https://www.sec.gov/Archives/edgar/data/1492633/000119312522260583/d407513dex991.htm"
+    },
+    "FBHS": {
+      "date": "2022-12-15",
+      "fund": "XLI",
+      "terms": "Continues as FBIN plus one MBC per share",
+      "source": "https://ir.fbin.com/news-releases/news-release-details/fortune-brands-completes-separation-masterbrand"
+    },
+    "MXIM": {
+      "date": "2021-08-26",
+      "fund": "XLK",
+      "terms": "0.6300 ADI per share",
+      "source": "https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm"
+    },
+    "XLNX": {
+      "date": "2022-02-14",
+      "fund": "XLK",
+      "terms": "1.7234 AMD per share",
+      "source": "https://www.sec.gov/Archives/edgar/data/743988/000110465922021762/tm226258d1_8k.htm"
+    }
+  },
+  "spin_offs": [
+    {
+      "ticker": "EXC",
+      "effective_session": "2022-02-01",
+      "share_ratio": "1/3 CEG",
+      "source": "https://investors.exeloncorp.com/static-files/96e979a6-d649-4a2a-8e43-95bfd34c67b6"
+    },
+    {
+      "ticker": "GE",
+      "effective_session": "2023-01-04",
+      "share_ratio": "1/3 GEHC",
+      "source": "https://www.ge.com/news/press-releases/ge-completes-separation-of-ge-healthcare"
+    },
+    {
+      "ticker": "GE",
+      "effective_session": "2024-04-02",
+      "share_ratio": "1/4 GEV",
+      "source": "https://www.ge.com/news/press-releases/ge-board-of-directors-approves-spin-off-of-ge-vernova-ge-vernova-and-ge-aerospace-to"
+    }
+  ],
+  "filing_access": "Direct Copart HTML returned 403 once. Reviewed the official SEC web-rendered primary statements and downloaded authorized submissions metadata from data.sec.gov. Entity-level CompanyFacts retained local and checked against the statement rows. Ratios are public rights, broker credits and cash timing unverified.",
+  "classification": "RETROSPECTIVE_CONDITIONAL",
+  "holdout": "2026_SEALED",
+  "submissions_snapshots": {
+    "CIK0000049826.submissions.json": {
+      "sha256": "34b5ae19a0272bc4ea206b89f365ab410fff31c17942a44a8ea0d1f66e9b313d",
+      "url": "https://data.sec.gov/submissions/CIK0000049826.json"
+    },
+    "CIK0000728535.submissions.json": {
+      "sha256": "d8226931cc1bb947821a248543d4527c096d4e8f96a2109aa14894fa2f74c3c9",
+      "url": "https://data.sec.gov/submissions/CIK0000728535.json"
+    },
+    "CIK0000900075.submissions.json": {
+      "sha256": "0c991264c7a37160a1f6f5012e282155b4b9c5a96f362cfd8338394d4dbaf8c6",
+      "url": "https://data.sec.gov/submissions/CIK0000900075.json"
+    },
+    "CIK0001037868.submissions.json": {
+      "sha256": "96e4beb6e66daf8757ea3896bd33f99cb6743ae069c19cfe404eede6180005d2",
+      "url": "https://data.sec.gov/submissions/CIK0001037868.json"
+    }
+  },
+  "protected_prior_blobs": {
+    "REPORT.md": "865455fd5741d08795854cc3c8d934bee853ecf5",
+    "DESIGN.md": "2a38dcd766d706a5f5795d3af2d5ff5ced6b7d99",
+    "METRICS.json": "f842ef9780c18917a9862bf011e35e409f9b6b54",
+    "SOURCES.json": "0d7b79210eb58b49477f0e2d9869df786f79122c"
+  },
+  "metrics_sha256": "fdf3530166d270deab70a21de7294ce605a0b318b04718803770bcd2f303620c",
+  "local_ledger_sha256": "58c798d01f26a59761d29973f14a14982e5de2d9196ba2645657fb511d1a5a4c",
+  "replay_seeds": [
+    17,
+    71
+  ],
+  "data_cost_twd": 0
+}
