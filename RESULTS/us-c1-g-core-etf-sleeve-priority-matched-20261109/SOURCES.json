@@ -333,5 +333,18 @@
   "commission": "Public Fubon 25 bps/side model plus historical Section 31, slippage 0/10/25 bps.",
   "settlement": "B_PHASE and original T+3/T+2/T+1 calendar; separately modeled Taiwan bank cash calendar; historical account-specific cash timing unknown.",
   "holdout": "2026_SEALED",
-  "data_cost_twd": 0
+  "data_cost_twd": 0,
+  "signal_frozen_before_accounts_commit": "04d0cd534d6a310068d6ae49a7bf4515e2a8e6ec",
+  "metrics_sha256": "e21d71ae1ae3fb16c9640d3a21bc2520f3032741d788eb822e4b03f053b78d75",
+  "local_ledger_sha256": "781165ac0b0a680e5da7d94d141940af199cbe66868dae727aac158c28248e55",
+  "replay_seeds": [
+    17,
+    71
+  ],
+  "published_prior_blobs": {
+    "RESULTS/us-cb-dual-sleeve-factorial-20261108/REPORT.md": "32d0ddbcee44b32820b47a262896141c7bae156e",
+    "RESULTS/us-v3-goal-driven-batch-research-20261109/REPORT.md": "de6fe7ceed8791767451b36ab5ff7632a9df2754",
+    "RESULTS/us-v3-goal-driven-batch-research-20261109/METRICS.json": "5c182867e49d65223100cd5f7671ed1f68b2c881",
+    "RESULTS/us-c1-m-materiality-resolve-matched-batch-20261109/REPORT.md": "f8f015704a5d0ab33d750e724d5a8a878b96504d"
+  }
 }
