@@ -1,10 +1,10 @@
 # us-fubon-buyingpower-gim-replay-20261108
 
 task_id: us-fubon-buyingpower-gim-replay-20261108
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -25,7 +25,7 @@ predecessor_status: DECISION_READY
 predecessor_writer_stopped: true
 predecessor_task_blob_sha: 33af27484d8f276e8a41e4b3b58cbb0edf3efe97
 success_gate: BUYING_POWER_GIM_INTERACTION_DECISION_READY
-completion_sha: null
+completion_sha: a9a7276e6a2b25866d49236b5e0c3fc7cbfcab26
 research_budget_twd: 0
 
 ## Goal
@@ -50,3 +50,14 @@ native_turn_id: 01a1bac6-235b-70c2-92de-71721770f02e
 native_turn_started_at: 2026-11-08T10:48:29+00:00
 
 原生 read_thread 核對 local C_AIStock_11、Do job 與 inProgress。觀測 model／effort 仍 UNKNOWN。
+
+research_checkpoint_report_blob_sha: f2f226f017f137fc76c80ec0e6ed2299f347a876
+decision_gate: BUYING_POWER_GIM_INTERACTION_DECISION_READY
+local_tests: 64_PASS
+a_accounts_verified_byte_parity: 9
+prior_accounts_funding_audit: 43
+broker_replay_accounts: 81
+
+富邦在途買力減少資金不足訂單，未扭轉 G 防禦的複利折損。以現有免費代理完成固定訊號配對；個人帳戶與歷史可用規則仍 UNKNOWN。C_AIStock_11 已完成並停止本工單研究寫入。2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42474038622)
