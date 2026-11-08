@@ -1,11 +1,11 @@
-# 004 GIM 70/30｜資訊實際進入持倉決策的第一個實證檢查點
+# us-gim-70130-decision-checkpoint-20261108
 
 task_id: us-gim-70130-decision-checkpoint-20261108
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
-status: BLOCKED_NATIVE
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+status: RESEARCH_CHECKPOINT
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
 writer_stopped: true
 executor: C_AIStock_11
 writer: C_AIStock_11
@@ -78,3 +78,11 @@ Allocation和Trading不能私設投資訊號（例如獨立均線重新進場訊
 主Executor/Coordinator/唯一Repo Writer與共享帳務計算者：原 `C_AIStock_11`；優先原 thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a` 重用。可依宿主真正可查的可用配置，最多委派**2名唯讀Agent**：一名專注 I 歷史事件及source-time資料，一名專注G防禦/恢復與M可得財報；主Writer整合A/B的資料、C/D的互動實測、唯一寫repo和決策報告。若沒有可靠的原生 `followup_task`/`spawn_agent`工具或真ID/config/receipt，**不假派、不等待子Agent**，主Writer依當前可合法做的研究單線推進；不得因單一支線受阻就停下。資料取得成本0元、L3=SOL_HIGH；不因重大問題自升L4/L5/L6，必要時在下個決策點說明理由。所有正常合法研究/code/test/commit/push已授權，無需再逐階段GO。
 
 **本GitHub任務文件/INPUT/STATE只是發布，不等於宿主原生受理或Codex已執行。若發布工具無真正Codex followup，本工單初始標 `BLOCKED_NATIVE` 且 `writer_stopped:true`，宿主接手取得真receipt後才改狀態。**
+
+原 C_AIStock_11 已開始執行本次事件與權重原型研究，證據尚未達成功門檻。 [報告](REPORT.md)
+
+research_checkpoint_report_blob_sha: 3f55591525d5ab4e83908c08a96cbb8f8e75c87c
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1b952-5280-7ef3-b7f7-55202b49a130
+native_turn_started_at: 2026-11-08T04:02:22Z
