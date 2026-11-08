@@ -46,10 +46,31 @@ def fields(path):
     return result
 
 
+def validate_dispatch_draft(path):
+    header = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if re.match(r"^##(?:\s|$)", line):
+            break
+        header.append(line)
+    for label in ("預計交付", "Roadmap 對應"):
+        prefix = f"- **{label}**："
+        values = [line[len(prefix):].strip() for line in header if line.startswith(prefix)]
+        if len(values) != 1 or not values[0]:
+            raise ValueError(f"draft requires exactly one non-empty {label} field before the first ##")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--manifest', type=Path, default=ROOT / 'DATA/SOURCE_MANIFEST.json')
+    parser.add_argument('--dispatch-draft', type=Path, help='check field structure of a new TASK draft')
     args = parser.parse_args()
+    if args.dispatch_draft is not None:
+        try:
+            validate_dispatch_draft(args.dispatch_draft)
+        except (ValueError, OSError) as exc:
+            parser.exit(2, f'FAIL: {exc}\n')
+        print('PUBLISHER_SEMANTIC_REVIEW_REQUIRED')
+        return
     try:
         manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
         validate_manifest(manifest)

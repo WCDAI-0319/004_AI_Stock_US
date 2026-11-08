@@ -1,7 +1,5 @@
 # 主線與順序
 
-唯一詳細研究路線為 [RESEARCH_ROADMAP](../RESEARCH_ROADMAP.md)，已於2026-11-06列R0–R8的目標、交付與驗收。已確認本金USD100,000。
+[研究 Roadmap v3.0](../RESEARCH_ROADMAP.md) 是階段、交付與驗收入口。[Spec](SPEC.md) 定義固定研究護欄，[目前狀態](CURRENT_STATUS.md) 與 [STATE](CODEX_JOB_STATE.md) 記實際執行狀態。
 
-目前：R0 公開費率部分與 R2 合成帳務已驗。R1 尚缺合法可讀的 QQQ／SPY 原始歷史輸入，個人費率與滑價亦待取證，因此 R3 基準待跑。證據及接續條件見 [本輪報告](../RESULTS/us-cost-data-baseline-20261106/REPORT.md)。
-
-後續順序：成本/資料 → 共同帳務及QQQ/SPY → A移植/B配置基線 → 單機制 → 交互 → 穩健性/FREEZE → 2026一次評價 → 另定執行觀察。2026未解封，無回測績效。
+目前階段 **C1｜跨年度同帳戶策略候選實證**。以 USD 100,000、2017–2025、70/30、SPY／QQQ、同成本及同成交對照量化候選，保留 2016 暖機與 2026 封存。順序為 C0 基準與缺口 → C1 批次實證 → C2 交互與復原 → C3 穩健性與鎖定 → C4 封存評價 → C5 紙上與實盤邊界。發布新工單時依[派工契約](DISPATCH_CONTRACT.md)核對當期交付。
