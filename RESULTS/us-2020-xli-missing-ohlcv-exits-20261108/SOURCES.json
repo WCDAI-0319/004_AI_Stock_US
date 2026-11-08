@@ -1,0 +1,55 @@
+{
+  "cta": {
+    "anonymous_download": "https://www.ctaplan.com/files",
+    "historical_directory": "https://ftp.nyse.com/cts_summary_files/",
+    "jan_2020_message_spec": "https://www.ctaplan.com/publicdocs/ctaplan/notifications/trader-update/CTS_BINARY_OUTPUT_SPECIFICATION.pdf",
+    "real_time_nondisplay_policy": "https://www.ctaplan.com/publicdocs/ctaplan/Policy_CTA_Non_Display_with_FAQ.pdf",
+    "delayed_policy": "https://www.ctaplan.com/publicdocs/ctaplan/Policy_Delayed_Market_Data.pdf",
+    "scope": "Anonymous published archive. Local audit of fixed historical files. External redistribution or entitlement to a live feed was not established.",
+    "sessions_and_download_hashes": "CTA_AUDIT.json"
+  },
+  "calendar": "https://ir.theice.com/press/news-details/2018/NYSE-Group-Announces-2019-2020-and-2021-Holiday-and-Early-Closings-Calendar/default.aspx",
+  "prior_identity_and_financial_basis": "../us-m-historical-universe-quality-migration-20261108/RANKINGS.json",
+  "prior_identity_sources": "../us-m-historical-universe-quality-migration-20261108/SOURCES.json",
+  "alternatives": {
+    "taq": {
+      "catalog": "https://www.nyse.com/data-products/catalog/daily-taq/",
+      "historical_trial": "https://www.nyse.com/publicdocs/nyse/data/NYSE_PDP_Complimentary_Historical_TAQ.pdf",
+      "status": "Trial requires first-time firm subscription; 2020-01-02 to 2020-03-31 does not include first target date."
+    },
+    "algoseek_quantconnect": {
+      "cloud": "https://www.quantconnect.com/data/algoseek-us-equities",
+      "local": "https://www.quantconnect.com/docs/v2/lean-cli/datasets/quantconnect/us-equity",
+      "status": "Vendor documents historical delisted SIP coverage and a hosted free workflow; no verified free local download or eight-symbol execution in this audit."
+    },
+    "chartexchange": {
+      "public_rtn": "https://chartexchange.com/symbol/nyse-rtn/historical/",
+      "policies": "https://chartexchange.com/policies/",
+      "status": "Public 2020 RTN bars visible. Current company label does not identify Raytheon; dated fields useful as a spot check only. Archive series and underlying usage rights not admitted."
+    }
+  },
+  "corporate_action_sources": {
+    "ARNC": [
+      "https://www.sec.gov/Archives/edgar/data/4281/000110465920043824/tm2015094d1_8k.htm",
+      "https://www.sec.gov/Archives/edgar/data/1790982/000110465920043327/tm2014164d1_s1.htm",
+      "https://www.sec.gov/Archives/edgar/data/1790982/000114036123040367/brhc20057664_8k.htm"
+    ],
+    "RTN": ["https://www.sec.gov/Archives/edgar/data/1047122/000119312520097237/d827106d8k.htm"],
+    "UTX": ["https://www.sec.gov/Archives/edgar/data/101829/000114036120008397/nc10010681x2_8k.htm"],
+    "FBHS": [
+      "https://ir.fbin.com/news-releases/news-release-details/fortune-brands-completes-separation-masterbrand",
+      "https://www.sec.gov/Archives/edgar/data/1519751/000095017023005127/fbhs-20221231.htm"
+    ],
+    "IR": [
+      "https://www.sec.gov/Archives/edgar/data/1466258/000146625820000089/a8-kdiscontinuedoperat.htm",
+      "https://www.sec.gov/Archives/edgar/data/1466258/000146625822000031/tt-20211231.htm",
+      "https://www.sec.gov/Archives/edgar/data/1699150/000114036120004816/form8k.htm"
+    ],
+    "INFO": ["https://www.sec.gov/Archives/edgar/data/1598014/000119312522056012/d315930d8k.htm"],
+    "NLSN": ["https://www.sec.gov/Archives/edgar/data/1492633/000119312522260583/d407513dex991.htm"],
+    "KSU": [
+      "https://www.sec.gov/Archives/edgar/data/54480/000119312521356252/d25745d8k.htm",
+      "https://www.sec.gov/Archives/edgar/data/54480/000119312521356252/d25745dex991.htm"
+    ]
+  }
+}
