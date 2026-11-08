@@ -44,7 +44,7 @@ normal_budget: CORE_ETF_70_SATELLITE_30
 automatic_routing_enabled: false
 no_paid_no_trade_no_leverage_no_short_no_model_adoption_no_crossrepo_writes: true
 
-GitHub已發布新工單，但本次 native_codex_started=false；等待使用者到原 C_AIStock_11 Codex thread 執行 do job。C11核最新HEAD與本INPUT SHA及TASK後，真native受理並在同TASK/STATE同步RUNNING，不能沿用前案native receipt/完成事件。研究僅兩個固定歷史截面和原M排名，禁止自動展開全歷史回測或正式採納。
+此工單在 GitHub 發布後，由原 C_AIStock_11 在下列原生回合受理。C11 核對最新 HEAD、本工單 INPUT SHA 與 TASK，並在執行前將 TASK 與 STATE 同步為 RUNNING。研究範圍為兩個固定歷史截面與原 M 排名。
 
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1bb7c-5db3-7460-b6bf-aea3d18fbfe9
