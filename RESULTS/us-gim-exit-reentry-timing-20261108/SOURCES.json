@@ -1,0 +1,16 @@
+{
+  "preregistration_commit": "341aae9658b1e5717b985e2ebd0779e1ff205ef5",
+  "predecessor_commit": "a9a7276e6a2b25866d49236b5e0c3fc7cbfcab26",
+  "predecessor_original_sha256": "9977168216c9100cff770d547a3f2ca2509286375cca4f6e95845dec61e9f1ee",
+  "predecessor_broker_sha256": "648dd9364efc95b75044bda715ceb30aaa24a0e3444a1a53f61075c6fedbce2f",
+  "inherited_sources": "../us-fubon-buyingpower-gim-replay-20261108/SOURCES.json",
+  "warmup": 2016,
+  "research": "2017–2025",
+  "holdout": "2026_SEALED",
+  "budget_twd": 0,
+  "local_output_sha256": {
+    "diagnosis.json": "22e18c67a9e997df9eb4ee9ce76633315400f366f384ae83441f6d38f96ea5f3",
+    "ledger.json": "94f02ae42122f35431cb809cf385fcb96b9162e60f1f3695dbb0667f3b3600fb",
+    "metrics.json": "9b7a6200cfc0e3e299a9acdc5d73d67498bb6fd7e58cc6044048fca33717e00b"
+  }
+}
