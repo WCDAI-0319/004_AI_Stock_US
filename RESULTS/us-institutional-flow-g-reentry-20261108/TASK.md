@@ -1,10 +1,10 @@
 # us-institutional-flow-g-reentry-20261108
 
 task_id: us-institutional-flow-g-reentry-20261108
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -25,7 +25,7 @@ predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
 predecessor_task_blob_sha: f72791e4d291598caa757d0150bfd15cd5286ed0
 predecessor_completion_sha: 557de18b1ee94eff922ffc7e0e024d12ce4e515c
-completion_sha: null
+completion_sha: daa262547239b81f78019ea3c7dcda75b1a16f0c
 research_budget_twd: 0
 success_gate: US_INSTITUTIONAL_FLOW_G_REENTRY_DECISION_READY
 
@@ -49,3 +49,13 @@ native_turn_id: 01a1bb39-f402-7060-933e-ebf7918d3d84
 native_turn_started_at: 2026-11-08T12:54:59+00:00
 
 原生 read_thread 核對 local C_AIStock_11、Do、inProgress。主模型與 effort 實際值 UNKNOWN。
+
+research_checkpoint_report_blob_sha: eafe5b1a1713363393be8c1ed075f5b0ae1422f2
+local_tests: 71_PASS
+cftc_reports_cross_checked: 522
+positioning_overlay_wallets: 86
+issuer_daily_etf_flow_pit: UNKNOWN
+
+CFTC 部位訊號能提早觸發部分買回，但未建立扣成本後的複利增量。C_AIStock_11 已完成並停止此工單研究寫入。2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42483221685)

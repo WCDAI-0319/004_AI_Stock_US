@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-08｜**機構部位與 G 再入工單 DECISION_READY_NEGATIVE。** 已核對 522 週官方 CFTC 部位，完成 86 個買力與時序配對帳戶。提前回補可發生，但扣成本後未建立複利增量。ETF 逐日首發申贖未准入，2026 封存。 [報告](../RESULTS/us-institutional-flow-g-reentry-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-08｜**G 退場與再入工單 DECISION_READY_NEGATIVE。** 原 C_AIStock_11 完成 19 個原防禦窗診斷與 50 個配對帳戶。早退與分段再入使 B 年化由 11.33% 提高至 13.04%，仍落後長抱 17.41%。2026 封存。 [報告](../RESULTS/us-gim-exit-reentry-timing-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-08｜**富邦買力 × GIM 配對工單 DECISION_READY。** 原 C_AIStock_11 完成 43 個前案帳戶稽核及 81 個券商情境。在途款減少資金不足買單，未扭轉 G 防禦的複利折損。C 按既有目標再配置的增量有限。歷史實際買力仍 UNKNOWN，2026 封存。 [報告](../RESULTS/us-fubon-buyingpower-gim-replay-20261108/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。

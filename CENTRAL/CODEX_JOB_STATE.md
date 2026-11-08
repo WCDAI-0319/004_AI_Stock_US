@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-institutional-flow-g-reentry-20261108
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,9 +22,10 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: daa262547239b81f78019ea3c7dcda75b1a16f0c
+ci: SUCCESS
+ci_run_id: 42483221685
+research_executed: true
 success_gate: US_INSTITUTIONAL_FLOW_G_REENTRY_DECISION_READY
 predecessor_task_id: us-gim-exit-reentry-timing-20261108
 predecessor_status: DECISION_READY_NEGATIVE
@@ -52,3 +53,11 @@ native_turn_id: 01a1bb39-f402-7060-933e-ebf7918d3d84
 native_turn_started_at: 2026-11-08T12:54:59+00:00
 
 原生 read_thread 核對 local C_AIStock_11、Do、inProgress。主模型與 effort 實際值 UNKNOWN。
+
+research_checkpoint_report_blob_sha: eafe5b1a1713363393be8c1ed075f5b0ae1422f2
+local_tests: 71_PASS
+cftc_reports_cross_checked: 522
+positioning_overlay_wallets: 86
+issuer_daily_etf_flow_pit: UNKNOWN
+
+CFTC 部位訊號能提早觸發部分買回，但未建立扣成本後的複利增量。C_AIStock_11 已完成並停止此工單研究寫入。2026 封存。
