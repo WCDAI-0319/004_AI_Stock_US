@@ -1,0 +1,142 @@
+{
+  "BIL": {
+    "inception": "2007-05-25",
+    "issuer": "https://www.ssga.com/us/en/individual/etfs/state-street-spdr-bloomberg-1-3-month-t-bill-etf-bil",
+    "issuer_return_2024_06_30_to_2025_06_30_pct": 4.63,
+    "listing": "NYSE Arca",
+    "proxy_close_return_2024_06_28_to_2025_06_30_pct": 4.63797,
+    "shareholder_fy_2025": "https://www.sec.gov/Archives/edgar/data/1064642/000119312525197978/R2.htm"
+  },
+  "SHY": {
+    "historical_sec": "https://www.sec.gov/Archives/edgar/data/886982/000156459021058226/gs-424b2.htm",
+    "inception": "2002-07-22",
+    "issuer": "https://www.ishares.com/us/products/239452/ishares-13-year-treasury-bond-etf",
+    "issuer_market_return_2021_2025_pct": [
+      -0.72,
+      -3.88,
+      4.16,
+      3.92,
+      4.95
+    ]
+  },
+  "accepted_input_blob": "68333fa6052d5cb04c6dbbfa135e4d0ee6c8ddf1",
+  "archive_scope": "Prior project-authorized local personal research archive only. Raw price rows stay local. Exact same 2,514 sessions for BIL/SHY, 2016-01-04 to 2025-12-31, positive volume and valid OHLC; raw SIP, as-published daily adjustment factors, tax and separate bank cash distributions not verified.",
+  "archive_terms": "https://stooq.com/db/h/",
+  "attribution": "Split observed adjusted bond P&L into lagged DTB3 proxy carry and residual adjusted-price/duration/mark effect. This does not identify cash dividends or actual yield.",
+  "buying_power": "Original B_PHASE for stock-only A/G0/benchmarks and stock trading in parking accounts. Parking buys after bank-posted cash is available, last after equity; parking-sale credit ineligible until bank posting.",
+  "holdout": "2026_SEALED",
+  "market_basis": "Archive annual and fiscal close returns align with reported distribution-inclusive performance at checked years; use adjusted total-return open and close as exploratory proxy. Do not post dividends separately or call adjusted values historical cash/executable SIP; vendor event adjustment and source history are not independently certified for every date.",
+  "preflight": {
+    "bank_calendar_sha256": {
+      "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+      "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+      "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+      "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+      "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+      "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+      "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+      "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    },
+    "bond_in_range_price_sha256": {
+      "BIL": "0f0e3d3d46ae1ea08d5926339429c093b7e3f8cfc8cb5cb80548fa06bbae58b4",
+      "SHY": "857a8442d0f302a74daed9b6e1bb1624059d8f41f18e07ee1543fb947379cfaf"
+    },
+    "calendar_year_asset_returns": {
+      "BIL": {
+        "2017": "0.006678927899816081502758777",
+        "2018": "0.017533559687592803193593107",
+        "2019": "0.020507716620153996166907636",
+        "2020": "0.003973520407289136540177365",
+        "2021": "-0.0009910893844481666815439466",
+        "2022": "0.013866678580298094826374152",
+        "2023": "0.049447501639480239402995907",
+        "2024": "0.051931548313715901049597463",
+        "2025": "0.041471489451625400626915085"
+      },
+      "SHY": {
+        "2017": "0.002616066032309583385644922",
+        "2018": "0.014761426345753432635885788",
+        "2019": "0.033887288213416593966665136",
+        "2020": "0.030329819789187351241074464",
+        "2021": "-0.0081950541420449111596324887",
+        "2022": "-0.0387836727487556276865200356",
+        "2023": "0.041639939075220626259258108",
+        "2024": "0.039137093087765131322831847",
+        "2025": "0.049502533671330223135382374"
+      }
+    },
+    "cap_counts": {
+      "0.75": 244,
+      "0.875": 255,
+      "1": 1763
+    },
+    "cap_path_sha256": "56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7",
+    "cash_balance_clipped_equivalent_days": "83.80525143757709999448549735",
+    "defense_sessions": 499,
+    "full_account_equivalent_cap_days": "92.875",
+    "gross_discount_yield_accrual_usd": "1859.906816876688575342465755",
+    "mean_target_budget_fraction": "0.04105879752431476569407603890",
+    "no_g_vs_g0_terminal_gap_usd": "60802.6228206",
+    "prior_ledgers_sha256": "781165ac0b0a680e5da7d94d141940af199cbe66868dae727aac158c28248e55",
+    "prior_metrics_sha256": "e21d71ae1ae3fb16c9640d3a21bc2520f3032741d788eb822e4b03f053b78d75",
+    "rate_label": "UNTRADEABLE_DIAGNOSTIC: discount-rate accrual on prior-close target budget, no fees or settlement.",
+    "rate_proxy_annual": {
+      "2017": {
+        "g0_nav": "128482.7486058",
+        "no_cost_no_delay_rate_proxy_nav": "128482.7486058000000000000000",
+        "no_cost_no_delay_rate_proxy_return": "0.2848274860580000000000"
+      },
+      "2018": {
+        "g0_nav": "126806.4436468",
+        "no_cost_no_delay_rate_proxy_nav": "126973.0804379341815971880359",
+        "no_cost_no_delay_rate_proxy_return": "-0.0117499678692090853135013910"
+      },
+      "2019": {
+        "g0_nav": "169229.6401844",
+        "no_cost_no_delay_rate_proxy_nav": "169572.5453705318358684615095",
+        "no_cost_no_delay_rate_proxy_return": "0.335499972007221913530106141"
+      },
+      "2020": {
+        "g0_nav": "227591.8998305",
+        "no_cost_no_delay_rate_proxy_nav": "228090.5834882989605399545810",
+        "no_cost_no_delay_rate_proxy_return": "0.345091465071186792508947536"
+      },
+      "2021": {
+        "g0_nav": "287916.7565900",
+        "no_cost_no_delay_rate_proxy_nav": "288547.6199090585671525108987",
+        "no_cost_no_delay_rate_proxy_return": "0.265057134302350761447347002"
+      },
+      "2022": {
+        "g0_nav": "209050.9185287",
+        "no_cost_no_delay_rate_proxy_nav": "210026.7044588831932578188546",
+        "no_cost_no_delay_rate_proxy_return": "-0.2721246339682953476478763786"
+      },
+      "2023": {
+        "g0_nav": "294112.8500115",
+        "no_cost_no_delay_rate_proxy_nav": "295912.3702491496369993194601",
+        "no_cost_no_delay_rate_proxy_return": "0.408927360030449037376877516"
+      },
+      "2024": {
+        "g0_nav": "363127.5106414",
+        "no_cost_no_delay_rate_proxy_nav": "365399.6297635820281611467056",
+        "no_cost_no_delay_rate_proxy_return": "0.234823773862262443253839901"
+      },
+      "2025": {
+        "g0_nav": "428198.2540844",
+        "no_cost_no_delay_rate_proxy_nav": "431641.2870524047286472634278",
+        "no_cost_no_delay_rate_proxy_return": "0.181285507409194290841443513"
+      }
+    },
+    "rate_sha256": "ade6bb2275a656874948e46b4c9b099dcbd68a69dfa673e5912604c731610e52",
+    "stock_archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "terminal_rate_proxy_delta_usd": "3443.032968004728647263427781",
+    "total_days": 2262
+  },
+  "preregistered_design_blob": "fd9410e5d8151ad878b32a14295156110c611d8f",
+  "prior_g_reentry": "../us-gim-exit-reentry-timing-20261108/REPORT.md",
+  "prior_g_sources": "../us-c1-g-core-etf-sleeve-priority-matched-20261109/SOURCES.json",
+  "publication_commit": "869c7139fcab3c05bfca390d1dce4dc53f864395",
+  "rate_basis": "Three-month bill secondary market discount basis, previous two completed exchange sessions as-of; ACT/365 synthetic accrual diagnostic only, no intraday cash yield, vintage not validated.",
+  "rate_source": "https://fred.stlouisfed.org/series/DTB3"
+}
