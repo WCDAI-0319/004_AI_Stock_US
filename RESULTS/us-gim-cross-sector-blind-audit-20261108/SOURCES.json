@@ -1,0 +1,88 @@
+{
+  "bounds": {
+    "warmup_start": "2016-01-04",
+    "analysis_end": "2025-12-31",
+    "holdout": "2026_SEALED"
+  },
+  "sources": {
+    "fr-ai-diffusion.pdf": {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00636.pdf",
+      "sha256": "0ec0f7fc1016b9654ea0559819e821d1baee1814efe1e0048a10d5df9230f86c"
+    },
+    "fr-correction.pdf": {
+      "url": "https://public-inspection.federalregister.gov/2025-00637.pdf",
+      "sha256": "1f2af5255a825d0a436a76e60c21371c7b6417c52287d4e8b1ba2c23724404e0"
+    },
+    "ceg-calpine.html": {
+      "url": "https://www.constellationenergy.com/news/2025/constellation-to-acquire-calpine-creates-americas-leading-producer-of-clean-and-reliable-energy-to-meet-growing-demand-for-customers-and-communities.html",
+      "sha256": "69bf1ac15ee02be6e391581846586e7cb5d4e244206b4cc2c2a0babf14dd70f6"
+    },
+    "nvda-earnings.html": {
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
+      "sha256": "94df3a84a6711e03c3a321384690af405f739f4e137156ab607b8085040a7d26"
+    },
+    "bis-rescission.html": {
+      "url": "https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens",
+      "sha256": "d7f0ef153cd57bab21a5497a71fb7c434744cb2998ea6a8b9250626d02eb8dc8"
+    },
+    "spy-2024-03-report.pdf": {
+      "url": "https://links.sgx.com/1.0.0/corporate-announcements/QC8CNC1YFJWD6D4H/805514_SPDR%20Semi%20Annual%20Report%2031%20March%202024.pdf",
+      "sha256": "c6c521e1665c1e52bcb3c4b15608079c6440639be07c7273ae1cb374aa492703"
+    },
+    "spy-2024-09-report.pdf": {
+      "url": "https://links.sgx.com/FileOpen/SPY%209.30.24%20Annual%20Report_Web%20Ready.ashx?App=Announcement&FileID=826708",
+      "sha256": "6a5ff7eb45bbf746e924bbcd39c198e3e91f39d877e3c491a174392bfc107361"
+    },
+    "CIK0001045810.json": {
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
+      "sha256": "db787ea656392c0442099ee6498a978e5b0bfba2c14e47a68dda393ddaff0375"
+    },
+    "CIK0001868275.json": {
+      "url": "https://data.sec.gov/submissions/CIK0001868275.json",
+      "sha256": "14becf2df1ea75b19407f23fb1c756ea6605a4337708f6345d63fa1d02be00f6"
+    },
+    "CIK0000884394.json": {
+      "url": "https://data.sec.gov/submissions/CIK0000884394.json",
+      "sha256": "22c35fdee3e6a4aac5ecce79e96b7c1c06d04474b868d8006cefaaecd25d6bf0"
+    },
+    "facts-0001045810.json": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
+      "sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff"
+    },
+    "facts-0001868275.json": {
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001868275.json",
+      "sha256": "a8687375ee9f368b8d024f1541f8aafbb4f082c1f0b27dfea8abf79fa7e16a08"
+    },
+    "kibot-NVDA.csv": {
+      "url": "https://api.kibot.com/?action=history&symbol=NVDA&interval=daily&startdate=07%2F25%2F2024&enddate=03%2F14%2F2025&regularsession=1&unadjusted=1",
+      "sha256": "6187372298fe4b34168e2d3815f43f7cab94a7e72de159d909a45ed53dce6ed4",
+      "use": "INTERNAL_EVALUATION_ONLY"
+    },
+    "kibot-CEG.csv": {
+      "url": "https://api.kibot.com/?action=history&symbol=CEG&interval=daily&startdate=07%2F25%2F2024&enddate=03%2F14%2F2025&regularsession=1&unadjusted=1",
+      "sha256": "ad9cd2108a465d51608b071fba20766e00d3a9a9edd194482e12033f98455300",
+      "use": "INTERNAL_EVALUATION_ONLY"
+    },
+    "kibot-SPY.csv": {
+      "source_report": "../us-free-ohlcv-proxy-and-universe-20261107/REPORT.md",
+      "sha256": "1b0c1a430cd372c5b268f5e3546ed85bdcd39b5df8f8cb8dd7306c8c695a791c",
+      "use": "INTERNAL_EVALUATION_ONLY"
+    },
+    "PJM primary source": {
+      "url": "https://insidelines.pjm.com/pjm-capacity-auction-procures-sufficient-resources-to-meet-rto-reliability-requirement/",
+      "sha256": "UNKNOWN",
+      "access": "browser indexed original; direct DNS unavailable"
+    },
+    "SEC Archives selected originals": {
+      "evidence": "EVIDENCE.json",
+      "sha256": "UNKNOWN",
+      "access": "browser original available; command-line direct HTTP 403"
+    }
+  },
+  "replay": {
+    "stooq_local_archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "normalized_evidence_sha256": "64bbe3df928e5c5b2324881bfa479764057781b93ec667cbe63a358e40288514",
+    "public_replay_local_sha256": "497b23506bca6817898acd2ea1d816e39432860bf1489b65b27e867d74cb96da",
+    "unadjusted_private_replay_local_sha256": "6eaf66b26c660e2e30e268e6a911d88140d0de0a9cae0df313a7915782732651"
+  }
+}

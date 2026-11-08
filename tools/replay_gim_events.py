@@ -57,10 +57,11 @@ def market_states(sessions, market, vix):
     return states
 
 
-def rebalance(book, weights, blocked, marks, fees, halted=()):
+def rebalance(book, weights, blocked, marks, fees, halted=(), *, slippage_bps=10):
     """Size in modeled opening snapshot and simulate same-open fills."""
     nav = book.nav(marks)
     desired = {s: int(nav * weights[s] / marks[s]) for s in weights}
+    slippage = D(slippage_bps) / 10000
     fills, skipped = [], {}
     due = settlement_date(book.day, book.settlement_days)
     for sell in (True, False):
@@ -71,7 +72,7 @@ def rebalance(book, weights, blocked, marks, fees, halted=()):
             if s in halted or (not sell and s in blocked):
                 skipped[s] = "HALTED" if s in halted else "ADDITION_BLOCKED"
                 continue
-            fill = marks[s] * (D(".999") if sell else D("1.001"))
+            fill = marks[s] * (ONE - slippage if sell else ONE + slippage)
             fee_rate = section31_rate(due) if sell else ZERO
             if not sell:
                 affordable = int(max(ZERO, book.available - D(".01")) / (fill * D("1.0025")))

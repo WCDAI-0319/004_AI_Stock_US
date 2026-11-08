@@ -13,7 +13,9 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1868275/000186827524000045/ceg-20240730.htm",
       "earlier_source": "https://insidelines.pjm.com/pjm-capacity-auction-procures-sufficient-resources-to-meet-rto-reliability-requirement/",
       "financial": "CEG-Q1",
-      "snapshot": "2024-03-31"
+      "snapshot": "2024-03-31",
+      "first_known_et": "2024-07-30 time UNKNOWN; SEC acceptance is verified",
+      "confidence": "high for recorded facts; unquantified economic outcome"
     },
     {
       "id": "ceg-calpine",
@@ -29,7 +31,8 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000006/ceg-20250110.htm",
       "earlier_source": "https://investors.constellationenergy.com/news-releases/news-release-details/constellation-acquire-calpine-creates-americas-leading-producer",
       "financial": "CEG-Q3",
-      "snapshot": "2024-09-30"
+      "snapshot": "2024-09-30",
+      "confidence": "high for recorded facts; unquantified economic outcome"
     },
     {
       "id": "nvda-ai-diffusion",
@@ -44,7 +47,9 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000007/nvda-20250113.htm",
       "earlier_source": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00637.pdf",
       "financial": "NVDA-Q3",
-      "snapshot": "2024-09-30"
+      "snapshot": "2024-09-30",
+      "first_known_et": "2025-01-10 public inspection; intraday time UNKNOWN",
+      "confidence": "high for recorded facts; unquantified economic outcome"
     },
     {
       "id": "nvda-earnings",
@@ -60,7 +65,8 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000021/nvda-20250226.htm",
       "earlier_source": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2025",
       "financial": "NVDA-Q3",
-      "snapshot": "2024-09-30"
+      "snapshot": "2024-09-30",
+      "confidence": "high for recorded facts; unquantified economic outcome"
     }
   ],
   "financials": {
@@ -79,7 +85,9 @@
         -934,
         660,
         0.29
-      ]
+      ],
+      "prior_year_eps": "5.01",
+      "prior_year_accession": "0001868275-24-000014"
     },
     "CEG-Q3": {
       "accession": "0001868275-24-000069",
@@ -96,7 +104,9 @@
         -2119,
         1735,
         5.11
-      ]
+      ],
+      "prior_year_eps": "5.01",
+      "prior_year_accession": "0001868275-24-000014"
     },
     "NVDA-Q3": {
       "accession": "0001045810-24-000316",
@@ -113,12 +123,15 @@
         16591,
         815,
         0.7
-      ]
+      ],
+      "prior_year_eps": "1.193",
+      "prior_year_accession": "0001045810-24-000029",
+      "split_adjustment": "FY2024 original diluted EPS 11.93 / 10-for-1 split effective June 2024"
     }
   },
   "snapshots": {
     "2024-03-31": {
-      "published": "2024-06-05",
+      "published": "2024-05-30",
       "assets": 532012756530,
       "holdings": {
         "NVDA": [
@@ -175,6 +188,27 @@
       "review_by": "2025-05-14",
       "supersedes": "nvda-ai-diffusion-8k",
       "source": "https://www.bis.gov/press-release/department-commerce-announces-rescission-biden-era-artificial-intelligence-diffusion-rule-strengthens"
+    },
+    {
+      "event": "ceg-calpine",
+      "id": "ceg-calpine-partial-approvals",
+      "published": "2025-11-07",
+      "state": "monitor",
+      "review_by": "2025-12-31",
+      "supersedes": "ceg-calpine-agreement",
+      "source": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000092/ceg-20250930.htm"
+    }
+  ],
+  "supplemental_events": [
+    {
+      "id": "nvda-h20",
+      "issuer": "NVDA",
+      "published": "2025-04-15",
+      "accepted_et": "2025-04-15 17:22:59",
+      "state": "confirmed",
+      "review_by": "2025-05-28",
+      "source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581025000082/nvda-20250409.htm",
+      "reason": "Independent H20 requirement. AI Diffusion non-enforcement does not supersede it."
     }
   ]
 }
