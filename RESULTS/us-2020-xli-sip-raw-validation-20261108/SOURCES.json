@@ -1,0 +1,77 @@
+{
+  "tested_date_asia_taipei": "2026-11-08",
+  "quantconnect": {
+    "host": "local Windows, Microsoft Edge, existing profile",
+    "request": "https://www.quantconnect.com/terminal",
+    "landing": "https://www.quantconnect.com/lab/",
+    "visible_access_result": "You are not logged in or your session has expired. Please login.",
+    "status": "NOT_CONNECTED",
+    "authenticated_data_query_executed": false,
+    "dataset_build": "UNKNOWN",
+    "expected_feed": "AlgoSeek US Equities consolidated CTA/UTP",
+    "documented_history_start": "1998-01",
+    "free_tier": "https://www.quantconnect.com/docs/v2/cloud-platform/organizations/tier-features",
+    "data_catalog": "https://www.quantconnect.com/data/algoseek-us-equities",
+    "terms": "https://www.quantconnect.com/terms/",
+    "terms_version": "1.5",
+    "terms_updated": "2026-10-08",
+    "raw_cloud_local_export": "NOT_PERMITTED_UNDER_FREE_CLOUD_TERMS",
+    "raw_semantics": "https://www.quantconnect.com/docs/v2/research-environment/datasets/us-equity",
+    "security_ids": "https://www.quantconnect.com/docs/v2/writing-algorithms/key-concepts/security-identifiers",
+    "usage_and_export": "https://www.quantconnect.com/docs/v2/cloud-platform/security-and-ip"
+  },
+  "alpaca_only_alternative": {
+    "documentation": "https://docs.alpaca.markets/us/reference/stockbars",
+    "history_and_plan": "https://docs.alpaca.markets/us/docs/about-market-data-api",
+    "faq": "https://docs.alpaca.markets/us/docs/market-data-faq",
+    "paper_only": "https://docs.alpaca.markets/us/docs/paper-trading",
+    "documented_history_start_year": 2016,
+    "request_receipt": {
+      "url": "https://data.alpaca.markets/v2/stocks/bars?symbols=RTN%2CIR&timeframe=1Day&start=2019-12-31T00%3A00%3A00-05%3A00&end=2020-01-29T23%3A59%3A59-05%3A00&feed=sip&adjustment=raw&asof=2020-01-29&limit=100",
+      "http_status": 401,
+      "retrieved_at_utc": "2026-11-08T15:07:10Z",
+      "authenticated": false,
+      "credential_pair_available_in_current_environment": false,
+      "body_sha256": "9371176869a945e2958e43b349397210a1b72b83f11c67e02e0be1f950254ef2",
+      "bytes": 172,
+      "content_type": "Content-Type: text/html"
+    },
+    "status": "AUTHORIZATION_REQUIRED",
+    "admitted_rows": 0
+  },
+  "cta": {
+    "prior_manifest": "../us-2020-xli-missing-ohlcv-exits-20261108/CTA_AUDIT.json",
+    "prior_manifest_git_blob": "b56b1a8c96af6622e16c6698961ed0788f45da7b",
+    "prior_manifest_sha256": "09e5e2f93f8ce2e693b1720d87e4f3015c916d41001eec240449948174e0d531",
+    "reverified_original_file_hashes": 20,
+    "reverified_original_file_sizes": 20,
+    "start_session": "2019-12-31",
+    "last_session": "2020-01-29",
+    "per_symbol": {
+      "RTN": {
+        "cik": "0001047122",
+        "prior_identity_accession": "0001047122-20-000002",
+        "venue": "NYSE",
+        "provider_historical_sid": "UNKNOWN"
+      },
+      "IR": {
+        "cik": "0001466258",
+        "prior_identity_accession": "0001466258-20-000002",
+        "venue": "NYSE",
+        "provider_historical_sid": "UNKNOWN"
+      }
+    },
+    "each_symbol_consolidated_hlcv": 20,
+    "each_symbol_consolidated_open": 0
+  },
+  "decision": {
+    "scope": "SOURCE_LIMITED",
+    "formal_two_name_gate": "NOT_PASSED",
+    "cohort_formal_coverage": "NOT_EVALUATED",
+    "predecessor_mixed_coverage": "63/69",
+    "cohort_formal_threshold": "56/69",
+    "actual_broker_rights": "RIGHTS_UNKNOWN",
+    "new_data_cost_twd": 0,
+    "holdout_2026": "SEALED"
+  }
+}
