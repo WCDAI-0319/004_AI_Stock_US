@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c1-m-materiality-resolve-matched-batch-20261109
-status: RUNNING
+status: DECISION_READY_SOURCE_LIMITED
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,9 +22,7 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: abd3234938823dfaaf52dabacdf18f02abb37190
 success_gate: US_C1_M_MATERIALITY_RESOLUTION_BATCH_DECISION_READY
 predecessor_task_id: us-c1-second-pit-satellite-pool-m-crosscohort-20261109
 predecessor_status: DECISION_READY_SOURCE_LIMITED
@@ -57,3 +55,25 @@ native_turn_started_at: 2026-11-08T21:26:16.000Z
 native_source_thread_id: 01a1bce5-2192-7321-b900-5186a7d9d01f
 
 原 C_AIStock_11 本機回合 inProgress，收到指定本工單的 Do job。已核對發布 HEAD 43f496f、INPUT／STATE／TASK、Roadmap v3.0 C1 及前案 Writer 已停止。實際模型與 effort 為 UNKNOWN。
+
+ci: SUCCESS
+ci_run_id: 42526375184
+research_executed: true
+decision_gate: US_C1_M_MATERIALITY_RESOLUTION_BATCH_DECISION_READY
+validation_result: RETROSPECTIVE_CONDITIONAL
+c1_decision: C1_M_UNIDENTIFIABLE_CLOSE_FOR_CURRENT_FREE_DATA
+project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
+next_dispatch_owner: COORDINATOR
+research_checkpoint_report_blob_sha: f8f015704a5d0ab33d750e724d5a8a878b96504d
+research_checkpoint_metrics_blob_sha: 3b42e7d2457e201e2d77ed5326842b0723a8e48c
+metrics_sha256: fdf3530166d270deab70a21de7294ce605a0b318b04718803770bcd2f303620c
+local_ledger_sha256: 58c798d01f26a59761d29973f14a14982e5de2d9196ba2645657fb511d1a5a4c
+new_matched_accounts: 19
+sessions_per_account: 1488
+validated_original_filings: 16
+material_leader_changes: 6
+local_tests: 114_PASS
+
+已完成同窗材料性矩陣、跨公司同期財報核對、同預算新帳本與退出壓力測試。完整母體下的原 M 分支依現有資料關閉；C11 Writer 結束本工單。總體 C1 由總管讀回後依契約推進。2026 封存。
+
+[GitHub Actions 核驗](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42526375184)
