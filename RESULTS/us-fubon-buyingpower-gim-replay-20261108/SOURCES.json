@@ -1,0 +1,112 @@
+{
+  "task": "us-fubon-buyingpower-gim-replay-20261108",
+  "budget_twd": 0,
+  "warmup": 2016,
+  "research": "2017–2025",
+  "holdout": "2026_SEALED",
+  "predecessor_commit": "c9073763503abbd858a12f126035a097ca97edfe",
+  "predecessor_replay_sha256": "9977168216c9100cff770d547a3f2ca2509286375cca4f6e95845dec61e9f1ee",
+  "predecessor_accounts": 43,
+  "reused_inputs_sha256": {
+    "d_us_txt.zip": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "PROXY_2017Q1_CANDIDATE_AUDIT.csv": "24ed02a34114bc0739f3b0738f94504edd567e494e6937a0d9444031b1e537d2",
+    "SEC_SIC_OBSERVATIONS.csv": "52712e7458e52616eb5cc0aee6c825e207c6ec66799f6e102e87a9b52b109ea4",
+    "CIK0000012927.json": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d",
+    "CIK0000040545.json": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216",
+    "CIK0000050863.json": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+    "CIK0000723125.json": "162439f31208eaf4cd1a33939d80fd40479a559735b9488d32ac43d5516ff7bf",
+    "CIK0000753308.json": "99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954",
+    "CIK0000936468.json": "4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5",
+    "CIK0001045810.json": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
+    "CIK0001109357.json": "ef3c1307410a62e1ab5b578fd3fece7a0a2fb431b8e0af8227be6d23df3328c2",
+    "CIK0001326160.json": "1e94bb53863e9fef2f5554a229aa7e0ebc197e06c759b5879db6137d8f1b1b3d",
+    "identity-BA.csv": "298a84b7f5bdfbfb9f8f833088335c920b2238c63436c7ac0a2842ea6487e448",
+    "identity-DUK.csv": "624dce65c86bd642f0e24d380b2aae5b113ce658d54ccf4c83a3fa6e8714c182",
+    "identity-EXC.csv": "f12ee80f38d790bcc8872d6f32100a19c6d2d21da1a2d8aa3f3b4533a369e288",
+    "identity-GE.csv": "c6a5a41d4fc23b53480e94b5f24f21756c72e4c50ec77549ec14a8f6a3589397",
+    "identity-INTC.csv": "bffe92815d4d89a43b842e77bc671c89ef69f2b41a3da0702e8ed20ef08f2622",
+    "identity-LMT.csv": "cf7fc75b4a9bf95160968c3f2db5a174c79e020c129a649d4fb57033af6a8f24",
+    "identity-MU.csv": "60c127bbd88b1e833afaf100813d4b3593fa7e9ef579e2d4a05a0fd69ade2f39",
+    "identity-NEE.csv": "acc7706be28d368fc1358c6cf50978b9212c5b30ca8c0d4b85653e4c3c69ab23",
+    "identity-NVDA.csv": "4d2f8cb48564f6c3901b2ba27f7140e2a4803fbf3796f7dab483f6f4871deb43",
+    "VIXCLS.csv": "29aa6542229f7a814738f1248dbffb23b13bdf20ca4139956d2b634abc63198a",
+    "DCPF3M.csv": "f0ac5820e6aadc7c4e91bea92ae852c94c04ecc27d21b7b34d799b23e9b79685",
+    "DTB3.csv": "ade6bb2275a656874948e46b4c9b099dcbd68a69dfa673e5912604c731610e52"
+  },
+  "broker_inputs": {
+    "faq.html": {
+      "url": "https://www.fbs.com.tw/TradingPlatformInt/FCN_OverseasStockMarkets",
+      "sha256": "7114ca02e94a8da9b744f5812cee0d71c38dd9306097c069c62bb53a149537bf"
+    },
+    "t1.html": {
+      "url": "https://www.fbs.com.tw/wcm/new_web/trade/trade_20240430_465785.html",
+      "sha256": "97a09225e291b747d52ce9966c10d244b80bb5fa2cf2b5f50ad06318523b69ba"
+    },
+    "2017-contract.pdf": {
+      "url": "https://www.fbs.com.tw/wcm/new_web/contract/mopen_agreement_106.05_4.pdf",
+      "sha256": "2609a49d0695049bb2a83c97280563ec86db6943c63394d6af0f2daace5a87ac"
+    },
+    "manual.pdf": {
+      "url": "https://www.fbs.com.tw/wcm/new_web/operate_manual/operate_manual_01/e01UserGuide_02.pdf",
+      "sha256": "c89282323bc42e5895184cf8bd2185cf6db54ff593f0ae551ebc399eec72ee36"
+    },
+    "tw-2017.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202407/f9efbeb6-af1b-4adf-9034-3c8a95a5a192.csv&nfix=&name=106%e5%b9%b4%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv",
+      "sha256": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4"
+    },
+    "tw-2018.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202407/d645842e-7b26-43e4-9f08-1172c61dde91.csv&nfix=&name=107%e6%94%bf%e5%ba%9c%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8%28%e6%95%b8%e5%ad%97%e7%89%88%29.csv",
+      "sha256": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36"
+    },
+    "tw-2019.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202407/5f2ff9c5-a235-4819-8c62-f064fc5bffb8.csv&nfix=&name=108%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv",
+      "sha256": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4"
+    },
+    "tw-2020.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202407/4d215402-15c7-4ad9-ab90-a33f34a63f5b.csv&nfix=&name=109%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv",
+      "sha256": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13"
+    },
+    "tw-2021.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202407/daec35f0-ae43-4466-aa26-bafb39aa8e0a.csv&nfix=&name=110%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv",
+      "sha256": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae"
+    },
+    "tw-2022.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202407/cbe02c09-d3ce-4912-ace4-69b7129efa9f.csv&nfix=&name=111%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv",
+      "sha256": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df"
+    },
+    "tw-2023.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202407/dd89fe8c-25f5-4035-a31e-7c14b44a74d7.csv&nfix=&name=112%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8.csv",
+      "sha256": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea"
+    },
+    "tw-2024.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202407/777152e9-fdd1-4a61-876c-2733e7692538.csv&nfix=&name=113%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%94%BF%E5%BA%9C%E8%A1%8C%E6%94%BF%E6%A9%9F%E9%97%9C%E8%BE%A6%E5%85%AC%E6%97%A5%E6%9B%86%E8%A1%A8.csv",
+      "sha256": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8"
+    },
+    "tw-2025.csv": {
+      "url": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa/files/202510/b84cb88a-803c-4621-a843-d637b2775615.csv&nfix=&name=114%e5%b9%b4%e4%b8%ad%e8%8f%af%e6%b0%91%e5%9c%8b%e6%94%bf%e5%ba%9c%e8%a1%8c%e6%94%bf%e6%a9%9f%e9%97%9c%e8%be%a6%e5%85%ac%e6%97%a5%e6%9b%86%e8%a1%a8%281141020%e6%9b%b4%e6%96%b0%29.csv",
+      "sha256": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    }
+  },
+  "calendar_exceptions": {
+    "2024-10-14": "https://www.dtcc.com/Globals/PDFs/2024/September/11/20703-24",
+    "2024-11-11": "https://www.fbs.com.tw/wcm/new_web/trade/trade_20241025_828463.html",
+    "2025-10-13": "https://www.fbs.com.tw/wcm/new_web/trade/trade_20250922_511285.html",
+    "2025-11-11": "https://www.fbs.com.tw/wcm/new_web/trade/trade_20251021_040719.html"
+  },
+  "local_output_sha256": {
+    "replay.json": "648dd9364efc95b75044bda715ceb30aaa24a0e3444a1a53f61075c6fedbce2f",
+    "summary.json": "f731cd928a68509db30f8216cd0293997db49634ed7853050b5dffe4d91dfefa",
+    "interactions.json": "9eeba09de77adb92a1fa0cd58c4102e519e08093d861851e84ca66c6d9087b5c"
+  },
+  "a_reproduced_case_sha256": {
+    "equal/hold/10": "fa9a9a611a3bdfa18828f1516237cad0e6db266cee018abc484b13136c38b2ad",
+    "equal/half2/10": "26840c93f5c8ff93987b68d4064feff7f6e27b112499d1ef6c332de85e3b6d08",
+    "equal/exit2/10": "4fdd3d00f8a622ce0bc497ada4527ac92cf84a37f9295366a358606bd2b4ef1b",
+    "equal/exit5/10": "893246818c167ddcf48d81bf476f4749b488b334e65108d90bf0864c3d6046df",
+    "quality/hold/10": "45ee28565b135ad43ba0fc28e49082f22e637f1554b2c843432089eba1fc5843",
+    "quality/half2/10": "bfa9e4e0fdea537adf0f6f2bcebd00e67996a1171ac567fbc674af96e252eb63",
+    "quality/exit2/10": "9859c6dc0ec018a7b2d4602fff62fdcbf5efc6471f78b30d557cad7df499b6ba",
+    "quality/exit5/10": "e25dfe19275011977468e6933b0c56f851849ff9f59df986fde8977142721537",
+    "quality/half2/10/I": "b3ebe3f19eeae1b3080547bc0ee18ae481aaafbb219476543efc16f797c57a5c"
+  }
+}

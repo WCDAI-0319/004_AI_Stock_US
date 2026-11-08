@@ -119,8 +119,8 @@ def identity_gate(path):
             and date(2017, 1, 3) in rows)
 
 
-def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate):
-    book = CashLedger(CAPITAL, sessions)
+def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate, *, execution=None):
+    book = CashLedger(CAPITAL, sessions) if execution is None else execution.book
     fees = [ZERO, ZERO]
     commission, sec = ZERO, ZERO
     fills_count = pending_buy = 0
@@ -157,14 +157,20 @@ def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate):
                                **changed}
                     deferred.clear()
             blocked = set(targets) if unknown else set()
-            filled, skipped = rebalance(book, targets, blocked, open_marks, fees, slippage_bps=bps)
+            if execution is None:
+                filled, skipped = rebalance(book, targets, blocked, open_marks, fees, slippage_bps=bps)
+            else:
+                recovery = previous_cap is not None and cap > previous_cap
+                filled, skipped = execution.rebalance(targets, blocked, open_marks, fees, bps,
+                                                      priority=scheduled or recovery,
+                                                      retry=bool(retry and not full_plan))
             deferred = (deferred - targets.keys()) | {s for s, reason in skipped.items() if reason in
                                                      {"INSUFFICIENT_SETTLED_CASH", "ADDITION_BLOCKED"}}
             due = settlement_date(day, sessions)
             for item in filled:
                 s, q = item["ticker"], item["units"]
                 slip = D(bps) / 10000
-                price = open_marks[s] * (ONE + slip if q > 0 else ONE - slip)
+                price = item.get("price", open_marks[s] * (ONE + slip if q > 0 else ONE - slip))
                 c, x = public_fee(abs(q) * price, q < 0, section31_rate(due) if q < 0 else ZERO)
                 if c + x != item["fee"]:
                     raise ValueError("fill fee mismatch")
@@ -175,7 +181,8 @@ def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate):
                 pending_buy += 1
             retry_on = None
             if deferred:
-                dates = [d for d, amount in book.unsettled if amount > 0]
+                dates = ([d for d, amount in book.unsettled if amount > 0]
+                         if execution is None else book.retry_dates())
                 if dates:
                     retry_on = min(dates)
                 elif unknown:
