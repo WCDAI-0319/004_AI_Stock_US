@@ -24,6 +24,7 @@
     ],
     "issuer_nav_only_file_sha256": "88f902cddc38b18807426ce8d794211be5c3fd2ebcf6d79f8b6230cf865ed5b5",
     "issuer_nav_only_status": "Issuer workbook confirms NAV dates, NAV is not exchange price and is not used to patch close or open.",
+    "mark_only_validation": "No order or retry executed on the three close-only dates in any of the 27 replays.",
     "method": "MSCI USA Quality to MSCI USA Sector Neutral Quality after 2015-08-31. In force by 2016. ROE, earnings stability and low debt-to-equity, ranked within sectors; 2025 prospectus confirms splice."
   },
   "SOXX": {
@@ -48,7 +49,9 @@
       40.73
     ],
     "method": "2016 PHLX Semiconductor Sector Index, US-traded semiconductor design/manufacture/distribution. ICE Semiconductor Index on or around June 21 2021; renamed NYSE Semiconductor Index on or around Nov 3 2023. Form 8937 records March 2024 3:1 split; adjusted archive shows continuous price scale. One actual fund path through index changes.",
-    "research_class": "RETROSPECTIVE_CONDITIONAL"
+    "research_class": "RETROSPECTIVE_CONDITIONAL",
+    "split_payable_after_close": "2024-03-06",
+    "split_record_date": "2024-03-04"
   },
   "accepted_input_blob": "b50447a56c0d6e6f7e0e013bc0b47abd356a99cd",
   "archive_terms": "https://stooq.com/db/h/",
@@ -89,7 +92,10 @@
   },
   "holdout": "2026_SEALED",
   "inference": "The SOXX thematic choice is retrospective; 2016 prospectus establishes product identity only. No historical holdings are backfilled, 2026 market data are excluded.",
+  "local_ledger_sha256": "b3b26d674f2429f48cfeeeccad2f781b8f36a27351ffcc024035298745deb480",
   "market_basis": "Archived adjusted total-return-like ETF open/close proxies, same equity cash ledger and fee rules; issuer market price total return cross-check below. No separate dividend posting. SIP, broker fills, tax and exact daily corporate-action factors not certified.",
+  "metrics_sha256": "0b5ae7170a9ce52f547558cbb391c8ba7778fa9c1588d8be2c948c2eac5c6c8b",
+  "pre_outcomes_receipt_commit": "302e724",
   "preflight": {
     "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
     "bank_calendar_sha256": {
@@ -222,5 +228,9 @@
     "I_fixed_window": "00aeea3",
     "M111": "a996ced"
   },
-  "publication_commit": "0e0100dba1ea807f8ec776082616d485fc82b7b8"
+  "publication_commit": "0e0100dba1ea807f8ec776082616d485fc82b7b8",
+  "replay_seeds": [
+    17,
+    71
+  ]
 }
