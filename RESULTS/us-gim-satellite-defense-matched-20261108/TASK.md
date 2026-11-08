@@ -1,10 +1,10 @@
 # us-gim-satellite-defense-matched-20261108
 
 task_id: us-gim-satellite-defense-matched-20261108
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 writer: C_AIStock_11
 executor: C_AIStock_11
@@ -50,3 +50,9 @@ native_turn_id: 01a1ba31-109e-78a1-b886-b51ad78d5e6c
 native_turn_started_at: 2026-11-08T08:05:40+00:00
 
 原生 read_thread 核對 local C_AIStock_11、Do 與 inProgress，沿原 thread 執行。觀測 model／effort 仍 UNKNOWN。
+
+completion_sha: c9073763503abbd858a12f126035a097ca97edfe
+
+research_checkpoint_report_blob_sha: 05f592e5d793bd65caf7b363cebc6596827168a0
+
+已完成 43 個配對帳戶。M 增量不穩健，G 的回撤改善伴隨複利折損，I 保留發行人風險限額。2026 行情持續封存。

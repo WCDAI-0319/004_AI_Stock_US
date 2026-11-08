@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-08
 
 task_id: us-gim-satellite-defense-matched-20261108
-status: RUNNING
+status: DECISION_READY
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -22,9 +22,9 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: c9073763503abbd858a12f126035a097ca97edfe
+ci: SEE_GITHUB_ACTIONS_FOR_PUBLISHED_COMMIT
+research_executed: true
 predecessor_task_id: us-gim-cross-sector-blind-audit-20261108
 predecessor_status: DECISION_READY
 predecessor_writer_stopped: true
@@ -54,3 +54,9 @@ native_turn_id: 01a1ba31-109e-78a1-b886-b51ad78d5e6c
 native_turn_started_at: 2026-11-08T08:05:40+00:00
 
 原生 read_thread 核對 local C_AIStock_11、Do 與 inProgress，沿原 thread 執行。觀測 model／effort 仍 UNKNOWN。
+
+research_evidence_grade: RESTRICTED_MATCHED_PROXY_NO_ROBUST_INCREMENT
+
+research_checkpoint_report_blob_sha: 05f592e5d793bd65caf7b363cebc6596827168a0
+
+已完成 43 個配對帳戶。M 增量不穩健，G 的回撤改善伴隨複利折損，I 保留發行人風險限額。2026 行情持續封存。
