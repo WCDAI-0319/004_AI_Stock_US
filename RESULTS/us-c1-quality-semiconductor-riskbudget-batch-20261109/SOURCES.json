@@ -1,0 +1,226 @@
+{
+  "QUAL": {
+    "2015_prospectus": "https://www.sec.gov/Archives/edgar/data/1100663/000119312515308418/d62775d497k.htm",
+    "2015_rule_change": "https://www.sec.gov/Archives/edgar/data/1100663/000119312515237101/d946260d497.htm",
+    "2025_prospectus": "https://www.sec.gov/Archives/edgar/data/1100663/000119312525302174/d947225d497k.htm",
+    "archive_market_total_return_2021_2025_pct": [
+      26.948,
+      -20.502,
+      30.88,
+      22.286,
+      12.65
+    ],
+    "close_gap_method": "Public free website manually read for three historical closes and five adjacent common-date anchors. No API, payment, or redistribution. Median common-date close scale applies only to end-of-day marks. Open and volume intentionally absent and no orders on these dates. Raw close receipt stays in ignored data directory.",
+    "close_gap_source": "https://chartexchange.com/symbol/bats-qual/historical/",
+    "close_gap_website_terms": "https://chartexchange.com/policies/",
+    "inception": "2013-07-16",
+    "issuer": "https://www.ishares.com/us/products/256101/ishares-msci-usa-q",
+    "issuer_market_total_return_2021_2025_pct": [
+      26.93,
+      -20.49,
+      30.89,
+      22.28,
+      12.65
+    ],
+    "issuer_nav_only_file_sha256": "88f902cddc38b18807426ce8d794211be5c3fd2ebcf6d79f8b6230cf865ed5b5",
+    "issuer_nav_only_status": "Issuer workbook confirms NAV dates, NAV is not exchange price and is not used to patch close or open.",
+    "method": "MSCI USA Quality to MSCI USA Sector Neutral Quality after 2015-08-31. In force by 2016. ROE, earnings stability and low debt-to-equity, ranked within sectors; 2025 prospectus confirms splice."
+  },
+  "SOXX": {
+    "2016_prospectus": "https://www.sec.gov/Archives/edgar/data/1100663/000119312516666563/d219837d497k.htm",
+    "2021_index_change": "https://www.sec.gov/Archives/edgar/data/1100663/000119312521126827/d82642d497.htm",
+    "2023_index_rename": "https://www.sec.gov/Archives/edgar/data/1100663/000119312523269536/d575925d497.htm",
+    "2024_split_form": "https://www.ishares.com/us/literature/tax-information/form-8937-ishares-semiconductor-etf-3-6-2024.pdf",
+    "archive_market_total_return_2021_2025_pct": [
+      44.09,
+      -35.084,
+      67.116,
+      12.925,
+      40.737
+    ],
+    "inception": "2001-07-10",
+    "issuer": "https://www.ishares.com/us/products/239705/ishares-semiconductor-etf-soxx",
+    "issuer_market_total_return_2021_2025_pct": [
+      44.1,
+      -35.09,
+      67.13,
+      12.92,
+      40.73
+    ],
+    "method": "2016 PHLX Semiconductor Sector Index, US-traded semiconductor design/manufacture/distribution. ICE Semiconductor Index on or around June 21 2021; renamed NYSE Semiconductor Index on or around Nov 3 2023. Form 8937 records March 2024 3:1 split; adjusted archive shows continuous price scale. One actual fund path through index changes.",
+    "research_class": "RETROSPECTIVE_CONDITIONAL"
+  },
+  "accepted_input_blob": "b50447a56c0d6e6f7e0e013bc0b47abd356a99cd",
+  "archive_terms": "https://stooq.com/db/h/",
+  "holdings_snapshot": {
+    "QQQ": {
+      "accepted_et": "2024-12-27 11:43:10",
+      "holdings": "https://www.sec.gov/Archives/edgar/data/1067839/000119312524285734/d876223dn30b2.htm",
+      "net_assets": 294439690667,
+      "semiconductors_and_equipment_fraction": ".2384"
+    },
+    "SOXX": {
+      "accepted_et": "2024-11-26 11:51:41",
+      "holding_form": "https://www.sec.gov/Archives/edgar/data/1100663/000175272424269906/xslFormNPORT-P_X01/primary_doc.xml",
+      "index": "https://www.sec.gov/Archives/edgar/data/1100663/0001752724-24-269906-index.htm",
+      "net_assets": "14901588744.93"
+    },
+    "arm_c_three_issuer_fraction": "0.1785704468721076740469061234",
+    "common_name_overlap_lower_bound": "0.1461456840805695343527230333",
+    "report_date": "2024-09-30",
+    "scope": "Three shared direct issuers, same accounting date. A lower bound on common-name weights, not a full overlap or daily series. Snapshot used solely for retrospective risk diagnosis.",
+    "shared": {
+      "AMD": {
+        "arm_c": "0.03872578699183345946646489655",
+        "qqq": "0.01749557777801779923780699507",
+        "soxx": "0.08826294182407"
+      },
+      "AVGO": {
+        "arm_c": "0.06226573993785510844585145320",
+        "qqq": "0.05266598029590301206550207600",
+        "soxx": "0.08466517910241"
+      },
+      "NVDA": {
+        "arm_c": "0.07757891994241910613458977358",
+        "qqq": "0.07598412600664872304941396225",
+        "soxx": "0.08130010579255"
+      }
+    }
+  },
+  "holdout": "2026_SEALED",
+  "inference": "The SOXX thematic choice is retrospective; 2016 prospectus establishes product identity only. No historical holdings are backfilled, 2026 market data are excluded.",
+  "market_basis": "Archived adjusted total-return-like ETF open/close proxies, same equity cash ledger and fee rules; issuer market price total return cross-check below. No separate dividend posting. SIP, broker fills, tax and exact daily corporate-action factors not certified.",
+  "preflight": {
+    "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "bank_calendar_sha256": {
+      "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+      "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+      "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+      "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+      "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+      "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+      "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+      "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    },
+    "close_mark_basis": {
+      "anchors": [
+        "20250520",
+        "20250521",
+        "20250527",
+        "20250528",
+        "20250530"
+      ],
+      "basis": "0.2465830791821981249294024624",
+      "mark_only_days": [
+        "20250522",
+        "20250523",
+        "20250529"
+      ],
+      "maximum_relative_basis_error": "0.000004354317949629467021859",
+      "receipt_sha256": "6f9bab7dda712b51a90f33f7b1a79a8be3444b9818d8d0bcad365c7fd163a221"
+    },
+    "coverage": {
+      "QUAL": {
+        "admitted_sessions": 2514,
+        "archive_series_sha256": "30e81304e176b8c43956cfdf4b1f9cd5b3a8c7f16f381539aaf3999272cf48d8",
+        "archive_sessions": 2511,
+        "missing_archive_dates": [
+          "20250522",
+          "20250523",
+          "20250529"
+        ],
+        "status": "EXPLORATORY_PROXY"
+      },
+      "SOXX": {
+        "admitted_sessions": 2514,
+        "archive_series_sha256": "c4764ae7ec02ba5a6eba803f55c5c72b49308e7fee73c31feab4f8eb8463522b",
+        "archive_sessions": 2514,
+        "missing_archive_dates": [],
+        "status": "EXPLORATORY_PROXY"
+      }
+    },
+    "prior_ledger_sha256": "781165ac0b0a680e5da7d94d141940af199cbe66868dae727aac158c28248e55",
+    "prior_metrics_sha256": "e21d71ae1ae3fb16c9640d3a21bc2520f3032741d788eb822e4b03f053b78d75",
+    "risk_budget_2016": {
+      "D": {
+        "daily_return_sample_stddev": {
+          "XLI": "0.009237207111630203615584576155",
+          "XLK": "0.009640678481319685096903059515",
+          "XLU": "0.009948230656521057250702236150"
+        },
+        "weights": {
+          "XLI": "0.1039257355326747790281868801",
+          "XLK": "0.09957634674820249737929703818",
+          "XLU": "0.0964979177191227235925160817"
+        }
+      },
+      "F": {
+        "daily_return_sample_stddev": {
+          "SOXX": "0.01410804477319973969459109463",
+          "XLI": "0.009237207111630203615584576155",
+          "XLU": "0.009948230656521057250702236150"
+        },
+        "weights": {
+          "SOXX": "0.07603690686389981594638119802",
+          "XLI": "0.1161316481797709715492341673",
+          "XLU": "0.1078314449563292125043846347"
+        }
+      }
+    },
+    "source_limited_arms": [],
+    "study_sessions": 2262,
+    "targets": {
+      "A": {
+        "QQQ": "0.70",
+        "XLI": "0.10",
+        "XLK": "0.10",
+        "XLU": "0.10"
+      },
+      "A2": {
+        "QQQ": "0.70",
+        "SPY": "0.30"
+      },
+      "B": {
+        "QQQ": "0.70",
+        "QUAL": "0.30"
+      },
+      "C": {
+        "QQQ": "0.70",
+        "SOXX": "0.30"
+      },
+      "D": {
+        "QQQ": "0.70",
+        "XLI": "0.1039257355326747790281868801",
+        "XLK": "0.09957634674820249737929703818",
+        "XLU": "0.0964979177191227235925160817"
+      },
+      "E": {
+        "QQQ": "0.70",
+        "QUAL": "0.15",
+        "SOXX": "0.15"
+      },
+      "F": {
+        "QQQ": "0.70",
+        "SOXX": "0.07603690686389981594638119802",
+        "XLI": "0.1161316481797709715492341673",
+        "XLU": "0.1078314449563292125043846347"
+      },
+      "QQQ": {
+        "QQQ": "1"
+      },
+      "SPY": {
+        "SPY": "1"
+      }
+    },
+    "warmup_sessions": 252
+  },
+  "preregistered_design_blob": "a91480bfa1fb04ada8d9e1cab10e6e3e95108622",
+  "prior_negative_closures": {
+    "G_parking": "d90717c",
+    "G_sleeve": "2215759",
+    "I_fixed_window": "00aeea3",
+    "M111": "a996ced"
+  },
+  "publication_commit": "0e0100dba1ea807f8ec776082616d485fc82b7b8"
+}
