@@ -1,0 +1,42 @@
+# us-m-satellite-pool-bias-scale-audit-20261108
+
+task_id: us-m-satellite-pool-bias-scale-audit-20261108
+status: PUBLISHED_AWAIT_NATIVE_DO
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+writer_stopped: true
+repo: WCDAI-0319/004_AI_Stock_US
+branch: main
+writer: C_AIStock_11
+executor: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+input_path: CENTRAL/CODEX_INPUT.md
+input_blob_sha: 7ab80f3acf82ea31e58d667b08aada79f55bb09f
+state_path: CENTRAL/CODEX_JOB_STATE.md
+report_path: RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md
+predecessor_task_id: us-institutional-flow-g-reentry-20261108
+predecessor_status: DECISION_READY_NEGATIVE
+predecessor_writer_stopped: true
+predecessor_task_blob_sha: 555b6e25d3acbe737427d245471494370439d73e
+predecessor_completion_sha: daa262547239b81f78019ea3c7dcda75b1a16f0c
+completion_sha: null
+research_budget_twd: 0
+success_gate: M_POOL_AUDIT_DECISION_READY
+
+## Objective
+Audit 004 M satellite pool growth quality, historical cohort selection bias, and scalability using already known historical evidence; recommend at most three independent M research hypotheses and identify one evidence-backed next bounded research task. Do NOT run CFTC again, optimize a full new M strategy, unseal 2026, or adopt a Champion.
+
+| Work package | Owner | Allowed writes | Acceptance |
+|---|---|---|---|
+| 1 Growth, FCF and valuation by historical industry | C11 or verified read-only helper | C11 submits new 004 audit evidence | SEC first-seen coverage, sector differences, material NEE / GE / EXC gap |
+| 2 Fixed 2016 survivor cohort versus historical eligible pool | C11 or verified read-only helper | C11 submits source/identity diagnosis | Denominator, point-in-time cohort changes, listings/delistings, false historical inclusion |
+| 3 Limited expansion coverage and free-source feasibility | C11 sole writer | New task audit/manifest only | Minimal source coverage and incremental work, exact missing PIT |
+| 4 Select next M mechanism | C11 coordinator | New task REPORT/DESIGN/state only | Up to 3 mechanism candidates, 1 preferred with controls and stop gate |
+
+Use 2016 warmup, 2017–2025, USD100000 single-account research and normal 70/30 only as unchanged context; 2026 remains SEALED. Preserve previous 43/50/86 G/CFTC results and all frozen research; this is an audit, not a new broad backtest. C11 starts only after user enters `do job` in original thread and native admission is saved in this TASK and STATE with the exact INPUT SHA. No paid sources, live broker, user position changes, other repo writes, implicit model promotion, or new unapproved strategy execution.

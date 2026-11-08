@@ -1,10 +1,10 @@
-# 004｜機構資金回流 × G 提前再入場｜跨訊號增量驗證
+# 004｜M 衛星股票池：成長能力、歷史選股偏差與可擴充性審查
 
-task_id: us-institutional-flow-g-reentry-20261108
+task_id: us-m-satellite-pool-bias-scale-audit-20261108
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
-task_type: bounded_research
+task_type: bounded_research_audit
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -17,26 +17,26 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/us-institutional-flow-g-reentry-20261108/TASK.md
-report_path: RESULTS/us-institutional-flow-g-reentry-20261108/REPORT.md
-predecessor_task_id: us-gim-exit-reentry-timing-20261108
+task_path: RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/TASK.md
+report_path: RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md
+predecessor_task_id: us-institutional-flow-g-reentry-20261108
 predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
 
-使用者 2026-11-08 同意並指示003與004同步透過GitHub派工，研究「大型機構資金回流能否先於舊G恢復訊號，推動更早分段買回，減少反彈錯失」。**本任務針對004美股，不要將台股官方每日外資買賣超當成美股資料，也不能聲稱美股每天有等價的外資買賣超指標。** 使用者想在真正大資金進場而原G尚未trigger時至少開始跟進，是待驗證研究假說，不是無條件強制買入授權。
+使用者 2026-11-08 明確要求：Read → GitHub派工 → 使用者回原C_AIStock_11 Codex對話自行 `do job`。**本單僅完成004衛星池成長能力、歷史選股偏差與擴充性的有界線研究審查，提出下一個有證據支持的M研究方向；不做新的全面M最佳化回測，不自動發布下一個任務。**
 
-**明確承接並保留負結果**：前案 `us-gim-exit-reentry-timing-20261108` 2017–2025 19個G防禦窗口、50配對帳戶，早退+分段再入使G策略CAGR由11.33%升至13.04%、MDD改善至-17.69%，但仍落後無G品質長抱17.41%；2020年前案G原回補延遲170交易日，2022短暫修復反而在後續再跌，均不可只挑成功案例。前案是DECISION_READY_NEGATIVE、Writer stopped=true，所有序列、基準、來源與TEST/CI保留；不繼續同一組 VIX/均線微調。既有三模組 G/I/M：G控制總曝險與再入，I公司事件，M個股基本面，Allocation/Trading純執行，不增第4個決策模組。USD100,000、2016暖機、2017–2025連續研究、70%核心ETF/30%品質衛星、富邦25bps/side公告佣金情境與10bps滑價、買力A/B已有獨立驗證、2026全封存。絕不借款放空/實單/費用資料或Champion/Freeze/LIVE。
+## 前案必須精確復用，不得重跑
+- `us-institutional-flow-g-reentry-20261108` 真實 DECISION_READY_NEGATIVE、writer_stopped=true、CFTC 522週、86個買力配對、71本機測試/CI成功；加CFTC讓前案G CAGR 13.04%→12.73%，相對無G長抱17.41%。不得重跑CFTC、改寫其既有任務或再次調參。
+- `RESULTS/us-gim-satellite-defense-matched-20261108/REPORT.md` 的固定2016年底九檔池：半導體NVDA/INTC/MU、工業GE/BA/LMT、公用事業NEE/EXC/DUK。2017–2025受限代理CAGR：同池等權16.70%，M品質17.43%，固定流動性首名19.86%，QQQ20.76%。同步剔除GE/EXC後M相對同池等權優勢由+0.73pp反轉至-0.38pp；九檔未包含退市，只有單一2017歷史cohort，當前不能聲稱擴展到整個歷史美股仍有alpha。
+- SEC/XBRL原有324發行人季度：147可選、129非正自由現金流、48缺可比財報；NEE合併資本支出缺可核欄，GE/EXC分拆權益無正式逐項入帳。先沿舊程式/來源證據查，**只處理足以改變M結論的差異**。
+- G只管市場總曝險、I只管公司/產業事件、M只管基本面品質/成長/現金流/估值；Allocation/Trading不是新增投資判斷。70%核心ETF／30%衛星是正常研究基準，不得變更正式名單或比例。
 
-**優先研究來源：先證資料能在當時真實得知，才談效果**
-1. 美國沒有TWSE式每日全市場外資買賣超。分開盤點/免費實測：(i) CFTC COT（例如S&P500/Nasdaq相關期貨的大交易者、asset manager/leveraged funds的類別及淨持倉、分類制度、合約/legacy/disaggregated/TFF相容），COT是每週二部位、通常週五發布，不能用週二當天資訊下單；(ii) ETF發行人當時發布之申購贖回/份額/淨流量，在當時可查的原始每日日誌與發佈時點，不能從2026最新ETF成分/修正後AUM推算為當時已知；(iii) 股市價格×成交量×市場廣度之累積/擴散型「機構參與代理」，**此為價格衍生指標，不是實測機構買超**。SEC 13F季頻且通常延後公開，不適合作快速reentry；無歷史PIT原件即當低優先/否定。
-2. 針對每個候選列 source official URL/資料產品/授權、2017–2025最長連續覆蓋、實際交易日期與首次發布時間、修訂/vintage、文件hash、ticker/期貨合約換月映射、是否前視、可否在下一個盤前使用；不購買資料、不拿2026新聞或績效調參。至少一個有源、有時間、有真實歷史序列的訊號才進正式配對；其餘可以在受限資料窗口做標PROXY的診斷，不以虛構 flow=0。
-3. 驗證是否提供原G趨勢/波動/廣度/信用之外的**獨立訊息**，分離「行情漲後追買」與「流入先行」，評估與原G的相關、當時首個可知時點的相對領先、回撤修復及未來1/5/20個交易日的有效性；CFTC週次資料需考慮信號階梯與後知，ETF flow不能把AUM價格變動當真新現金流入。初步資料不支持就停於有證據的負結論，不進無限新資料搜尋。
+## 四個工作包（同一C11主Writer/計算者）
+A｜**基本面成長能力**：用當時可得的SEC原件/已保存季度XBRL，審查九檔的營收成長率及加速、盈利/自由現金流品質、資本支出、估值訊號的PIT覆蓋、缺值和產業差異；至少分半導體/工業/公用事業。以最小原件核實NEE、GE、EXC等足以影響M排序/報酬的問題，對公司行動做上/下界敏感度，不為單一資料缺口停止其它判斷。不可拿今天的財報補2017歷史空值。
+B｜**歷史選股偏差**：明列2016固定九檔的原選取分母、被排除/失敗公司、倖存者偏差、ticker↔CIK/ETF歷史成分、IPO/退市/分拆、遲發布財報與每季候選缺漏；以最少兩個不同年份、事前固定的歷史截面（優先復用已保存2017/2020/2023/2025其中兩到四個）驗證當時能否選到相同類型成長股和原池可移植性。不能以今日贏家逆推歷史候選，也不要求全市場36季Top5研究。
+C｜**可擴充性**：用現有免費合法歷史ETF/SEC/價格來源測最小可重現的「當時合格股票候選集」之資料覆蓋、API可取得/授權/發布時間/完整性、必要資料增量、預估處理成本及審核難度。與固定九檔作材料性比較；分類 NOW_USABLE/PROXY_ONLY/PIT_BLOCKED/RIGHTS_BLOCKED/UNKNOWN。新資料不能以今天的ETF成分當舊成分，未證費率及實際股票權益仍保持代理。
+D｜**下一個M研究方向**：基於A–C已實證結果提出最多三個真正不同的M機制候選（如成長加速×FCF轉折、品質×估值交互、當期可投資母體中的品質遷移），附可得PIT/獨立alpha論點/反例/資料工作量/驗收門檻和退出條件；推薦**唯一優先候選**並精確指出下一個可發布工單的範圍。可作小規模事前界定的覆蓋/診斷試驗，不在本輪做完整2017–2025新模型CAGR最佳化，也不自升下一階段。
 
-**預先登錄有限 G 候選及同帳戶矩陣**：
-4. A 原G、B 前案早退＋分段再入（G=13.04% proxy）、C 新資金流「強烈回流→在現有G風險邊界內提早**分段**恢復曝險」、D 原G/新G×資金流訊號與市場廣度/價格已知風險交互；以2×2「有無資金流快速回補」×「舊退出/前案早退出」、原G恢復與早分段作必要分層、無G長抱對照；只在原訊號不足但真可知資金回流時允許受控先補部分倉位，不能把I單一發行人利多當G全市場買進或把Trading變擇時器。對2020回補改善與2022假警報惡化必共同記錄，不能偷用市場底部。
-5. 所有策略同一歷史可交易母體、同一GIM固定M與I、原70/30、USD100,000連續帳本、富邦在途買力B與必要嚴格A、佣金/Section31/滑價0/10/25bps；只重算受新訊號改變的帳本，原50前案精確復用。輸出進出日及是否真早於原G、錯過反彈、假警報與回撤風險、再減碼、交易票、買力、現金拖累、CAGR/MDD、逐年、期末資產、2017–2021/2022–2025分段與無G比較，並做 flow×G 原有訊號的log-wealth交互分析。
-6. **證據控制**：CFTC的每週資料不可能每天即時跟隨大舉買入；不能前視；歷史未記錄之ETF/機構交易也不能事後從行情反推稱外資。只有與原G相比扣費後跨期有穩健增量、未在2022類假反彈付出過多代價且相對無G具有可解釋優勢，才建議獨立新候選供後續研究；否則留下不具增量的來源/報酬負證據。**本輪不自動採納策略**。可用免費PIT資料若不足，誠實回報最長合法窗口、能驗/不能驗、替代有效代理和下一最小資料行動。不可用2026封存數值擬合。
-
-**單一決策交付**：交 `RESULTS/us-institutional-flow-g-reentry-20261108/REPORT.md`、同TASK及正規 manifest/設計預登錄/重播程序/單元測試及必要CI證據。報告先列「哪些資金流指標在當時能提前觀測、比原G早幾日、提早買回有沒有提高2017–2025淨複利、假警報及成本有多大」，數字清楚、不能把資料缺口改成零或虛構成功。若沒有可支援高品質完整回測的訊號，交來源稽核完成的科學決策點與負結果，而不是無限循環搜尋。
-
-**原生派工**：原C_AIStock_11唯一 Writer及共享USD帳本coordinator；原實際state DECISION_READY_NEGATIVE且writer_stopped=true。沿原Codex thread由使用者 do job 才能受理新工單，C11應先同步真 native receipt/RUNNING，保持 requested L3/actual host observed分開。最多分一位唯讀 CFTC/ETF來源PIT助手+一位唯讀G事件時間診斷助手，只有原生宿主確有兼容agent與合法工具才用，否則C11單線。未驗證的automatic routing不能謊報。不得修改002/003、任何固定台股模擬、私人券商或早晚報、新權限或任何實盤。
+## 完成與權限
+2016暖機、2017–2025歷史研究、初始USD100000連續無借款/無放空帳務、原70/30、富邦25bps/side及滑價情境保持，2026嚴格SEALED。提出有證據支持的M決策點，不是自動採納Champion/FREEZE/LIVE或提高衛星曝險。原報告與負結果保持不變。報告 `RESULTS/us-m-satellite-pool-bias-scale-audit-20261108/REPORT.md` 列逐產業/逐年（有合法來源則計算）資料完整度、來源PIT日期/證券身份、樣本偏差與敏感度、候選池擴大可行性、最多三個M候選+一個首選及科學停損條件，保留本次來源hash、DESIGN、局部程式/測試/CI。沒有可核資料則說清楚具體缺口，不造無偏alpha。
+僅C11可寫004 Repo與共用帳務。最多兩個確實可用、原生身份/配置相容的唯讀助手，分PIT身份、財報/分拆診斷；否則單線。先讀當前HEAD/INPUT/STATE/TASK，真實原生受理後一次同步RUNNING與native receipt，才能做研究。發布本身不代表宿主執行。requested L3/SOL_HIGH，observed依實際回執；L4/5需具體原因，L6封印。**不付費、不交易、不存敏感資料、不改002/003、不重跑CFTC、不擅自採納正式策略、不得解封2026**。達到 `M_POOL_AUDIT_DECISION_READY` 或確切受限結論後停止，回報結果/一個下一步/接球人。
