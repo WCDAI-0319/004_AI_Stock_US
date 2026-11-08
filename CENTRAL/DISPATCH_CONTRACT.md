@@ -4,7 +4,7 @@
 
 任務發布前定唯一 `task_id`、可讀／可寫範圍、目標、驗收、資料限制、主要 Writer 與輸出位置。發布物為 `CODEX_INPUT.md`、初始 `CODEX_JOB_STATE.md` 和 `RESULTS/<task-id>/TASK.md`；三者使用同一身份。已發布 INPUT 保持固定，後來的要求先核原任務狀態，不能原地把新目標寫成原授權。只有前任務真實停止或明確取消，才能發布相衝突的新任務。
 
-目前任務身分與真實狀態只以現行 STATE 和同 TASK 為準（含正在執行的 `us-market-data-acquisition-20261107`）；本治理修訂不追認、不改寫其已接受的 INPUT、runtime 快照或原生受理紀錄。沒有宿主回執便不能把 `PUBLISHED_NOT_ADMITTED` 升為 RUNNING。
+發布前以現行 [STATE](CODEX_JOB_STATE.md) 和同一任務的 TASK 核對任務身分與真實狀態。已發布、已受理及已完成的工單沿用各自的發布與受理紀錄。沒有宿主回執便不能把 `PUBLISHED_NOT_ADMITTED` 升為 RUNNING。
 
 ### Roadmap Alignment Gate
 
@@ -18,7 +18,15 @@
 - **PASS**：本單預計交付直接完成當前階段的一部分，或直接驗證／解除該階段已確認的阻塞。負結果只要能以可驗收的證據回答該阻塞，也符合 PASS。
 - **FAIL**：欄位缺漏或無法核對、局部測試與當前階段無直接關聯、只有資料完整度／測試數／CI 改善而缺階段交付、要靠下一張工單才推進、援引未確認的阻塞，或為讓工單過關而臨時改寫 Roadmap 階段。
 
-發布前以 `python tools/governance.py --dispatch-draft <草稿 TASK.md>` 核兩欄結構。程式輸出 `PUBLISHER_SEMANTIC_REVIEW_REQUIRED` 後，由發布者按上述條件核實語意並記下依據。手工 GitHub 提交仍由發布者把關。FAIL 時停止發布原稿，先調整研究方向或補足本單交付，再按同一條件重查。此檢查由既有發布者執行，沿用原 GitHub／Codex 生命週期。既有治理工具與 CI 檢查各自負責原有驗證，內容是否對齊由發布者核實。本節只適用於後續新工單。
+發布前以 `python tools/governance.py --dispatch-draft <草稿 TASK.md>` 核對兩欄是否各出現一次、非空且位於首個二級標題前。若從 GitHub 手工發布且無法執行工具，發布者須在提交前逐項核對相同格式條件。程式輸出 `PUBLISHER_SEMANTIC_REVIEW_REQUIRED` 表示欄位格式通過，內容仍待發布者核對。
+
+兩種發布路徑都由既有發布者在同一份草稿 TASK 記下判定依據，指出現行階段及具體驗收項目。若以驗證或解除阻塞為交付，須引用證實阻塞的前案，並說明本單如何直接驗證或解除它。內容 PASS 才可發布。FAIL 時停止發布原稿，先調整研究方向或補足本單交付，再按同一條件重查。本節只適用於後續新工單，沿用原 GitHub／Codex 生命週期。
+
+#### C1 歷史工單驗收
+
+- **A · PASS**　G 減碼順序直接交付同帳戶、同總曝險的 2017–2025 候選比較與保留／淘汰判定。[工單](../RESULTS/us-c1-g-core-etf-sleeve-priority-matched-20261109/TASK.md)
+- **B · PASS**　M 材料性直接驗證前案已確認的缺值與退出權益阻塞，並以匹配帳戶和壓力測試判定完整母體的 M 增量仍不可辨識。[工單](../RESULTS/us-c1-m-materiality-resolve-matched-batch-20261109/TASK.md)
+- **C · FAIL**　以單筆 ODFL 補核為例，若 C1 新草稿只交覆蓋率從 75/79 升到 76/79，並將候選比較留給下一單，原稿不得發布。[工單](../RESULTS/us-2025-xli-odfl-sec-comparable-20261109/TASK.md)
 
 ## 接手與共享工作
 
