@@ -1,10 +1,10 @@
 # us-2020-xli-six-sec-m-comparables-20261109
 
 task_id: us-2020-xli-six-sec-m-comparables-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -41,3 +41,12 @@ Read official pre-2020-01-30 SEC original filing data for AME, CPRT, J, ITW, SNA
 | 4 Regressions and source proof | C11 coordinator | New REPORT/DESIGN/SOURCES/tests only | Six-file source map, exact hash, PIT, original 63 untouched, tests+CI, formal SIP gate unchanged |
 
 No external price-provider re-search, prior sensitivity replay, CFTC/G, full-year portfolio performance, new model adoption, 2026 unsealing, payment, live orders, leverage, sensitive credentials or 002/003 writes. Previous 63/69 blended dataset unchanged, reporting of new work must say PRELIMINARY_M_RANKING_ONLY. Cannot claim formal SIP Raw OHLCV is resolved by missing accounting tags. New published task requires user do job in original C11 Codex; true native receipt + accepted sha saved before work.
+
+accepted_input_blob_sha: be81c73994adae6fa2c685c727e716b22688298f
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bc56-1e46-7223-ac24-49c124205889
+native_turn_started_at: 2026-11-08T18:05:23+00:00
+native_source_thread_id: 01a1bb50-37cd-7114-9f8b-ed48f2b3a005
+
+read_thread 核實原 C_AIStock_11 本機原生回合 inProgress，並核對發布 HEAD 2adb01e、INPUT blob、同 TASK 與前案已停止 Writer。主模型及 effort 觀測值為 UNKNOWN。
