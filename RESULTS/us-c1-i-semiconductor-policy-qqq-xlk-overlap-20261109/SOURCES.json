@@ -16,6 +16,115 @@
     "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
   },
   "checked_on": "2026-11-09 Asia/Taipei",
+  "clock": {
+    "actual": {
+      "A100_H100": {
+        "active_sessions": 20,
+        "entry": "2022-09-01",
+        "last_active": "2022-09-29",
+        "previous_session": "2022-08-31",
+        "restoration": "2022-09-30"
+      },
+      "AI_DIFFUSION": {
+        "active_sessions": 20,
+        "entry": "2025-01-13",
+        "last_active": "2025-02-10",
+        "previous_session": "2025-01-10",
+        "restoration": "2025-02-11"
+      },
+      "BIS_2022": {
+        "active_sessions": 20,
+        "entry": "2022-10-10",
+        "last_active": "2022-11-04",
+        "previous_session": "2022-10-07",
+        "restoration": "2022-11-07"
+      },
+      "BIS_2023": {
+        "active_sessions": 20,
+        "entry": "2023-10-18",
+        "last_active": "2023-11-14",
+        "previous_session": "2023-10-17",
+        "restoration": "2023-11-15"
+      },
+      "H20": {
+        "active_sessions": 20,
+        "entry": "2025-04-16",
+        "last_active": "2025-05-14",
+        "previous_session": "2025-04-15",
+        "restoration": "2025-05-15"
+      }
+    },
+    "delayed": {
+      "A100_H100": {
+        "active_sessions": 20,
+        "entry": "2022-09-02",
+        "last_active": "2022-09-30",
+        "previous_session": "2022-09-01",
+        "restoration": "2022-10-03"
+      },
+      "AI_DIFFUSION": {
+        "active_sessions": 20,
+        "entry": "2025-01-14",
+        "last_active": "2025-02-11",
+        "previous_session": "2025-01-13",
+        "restoration": "2025-02-12"
+      },
+      "BIS_2022": {
+        "active_sessions": 20,
+        "entry": "2022-10-11",
+        "last_active": "2022-11-07",
+        "previous_session": "2022-10-10",
+        "restoration": "2022-11-08"
+      },
+      "BIS_2023": {
+        "active_sessions": 20,
+        "entry": "2023-10-19",
+        "last_active": "2023-11-15",
+        "previous_session": "2023-10-18",
+        "restoration": "2023-11-16"
+      },
+      "H20": {
+        "active_sessions": 20,
+        "entry": "2025-04-17",
+        "last_active": "2025-05-15",
+        "previous_session": "2025-04-16",
+        "restoration": "2025-05-16"
+      }
+    },
+    "placebo": {
+      "A100_H100": {
+        "active_sessions": 20,
+        "entry": "2022-06-02",
+        "last_active": "2022-06-30",
+        "previous_session": "2022-06-01",
+        "restoration": "2022-07-01"
+      },
+      "AI_DIFFUSION": {
+        "active_sessions": 20,
+        "entry": "2024-10-10",
+        "last_active": "2024-11-06",
+        "previous_session": "2024-10-09",
+        "restoration": "2024-11-07"
+      },
+      "BIS_2022": {
+        "active_sessions": 20,
+        "entry": "2022-07-12",
+        "last_active": "2022-08-08",
+        "previous_session": "2022-07-11",
+        "restoration": "2022-08-09"
+      },
+      "BIS_2023": {
+        "active_sessions": 20,
+        "entry": "2023-07-20",
+        "last_active": "2023-08-16",
+        "previous_session": "2023-07-19",
+        "restoration": "2023-08-17"
+      }
+    },
+    "skipped": [
+      "H20"
+    ]
+  },
   "data_cost_twd": 0,
   "design_blob": "1ef290568279b680911b36a7d68a63c216c46d0f",
   "events": [
