@@ -1,0 +1,504 @@
+{
+  "decision_date": "2020-01-30",
+  "issuer_sources": {
+    "AME": {
+      "accepted_at_utc": "2019-11-01T19:21:18.000Z",
+      "accession": "0001193125-19-281864",
+      "cik": "0001037868",
+      "companyfacts_sha256": "9c47031c047ac01666c31aceede598df1713cb082162745037ee98e2353eb53d",
+      "current_period": [
+        "2019-01-01",
+        "2019-09-30"
+      ],
+      "document_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037868/000119312519281864/d794161d10q.htm"
+      },
+      "filed": "2019-11-01",
+      "form": "10-Q",
+      "index_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/1037868/000119312519281864/0001193125-19-281864-index.htm"
+      },
+      "original": "https://www.sec.gov/Archives/edgar/data/1037868/000119312519281864/d794161d10q.htm",
+      "period_type": "YTD_9M",
+      "prior_period": [
+        "2018-01-01",
+        "2018-09-30"
+      ],
+      "rendered_extract_sha256": "af012db05663c172689c4f2f4e463dc6de3ac96b1e5976086a1751d3e045c7b2",
+      "rows": {
+        "capex": {
+          "context_ids": [
+            "P01_01_2019To09_30_2019",
+            "P01_01_2018To09_30_2018"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "61525",
+            "47488"
+          ],
+          "label": "Additions to property, plant and equipment",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "cfo": {
+          "context_ids": [
+            "P01_01_2019To09_30_2019",
+            "P01_01_2018To09_30_2018"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "772214",
+            "629355"
+          ],
+          "label": "Total operating activities",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+        },
+        "revenue": {
+          "context_ids": [
+            "P01_01_2019To09_30_2019",
+            "P01_01_2018To09_30_2018"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "3853736",
+            "3574544"
+          ],
+          "label": "Net sales",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax"
+        }
+      },
+      "statement_evidence": "SEC original public page rendered in browser; hash covers transcribed selected iXBRL row extract, not full HTML",
+      "submissions_receipt": {
+        "bytes": 160134,
+        "sha256": "96e4beb6e66daf8757ea3896bd33f99cb6743ae069c19cfe404eede6180005d2",
+        "status": 200,
+        "url": "https://data.sec.gov/submissions/CIK0001037868.json"
+      }
+    },
+    "CPRT": {
+      "accepted_at_utc": "2019-11-25T20:51:55.000Z",
+      "accession": "0000900075-19-000028",
+      "capex_duplicate_concept": "Same total appears in geography note as PaymentsToAcquireProductiveAssets. Use cash-flow statement purchases once.",
+      "cik": "0000900075",
+      "companyfacts_sha256": "74d116a2c2c83ed15715651c23293f659f79a41a28d9880bb0134735f05eb5a2",
+      "current_period": [
+        "2019-08-01",
+        "2019-10-31"
+      ],
+      "document_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/900075/000090007519000028/cprt10312019-10q.htm"
+      },
+      "filed": "2019-11-25",
+      "form": "10-Q",
+      "index_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/900075/000090007519000028/0000900075-19-000028-index.htm"
+      },
+      "original": "https://www.sec.gov/Archives/edgar/data/900075/000090007519000028/cprt10312019-10q.htm",
+      "period_type": "FY2020_Q1_YTD_3M",
+      "prior_period": [
+        "2018-08-01",
+        "2018-10-31"
+      ],
+      "rendered_extract_sha256": "cc375ebddc376a3e0e15b5eda692200d771ee58f0d522726c3ffa8892e39563e",
+      "rows": {
+        "capex": {
+          "context_ids": [
+            "FD2020Q1YTD",
+            "FD2019Q1YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "131793",
+            "62336"
+          ],
+          "label": "Purchases of property and equipment",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "cfo": {
+          "context_ids": [
+            "FD2020Q1YTD",
+            "FD2019Q1YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "212458",
+            "107683"
+          ],
+          "label": "Net cash provided by operating activities",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+        },
+        "revenue": {
+          "context_ids": [
+            "FD2020Q1YTD",
+            "FD2019Q1YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "554424",
+            "461368"
+          ],
+          "label": "Total service revenues and vehicle sales",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax"
+        }
+      },
+      "statement_evidence": "SEC original public page rendered in browser; hash covers transcribed selected iXBRL row extract, not full HTML",
+      "submissions_receipt": {
+        "bytes": 159445,
+        "sha256": "0c991264c7a37160a1f6f5012e282155b4b9c5a96f362cfd8338394d4dbaf8c6",
+        "status": 200,
+        "url": "https://data.sec.gov/submissions/CIK0000900075.json"
+      }
+    },
+    "ITW": {
+      "accepted_at_utc": "2019-10-28T15:35:07.000Z",
+      "accession": "0000049826-19-000103",
+      "cik": "0000049826",
+      "companyfacts_sha256": "acc8834515bc34464706ea98124ac281f9933546b8e4ed0999b6886c4eb5d696",
+      "current_period": [
+        "2019-01-01",
+        "2019-09-30"
+      ],
+      "document_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/49826/000004982619000103/itw-20190930x10q.htm"
+      },
+      "filed": "2019-10-28",
+      "form": "10-Q",
+      "index_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/49826/000004982619000103/0000049826-19-000103-index.htm"
+      },
+      "original": "https://www.sec.gov/Archives/edgar/data/49826/000004982619000103/itw-20190930x10q.htm",
+      "period_type": "YTD_9M",
+      "prior_period": [
+        "2018-01-01",
+        "2018-09-30"
+      ],
+      "rendered_extract_sha256": "3c69826bb3b20a27f0bc1fcf2aca96e9d5acf43d4938999ab3f2c35c15e3a8eb",
+      "rows": {
+        "capex": {
+          "context_ids": [
+            "FD2019Q3YTD",
+            "FD2018Q3YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "244",
+            "282"
+          ],
+          "label": "Additions to plant and equipment",
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "cfo": {
+          "context_ids": [
+            "FD2019Q3YTD",
+            "FD2018Q3YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "2221",
+            "2002"
+          ],
+          "label": "Net cash provided by operating activities",
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+        },
+        "revenue": {
+          "context_ids": [
+            "FD2019Q3YTD",
+            "FD2018Q3YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "10640",
+            "11188"
+          ],
+          "label": "Operating Revenue",
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax"
+        }
+      },
+      "statement_evidence": "SEC original public page rendered in browser; hash covers transcribed selected iXBRL row extract, not full HTML",
+      "submissions_receipt": {
+        "bytes": 163906,
+        "sha256": "34b5ae19a0272bc4ea206b89f365ab410fff31c17942a44a8ea0d1f66e9b313d",
+        "status": 200,
+        "url": "https://data.sec.gov/submissions/CIK0000049826.json"
+      }
+    },
+    "J": {
+      "accepted_at_utc": "2019-11-25T12:28:00.000Z",
+      "accession": "0000052988-19-000069",
+      "cik": "0000052988",
+      "companyfacts_sha256": "f4d6183a3c6bfbb1d47ce5ee74c8ea91057fb3bf4e7ca8c5525ce2365509cf89",
+      "current_period": [
+        "2018-09-29",
+        "2019-09-27"
+      ],
+      "document_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/52988/000005298819000069/jecfy201910-k1.htm"
+      },
+      "filed": "2019-11-25",
+      "form": "10-K",
+      "index_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/52988/000005298819000069/0000052988-19-000069-index.htm"
+      },
+      "original": "https://www.sec.gov/Archives/edgar/data/52988/000005298819000069/jecfy201910-k1.htm",
+      "period_type": "FY_52_WEEKS",
+      "prior_period": [
+        "2017-09-30",
+        "2018-09-28"
+      ],
+      "rendered_extract_sha256": "94a216e8e4fae3a2865fd6c9b50de4af31c84e25739950e2df9593d11a01ed96",
+      "rows": {
+        "capex": {
+          "context_ids": [
+            "FD2019Q4YTD",
+            "FD2018Q4YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "135977",
+            "94884"
+          ],
+          "label": "Additions to property and equipment",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "cfo": {
+          "context_ids": [
+            "FD2019Q4YTD",
+            "FD2018Q4YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "-366436",
+            "481152"
+          ],
+          "label": "Net cash (used for) provided by operating activities",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+        },
+        "revenue": {
+          "context_ids": [
+            "FD2019Q4YTD",
+            "FD2018Q4YTD"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "12737868",
+            "10579773"
+          ],
+          "label": "Revenues",
+          "scale": 3,
+          "scope": "CONTINUING_OPERATIONS",
+          "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax"
+        }
+      },
+      "separate_disclosures_usd": {
+        "ecr_gain_in_discontinued_operations": 935110000,
+        "investing_cash_proceeds_sales_of_businesses_line": 2801425000,
+        "note_7_ecr_capex_current": 9204000,
+        "note_7_ecr_capex_prior": 19669000,
+        "note_7_ecr_revenue_current": 2725699000,
+        "note_7_ecr_revenue_prior": 4404873000,
+        "note_7_separate_ecr_operating_cash_flow": null,
+        "asc606_current_revenue_bridge": 23158000,
+        "pre_asc606_current_continuing_revenue": 12714710000
+      },
+      "statement_evidence": "SEC original public page rendered in browser; hash covers transcribed selected iXBRL row extract, not full HTML",
+      "submissions_receipt": {
+        "bytes": 158229,
+        "sha256": "13583714cf6c3d849b1a8dc38c41076d9f07d21e9e368209cdaa2de12b512574",
+        "status": 200,
+        "url": "https://data.sec.gov/submissions/CIK0000052988.json"
+      }
+    },
+    "JBHT": {
+      "accepted_at_utc": "2019-11-01T15:50:27.000Z",
+      "accession": "0001437749-19-021195",
+      "cik": "0000728535",
+      "companyfacts_sha256": "6f8deb44001d94dbd82ce9ea75a415b04416348fb063802ed43a70087bd46ba1",
+      "current_period": [
+        "2019-01-01",
+        "2019-09-30"
+      ],
+      "document_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774919021195/jbht20190816_10q.htm"
+      },
+      "filed": "2019-11-01",
+      "form": "10-Q",
+      "historical_mapping": "DATED_ALIAS",
+      "index_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/728535/000143774919021195/0001437749-19-021195-index.htm"
+      },
+      "original": "https://www.sec.gov/Archives/edgar/data/728535/000143774919021195/jbht20190816_10q.htm",
+      "period_type": "YTD_9M",
+      "prior_period": [
+        "2018-01-01",
+        "2018-09-30"
+      ],
+      "rendered_extract_sha256": "ce8789fdad0b4b93112a13d207a7a5986d594fd5ed0f3415c4399a91a23f5fad",
+      "rows": {
+        "capex": {
+          "context_ids": [
+            "d_2019-01-01_2019-09-30",
+            "d_2018-01-01_2018-09-30"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "722371",
+            "676097"
+          ],
+          "label": "Additions to property and equipment",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+        },
+        "cfo": {
+          "context_ids": [
+            "d_2019-01-01_2019-09-30",
+            "d_2018-01-01_2018-09-30"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "937595",
+            "777603"
+          ],
+          "label": "Net cash provided by operating activities",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+        },
+        "revenue": {
+          "context_ids": [
+            "d_2019-01-01_2019-09-30",
+            "d_2018-01-01_2018-09-30"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "6714934",
+            "6297032"
+          ],
+          "label": "Total operating revenues",
+          "scale": 3,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:RevenueFromContractWithCustomerIncludingAssessedTax"
+        }
+      },
+      "statement_evidence": "SEC original public page rendered in browser; hash covers transcribed selected iXBRL row extract, not full HTML",
+      "submissions_receipt": {
+        "bytes": 165799,
+        "sha256": "d8226931cc1bb947821a248543d4527c096d4e8f96a2109aa14894fa2f74c3c9",
+        "status": 200,
+        "url": "https://data.sec.gov/submissions/CIK0000728535.json"
+      }
+    },
+    "SNA": {
+      "accepted_at_utc": "2019-10-17T15:21:02.000Z",
+      "accession": "0000091440-19-000022",
+      "cik": "0000091440",
+      "companyfacts_sha256": "f7478736b7c7ccba8eb1fdec041c06ed927f2429f5282af80230e5bba61a09d0",
+      "current_period": [
+        "2018-12-30",
+        "2019-09-28"
+      ],
+      "document_http_receipt": null,
+      "filed": "2019-10-17",
+      "form": "10-Q",
+      "index_http_receipt": {
+        "status": "HTTP Error 403: Forbidden",
+        "url": "https://www.sec.gov/Archives/edgar/data/91440/000009144019000022/0000091440-19-000022-index.htm"
+      },
+      "original": "https://www.sec.gov/Archives/edgar/data/91440/000009144019000022/sna-20190928.htm",
+      "period_type": "YTD_39_WEEKS",
+      "prior_period": [
+        "2017-12-31",
+        "2018-09-29"
+      ],
+      "rendered_extract_sha256": "972e3ef7abeda201b183b8fd4a682431addab444b1eaca1c2707578905ab6fce",
+      "revenue_scope_exclusion": "Note 2 contracts with customers is narrower than statement total including Financial Services.",
+      "rows": {
+        "capex": {
+          "context_ids": [
+            "i1d4375e2d9584388a552b8066266e9d3_D20181230-20190928",
+            "ie69604bcfdd842fa80292dbc7a30867c_D20171231-20180929"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "77.8",
+            "68.5"
+          ],
+          "label": "Capital expenditures",
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:PaymentsForCapitalImprovements"
+        },
+        "cfo": {
+          "context_ids": [
+            "i1d4375e2d9584388a552b8066266e9d3_D20181230-20190928",
+            "ie69604bcfdd842fa80292dbc7a30867c_D20171231-20180929"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "477.9",
+            "548.6"
+          ],
+          "label": "Net cash provided by operating activities",
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+        },
+        "revenue": {
+          "context_ids": [
+            "i1d4375e2d9584388a552b8066266e9d3_D20181230-20190928",
+            "ie69604bcfdd842fa80292dbc7a30867c_D20171231-20180929"
+          ],
+          "currency": "USD",
+          "displayed": [
+            "3028.6",
+            "3035.2"
+          ],
+          "label": "Total revenues",
+          "scale": 6,
+          "scope": "CONSOLIDATED",
+          "tag": "us-gaap:Revenues"
+        }
+      },
+      "statement_evidence": "SEC original public page rendered in browser; hash covers transcribed selected iXBRL row extract, not full HTML",
+      "submissions_receipt": {
+        "bytes": 159013,
+        "sha256": "82b095d210ef6547cfd32e029175631bea9332d61b760be7f1e39b6c4ba37cf6",
+        "status": 200,
+        "url": "https://data.sec.gov/submissions/CIK0000091440.json"
+      }
+    }
+  },
+  "prior_cta_manifest_sha256": "09e5e2f93f8ce2e693b1720d87e4f3015c916d41001eec240449948174e0d531",
+  "prior_m_local_sha256": "65604408e3324e2e653e2ed25416492e9318b50d452978b90449358406a33943"
+}
