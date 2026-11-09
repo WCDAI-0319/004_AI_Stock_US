@@ -3,40 +3,54 @@
 task_id: us-c1-pool-forward-return-ranking-20261110
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
-task_type: bounded_c1_walk_forward_pool_ranking
-task_path: RESULTS/us-c1-pool-forward-return-ranking-20261110/TASK.md
-report_path: RESULTS/us-c1-pool-forward-return-ranking-20261110/REPORT.md
-status: QUEUED_BEHIND_CURRENT_TASK
-publication_status: QUEUED_NOT_ADMITTED
-native_routing_status: BLOCKED_NATIVE
-native_codex_started: false
-writer_stopped: true
+target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_routing_status: BLOCKED_NATIVE
 work_class: L3
+recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-queued_behind_task_id: us-c1-sector-rotation-gate-audit-20261109
-queued_behind_state_blob_sha: ce2ad64a38898ed45638570d7a17d1aed2418e3f
-queued_behind_input_blob_sha: 0debe40bd50d19545b60604bf3873fb08764e095
-queued_behind_task_blob_sha: cb0b9b1cce5f0ec9d51af791090b23d07436b0c1
+task_type: bounded_c1_walk_forward_pool_ranking
+task_path: RESULTS/us-c1-pool-forward-return-ranking-20261110/TASK.md
+report_path: RESULTS/us-c1-pool-forward-return-ranking-20261110/REPORT.md
+predecessor_task_id: us-c1-sector-rotation-gate-audit-20261109
+predecessor_status: DECISION_READY_NEGATIVE
+predecessor_writer_stopped: true
+predecessor_state_blob_sha: 30f9b52e87ada76360b4d9013a2fd02b449c2d9b
+predecessor_task_blob_sha: e9e33d56a897d200d308afdcf3c31496f23c7356
+predecessor_input_blob_sha: 0debe40bd50d19545b60604bf3873fb08764e095
+predecessor_research_sha: 9df92ff009e23e7987688fcd4e7c52aa60d185ba
+predecessor_completion_sha: 630f2839adf397da03ac731dcbe9b75e754dbb4a
+predecessor_ci_run_id: 42652116002
+queued_revision_sha: b2b1d50fdf9acb71e931bb8e8cc559a59a701203
+queued_task_blob_sha: 820bbb3d3e5d9f91d80cc9b141ff6050d8c20ea6
+continuation_authorization: USER_APPROVED_BOUNDED_C1
+research_budget_twd: 0
+research_window: 2017-2025
+warmup: 2016
+holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_C1_WALK_FORWARD_POOL_RANKING
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
-research_budget_twd: 0
-research_window: 2017-2025
-holdout: 2026_SEALED
+reuse_decision: ORIGINAL_C11_USER_CONFIRMED_WAITING_READBACK
+status: PUBLISHED_NOT_ADMITTED
+writer_stopped: true
 
 - **預計交付**：每天為合格池內 ETF 與個股產出同口徑 5 與 10 個美股交易日預期含息報酬、預測誤差與排名，以同帳本回測 Top 3／Top 5，核實扣費換倉增益、整體複利與回撤。
 - **Roadmap 對應**：v3.0 C1 同帳戶候選實證。原輪動按類股槽位與風險條件接手，個股試驗限固定小池。本單直接驗證跨 ETF／個股的事前預期報酬排序與換倉門檻，交可重現的保留、淘汰或資料受限判定。
 
 ## 接手
 
-本單於 GitHub 排隊。現行類股輪動門檻歸因工單已由原 C11 受理，Repo 狀態為 RUNNING。本單等待現行工單結案。原 C11 是唯一預定 Writer。現行任務真實停止且結案，或有明確取消紀錄後，由 004 coordinator 讀回遠端 HEAD、舊 INPUT／STATE／TASK 和 C11 可用狀態，依派工契約將本單固定 INPUT 與初始 STATE 一次發布至正式入口。原 C11 核對本單固定 INPUT 身分後登記真實受理，才開始研究。只有本任務目錄、必要的 004 研究程式／測試與本單正式狀態在寫入範圍內。原始資料、完整帳本及資料授權受限內容留本機。
+發布者核對 Roadmap v3.0 C1 與現行規格後通過 Alignment Gate。本單以同一 2017–2025 帳戶直接比較 Top 3／Top 5 及扣成本換倉門檻，交可重現績效、風險及保留、淘汰或資料受限的判定。前案類股輪動稽核已結案且 Writer 停止，研究提交對應 [CI 42652116002](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42652116002) 成功。
+
+依使用者授權，原 C11 是唯一預定 Writer，在原回合讀回正式發布後直接接手。先核遠端 HEAD、固定 INPUT blob、STATE 與同一 TASK，登記本單真實原生受理回執，再執行、驗收、推送、讀回與結案。只有本任務目錄、必要的 004 研究程式／測試與本單正式狀態在寫入範圍內。原始資料、完整帳本及資料授權受限內容留本機。
 
 ## 同池預期報酬表
 
