@@ -3,9 +3,12 @@
   "c1_report_blob": "5dfc1bf37f79b59d0bc38e16874d0adbf4f5e813",
   "execution": "Original Fubon B_PHASE, USD100000 cash, original quarterly opens and same shallow G cap path. T+3/T+2/T+1. No new signal, cash yield or change in fees.",
   "holdout": "2026_SEALED",
+  "local_ledgers_sha256": "1ecd2465d0e2bc268c09e8eff1fcd3a93f651e64696c4ad0ee500f9e3e972011",
   "market_basis": "Existing adjusted personal-research Stooq proxy, with C0 historical 2016 SOXX identity, 2021 index change and 2024 split previously reviewed. No new price source or raw distribution.",
+  "metrics_sha256": "73c4af0cb72dcef6b986ae5570d703768524c2b13ce03af921c2ef60eda5d214",
   "original_c1_sources": "../us-c1-quality-semiconductor-riskbudget-batch-20261109/SOURCES.json",
   "original_g_sources": "../us-c1-g-core-etf-sleeve-priority-matched-20261109/SOURCES.json",
+  "pre_outcomes_receipt_commit": "a3fd189",
   "preflight": {
     "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
     "bank_calendar_sha256": {
@@ -417,6 +420,10 @@
   },
   "preregistered_design_blob": "a95f092c935e31c3251fef29ec68f55a658215f0",
   "publication_commit": "5e3046295be7bb75542e09af13d169b810a017a9",
+  "replay_seeds": [
+    17,
+    71
+  ],
   "research_class": "EXPLORATORY_PROXY_AND_RETROSPECTIVE_CONDITIONAL",
   "soxx_identity": "https://www.sec.gov/Archives/edgar/data/1100663/000119312516666563/d219837d497k.htm",
   "soxx_index_change": "https://www.sec.gov/Archives/edgar/data/1100663/000119312521126827/d82642d497.htm",
