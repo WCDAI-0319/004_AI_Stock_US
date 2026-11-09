@@ -1,6 +1,18 @@
 {
   "accepted_input_blob": "d4de1961cf6545abd6518fe1773360fedd21349e",
+  "closure_decision": "C3_JOINT_SOURCE_LIMITED_STOP",
   "holdout": "2026_SEALED",
+  "independent_hash_seeds": [
+    17,
+    71
+  ],
+  "local_diagnostic_retention": "Date-aligned return differences and derived opening gaps stay local; Git contains method, class counts and source hashes.",
+  "local_outputs_sha256": {
+    "METRICS.json": "32a66cba9b5c8d1f140614e954696dc7d558d17cddbf57c57223f127d60eafcb",
+    "SCENARIOS.json": "786d74d4c0ff2655e63ba1b22ad9ac21ec232b293b230d9c4d83887ca80ba757",
+    "SOURCE_DIAGNOSTIC.json": "ee386e44a834b2bc72b59e4643085504cc29df2f6ed4f15269e678cd5493a833"
+  },
+  "pre_outcome_receipt_commit": "0c125c708c056bfd515d19afbbfda4b39bb3d340",
   "preflight": {
     "accounts": {
       "25c_10s/A0": {
@@ -831,6 +843,8 @@
   "registered_design_blob": "6df1c9c69511bcc50a9202a477b5baf1c718dd16",
   "sources": {
     "issuer": {
+      "qqq_2022_pricing_basis_filing": "https://www.sec.gov/Archives/edgar/data/1067839/000119312523017732/d365144d485bpos.htm",
+      "qqq_2022_pricing_basis_scope": "Issuer reports the distribution of consolidated closing-price premiums or discounts vs NAV, not daily official prices for the target sessions.",
       "qqq_distributions": "https://www.invesco.com/us/en/accounts/tax-center/etf-tax-center.html",
       "qqq_identity": "QQQ/46090E103",
       "qqq_prior_receipt": "../us-market-data-acquisition-20261107/REPORT.md",
