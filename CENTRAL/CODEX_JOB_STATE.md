@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c3-shared-price-extrema-joint-materiality-20261109
-status: RUNNING
+status: DECISION_READY_SOURCE_LIMITED
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -29,9 +29,22 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 29dcb902d99b709d1b05199a19cc66902598596c
+ci: SUCCESS
+research_executed: true
+decision_gate: C3_JOINT_SOURCE_LIMITED_STOP
+proxy_frontier_status: FOUR_ARMS_RETAINED_IN_REGISTERED_SCENARIOS
+formal_lock: C3_SOURCE_LIMITED_NOT_LOCKABLE
+source_repair: STOP_UNDER_CURRENT_SCOPE
+report_blob_sha: 86ebae96a27b9f48803cb57e858469216fcba227
+metrics_blob_sha: d737e80d43e0a4e8c834be65aa2f6d6eaa4e676e
+sources_blob_sha: 0392c5f77c201137e4b3e45297fb21bf56a63dc9
+metrics_sha256: 32a66cba9b5c8d1f140614e954696dc7d558d17cddbf57c57223f127d60eafcb
+local_scenarios_sha256: 786d74d4c0ff2655e63ba1b22ad9ac21ec232b293b230d9c4d83887ca80ba757
+local_source_diagnostic_sha256: ee386e44a834b2bc72b59e4643085504cc29df2f6ed4f15269e678cd5493a833
+ci_head_sha: 29dcb902d99b709d1b05199a19cc66902598596c
+ci_run_id: 42543539956
+local_tests: 135_PASS
 success_gate: US_C3_SHARED_PRICE_SOURCE_EXTREMA_JOINT_MATERIALITY_DECISION_READY
 predecessor_task_id: us-c3-frontier-rolling-cost-source-materiality-20261109
 predecessor_status: DECISION_READY_SOURCE_LIMITED
@@ -62,4 +75,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-原 C11 已原生受理固定 INPUT，前案 Writer 停止。本單依固定 DESIGN 執行共同價格偏差驗證。
+原 C11 完成共同價格偏差驗證並停止本單寫入。兩種成本、280 個固定情境均維持四組代理前緣。50 bps 下 A1 最小回撤優勢為 0.146 個百分點。同口徑獨立來源不足，C3 行情補洞依本單停止條件結束。004 由總管接回，2026 封存。

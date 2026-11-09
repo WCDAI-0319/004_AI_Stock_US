@@ -1,10 +1,10 @@
 # us-c3-shared-price-extrema-joint-materiality-20261109
 
 task_id: us-c3-shared-price-extrema-joint-materiality-20261109
-status: RUNNING
+status: DECISION_READY_SOURCE_LIMITED
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -29,7 +29,7 @@ predecessor_completion_sha: 83fbf3012d1ad63cd1beea1bc1f714f6542b3f20
 predecessor_task_blob_sha: c747f52f3cd77a7997e1548af6175016c04cb8c2
 research_budget_twd: 0
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-completion_sha: null
+completion_sha: 29dcb902d99b709d1b05199a19cc66902598596c
 success_gate: US_C3_SHARED_PRICE_SOURCE_EXTREMA_JOINT_MATERIALITY_DECISION_READY
 
 - **預計交付**：按原Roadmap C3直接驗已證A1/A0 50bps下僅0.235pp回撤差：對2021-12-27/2022-10-14共同峰谷、QQQ2021-11-19/2022-11-03及事前演算法找出的鄰近替代極值，以同ETF同日共同價差套用A0/A1/C0/QQQ真持股及可用現金/交易，實算共同誤差×回撤前緣翻轉的最低門檻、與既存QQQ Kibot未調價/合法發行人分配時點的可比獨立日差，交四臂年度NAV/CAGR/MDD/成本/曝險/反彈、50bps和25bps同口徑、新組合敏感度矩陣及已證翻轉/保留或來源限制的有界停止結論。不得把原單臂0.170%視為已知真正錯價、不能只交coverage、也不重跑已淘汰C1/C2策略。
@@ -62,3 +62,9 @@ native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
 native_receipt_item_id: fco_01a1bdcc-b578-7e71-9bbb-419b437496eb
 
 原 C11 已讀回宿主 inProgress，前回合 completed，固定發布及前案雜湊已核。觀測模型與 effort 為 UNKNOWN。
+
+## 終態驗收
+
+`DECISION_READY_SOURCE_LIMITED`，本單決策 `C3_JOINT_SOURCE_LIMITED_STOP`。四臂各 2,262 日，兩種成本共 280 個預先固定情境。A1 在 50 bps 下最小回撤優勢 0.146 個百分點，四組維持歷史代理前緣。QQQ 可做 61 組對齊診斷，五檔同口徑獨立開收盤／權息仍不足，四組正式鎖定均未通過。依本單停止條件結束 C3 行情補洞。原 C11 本單 Writer 已停止，004 由總管接回，2026 封存。
+
+研究 `29dcb902d99b709d1b05199a19cc66902598596c`。[GitHub CI 42543539956](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42543539956) SUCCESS，135 項本機測試通過，兩個雜湊種子的完整情境輸出一致。[報告](REPORT.md) blob `86ebae96a27b9f48803cb57e858469216fcba227`。[數值](METRICS.json)／[來源](SOURCES.json) 雜湊見 [STATE](../../CENTRAL/CODEX_JOB_STATE.md)。
