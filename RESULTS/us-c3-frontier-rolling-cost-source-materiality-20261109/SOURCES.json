@@ -1,0 +1,248 @@
+{
+  "accepted_input_blob": "3e4fe25df22b53fbc3b69af005127c00f6b4ea6e",
+  "basis_scope": "Issuer disclosures cross-check outcomes on in-range historical periods only. NAV is fund accounting with reinvested distributions; market-price total returns are labeled separately. Neither authenticates raw SIP opens, exact corporate-action posting or individual brokerage proceeds.",
+  "fee_stress": "Fixed hypothetical 50 bps per side plus 10 bps slippage, identical B_PHASE and original Section 31. Original B_PHASE eligibility and bank postings remain as modeled. No extra financing permission, no verified historical/personal rate.",
+  "holdout": "2026_SEALED",
+  "issuer_chart_readback": "SOXX and all three State Street SEC historical image URLs returned HTTP 403 on direct access. The same funds' accessible text prospectuses and issuer tables are recorded; no blocked URL retried.",
+  "issuer_returns": {
+    "QQQ": {
+      "calendar_returns": {
+        "2017": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "32.72"
+        },
+        "2018": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "-0.13"
+        },
+        "2019": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "39.12"
+        },
+        "2020": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "48.63"
+        },
+        "2021": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "27.25"
+        },
+        "2022": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "-32.51"
+        },
+        "2023": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "54.73"
+        },
+        "2024": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "25.58"
+        },
+        "2025": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "20.81"
+        }
+      },
+      "url": "https://www.invesco.com/content/dam/invesco/hk/en/pdf/factsheet/Invesco_QQQ_factsheet_EN.pdf"
+    },
+    "SOXX": {
+      "2017_2020_market_price_return": "UNKNOWN",
+      "calendar_returns": {
+        "2017": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312518234680/d679765d497k.htm",
+          "value_pct": "39.83"
+        },
+        "2018": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312519210513/d668968d497k.htm",
+          "value_pct": "-6.47"
+        },
+        "2019": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312520221008/d122888d497k.htm",
+          "value_pct": "62.38"
+        },
+        "2020": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1100663/000119312521231445/d105461d497k.htm",
+          "value_pct": "52.93"
+        },
+        "2021": {
+          "basis": "ISSUER_MARKET_PRICE_TOTAL_RETURN",
+          "value_pct": "44.10"
+        },
+        "2022": {
+          "basis": "ISSUER_MARKET_PRICE_TOTAL_RETURN",
+          "value_pct": "-35.09"
+        },
+        "2023": {
+          "basis": "ISSUER_MARKET_PRICE_TOTAL_RETURN",
+          "value_pct": "67.13"
+        },
+        "2024": {
+          "basis": "ISSUER_MARKET_PRICE_TOTAL_RETURN",
+          "value_pct": "12.92"
+        },
+        "2025": {
+          "basis": "ISSUER_MARKET_PRICE_TOTAL_RETURN",
+          "value_pct": "40.73"
+        }
+      },
+      "url": "https://www.ishares.com/us/products/239705/ishares-semiconductor-etf-soxx"
+    },
+    "XLI": {
+      "2021_2025_annualized_nav_return_pct": "13.55",
+      "calendar_returns": {
+        "2024": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312525012275/d854831d485bpos.htm",
+          "value_pct": "17.36"
+        },
+        "2025": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "19.31"
+        }
+      },
+      "unavailable_individual_annual_values": "SEC annual bar chart raw image direct request returned HTTP 403; adjacent text financial data remain readable.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526027312/d15107d485bpos.htm"
+    },
+    "XLK": {
+      "2021_2025_annualized_nav_return_pct": "18.11",
+      "calendar_returns": {
+        "2024": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312525012275/d854831d485bpos.htm",
+          "value_pct": "21.62"
+        },
+        "2025": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "24.60"
+        }
+      },
+      "unavailable_individual_annual_values": "SEC annual bar chart raw image direct request returned HTTP 403; adjacent text financial data remain readable.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526027312/d15107d485bpos.htm"
+    },
+    "XLU": {
+      "2021_2025_annualized_nav_return_pct": "9.64",
+      "calendar_returns": {
+        "2024": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312525012275/d854831d485bpos.htm",
+          "value_pct": "23.22"
+        },
+        "2025": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "value_pct": "16.01"
+        }
+      },
+      "unavailable_individual_annual_values": "SEC annual bar chart raw image direct request returned HTTP 403; adjacent text financial data remain readable.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526027312/d15107d485bpos.htm"
+    }
+  },
+  "preflight": {
+    "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "bank_calendar_sha256": {
+      "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+      "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+      "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+      "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+      "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+      "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+      "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+      "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    },
+    "c2_ledger_sha256": "1ecd2465d0e2bc268c09e8eff1fcd3a93f651e64696c4ad0ee500f9e3e972011",
+    "c2_metrics_sha256": "73c4af0cb72dcef6b986ae5570d703768524c2b13ce03af921c2ef60eda5d214",
+    "g_cap_path_sha256": "56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7",
+    "materiality": {
+      "c0_minus_qqq_terminal_log": "0.1236878821901034826083885485",
+      "c0_minus_qqq_terminal_usd": "71906.9092944",
+      "c0_terminal_haircut_to_tie": "0.1163443975031892069767204878",
+      "fixed_exposure_source_sensitivity": {
+        "2017_2020": {
+          "constant_qqq_log_error_per_year_to_erase": "0.1024183555370007728902402934",
+          "constant_soxx_log_error_per_year_to_erase": "-0.1029957728846975696137837447",
+          "equivalent_qqq_price_return_lift_per_year": "0.107846848656307337662235781",
+          "equivalent_soxx_price_return_haircut_per_year": "0.0978692131156893500891405805",
+          "exposure_years": {
+            "C0": {
+              "QQQ": "2.791247732205827961124116823",
+              "SOXX": "1.200902510130881397272360508"
+            },
+            "QQQ": {
+              "QQQ": "3.998920727359696140437189327",
+              "SOXX": "0"
+            }
+          }
+        },
+        "2021_2025": {
+          "constant_qqq_log_error_per_year_to_erase": "0.08199570803302292787296826874",
+          "constant_soxx_log_error_per_year_to_erase": "-0.08237509908177786363670223346",
+          "equivalent_qqq_price_return_lift_per_year": "0.085451151099055765073649561",
+          "equivalent_soxx_price_return_haircut_per_year": "0.0790735447663592251005648970",
+          "exposure_years": {
+            "C0": {
+              "QQQ": "3.490927141040175707346036131",
+              "SOXX": "1.501520284270764415755683676"
+            },
+            "QQQ": {
+              "QQQ": "4.999394903039248396677474142",
+              "SOXX": "0"
+            }
+          }
+        }
+      },
+      "mdd_frontier_thresholds": {
+        "A0_to_QQQ": {
+          "lower_return_arm_peak": "2021-12-27",
+          "lower_return_arm_trough": "2022-10-14",
+          "mdd_margin": "0.0423813274940064724661077866",
+          "minimum_symmetric_nav_error_one_arm": "0.03162610001793379128185429040",
+          "note": "Higher-return arm held fixed; the lower-return arm's original peak and trough are perturbed. Shared data errors may affect both.",
+          "symmetric_asset_mark_error_one_arm_fixed_holdings": {
+            "QQQ": "0.04519492752725020511302262723",
+            "XLI": "0.3187795052358318377070634777",
+            "XLK": "0.3081039367907041381969060922",
+            "XLU": "0.3264346340073488735081364026"
+          },
+          "trough_only_nav_haircut_one_arm": "0.0613131056249623832942848375"
+        },
+        "A1_to_A0": {
+          "lower_return_arm_peak": "2021-12-27",
+          "lower_return_arm_trough": "2022-10-14",
+          "mdd_margin": "0.0062806626884401956317723373",
+          "minimum_symmetric_nav_error_one_arm": "0.004522573659793913178193562132",
+          "note": "Higher-return arm held fixed; the lower-return arm's original peak and trough are perturbed. Shared data errors may affect both.",
+          "symmetric_asset_mark_error_one_arm_fixed_holdings": {
+            "QQQ": "0.007419794235664123258404416024",
+            "XLI": "0.05283782760752416218784934369",
+            "XLK": "0.05037904824776279063705094393",
+            "XLU": "0.05349685620982994060663833923"
+          },
+          "trough_only_nav_haircut_one_arm": "0.0090044241481139539427620176"
+        },
+        "QQQ_to_C0": {
+          "lower_return_arm_peak": "2021-11-19",
+          "lower_return_arm_trough": "2022-11-03",
+          "mdd_margin": "0.0327920724832734538550036469",
+          "minimum_symmetric_nav_error_one_arm": "0.02592461550947488915383246960",
+          "note": "Higher-return arm held fixed; the lower-return arm's original peak and trough are perturbed. Shared data errors may affect both.",
+          "symmetric_asset_mark_error_one_arm_fixed_holdings": {
+            "QQQ": "0.02592845827136548893139496449"
+          },
+          "trough_only_nav_haircut_one_arm": "0.0505390261965801586096261347"
+        }
+      },
+      "qqq_terminal_lift_to_tie": "0.131662603818108091801964650"
+    },
+    "qual_decision": "NON_MATERIAL_NO_REPAIR",
+    "soxx_series_sha256": "c4764ae7ec02ba5a6eba803f55c5c72b49308e7fee73c31feab4f8eb8463522b"
+  },
+  "preregistered_design_blob": "be54891f6b0bb9dab9ed57271ee0ec0bd4763f2b",
+  "prior_report_blob": "a3d0701e7891826501991c683070da84dacee2c2",
+  "prior_sources": "../us-c2-soxx-g-frontier-interaction-20261109/SOURCES.json",
+  "publication_commit": "24ebc4336ddcdbe332e255c5861fc006a64bfe98"
+}
