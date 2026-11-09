@@ -1,10 +1,15 @@
 # us-c2-soxx-g-frontier-interaction-20261109
 
 task_id: us-c2-soxx-g-frontier-interaction-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd9c-e6cd-72e2-bc12-34ea966b23f2
+native_started_utc: 2026-11-09T00:02:19.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+accepted_input_blob_sha: 7fa481f421ef802cce17d87727bd20e15cfee94e
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -51,3 +56,7 @@ success_gate: US_C2_SOXX_G_FRONTIER_INTERACTION_DECISION_READY
 
 ## 原生受理與交易限制
 原唯一Writer及帳戶計算者 C_AIStock_11，原 native thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`。GitHub發布≠原生開始；由使用者於原C11 `do job`，C11核 HEAD、INPUT/STATE/TASK/DESIGN blob、前Writer停止/接受模型身份，按宿主原生回執更新RUNNING再計算；不得新開或雙寫Agent，唯讀輔助最多2位確實可驗且有隔離範圍者。零預算、2016暖機、2017–2025研究、2026封存，USD100000已交割現金全額複利、正常70/30、不實單/不放空/不借貸/不槓桿/不付費，G/I/M唯一投資判斷、Allocation/Trading只是配置與成交核帳，正式SIP/富邦個人實際費率權益未知不可承認為正式Alpha/Champion/FREEZE/LIVE。
+
+## 原生受理回執
+
+宿主讀回原 C_AIStock_11 的本回合 inProgress。發布版本、固定 INPUT／STATE／TASK／DESIGN 及前案停止已核。發布文字保留為歷史，實際模型與 effort 為 UNKNOWN。

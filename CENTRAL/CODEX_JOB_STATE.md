@@ -1,18 +1,22 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c2-soxx-g-frontier-interaction-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 7fa481f421ef802cce17d87727bd20e15cfee94e
-accepted_input_blob_sha: null
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bd9c-e6cd-72e2-bc12-34ea966b23f2
+native_started_utc: 2026-11-09T00:02:19.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+accepted_input_blob_sha: 7fa481f421ef802cce17d87727bd20e15cfee94e
 task_path: RESULTS/us-c2-soxx-g-frontier-interaction-20261109/TASK.md
 design_path: RESULTS/us-c2-soxx-g-frontier-interaction-20261109/DESIGN.md
 design_blob_sha: a95f092c935e31c3251fef29ec68f55a658215f0
@@ -57,4 +61,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-本次只GitHub派工尚未原生受理、未研究；使用者授權沿原v3.0現有C2階段做SOXX事後前緣與原G凍結信號之交互，而非新C1小變體。前案 f4d7c97 已完成，原C11 Writer停止，CI 42536794198 success，原研究C 22.43%/-38.39%保留高集中對照。新DESIGN與派工同時封存。完成本單僅停本TASK writer，004保持 ACTIVE_C1_COORDINATOR_CONTROLLED，總管在下階段讀回後才決定正式研究狀態/下一張，不自動發布任何新單。
+原 C11 已原生受理 C2 工作包。本工單單一 Writer，2017–2025，2026 封存。
