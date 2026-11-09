@@ -6,9 +6,9 @@ branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -32,15 +32,17 @@ design_blob_sha: 1891462ee823e13164e46ccc8096bf9cd1b55c49
 roadmap_alignment_publisher_review: PASS_C1_MATCHED_SECTOR_AND_STOCK_CANDIDATES
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
-status: PUBLISHED_NOT_ADMITTED
-writer: null
+status: STOPPED_INCOMPLETE
+writer: C_AIStock_11
 writer_stopped: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 0167c4178bcaed42f80cad55e8a897383c704f9d
-accepted_input_blob_sha: null
-native_thread_id: null
-native_turn_id: null
-reuse_decision: BLOCKED_NATIVE_C11_HOST_NOT_VERIFIED
+accepted_input_blob_sha: 0167c4178bcaed42f80cad55e8a897383c704f9d
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1c089-d53c-7e01-bba8-3ae8f4335ac2
+native_started_utc: 2026-11-09T13:40:20Z
+native_receipt_item_id: 01a1c089-d567-7033-a279-72e621b8b8e2
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_window: 2017-2025
 warmup: 2016
@@ -49,4 +51,4 @@ research_executed: false
 ci: NOT_RUN
 completion_sha: null
 
-新單待原 C11 受理。前案 Writer 已由 GitHub 終態確認停止，原 C11 宿主現況與本單接手均待真實回執。2026 保持封存。
+原 C11 收到使用者 DO job 並原生受理。已核既有個股候選資料缺口，尚未固定研究規則或執行新回測。本回合停止，工單未完成。2026 保持封存。

@@ -6,9 +6,9 @@ branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -32,9 +32,9 @@ design_blob_sha: 1891462ee823e13164e46ccc8096bf9cd1b55c49
 roadmap_alignment_publisher_review: PASS_C1_MATCHED_SECTOR_AND_STOCK_CANDIDATES
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
-status: PUBLISHED_NOT_ADMITTED
+status: STOPPED_INCOMPLETE
 writer_stopped: true
-reuse_decision: BLOCKED_NATIVE_C11_HOST_NOT_VERIFIED
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
 
 - **預計交付**：同帳本 SMH／SOXX 權重與 G 配對、固定類股／跨類股輪動 × ETF／強勢個股主矩陣與留現金對照。交逐年與全期績效、實際個股成交、風險與曝險歸因、資料限制、保留／淘汰及可重現證據。
 - **Roadmap 對應**：v3.0 C1 同帳戶候選實證。直接回答舊防禦避跌卻錯過反彈的結果能否靠移轉類股改善，以及個股選擇能否在同類股預算上提供增量。
@@ -48,3 +48,17 @@ Roadmap alignment PASS。既有 G 下行波動結果保留 17.73%／−30.11% �
 1. 只讀 004 既有研究、共同美股帳務、合法歷史資料與前案來源。確認 HEAD、INPUT blob、DESIGN、TASK／STATE 身分，記真實受理。
 2. 可寫本任務目錄、直接必要的 004 研究程式與測試、來源 manifest 及依流程維護本任務 STATE／STATUS。INPUT 固定。原始資料、持倉與大宗帳本留本機，其他 Repo 不在本單範圍。
 3. 依 [DESIGN](DESIGN.md) 固定候選和門檻後，以同成本交配置組和類股×個股組的實測。個股資料若不足，完成 ETF 獨立配對，個股結論清楚標示可比較期間與缺口。交實際個股成交、策略歸因、來源、核帳、可重現命令、測試與 CI／成果 SHA。終態同步登記，Writer 停止。
+
+## 原生受理
+
+accepted_input_blob_sha: 0167c4178bcaed42f80cad55e8a897383c704f9d
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1c089-d53c-7e01-bba8-3ae8f4335ac2
+native_started_utc: 2026-11-09T13:40:20Z
+native_receipt_item_id: 01a1c089-d567-7033-a279-72e621b8b8e2
+
+使用者在原 C11 下達 DO job。前回合已完成，固定 INPUT、STATE、TASK、DESIGN 及遠端 HEAD 已核。實際模型與 effort 為 UNKNOWN。
+
+## 未完成紀錄
+
+已核前案個股候選財報與退出資料限制。固定新候選規則、ETF／個股矩陣、研究結果與 CI 均尚未完成，本回合 Writer 停止。
