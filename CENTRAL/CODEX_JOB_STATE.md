@@ -1,13 +1,13 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c2-soxx-g-frontier-interaction-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
@@ -28,9 +28,21 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-completion_sha: null
-ci: NOT_RUN
-research_executed: false
+completion_sha: 0779bd93224b4386e9a90c885729b90fdc84c0cf
+ci: SUCCESS
+research_executed: true
+decision_gate: C2_GxSOXX_INTERACTION_REJECT
+c0_frontier_status: RETAIN_RETROSPECTIVE_RISK_COMPARATOR
+qual_mark_audit: NON_MATERIAL_NO_REPAIR
+research_evidence_class: EXPLORATORY_PROXY_AND_RETROSPECTIVE_CONDITIONAL
+report_blob_sha: a3d0701e7891826501991c683070da84dacee2c2
+metrics_blob_sha: 6babc9e94b63c44c220bbf0a595ececd5529fc91
+sources_blob_sha: 0e8e32d2db20d97fd8c2e3529686af0c6d7e27a3
+metrics_sha256: 73c4af0cb72dcef6b986ae5570d703768524c2b13ce03af921c2ef60eda5d214
+local_ledger_sha256: 1ecd2465d0e2bc268c09e8eff1fcd3a93f651e64696c4ad0ee500f9e3e972011
+ci_head_sha: 0779bd93224b4386e9a90c885729b90fdc84c0cf
+ci_run_id: 42538551087
+local_tests: 129_PASS
 success_gate: US_C2_SOXX_G_FRONTIER_INTERACTION_DECISION_READY
 predecessor_task_id: us-c1-quality-semiconductor-riskbudget-batch-20261109
 predecessor_status: DECISION_READY_NEGATIVE
@@ -61,4 +73,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-原 C11 已原生受理 C2 工作包。本工單單一 Writer，2017–2025，2026 封存。
+固定 2×2 各 2,262 日，三個新 C1 成本情境，15 組封存對照逐日相符。C1 淨年化 20.48%、最大回撤 −37.45%，三種滑價均被 QQQ 長抱支配。主交互 −1.191 個對數財富百分點。C0 高風險前緣照證據保留。QUAL 三日估值不影響前案年末 NAV、最大回撤與前緣判定。正式 SIP 與實際券商入帳仍待核。C11 本工單 Writer 停止，004 由總管接續。2026 封存。

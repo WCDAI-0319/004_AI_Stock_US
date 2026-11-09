@@ -1,7 +1,7 @@
 # us-c2-soxx-g-frontier-interaction-20261109
 
 task_id: us-c2-soxx-g-frontier-interaction-20261109
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -9,7 +9,7 @@ native_turn_id: 01a1bd9c-e6cd-72e2-bc12-34ea966b23f2
 native_started_utc: 2026-11-09T00:02:19.000Z
 native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
 accepted_input_blob_sha: 7fa481f421ef802cce17d87727bd20e15cfee94e
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
@@ -34,7 +34,7 @@ predecessor_completion_sha: 050317e55e4e7d0e66e420c34e64e2ed4be219ed
 predecessor_task_blob_sha: b888f4ea2de3174cdf9d16dd5ea3bd64b37577b0
 research_budget_twd: 0
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-completion_sha: null
+completion_sha: 0779bd93224b4386e9a90c885729b90fdc84c0cf
 success_gate: US_C2_SOXX_G_FRONTIER_INTERACTION_DECISION_READY
 
 - **預計交付**：本單直接對原Roadmap C2交互與復原做新的2017–2025 USD100000同本帳2×2：A0=70%QQQ+XLK/XLI/XLU各10%長抱、A1=A0+既有凍結G、C0=70%QQQ+30%SOXX長抱、C1=C0+相同凍結G。交每年NAV、CAGR/MDD/回復、成本、曝險/現金/集中、重大2020/2022/2025跌—反彈與差中之差交互、QQQ/SPY參考及風險—報酬Pareto，並在同單以已核無下單的QUAL三日估值缺口作材料性判斷。就C1交互保留、淘汰或來源不足作可核新決策，不能只寫Roadmap/coverage/舊C1結論。
@@ -60,3 +60,22 @@ success_gate: US_C2_SOXX_G_FRONTIER_INTERACTION_DECISION_READY
 ## 原生受理回執
 
 宿主讀回原 C_AIStock_11 的本回合 inProgress。發布版本、固定 INPUT／STATE／TASK／DESIGN 及前案停止已核。發布文字保留為歷史，實際模型與 effort 為 UNKNOWN。
+
+## 結案與驗收
+
+ci: SUCCESS
+research_executed: true
+decision_gate: C2_GxSOXX_INTERACTION_REJECT
+c0_frontier_status: RETAIN_RETROSPECTIVE_RISK_COMPARATOR
+qual_mark_audit: NON_MATERIAL_NO_REPAIR
+research_evidence_class: EXPLORATORY_PROXY_AND_RETROSPECTIVE_CONDITIONAL
+report_blob_sha: a3d0701e7891826501991c683070da84dacee2c2
+metrics_blob_sha: 6babc9e94b63c44c220bbf0a595ececd5529fc91
+sources_blob_sha: 0e8e32d2db20d97fd8c2e3529686af0c6d7e27a3
+metrics_sha256: 73c4af0cb72dcef6b986ae5570d703768524c2b13ce03af921c2ef60eda5d214
+local_ledger_sha256: 1ecd2465d0e2bc268c09e8eff1fcd3a93f651e64696c4ad0ee500f9e3e972011
+ci_head_sha: 0779bd93224b4386e9a90c885729b90fdc84c0cf
+ci_run_id: 42538551087
+local_tests: 129_PASS
+
+固定 2×2 各 2,262 日，三個新 C1 成本情境，15 組封存對照逐日相符。C1 淨年化 20.48%、最大回撤 −37.45%，三種滑價均被 QQQ 長抱支配。主交互 −1.191 個對數財富百分點。C0 高風險前緣照證據保留。QUAL 三日估值不影響前案年末 NAV、最大回撤與前緣判定。正式 SIP 與實際券商入帳仍待核。C11 本工單 Writer 停止，004 由總管接續。2026 封存。

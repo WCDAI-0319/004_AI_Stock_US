@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** 原 Roadmap C2 SOXX×G 交互工單已結案。18 組各 2,262 日。C1 年化 20.48%、回撤 −37.45%，三種滑價均被 QQQ 長抱支配。淘汰本次交互，C0 22.43%／−38.39% 保留歷史高風險前緣。QUAL 三日估值無需補洞。原 C11 本單 Writer 停止，004 由總管接續，2026 封存。 [報告](../RESULTS/us-c2-soxx-g-frontier-interaction-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-09｜**C1_ACTIVE_COORDINATOR_CONTINUATION。** 品質／半導體／固定風險預算批次已結案。27 組各 2,262 日，SOXX 衛星組年化 22.43%、回撤 −38.39%，保留作事後高風險對照。三機制與 E/F 均不晉級。QQQ 20.76% 與原 70/30 19.29% 仍為已核對照。C11 本單 Writer 停止，004 由總管接續，2026 封存。 [報告](../RESULTS/us-c1-quality-semiconductor-riskbudget-batch-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-09｜**C1_ACTIVE_COORDINATOR_CONTINUATION。** G 防禦停泊工單已結案。18 組各 2,262 日，零息現金年化 17.54%，BIL／SHY 17.40%／17.41%。兩者扣費後均落後現金，三種滑價都不保留。C11 本單 Writer 停止，004 由總管接續，2026 封存。 [報告](../RESULTS/us-c1-g-defensive-parking-carry-matched-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
