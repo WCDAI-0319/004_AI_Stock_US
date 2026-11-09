@@ -32,8 +32,8 @@ design_blob_sha: 1891462ee823e13164e46ccc8096bf9cd1b55c49
 roadmap_alignment_publisher_review: PASS_C1_MATCHED_SECTOR_AND_STOCK_CANDIDATES
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
-status: STOPPED_INCOMPLETE
-writer_stopped: true
+status: RUNNING
+writer_stopped: false
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
 
 - **預計交付**：同帳本 SMH／SOXX 權重與 G 配對、固定類股／跨類股輪動 × ETF／強勢個股主矩陣與留現金對照。交逐年與全期績效、實際個股成交、風險與曝險歸因、資料限制、保留／淘汰及可重現證據。
@@ -62,3 +62,9 @@ native_receipt_item_id: 01a1c089-d567-7033-a279-72e621b8b8e2
 ## 未完成紀錄
 
 已核前案個股候選財報與退出資料限制。固定新候選規則、ETF／個股矩陣、研究結果與 CI 均尚未完成，本回合 Writer 停止。
+
+原 C11 依使用者 DO JOB 接續同一 INPUT，前回合未完成歷史保留。
+
+resume_turn_id: 01a1c08c-f94d-76a1-a1c9-0195a236b8d0
+resume_started_utc: 2026-11-09T13:43:46Z
+resume_receipt_item_id: 01a1c08c-f978-7060-97a4-f350d00e5c65
