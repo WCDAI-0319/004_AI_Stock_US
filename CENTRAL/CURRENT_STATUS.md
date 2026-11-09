@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C3 滾動、成本與來源材料性工單已結案。四組各 2,262 日，固定 50 bps 佣金壓力下均保留在歷史代理風險報酬前緣。A1 對 A0 的最大回撤優勢縮至 0.235 個百分點。四組正式鎖定均受來源限制，材料性核對判定 NO_REPAIR。原 C11 本單 Writer 已停止，004 由總管接回，2026 封存。 [報告](../RESULTS/us-c3-frontier-rolling-cost-source-materiality-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** 原 Roadmap C2 SOXX×G 交互工單已結案。18 組各 2,262 日。C1 年化 20.48%、回撤 −37.45%，三種滑價均被 QQQ 長抱支配。淘汰本次交互，C0 22.43%／−38.39% 保留歷史高風險前緣。QUAL 三日估值無需補洞。原 C11 本單 Writer 停止，004 由總管接續，2026 封存。 [報告](../RESULTS/us-c2-soxx-g-frontier-interaction-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-09｜**C1_ACTIVE_COORDINATOR_CONTINUATION。** 品質／半導體／固定風險預算批次已結案。27 組各 2,262 日，SOXX 衛星組年化 22.43%、回撤 −38.39%，保留作事後高風險對照。三機制與 E/F 均不晉級。QQQ 20.76% 與原 70/30 19.29% 仍為已核對照。C11 本單 Writer 停止，004 由總管接續，2026 封存。 [報告](../RESULTS/us-c1-quality-semiconductor-riskbudget-batch-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。

@@ -1,7 +1,7 @@
 # us-c3-frontier-rolling-cost-source-materiality-20261109
 
 task_id: us-c3-frontier-rolling-cost-source-materiality-20261109
-status: RUNNING
+status: DECISION_READY_SOURCE_LIMITED
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
@@ -9,7 +9,7 @@ native_turn_id: 01a1bdb0-b6dd-7bd3-a341-9647c970b071
 native_started_utc: 2026-11-09T00:23:57.000Z
 native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
 accepted_input_blob_sha: 3e4fe25df22b53fbc3b69af005127c00f6b4ea6e
-writer_stopped: false
+writer_stopped: true
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -34,7 +34,7 @@ predecessor_completion_sha: 0779bd93224b4386e9a90c885729b90fdc84c0cf
 predecessor_task_blob_sha: bbe98c15ad8cae4c16e58c6b54d708095c15b663
 research_budget_twd: 0
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-completion_sha: null
+completion_sha: 83fbf3012d1ad63cd1beea1bc1f714f6542b3f20
 success_gate: US_C3_FRONTIER_ROLLING_COST_SOURCE_MATERIALITY_DECISION_READY
 
 - **預計交付**：本張按原Roadmap C3直接交2017–2025 USD100000連續帳戶四個現有風險報酬前緣A0/A1/C0/QQQ的固定252/504/756交易日rolling勝負/區間MDD/回復、年度NAV/CAGR/MDD、固定保守50bps/side佣金＋10bps滑價新增帳本與舊0/10/25bps滑價成本交叉檢查、2017–2020及2021–2025行情/公司行動/配息來源差異之經濟翻轉門檻、最大回撤和重大反彈、風險報酬Pareto及各候選穩健保留／不穩健／未能正式鎖定的決策。僅資料缺口能翻轉前緣才補，不重跑既淘汰G/I/M或C1/C2矩陣，不自動採納/Freeze/開2026。
@@ -60,3 +60,9 @@ success_gate: US_C3_FRONTIER_ROLLING_COST_SOURCE_MATERIALITY_DECISION_READY
 ## 原生受理回執
 
 宿主讀回原 C_AIStock_11 本回合 inProgress。已核發布、固定 INPUT／STATE／TASK／DESIGN 及前案 Writer 停止。發布文字保留為歷史，實際模型與 effort 為 UNKNOWN。
+
+## 終態驗收
+
+DECISION_READY_SOURCE_LIMITED。原 C11 本單 Writer 已停止。2017–2025 四組各 2,262 日，已完成固定 252／504／756 日滾動驗證、原滑價讀回、固定 50 bps 佣金壓力、45 筆年度發行人總報酬核對與翻轉門檻。A0、A1、C0、QQQ 均為 `C3_FRONTIER_ROBUST_PROXY_ONLY`，正式鎖定判定均為 `C3_SOURCE_LIMITED_NOT_LOCKABLE`。本單來源判定 `NO_REPAIR`。
+
+研究 SHA `83fbf3012d1ad63cd1beea1bc1f714f6542b3f20`。[GitHub CI 42541216595](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42541216595) SUCCESS，132 項本機測試通過。[報告](REPORT.md) blob `44b1d8f5260ac99acbab5e9e0434eba56ece3f8a`。[數值](METRICS.json) 與 [來源](SOURCES.json) 雜湊見 [STATE](../../CENTRAL/CODEX_JOB_STATE.md)。004 由總管接回，2026 封存。
