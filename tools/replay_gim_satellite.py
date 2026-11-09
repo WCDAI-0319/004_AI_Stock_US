@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 from statistics import covariance, variance
 
-from CODE.cash_ledger import CashLedger, public_fee, section31_rate, settlement_date
+from CODE.cash_ledger import PUBLIC_COMMISSION_BPS, CashLedger, public_fee, section31_rate, settlement_date
 from CODE.gim_satellite_inputs import HISTORY, SECTORS, cohort, financial_records, select_financial, top_quality
 from tools.evaluate_watchlist_timing import CAPITAL, LOCAL, build_panel, load_prices
 from tools.replay_gim_events import digest, rebalance
@@ -123,6 +123,7 @@ def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate, *, 
            weight_builder=None, cap_allocator=None, weight_schedule=None):
     weights_for = target_weights if weight_builder is None else weight_builder
     book = CashLedger(CAPITAL, sessions) if execution is None else execution.book
+    commission_bps = getattr(execution, "commission_bps", PUBLIC_COMMISSION_BPS)
     fees = [ZERO, ZERO]
     commission, sec = ZERO, ZERO
     fills_count = pending_buy = 0
@@ -176,7 +177,9 @@ def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate, *, 
                 s, q = item["ticker"], item["units"]
                 slip = D(bps) / 10000
                 price = item.get("price", open_marks[s] * (ONE + slip if q > 0 else ONE - slip))
-                c, x = public_fee(abs(q) * price, q < 0, section31_rate(due) if q < 0 else ZERO)
+                c, x = public_fee(
+                    abs(q) * price, q < 0, section31_rate(due) if q < 0 else ZERO,
+                    commission_bps=commission_bps)
                 if c + x != item["fee"]:
                     raise ValueError("fill fee mismatch")
                 commission += c

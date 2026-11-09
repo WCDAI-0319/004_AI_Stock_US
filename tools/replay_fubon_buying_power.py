@@ -9,7 +9,7 @@ from decimal import Decimal as D
 import json
 from pathlib import Path
 
-from CODE.cash_ledger import FIRST, LAST, public_fee, section31_rate, settlement_date
+from CODE.cash_ledger import FIRST, LAST, PUBLIC_COMMISSION_BPS, public_fee, section31_rate, settlement_date
 from CODE.fubon_buying_power import FubonLedger, T1
 from CODE.gim_satellite_inputs import HISTORY, cohort, financial_records
 from tools.evaluate_watchlist_timing import CAPITAL, LOCAL, build_panel, load_prices
@@ -48,23 +48,25 @@ def bank_calendar(local):
     return tuple(sorted(days))
 
 
-def affordable(cash, price):
-    return int(max(ZERO, cash - D(".01")) / (price * D("1.0025")))
+def affordable(cash, price, commission_bps=PUBLIC_COMMISSION_BPS):
+    multiplier = ONE + D(commission_bps) / 10000
+    return int(max(ZERO, cash - D(".01")) / (price * multiplier))
 
 
-def proportional_quantities(wanted, prices, cash):
-    full = sum((qty * prices[s] * D("1.0025") for s, qty in wanted.items()), ZERO)
+def proportional_quantities(wanted, prices, cash, commission_bps=PUBLIC_COMMISSION_BPS):
+    multiplier = ONE + D(commission_bps) / 10000
+    full = sum((qty * prices[s] * multiplier for s, qty in wanted.items()), ZERO)
     fraction = min(ONE, max(ZERO, cash - D(".01") * len(wanted)) / full)
     quotas = {s: wanted[s] * fraction for s in wanted}
     filled = {s: int(qty) for s, qty in quotas.items()}
-    remaining = cash - sum((q * prices[s] + public_fee(q * prices[s], False, ZERO)[0]
+    remaining = cash - sum((q * prices[s] + public_fee(q * prices[s], False, ZERO, commission_bps=commission_bps)[0]
                             for s, q in filled.items() if q), ZERO)
     for s in sorted(wanted, key=lambda s: (-(quotas[s] - filled[s]), s)):
         q, price = filled[s], prices[s]
         if q == wanted[s]:
             continue
-        prior_fee = public_fee(q * price, False, ZERO)[0] if q else ZERO
-        cost = price + public_fee((q + 1) * price, False, ZERO)[0] - prior_fee
+        prior_fee = public_fee(q * price, False, ZERO, commission_bps=commission_bps)[0] if q else ZERO
+        cost = price + public_fee((q + 1) * price, False, ZERO, commission_bps=commission_bps)[0] - prior_fee
         if cost <= remaining:
             remaining -= cost
             filled[s] += 1
@@ -72,11 +74,13 @@ def proportional_quantities(wanted, prices, cash):
 
 
 class BrokerExecution:
-    def __init__(self, sessions, bank, mode, *, settled_only_asset=None):
+    def __init__(self, sessions, bank, mode, *, settled_only_asset=None,
+                 commission_bps=PUBLIC_COMMISSION_BPS):
         start, recycle, self.dynamic, same_day, self.extra = MODES[mode]
         if settled_only_asset is not None and self.dynamic:
             raise ValueError("Settled-only parking needs equity-first execution")
         self.settled_only_asset = settled_only_asset
+        self.commission_bps = commission_bps
         self.book = FubonLedger(CAPITAL, sessions, bank, from_day=start, recycle=recycle, same_day=same_day)
         self.pending_priority = False
         self.priority_batches = []
@@ -92,7 +96,9 @@ class BrokerExecution:
         fills, skipped = [], {}
 
         def fill(s, qty, price):
-            commission, regulatory = public_fee(abs(qty) * price, qty < 0, section31_rate(due) if qty < 0 else ZERO)
+            commission, regulatory = public_fee(
+                abs(qty) * price, qty < 0, section31_rate(due) if qty < 0 else ZERO,
+                commission_bps=self.commission_bps)
             fee = commission + regulatory
             settled_only = s == self.settled_only_asset
             book.trade(s, qty, price, fee, fill_id=f"{book.day}-{s}", long_order=settled_only,
@@ -110,15 +116,17 @@ class BrokerExecution:
         skipped.update({s: "ADDITION_BLOCKED" for s in sorted(blocked) if wanted[s] > 0})
         prices = {s: marks[s] * (ONE + buy_slip) for s in demand}
         use_priority = phase and self.dynamic and (priority or (retry and self.pending_priority))
-        full_cost = sum((qty * prices[s] + public_fee(qty * prices[s], False, ZERO)[0]
+        full_cost = sum((qty * prices[s] + public_fee(qty * prices[s], False, ZERO,
+                                                    commission_bps=self.commission_bps)[0]
                          for s, qty in demand.items()), ZERO)
         allocation = None
         if use_priority and demand and full_cost > book.available:
-            allocation = proportional_quantities(demand, prices, book.available)
+            allocation = proportional_quantities(demand, prices, book.available, self.commission_bps)
             self.priority_batches.append(dict(day=book.day, cash=book.available, demand=demand, allocation=allocation))
         for s, qty in demand.items():
             available = book.funds_available(long_order=s == self.settled_only_asset)
-            amount = min(qty, affordable(available, prices[s])) if allocation is None else allocation[s]
+            amount = (min(qty, affordable(available, prices[s], self.commission_bps))
+                      if allocation is None else allocation[s])
             if amount < qty:
                 self.shortages.append(dict(day=book.day, symbol=s, wanted=qty, filled=amount,
                                            bank_available=book.bank_available, available=book.available))

@@ -3,7 +3,7 @@
   "basis_scope": "Issuer disclosures cross-check outcomes on in-range historical periods only. NAV is fund accounting with reinvested distributions; market-price total returns are labeled separately. Neither authenticates raw SIP opens, exact corporate-action posting or individual brokerage proceeds.",
   "fee_stress": "Fixed hypothetical 50 bps per side plus 10 bps slippage, identical B_PHASE and original Section 31. Original B_PHASE eligibility and bank postings remain as modeled. No extra financing permission, no verified historical/personal rate.",
   "holdout": "2026_SEALED",
-  "issuer_chart_readback": "SOXX and all three State Street SEC historical image URLs returned HTTP 403 on direct access. The same funds' accessible text prospectuses and issuer tables are recorded; no blocked URL retried.",
+  "issuer_chart_readback": "SOXX and all three State Street SEC historical image URLs returned HTTP 403 on direct access. The same funds' accessible text prospectuses and issuer tables are recorded; no blocked URL retried. Earlier sector years were subsequently verified in official SEC text/XBRL filings; all 45 annual rows now have identified disclosure basis. The SOXX early market-price series remains unknown and the before-tax NAV disclosure is separately labeled.",
   "issuer_returns": {
     "QQQ": {
       "calendar_returns": {
@@ -95,6 +95,41 @@
     "XLI": {
       "2021_2025_annualized_nav_return_pct": "13.55",
       "calendar_returns": {
+        "2017": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R8.htm",
+          "value_pct": "23.84"
+        },
+        "2018": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R8.htm",
+          "value_pct": "-13.10"
+        },
+        "2019": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R8.htm",
+          "value_pct": "29.12"
+        },
+        "2020": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R8.htm",
+          "value_pct": "10.83"
+        },
+        "2021": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R8.htm",
+          "value_pct": "20.93"
+        },
+        "2022": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312523016290/d435817d485bpos.htm",
+          "value_pct": "-5.54"
+        },
+        "2023": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312524016779/d89797d485bpos.htm",
+          "value_pct": "18.05"
+        },
         "2024": {
           "basis": "ISSUER_NAV_TOTAL_RETURN",
           "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312525012275/d854831d485bpos.htm",
@@ -105,12 +140,46 @@
           "value_pct": "19.31"
         }
       },
-      "unavailable_individual_annual_values": "SEC annual bar chart raw image direct request returned HTTP 403; adjacent text financial data remain readable.",
       "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526027312/d15107d485bpos.htm"
     },
     "XLK": {
       "2021_2025_annualized_nav_return_pct": "18.11",
       "calendar_returns": {
+        "2017": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R11.htm",
+          "value_pct": "34.28"
+        },
+        "2018": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R11.htm",
+          "value_pct": "-1.57"
+        },
+        "2019": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R11.htm",
+          "value_pct": "49.97"
+        },
+        "2020": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R11.htm",
+          "value_pct": "43.57"
+        },
+        "2021": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R11.htm",
+          "value_pct": "34.53"
+        },
+        "2022": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312523016290/d435817d485bpos.htm",
+          "value_pct": "-27.71"
+        },
+        "2023": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312524016779/d89797d485bpos.htm",
+          "value_pct": "55.98"
+        },
         "2024": {
           "basis": "ISSUER_NAV_TOTAL_RETURN",
           "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312525012275/d854831d485bpos.htm",
@@ -121,12 +190,46 @@
           "value_pct": "24.60"
         }
       },
-      "unavailable_individual_annual_values": "SEC annual bar chart raw image direct request returned HTTP 403; adjacent text financial data remain readable.",
       "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526027312/d15107d485bpos.htm"
     },
     "XLU": {
       "2021_2025_annualized_nav_return_pct": "9.64",
       "calendar_returns": {
+        "2017": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R12.htm",
+          "value_pct": "12.02"
+        },
+        "2018": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R12.htm",
+          "value_pct": "4.03"
+        },
+        "2019": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R12.htm",
+          "value_pct": "26.08"
+        },
+        "2020": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R12.htm",
+          "value_pct": "0.35"
+        },
+        "2021": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312522019531/R12.htm",
+          "value_pct": "17.58"
+        },
+        "2022": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312523016290/d435817d485bpos.htm",
+          "value_pct": "1.44"
+        },
+        "2023": {
+          "basis": "ISSUER_NAV_TOTAL_RETURN",
+          "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312524016779/d89797d485bpos.htm",
+          "value_pct": "-7.07"
+        },
         "2024": {
           "basis": "ISSUER_NAV_TOTAL_RETURN",
           "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312525012275/d854831d485bpos.htm",
@@ -137,10 +240,13 @@
           "value_pct": "16.01"
         }
       },
-      "unavailable_individual_annual_values": "SEC annual bar chart raw image direct request returned HTTP 403; adjacent text financial data remain readable.",
       "url": "https://www.sec.gov/Archives/edgar/data/1064641/000119312526027312/d15107d485bpos.htm"
     }
   },
+  "local_ledgers_sha256": "b6ee4c477c756c3a0d3096fd92d5417749f6c9f397c45f3c3a2964787a77d787",
+  "local_rolling_sha256": "743dd16eb1e0d6fed26d7f54c6a530bcc73b09a4b9f62cff8c5e0abf6439620e",
+  "metrics_sha256": "4136312af0f22f9910ec9b5f38049d494c8e19a8faf97653d4224e6ae7c18dc4",
+  "pre_outcomes_receipt_commit": "28cfb58",
   "preflight": {
     "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
     "bank_calendar_sha256": {
@@ -244,5 +350,9 @@
   "preregistered_design_blob": "be54891f6b0bb9dab9ed57271ee0ec0bd4763f2b",
   "prior_report_blob": "a3d0701e7891826501991c683070da84dacee2c2",
   "prior_sources": "../us-c2-soxx-g-frontier-interaction-20261109/SOURCES.json",
-  "publication_commit": "24ebc4336ddcdbe332e255c5861fc006a64bfe98"
+  "publication_commit": "24ebc4336ddcdbe332e255c5861fc006a64bfe98",
+  "replay_seeds": [
+    17,
+    71
+  ]
 }

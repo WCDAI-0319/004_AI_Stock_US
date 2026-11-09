@@ -9,6 +9,7 @@ from pathlib import Path
 
 ZERO = Decimal(0)
 CENT = Decimal("0.01")
+PUBLIC_COMMISSION_BPS = 25
 FIRST = date(2017, 1, 1)
 LAST = date(2025, 12, 31)
 SECTION31 = Path(__file__).resolve().parents[1] / "DATA" / "SEC_SECTION31_2017_2025.csv"
@@ -35,11 +36,12 @@ def _amount(value, *, positive=False):
     return value
 
 
-def public_fee(notional, sale, sell_rate_per_million):
-    """Current Fubon ordinary online terms under an explicit sell-rate scenario."""
+def public_fee(notional, sale, sell_rate_per_million, *, commission_bps=PUBLIC_COMMISSION_BPS):
+    """Commission scenario plus the independently specified sell-side fee."""
     _amount(notional, positive=True)
     _amount(sell_rate_per_million)
-    commission = (notional * Decimal("0.0025")).quantize(CENT, rounding=ROUND_HALF_UP)
+    commission_rate = _amount(Decimal(commission_bps)) / 10000
+    commission = (notional * commission_rate).quantize(CENT, rounding=ROUND_HALF_UP)
     exchange_fee = ZERO
     if sale:
         exchange_fee = (notional * sell_rate_per_million / 1_000_000).quantize(
