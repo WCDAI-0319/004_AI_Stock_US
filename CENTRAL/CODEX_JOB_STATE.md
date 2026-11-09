@@ -6,8 +6,8 @@ branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -23,12 +23,17 @@ predecessor_status: DECISION_READY_SOURCE_LIMITED
 predecessor_writer_stopped: true
 continuation_authorization: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_budget_twd: 0
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 executor: C_AIStock_11
-writer_stopped: true
+writer_stopped: false
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 26a81fec5a72274a89ab5dce6a38f595bb4f6f18
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 26a81fec5a72274a89ab5dce6a38f595bb4f6f18
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bf77-e6fa-7391-b46e-1c9981ebba18
+native_started_utc: 2026-11-09T08:41:08.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+native_receipt_item_id: fco_01a1bf77-e6fb-76a2-b08f-40c7be62f96b
 design_blob_sha: f10160c95e0c51b24775f41f4616c8243ce650a5
 predecessor_state_blob_sha: aac3c2d1c981a6bc60850a033a409cdc9e6a7092
 predecessor_task_blob_sha: 0e70a49ce27f29c3f223da4c7cd93a6290876111
@@ -40,7 +45,9 @@ project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_window: 2017-2025
 warmup: 2016
 holdout: 2026_SEALED
+writer: C_AIStock_11
+research_executed: false
 ci: NOT_RUN
 completion_sha: null
 
-等待原 C11 原生受理，未啟動新回合或研究。
+原 C11 已在固定 INPUT 上原生受理。本單只執行原設計的全期四臂批次。前案 C3 來源停止結論保留。
