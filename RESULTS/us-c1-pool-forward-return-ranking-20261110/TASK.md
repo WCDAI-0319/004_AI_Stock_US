@@ -40,8 +40,8 @@ roadmap_alignment_publisher_review: PASS_C1_WALK_FORWARD_POOL_RANKING
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
-writer_stopped: false
+status: DECISION_READY_NEGATIVE
+writer_stopped: true
 
 - **預計交付**：每天為合格池內 ETF 與個股產出同口徑 5 與 10 個美股交易日預期含息報酬、預測誤差與排名，以同帳本回測 Top 3／Top 5，核實扣費換倉增益、整體複利與回撤。
 - **Roadmap 對應**：v3.0 C1 同帳戶候選實證。原輪動按類股槽位與風險條件接手，個股試驗限固定小池。本單直接驗證跨 ETF／個股的事前預期報酬排序與換倉門檻，交可重現的保留、淘汰或資料受限判定。
@@ -72,3 +72,9 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1c116-4d11-7ae0-962e-995a5e7ed853
 native_started_utc: 2026-11-09T16:13:46Z
 native_receipt_item_id: 01a1c116-4d38-7162-a38a-e10c367d9844
+
+## 終態驗收
+
+`DECISION_READY_NEGATIVE`。96 個帳戶各 2,262 日，兩種預測期間獨立。八個 5 日主測臂均未通過，四個 5 日直接臂的同開盤模擬換倉平均均輸給續抱。結果限於既有歷史 ETF／個股小池及調價代理。原 C11 本單 Writer 停止，2026 封存。
+
+研究 `e82006a844b492d6008a4371d6172ab7468fd565`，報告 blob `37e47db4fe12fee5f181c3c2a6d5af8d4b77f6e0`。144 項測試與 [GitHub CI 42654207828](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42654207828) 通過。[報告](REPORT.md)、[數值](METRICS.json)、[輸入及本機輸出雜湊](SOURCES.json)。

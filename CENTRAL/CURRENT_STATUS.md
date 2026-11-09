@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** 5／10 日預期報酬排名已結案。96 組各 2,262 日。八個 5 日主測臂均未通過，四個直接換股臂平均輸給續抱。結果限調價代理小池。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-pool-forward-return-ranking-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 類股輪動門檻稽核結案。原 108 個槽與 5 次接手重現，64 個帳戶完成。季頻擴池選擇相同，月頻增加接手，所有成本下全額與半額仍落後配對現金。C11 本單停止，2026 封存。 [報告](../RESULTS/us-c1-sector-rotation-gate-audit-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 類股輪動／強勢股已結案。84 組配對及 4 個診斷。輪動落後同減碼留現金，強勢股落後配對 ETF。SMH 30% 年化 23.71%、回撤 −38.25%，保留歷史集中對照。個股資料限固定小池。C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-sector-rotation-stock-leaders-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。

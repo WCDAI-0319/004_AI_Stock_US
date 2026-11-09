@@ -40,9 +40,9 @@ roadmap_alignment_publisher_review: PASS_C1_WALK_FORWARD_POOL_RANKING
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: f4b3eb38480c5589ede7a7aa5eb292a3c5d42fa5
 accepted_input_blob_sha: f4b3eb38480c5589ede7a7aa5eb292a3c5d42fa5
@@ -51,8 +51,18 @@ native_turn_id: 01a1c116-4d11-7ae0-962e-995a5e7ed853
 native_started_utc: 2026-11-09T16:13:46Z
 native_receipt_item_id: 01a1c116-4d38-7162-a38a-e10c367d9844
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+research_executed: true
+ci: SUCCESS
+completion_sha: e82006a844b492d6008a4371d6172ab7468fd565
+decision_gate: C1_FORWARD_RANKING_REJECT_TESTED_MECHANISM
+evidence_scope: SOURCE_LIMITED_ADJUSTED_PROXY
+report_blob_sha: 37e47db4fe12fee5f181c3c2a6d5af8d4b77f6e0
+metrics_blob_sha: 5f3df2c2d6daa78721236024bf94390736277025
+sources_blob_sha: 6ec77325127b3e1d8fc1036b79a915497790522c
+metrics_sha256: fe21400ef735c11e956283afaa515ddf0f56305a74e6493785f52a3885ae4fcb
+local_daily_rankings_sha256: fbb0e8850b5c8b1371fe73d9a317665d24dc8889018c58b3a68679d0962485ff
+ci_head_sha: e82006a844b492d6008a4371d6172ab7468fd565
+ci_run_id: 42654207828
+local_tests: 144_PASS
 
-004 協調端正式發布後，原 C11 在同一使用者回合讀回並受理固定 INPUT。
+004 協調端正式發布後，原 C11 已完成 96 個帳戶、日排名及逐筆續抱配對。八個 5 日主測臂均未通過。本單 Writer 停止，2026 封存。
