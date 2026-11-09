@@ -1,6 +1,6 @@
-# 004 C1｜G 下行波動門檻
+# 004 C1｜類股輪動、強勢個股與彈性配置
 
-task_id: us-c1-g-downside-volatility-gate-20261109
+task_id: us-c1-sector-rotation-stock-leaders-20261109
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor_intended: C_AIStock_11
@@ -8,6 +8,7 @@ writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 publication_status: PUBLISHED_NOT_ADMITTED
 native_codex_started: false
+native_routing_status: BLOCKED_NATIVE
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -15,19 +16,26 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_path: RESULTS/us-c1-g-downside-volatility-gate-20261109/TASK.md
-design_path: RESULTS/us-c1-g-downside-volatility-gate-20261109/DESIGN.md
-report_path: RESULTS/us-c1-g-downside-volatility-gate-20261109/REPORT.md
-predecessor_task_id: us-c3-shared-price-extrema-joint-materiality-20261109
-predecessor_status: DECISION_READY_SOURCE_LIMITED
+task_path: RESULTS/us-c1-sector-rotation-stock-leaders-20261109/TASK.md
+design_path: RESULTS/us-c1-sector-rotation-stock-leaders-20261109/DESIGN.md
+report_path: RESULTS/us-c1-sector-rotation-stock-leaders-20261109/REPORT.md
+predecessor_task_id: us-c1-g-downside-volatility-gate-20261109
+predecessor_status: DECISION_READY
 predecessor_writer_stopped: true
+predecessor_state_blob_sha: 52239f39786d91ce225a00e009162053dfb0044d
+predecessor_task_blob_sha: d86c4ae2b28f894b2fd7111502bdd3d461f3ad96
+predecessor_research_sha: 3d97e96455e60701c149a92df76686d1c83d42d4
+predecessor_completion_sha: 7e40f5117b112ea9f5a5b08561f182e2b64a2772
 continuation_authorization: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_budget_twd: 0
-design_blob_sha: f10160c95e0c51b24775f41f4616c8243ce650a5
+design_blob_sha: 1891462ee823e13164e46ccc8096bf9cd1b55c49
+roadmap_alignment_publisher_review: PASS_C1_MATCHED_SECTOR_AND_STOCK_CANDIDATES
+roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
+roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
 target_branch: main
-task_type: bounded_c1_matched_g_candidate_research
+task_type: bounded_c1_matched_sector_and_stock_research
 
-- **預計交付**：事前固定 A0/A1/V/D 四臂的 2017–2025 同帳戶比較，以相同 ETF、成本與成交，交逐年 NAV、CAGR、MDD、曝險、反彈、費用與保留／淘汰決策。
-- **Roadmap 對應**：v3.0 C1 跨年度同帳戶候選實證。以前案 A1 同池淨複利落後為已證問題，比較總波動與下行波動能否改善原 G 減碼時機。直接交有界配對結果。
+- **預計交付**：同帳本 SMH／SOXX 權重與 G 配對、固定類股／跨類股輪動 × ETF／強勢個股主矩陣與留現金對照。交逐年與全期績效、實際個股成交、風險與曝險歸因、資料限制、保留／淘汰及可重現證據。
+- **Roadmap 對應**：v3.0 C1 同帳戶候選實證。直接回答舊防禦避跌卻錯過反彈的結果能否靠移轉類股改善，以及個股選擇能否在同類股預算上提供增量。
 
-按同次發布的 [固定 DESIGN](../RESULTS/us-c1-g-downside-volatility-gate-20261109/DESIGN.md) 和 [TASK](../RESULTS/us-c1-g-downside-volatility-gate-20261109/TASK.md) 執行。前案 C3 已結案並保存來源停止結論。本單在既有資料上做 C1 新假說，守 2017–2025、USD100000、2026 封存與研究代理界線。原 C11 接手時先核目前 HEAD 與三檔同身分、確認單一 Writer，保存真實原生受理與 INPUT blob 後再開始。
+依同次發布的 [TASK](../RESULTS/us-c1-sector-rotation-stock-leaders-20261109/TASK.md) 與 [DESIGN](../RESULTS/us-c1-sector-rotation-stock-leaders-20261109/DESIGN.md) 執行。2016 暖機，2017–2025 連續 USD 100,000，沿原同引擎、成本和交割。70／30 是主矩陣的識別對照，其他權重是本單限定比較，2026 封存。C11 受理前先查真實宿主、核單一 Writer 和固定 INPUT blob。保存真實原生回執後開始。先鎖訊號與資料，再計算。完成後 push、讀回並登記證據及停止狀態。
