@@ -1,0 +1,424 @@
+{
+  "accepted_input_blob": "7fa481f421ef802cce17d87727bd20e15cfee94e",
+  "c1_report_blob": "5dfc1bf37f79b59d0bc38e16874d0adbf4f5e813",
+  "execution": "Original Fubon B_PHASE, USD100000 cash, original quarterly opens and same shallow G cap path. T+3/T+2/T+1. No new signal, cash yield or change in fees.",
+  "holdout": "2026_SEALED",
+  "market_basis": "Existing adjusted personal-research Stooq proxy, with C0 historical 2016 SOXX identity, 2021 index change and 2024 split previously reviewed. No new price source or raw distribution.",
+  "original_c1_sources": "../us-c1-quality-semiconductor-riskbudget-batch-20261109/SOURCES.json",
+  "original_g_sources": "../us-c1-g-core-etf-sleeve-priority-matched-20261109/SOURCES.json",
+  "preflight": {
+    "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "bank_calendar_sha256": {
+      "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+      "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+      "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+      "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+      "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+      "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+      "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+      "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    },
+    "cap_counts": {
+      "0.75": 244,
+      "0.875": 255,
+      "1": 1763
+    },
+    "cap_path_sha256": "56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7",
+    "changes": [
+      {
+        "cap": "1",
+        "execution_session": "2017-01-03",
+        "previous_completed_session": "2016-12-30"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-02-06",
+        "previous_completed_session": "2018-02-05"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2018-02-09",
+        "previous_completed_session": "2018-02-08"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-02-13",
+        "previous_completed_session": "2018-02-12"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-02-15",
+        "previous_completed_session": "2018-02-14"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-03-02",
+        "previous_completed_session": "2018-03-01"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-03-07",
+        "previous_completed_session": "2018-03-06"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-03-23",
+        "previous_completed_session": "2018-03-22"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-06-07",
+        "previous_completed_session": "2018-06-06"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-10-12",
+        "previous_completed_session": "2018-10-11"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2018-12-17",
+        "previous_completed_session": "2018-12-14"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-02-01",
+        "previous_completed_session": "2019-01-31"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-02-05",
+        "previous_completed_session": "2019-02-04"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-06-03",
+        "previous_completed_session": "2019-05-31"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-06-05",
+        "previous_completed_session": "2019-06-04"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-08-06",
+        "previous_completed_session": "2019-08-05"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-08-09",
+        "previous_completed_session": "2019-08-08"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-08-15",
+        "previous_completed_session": "2019-08-14"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-09-03",
+        "previous_completed_session": "2019-08-30"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-02-26",
+        "previous_completed_session": "2020-02-25"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2020-02-28",
+        "previous_completed_session": "2020-02-27"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-02",
+        "previous_completed_session": "2020-06-01"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-03",
+        "previous_completed_session": "2020-06-02"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-12",
+        "previous_completed_session": "2020-06-11"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-16",
+        "previous_completed_session": "2020-06-15"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-29",
+        "previous_completed_session": "2020-06-26"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-30",
+        "previous_completed_session": "2020-06-29"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-10-29",
+        "previous_completed_session": "2020-10-28"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-11-04",
+        "previous_completed_session": "2020-11-03"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-01-24",
+        "previous_completed_session": "2022-01-21"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-02-03",
+        "previous_completed_session": "2022-02-02"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-02-08",
+        "previous_completed_session": "2022-02-07"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-02-10",
+        "previous_completed_session": "2022-02-09"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-02-14",
+        "previous_completed_session": "2022-02-11"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-02-23",
+        "previous_completed_session": "2022-02-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-03-21",
+        "previous_completed_session": "2022-03-18"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-03-23",
+        "previous_completed_session": "2022-03-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-03-24",
+        "previous_completed_session": "2022-03-23"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-03-25",
+        "previous_completed_session": "2022-03-24"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-04-25",
+        "previous_completed_session": "2022-04-22"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-05-02",
+        "previous_completed_session": "2022-04-29"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-08-01",
+        "previous_completed_session": "2022-07-29"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-08-30",
+        "previous_completed_session": "2022-08-29"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-09-12",
+        "previous_completed_session": "2022-09-09"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-09-14",
+        "previous_completed_session": "2022-09-13"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-09-21",
+        "previous_completed_session": "2022-09-20"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-10-31",
+        "previous_completed_session": "2022-10-28"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-11-17",
+        "previous_completed_session": "2022-11-16"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2023-03-10",
+        "previous_completed_session": "2023-03-09"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2023-04-04",
+        "previous_completed_session": "2023-04-03"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2023-09-27",
+        "previous_completed_session": "2023-09-26"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2023-11-24",
+        "previous_completed_session": "2023-11-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2024-08-06",
+        "previous_completed_session": "2024-08-05"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2024-08-14",
+        "previous_completed_session": "2024-08-13"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2025-03-07",
+        "previous_completed_session": "2025-03-06"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2025-03-14",
+        "previous_completed_session": "2025-03-13"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2025-04-01",
+        "previous_completed_session": "2025-03-31"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2025-04-04",
+        "previous_completed_session": "2025-04-03"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2025-05-13",
+        "previous_completed_session": "2025-05-12"
+      }
+    ],
+    "prior_c1_ledgers_sha256": "b3b26d674f2429f48cfeeeccad2f781b8f36a27351ffcc024035298745deb480",
+    "prior_c1_metrics_sha256": "0b5ae7170a9ce52f547558cbb391c8ba7778fa9c1588d8be2c948c2eac5c6c8b",
+    "prior_g_ledgers_sha256": "781165ac0b0a680e5da7d94d141940af199cbe66868dae727aac158c28248e55",
+    "prior_g_metrics_sha256": "e21d71ae1ae3fb16c9640d3a21bc2520f3032741d788eb822e4b03f053b78d75",
+    "qual_materiality": {
+      "accounts_audited": 27,
+      "annual_nav_affected": false,
+      "dates": [
+        "2025-05-22",
+        "2025-05-23",
+        "2025-05-29"
+      ],
+      "decision": "NON_MATERIAL_NO_REPAIR",
+      "mark_receipt_sha256": "6f9bab7dda712b51a90f33f7b1a79a8be3444b9818d8d0bcad365c7fd163a221",
+      "max_close_basis_dispersion": "0.000004354317949629467021859",
+      "no_orders_or_retries": true,
+      "qual_exposed_cases": {
+        "0/B": {
+          "max_nav_error_at_anchor_dispersion": "0.000001249076237549638872199438049",
+          "mdd": "-0.3301602925108903486602336047",
+          "mdd_excluding_mark_days": "-0.3301602925108903486602336047",
+          "min_relative_qual_price_error_for_deeper_mdd": "0.6734722779850351475148788633"
+        },
+        "0/E": {
+          "max_nav_error_at_anchor_dispersion": "6.186593541643761943740620283E-7",
+          "mdd": "-0.3576972731457255520962661568",
+          "mdd_excluding_mark_days": "-0.3576972731457255520962661568",
+          "min_relative_qual_price_error_for_deeper_mdd": "1.498091778771172315794506187"
+        },
+        "10/B": {
+          "max_nav_error_at_anchor_dispersion": "0.000001249013583690862408284042382",
+          "mdd": "-0.3300015840844496934685337562",
+          "mdd_excluding_mark_days": "-0.3300015840844496934685337562",
+          "min_relative_qual_price_error_for_deeper_mdd": "0.6731184526806523575631023299"
+        },
+        "10/E": {
+          "max_nav_error_at_anchor_dispersion": "6.189258387467770716702580348E-7",
+          "mdd": "-0.3577282794799490742692552866",
+          "mdd_excluding_mark_days": "-0.3577282794799490742692552866",
+          "min_relative_qual_price_error_for_deeper_mdd": "1.497605445088535159351607202"
+        },
+        "25/B": {
+          "max_nav_error_at_anchor_dispersion": "0.000001249230931832623823842541777",
+          "mdd": "-0.3300560361271011952869034202",
+          "mdd_excluding_mark_days": "-0.3300560361271011952869034202",
+          "min_relative_qual_price_error_for_deeper_mdd": "0.6731329342682748480488288451"
+        },
+        "25/E": {
+          "max_nav_error_at_anchor_dispersion": "6.190638106176469423382780386E-7",
+          "mdd": "-0.3577501617021586550909424917",
+          "mdd_excluding_mark_days": "-0.3577501617021586550909424917",
+          "min_relative_qual_price_error_for_deeper_mdd": "1.497401324882168347778462122"
+        }
+      },
+      "scope": "MDD sensitivity treats three QUAL close marks independently; no claim about all daily risk statistics."
+    },
+    "soxx_holdings_snapshot": {
+      "QQQ": {
+        "accepted_et": "2024-12-27 11:43:10",
+        "holdings": "https://www.sec.gov/Archives/edgar/data/1067839/000119312524285734/d876223dn30b2.htm",
+        "net_assets": 294439690667,
+        "semiconductors_and_equipment_fraction": ".2384"
+      },
+      "SOXX": {
+        "accepted_et": "2024-11-26 11:51:41",
+        "holding_form": "https://www.sec.gov/Archives/edgar/data/1100663/000175272424269906/xslFormNPORT-P_X01/primary_doc.xml",
+        "index": "https://www.sec.gov/Archives/edgar/data/1100663/0001752724-24-269906-index.htm",
+        "net_assets": "14901588744.93"
+      },
+      "arm_c_three_issuer_fraction": "0.1785704468721076740469061234",
+      "common_name_overlap_lower_bound": "0.1461456840805695343527230333",
+      "report_date": "2024-09-30",
+      "scope": "Three shared direct issuers, same accounting date. A lower bound on common-name weights, not a full overlap or daily series. Snapshot used solely for retrospective risk diagnosis.",
+      "shared": {
+        "AMD": {
+          "arm_c": "0.03872578699183345946646489655",
+          "qqq": "0.01749557777801779923780699507",
+          "soxx": "0.08826294182407"
+        },
+        "AVGO": {
+          "arm_c": "0.06226573993785510844585145320",
+          "qqq": "0.05266598029590301206550207600",
+          "soxx": "0.08466517910241"
+        },
+        "NVDA": {
+          "arm_c": "0.07757891994241910613458977358",
+          "qqq": "0.07598412600664872304941396225",
+          "soxx": "0.08130010579255"
+        }
+      }
+    },
+    "soxx_series_sha256": "c4764ae7ec02ba5a6eba803f55c5c72b49308e7fee73c31feab4f8eb8463522b"
+  },
+  "preregistered_design_blob": "a95f092c935e31c3251fef29ec68f55a658215f0",
+  "publication_commit": "5e3046295be7bb75542e09af13d169b810a017a9",
+  "research_class": "EXPLORATORY_PROXY_AND_RETROSPECTIVE_CONDITIONAL",
+  "soxx_identity": "https://www.sec.gov/Archives/edgar/data/1100663/000119312516666563/d219837d497k.htm",
+  "soxx_index_change": "https://www.sec.gov/Archives/edgar/data/1100663/000119312521126827/d82642d497.htm",
+  "soxx_split": "https://www.ishares.com/us/literature/tax-information/form-8937-ishares-semiconductor-etf-3-6-2024.pdf"
+}
