@@ -120,7 +120,7 @@ def identity_gate(path):
 
 
 def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate, *, execution=None,
-           weight_builder=None, cap_allocator=None, weight_schedule=None):
+           weight_builder=None, cap_allocator=None, weight_schedule=None, execution_end=None):
     weights_for = target_weights if weight_builder is None else weight_builder
     book = CashLedger(CAPITAL, sessions) if execution is None else execution.book
     commission_bps = getattr(execution, "commission_bps", PUBLIC_COMMISSION_BPS)
@@ -151,7 +151,8 @@ def replay(sessions, panel, quarters, pool, path, variant, bps, issuer_gate, *, 
         full_plan = previous is None or cap != previous_cap or scheduled
         changed = {s: w for s, w in scaled.items() if previous is not None and previous.get(s) != w}
         retry = deferred and not unknown and retry_on is not None and day >= retry_on
-        if (full_plan or changed or retry) and i < len(sessions) - 1:
+        if (full_plan or changed or retry) and i < len(sessions) - 1 and (
+                execution_end is None or day <= execution_end):
             open_nav = book.nav(open_marks)
             if full_plan:
                 targets = {**dict.fromkeys(book.positions, ZERO), **scaled}
