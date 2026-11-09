@@ -1,18 +1,22 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c3-frontier-rolling-cost-source-materiality-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 3e4fe25df22b53fbc3b69af005127c00f6b4ea6e
-accepted_input_blob_sha: null
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bdb0-b6dd-7bd3-a341-9647c970b071
+native_started_utc: 2026-11-09T00:23:57.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+accepted_input_blob_sha: 3e4fe25df22b53fbc3b69af005127c00f6b4ea6e
 task_path: RESULTS/us-c3-frontier-rolling-cost-source-materiality-20261109/TASK.md
 design_path: RESULTS/us-c3-frontier-rolling-cost-source-materiality-20261109/DESIGN.md
 design_blob_sha: be54891f6b0bb9dab9ed57271ee0ec0bd4763f2b
@@ -57,4 +61,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-GitHub本張發布非C11原生受理，未執行新回測/CI。前案75b365e雙終態，原C11 Writer stopped，研究CI42538551087 success（只對0779bd9有效）。C3為原Roadmap工作包，整體004仍 ACTIVE_C1_COORDINATOR_CONTROLLED。
+原 C11 已原生受理原 Roadmap C3 工作包。本工單單一 Writer，2017–2025，2026 封存。

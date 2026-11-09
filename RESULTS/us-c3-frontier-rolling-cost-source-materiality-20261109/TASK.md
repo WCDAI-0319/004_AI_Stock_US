@@ -1,10 +1,15 @@
 # us-c3-frontier-rolling-cost-source-materiality-20261109
 
 task_id: us-c3-frontier-rolling-cost-source-materiality-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bdb0-b6dd-7bd3-a341-9647c970b071
+native_started_utc: 2026-11-09T00:23:57.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+accepted_input_blob_sha: 3e4fe25df22b53fbc3b69af005127c00f6b4ea6e
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -51,3 +56,7 @@ success_gate: US_C3_FRONTIER_ROLLING_COST_SOURCE_MATERIALITY_DECISION_READY
 
 ## 原生身分與硬限制
 原 C_AIStock_11 thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a` 為唯一Repo Writer/美元帳本計算者，GitHub發布不是native執行。使用者在原C11 `do job` 後 fresh核本HEAD、INPUT/STATE/TASK/DESIGN blob與前案Writer已停，真宿主接收後才更新RUNNING。預設單線，不另建平行Writer；如真有權限獨立唯讀helper最多2人。2016暖機、2017–2025研究，2026 SEALED，USD100000現金連續本金、正常70%QQQ核心/30%衛星、NT$0、無付費/實單/借款/槓桿/放空/正式採納、不得碰002/003/總表/終止風控。G/I/M唯一判斷、Allocation/Trading只做舊權重/成本/成交交割，不生新擇時。
+
+## 原生受理回執
+
+宿主讀回原 C_AIStock_11 本回合 inProgress。已核發布、固定 INPUT／STATE／TASK／DESIGN 及前案 Writer 停止。發布文字保留為歷史，實際模型與 effort 為 UNKNOWN。
