@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 類股輪動門檻稽核結案。原 108 個槽與 5 次接手重現，64 個帳戶完成。季頻擴池選擇相同，月頻增加接手，所有成本下全額與半額仍落後配對現金。C11 本單停止，2026 封存。 [報告](../RESULTS/us-c1-sector-rotation-gate-audit-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 類股輪動／強勢股已結案。84 組配對及 4 個診斷。輪動落後同減碼留現金，強勢股落後配對 ETF。SMH 30% 年化 23.71%、回撤 −38.25%，保留歷史集中對照。個股資料限固定小池。C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-sector-rotation-stock-leaders-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 的 G 波動確認工單已結案。D 年化 17.73%、最大回撤 −30.11%，原 G 17.54%／−30.25%。D 通過相對原 G 的候選保留條件，V 淘汰。D 在前段落後 V，方向性增益未通過。A0／QQQ 長抱全期年化較高。原 C11 停止本單寫入，004 由總管接回，C3 行情補洞停止，2026 封存。 [報告](../RESULTS/us-c1-g-downside-volatility-gate-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。

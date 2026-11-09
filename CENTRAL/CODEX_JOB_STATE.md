@@ -31,19 +31,29 @@ roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
 target_branch: main
 task_type: bounded_c1_rotation_gate_attribution
-status: RUNNING
-writer_stopped: false
+status: DECISION_READY_NEGATIVE
+writer_stopped: true
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
 input_path: CENTRAL/CODEX_INPUT.md
 research_window: 2017-2025
 warmup: 2016
 holdout: 2026_SEALED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+research_executed: true
+ci: SUCCESS
+completion_sha: 9df92ff009e23e7987688fcd4e7c52aa60d185ba
+decision_gate: C1_ROTATION_GATE_AUDIT_REJECT_TESTED_MECHANISM
+report_blob_sha: 0793faa9e1ab2bd3c32bc77b383bbc819f36439b
+metrics_blob_sha: 0867e0b59cea3242d231f0f0f9b531aa0f228022
+sources_blob_sha: b384b3d52ad621a086a8b3a92627d33e6164a23f
+metrics_sha256: 05cda7c87299f164bac2acf6170f0a5c21cf3f3f39c4c3cc24fa2dc0a915be60
+local_signals_sha256: 42416914c655a5dcbe4dc4c812f0fc5085af4ef86928cf80200feca4201da094
+local_ledgers_sha256: ca5f96c774b03973d6e48e9003b2eccd0104348bb16a32c36b1c95c84e2f5624
+ci_head_sha: 9df92ff009e23e7987688fcd4e7c52aa60d185ba
+ci_run_id: 42652116002
+local_tests: 142_PASS
 input_blob_sha: 0debe40bd50d19545b60604bf3873fb08764e095
 
-原 C11 已原生受理。
+原 C11 完成四組配對與 64 個全期帳戶。所有全額與半額接手均落後配對現金。本單 Writer 停止，2026 封存。
 
 writer: C_AIStock_11
 accepted_input_blob_sha: 0debe40bd50d19545b60604bf3873fb08764e095

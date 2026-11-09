@@ -31,8 +31,8 @@ roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
 target_branch: main
 task_type: bounded_c1_rotation_gate_attribution
-status: RUNNING
-writer_stopped: false
+status: DECISION_READY_NEGATIVE
+writer_stopped: true
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
 
 - **預計交付**：重現原 108 個類股槽決策與 5 次轉倉，逐門檻歸因。沿原連續帳戶比較候選池覆蓋 × 判斷頻率，對照固定配置與同撤出／重入時點的留現金，交可重算的複利、回撤、反彈及成本，判定是否保留輪動。
@@ -56,3 +56,9 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1c10f-8ada-75f1-9410-1d88ee7e6a7e
 native_started_utc: 2026-11-09T16:06:23Z
 native_receipt_item_id: 01a1c10f-8b0c-7731-b3a5-ea9650d06001
+
+## 終態驗收
+
+`DECISION_READY_NEGATIVE`。64 個全期帳戶各 2,262 日。原 108 個槽位、5 次接手與帳本逐日重現。擴池未改季頻結果，月頻增加接手但全額與半額均未超過配對現金。原 C11 本單 Writer 停止，2026 封存。
+
+研究 `9df92ff009e23e7987688fcd4e7c52aa60d185ba`，報告 blob `0793faa9e1ab2bd3c32bc77b383bbc819f36439b`。142 項本機測試與 [GitHub CI 42652116002](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42652116002) 通過。[報告](REPORT.md)、[數值](METRICS.json)、[來源](SOURCES.json)。
