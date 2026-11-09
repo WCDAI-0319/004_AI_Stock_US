@@ -32,9 +32,9 @@ design_blob_sha: 1891462ee823e13164e46ccc8096bf9cd1b55c49
 roadmap_alignment_publisher_review: PASS_C1_MATCHED_SECTOR_AND_STOCK_CANDIDATES
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
-status: RUNNING
+status: DECISION_READY_SOURCE_LIMITED
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 0167c4178bcaed42f80cad55e8a897383c704f9d
 accepted_input_blob_sha: 0167c4178bcaed42f80cad55e8a897383c704f9d
@@ -47,11 +47,25 @@ project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_window: 2017-2025
 warmup: 2016
 holdout: 2026_SEALED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+research_executed: true
+ci: SUCCESS
+completion_sha: b626407cbf0dd0e4f0084a573c27fa13e6b894f8
+decision_gate: C1_SECTOR_ROTATION_AND_STOCK_LEADERS_DECISION_READY
+sector_rotation: REJECT
+stock_leaders: REJECT_IN_TESTED_POOL_SOURCE_LIMITED
+concentrated_smh: RETAIN_HISTORICAL_RISK_COMPARATOR
+report_blob_sha: eb79faeea4909c1f17446f7352d7ab5f4aaca962
+metrics_blob_sha: b7d06048c8faf5a493dff18c41d7cdcd549fcbc2
+sources_blob_sha: 0cbfffb9d6e11d305ed17938a5b13cf7ce5235d8
+metrics_sha256: 454f0b83388d53b0f4d03cd873f22e67f84812610bd0fa741366c741ea10c1b9
+local_ledgers_sha256: b3632d66f4fe6a63465add136c56731b45ed512918e7791f25eb7b23b9bae637
+local_signals_sha256: 6a64e6ea88bbcc63f8c37637d0434877e4b302a68b944fb60a8857cf97979958
+ci_head_sha: b626407cbf0dd0e4f0084a573c27fa13e6b894f8
+ci_run_id: 42629073740
+local_tests: 140_PASS
+prior_c3_price_source_repair: C3_JOINT_SOURCE_LIMITED_STOP
 
-原 C11 收到使用者 DO job 並原生受理。已核既有個股候選資料缺口，尚未固定研究規則或執行新回測。本回合停止，工單未完成。2026 保持封存。
+原 C11 完成 84 個同成本帳戶與 4 個診斷。輪動淘汰，強勢股於已驗小池淘汰。SMH 集中配置保留作歷史對照。原 C11 已停止本單寫入，2026 封存。
 
 原 C11 依使用者 DO JOB 接續同一 INPUT，前回合未完成歷史保留。
 

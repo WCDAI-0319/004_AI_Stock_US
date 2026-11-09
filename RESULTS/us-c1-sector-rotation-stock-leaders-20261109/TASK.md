@@ -32,8 +32,8 @@ design_blob_sha: 1891462ee823e13164e46ccc8096bf9cd1b55c49
 roadmap_alignment_publisher_review: PASS_C1_MATCHED_SECTOR_AND_STOCK_CANDIDATES
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
-status: RUNNING
-writer_stopped: false
+status: DECISION_READY_SOURCE_LIMITED
+writer_stopped: true
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
 
 - **預計交付**：同帳本 SMH／SOXX 權重與 G 配對、固定類股／跨類股輪動 × ETF／強勢個股主矩陣與留現金對照。交逐年與全期績效、實際個股成交、風險與曝險歸因、資料限制、保留／淘汰及可重現證據。
@@ -68,3 +68,9 @@ native_receipt_item_id: 01a1c089-d567-7033-a279-72e621b8b8e2
 resume_turn_id: 01a1c08c-f94d-76a1-a1c9-0195a236b8d0
 resume_started_utc: 2026-11-09T13:43:46Z
 resume_receipt_item_id: 01a1c08c-f978-7060-97a4-f350d00e5c65
+
+## 終態驗收
+
+`DECISION_READY_SOURCE_LIMITED`，`writer_stopped=true`。84 組配對與 4 個診斷各 2,262 日，輪動及受限小池的強勢股規則淘汰。SMH 30% 年化 23.71%、回撤 −38.25%，列歷史集中對照。原 C3 停止判斷與 2026 封存保留。
+
+研究 `b626407cbf0dd0e4f0084a573c27fa13e6b894f8`、報告 blob `eb79faeea4909c1f17446f7352d7ab5f4aaca962`。140 項本機測試與 [GitHub CI 42629073740](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42629073740) 通過。見 [報告](REPORT.md)、[數值](METRICS.json) 與 [來源](SOURCES.json)。

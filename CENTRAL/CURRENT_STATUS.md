@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 類股輪動／強勢股已結案。84 組配對及 4 個診斷。輪動落後同減碼留現金，強勢股落後配對 ETF。SMH 30% 年化 23.71%、回撤 −38.25%，保留歷史集中對照。個股資料限固定小池。C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-sector-rotation-stock-leaders-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 的 G 波動確認工單已結案。D 年化 17.73%、最大回撤 −30.11%，原 G 17.54%／−30.25%。D 通過相對原 G 的候選保留條件，V 淘汰。D 在前段落後 V，方向性增益未通過。A0／QQQ 長抱全期年化較高。原 C11 停止本單寫入，004 由總管接回，C3 行情補洞停止，2026 封存。 [報告](../RESULTS/us-c1-g-downside-volatility-gate-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-09｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C3 共同 ETF 價格偏差工單已結案。兩種成本共 280 個固定情境，A1 在 50 bps 下最小回撤優勢 0.146 個百分點，四組維持歷史代理前緣。同口徑獨立價源不足，判定 `C3_JOINT_SOURCE_LIMITED_STOP`，結束本範圍行情補洞。原 C11 本單 Writer 停止，004 由總管接回，2026 封存。 [報告](../RESULTS/us-c3-shared-price-extrema-joint-materiality-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
