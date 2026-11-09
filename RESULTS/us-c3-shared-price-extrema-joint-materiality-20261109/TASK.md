@@ -1,10 +1,10 @@
 # us-c3-shared-price-extrema-joint-materiality-20261109
 
 task_id: us-c3-shared-price-extrema-joint-materiality-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer_stopped: true
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+writer_stopped: false
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 writer: C_AIStock_11
@@ -51,3 +51,14 @@ success_gate: US_C3_SHARED_PRICE_SOURCE_EXTREMA_JOINT_MATERIALITY_DECISION_READY
 
 ## 原生／權限
 GitHub發布≠native執行；原 C11 thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`唯一Writer/帳戶計算者，原C11完成/idle。由使用者回原 native C11 `do job`，C11先fresh核HEAD/INPUT/TASK/STATE/DESIGN hash與前Writer stopped再真受理，沒有新 Writer/雙寫。2016暖機、2017–2025研究、USD100000正常70%核心/30%衛星、2026封存、NT$0、不付費/實單/借貸槓桿/放空/正式採納、不碰002/003/總表/已關風控；個人券商權益/SIP仍UNKNOWN。最多兩個真實唯讀helper且需先證實隔離，不必要預設C11單線。
+
+## 原生受理回執
+
+accepted_input_blob_sha: d4de1961cf6545abd6518fe1773360fedd21349e
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bdcc-b578-7e71-9bbb-41866085b57a
+native_started_utc: 2026-11-09T00:54:32.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+native_receipt_item_id: fco_01a1bdcc-b578-7e71-9bbb-419b437496eb
+
+原 C11 已讀回宿主 inProgress，前回合 completed，固定發布及前案雜湊已核。觀測模型與 effort 為 UNKNOWN。

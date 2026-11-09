@@ -1,18 +1,23 @@
 # Codex Job State — Current 2026-11-09
 
 task_id: us-c3-shared-price-extrema-joint-materiality-20261109
-status: PUBLISHED_AWAIT_NATIVE_DO
-publication_status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
+publication_status: NATIVE_ACCEPTED
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 executor: C_AIStock_11
 writer: C_AIStock_11
-writer_stopped: true
-native_codex_started: false
+writer_stopped: false
+native_codex_started: true
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: d4de1961cf6545abd6518fe1773360fedd21349e
-accepted_input_blob_sha: null
+accepted_input_blob_sha: d4de1961cf6545abd6518fe1773360fedd21349e
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1bdcc-b578-7e71-9bbb-41866085b57a
+native_started_utc: 2026-11-09T00:54:32.000Z
+native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
+native_receipt_item_id: fco_01a1bdcc-b578-7e71-9bbb-419b437496eb
 task_path: RESULTS/us-c3-shared-price-extrema-joint-materiality-20261109/TASK.md
 design_path: RESULTS/us-c3-shared-price-extrema-joint-materiality-20261109/DESIGN.md
 design_blob_sha: 6df1c9c69511bcc50a9202a477b5baf1c718dd16
@@ -57,4 +62,4 @@ formal_sip_gate: NOT_PASSED_UNCHANGED
 cost_assumption: FUBON_PUBLIC_25BPS_SIDE_PLUS_DECLARED_SLIPPAGE
 no_paid_no_live_no_leverage_no_short_no_crossrepo_no_adoption: true
 
-此為已發布GitHub工單，原C11尚未native受理/開始研究。本單不認可單臂0.170%作已發生錯價，需查四臂共用ETF聯動及鄰近日替代峰谷；獨立QQQ Kibot來源只是合法既有評估資料，不具正式SIP資格；正式資料缺口只能在本單一次材料性驗收，若無法合法解除則STOP，不再連續發C3小型行情補洞。C11完工停止本單Writer，004總體維持ACTIVE_C1_COORDINATOR_CONTROLLED、2026封存。
+原 C11 已原生受理固定 INPUT，前案 Writer 停止。本單依固定 DESIGN 執行共同價格偏差驗證。
