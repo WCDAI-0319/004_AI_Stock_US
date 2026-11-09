@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
@@ -34,9 +34,9 @@ holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_C1_PIT_STOCK_SIGNAL_ABLATION
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
-reuse_decision: ORIGINAL_C11_PREFERRED_PENDING_NATIVE_RECEIPT
-status: PUBLISHED_NOT_ADMITTED
-writer_stopped: true
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
+status: RUNNING
+writer_stopped: false
 
 - **預計交付**：用 2017–2018 年當時可得的單股資訊，建立 5／10／20 個美股交易日的報酬與期末倍數預測。配對比較動能、基本面、合併模型與簡單基準，交 2019–2025 按時間驗證、扣成本帳戶與可重現判定。
 - **Roadmap 對應**：v3.0 C1 候選實證。前案的四格趨勢與相對動能排序未通過 5 日主測，10 日 ETF 毛排序訊號未通過同帳本驗收。本單固定資料邊界與交易口徑，直接驗基本面有無增量、合併後是否改善單股預測及扣費結果。
@@ -58,3 +58,11 @@ writer_stopped: true
 - 主表列三種訊號 × 5／10／20 日，在同標的、同日、同標籤及同分段比較 MAE、樣本外 R² 或相對歷史均值的誤差改善、方向與排序能力、誤差區間覆蓋，以及預測最高組的實現報酬。2018 決定優先期間與規格；2019–2025 如實報全部預先登錄的臂，禁止以測試期最佳格回填為主模型。記錄同標的樣本數、有效非重疊日期、財報涵蓋率及不確定區間。
 - 比較各模型的預測能力後，按事前登錄的小組 Top 3／Top 5 或固定換倉規則，用同一 004 帳本核扣費成效。核心、總曝險、衛星預算、集中約束、買力、交易時點、交割、權息與富邦公開成本情境共同固定，另列成本壓力。比同池等權、續抱被替換標的與既有長抱基準。交逐筆換倉淨差、換手、CAGR、MDD、恢復時間及分段。若小池或資料無法支持某臂，明列限制並完成可比臂。
 - 交 REPORT、METRICS、SOURCES、預先登錄規則、預測樣例、逐筆輸出雜湊、重跑指令、測試、成果 SHA 與 CI 狀態。各臂分開判斷「能否改善預測」與「能否扣成本轉成可交易增量」，不足即保留負結果或 SOURCE_LIMITED。零新增費用，限 004 歷史研究與模擬，2026 封存。
+
+## 原生受理
+
+accepted_input_blob_sha: 6c4430fcbd861872221f75777e6ff7fc9b533cfd
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1c133-1f1e-73e1-9559-d2b660441181
+native_started_utc: 2026-11-09T16:45:15Z
+native_receipt_item_id: 01a1c133-1f5d-7563-b334-055e21234688
