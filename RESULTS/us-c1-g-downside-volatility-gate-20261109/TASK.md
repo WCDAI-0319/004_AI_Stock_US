@@ -24,10 +24,10 @@ predecessor_writer_stopped: true
 continuation_authorization: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_budget_twd: 0
 design_blob_sha: f10160c95e0c51b24775f41f4616c8243ce650a5
-status: RUNNING
+status: DECISION_READY
 writer: C_AIStock_11
-writer_stopped: false
-completion_sha: null
+writer_stopped: true
+completion_sha: 3d97e96455e60701c149a92df76686d1c83d42d4
 roadmap_alignment_publisher_review: PASS_C1_MATCHED_CANDIDATE_REPLAY
 
 - **預計交付**：事前固定 A0/A1/V/D 四臂的 2017–2025 同帳戶比較，以相同 ETF、成本與成交，交逐年 NAV、CAGR、MDD、曝險、反彈、費用與保留／淘汰決策。
@@ -51,3 +51,9 @@ native_source_thread_id: 01a1bd57-62a8-7430-91af-eb35141570f2
 native_receipt_item_id: fco_01a1bf77-e6fb-76a2-b08f-40c7be62f96b
 
 前案回合 completed、Writer 停止，固定發布四檔與治理雜湊已驗。原 C11 本回合 inProgress，沿用 L3／SOL_HIGH；實際 model／effort 仍為 UNKNOWN。無額外 Writer。
+
+## 終態驗收
+
+`DECISION_READY`。2017–2025 每帳戶 2,262 日，15 個封存對照與 9 個新重播。D 年化 17.73%、最大回撤 −30.11%，原 G 為 17.54%／−30.25%。D 相對 A1 四種成本均通過，保留研究。V 回撤加深，淘汰。D 在前段落後 V，方向性增益未通過。原 C11 本單 Writer 停止，004 保持 `ACTIVE_C1_COORDINATOR_CONTROLLED`，前案 C3 停止結論及 2026 封存保留。
+
+研究提交 `3d97e96455e60701c149a92df76686d1c83d42d4`。[GitHub CI 42588635647](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42588635647) SUCCESS，138 項本機測試通過。[報告](REPORT.md) blob `86065ab09dc5671d4a202b5f7ddf80895255fc64`，帳本、數值與訊號雜湊見 [STATE](../../CENTRAL/CODEX_JOB_STATE.md)。

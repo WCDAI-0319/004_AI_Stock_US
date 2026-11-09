@@ -23,9 +23,9 @@ predecessor_status: DECISION_READY_SOURCE_LIMITED
 predecessor_writer_stopped: true
 continuation_authorization: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_budget_twd: 0
-status: RUNNING
+status: DECISION_READY
 executor: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 26a81fec5a72274a89ab5dce6a38f595bb4f6f18
 accepted_input_blob_sha: 26a81fec5a72274a89ab5dce6a38f595bb4f6f18
@@ -46,8 +46,24 @@ research_window: 2017-2025
 warmup: 2016
 holdout: 2026_SEALED
 writer: C_AIStock_11
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+research_executed: true
+ci: SUCCESS
+decision_gate: C1_G_VOLATILITY_MATCHED_DECISION_READY
+D_vs_A1: RETAIN_FOR_RESEARCH
+V_vs_A1: REJECT
+D_vs_V_directional_increment: REJECT
+evidence_class: EXPLORATORY_ADJUSTED_PROXY
+formal_sip_gate: NOT_PASSED_UNCHANGED
+prior_c3_price_source_repair: C3_JOINT_SOURCE_LIMITED_STOP
+report_blob_sha: 86065ab09dc5671d4a202b5f7ddf80895255fc64
+metrics_blob_sha: e3553c4ab5e74ec585f5bb4147d0bc7b3e692902
+sources_blob_sha: 773f1568fa879f768e4af4bee7344e93041603c0
+metrics_sha256: 9aa4fb4e2a8c59592370852ed2920e7669e4cdce453c2ad1ac3c18c304ddcd63
+local_ledgers_sha256: 34c74fe9bf9c545b82afd8005177bb0b4c7dea89248a76b8bb3d5a6a63849517
+local_signals_sha256: ab6356b5d3e1b720cbce0776135fa8ee6263471afe02ffd08584dd697eeb65ab
+ci_head_sha: 3d97e96455e60701c149a92df76686d1c83d42d4
+ci_run_id: 42588635647
+local_tests: 138_PASS
+completion_sha: 3d97e96455e60701c149a92df76686d1c83d42d4
 
-原 C11 已在固定 INPUT 上原生受理。本單只執行原設計的全期四臂批次。前案 C3 來源停止結論保留。
+原 C11 已完成固定四臂全期比較並停止本單寫入。D 通過相對 A1 的候選保留條件，V 淘汰，D 對 V 未通過方向性增益條件。004 由總管接回，前案 C3 行情補洞停止，2026 封存。
