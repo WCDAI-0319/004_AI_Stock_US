@@ -27,44 +27,65 @@ COSTS = ((25, 10), (25, 0), (25, 25), (50, 10))
 SLOT, DIRECT = D(".10"), D(".05")
 
 
-def rotation(sessions, panel, clock, quarters):
-    closes = {s: [b.close for b in panel[s]] for s in ("QQQ", "SPY", *SECTORS)}
+def rotation(sessions, panel, clock, quarters, *, destinations=DESTINATIONS, audit=False):
+    universe = (*ANCHORS, *destinations)
+    closes = {s: [b.close for b in panel[s]] for s in ("QQQ", "SPY", *universe)}
     returns = {s: [ZERO] + [b/a-ONE for a,b in zip(c,c[1:])] for s,c in closes.items()}
     index = {day:i for i,day in enumerate(sessions)}
     out, suspended = {}, set()
     for day in quarters:
         i = index[day]
-        trends = {s: closes[s][i-1] >= sum(closes[s][i-63:i])/63 for s in SECTORS}
-        scores = {s: closes[s][i-1]/closes[s][i-127] - closes["SPY"][i-1]/closes["SPY"][i-127] for s in SECTORS}
-        broad = sum(trends.values())
+        trends = {s: closes[s][i-1] >= sum(closes[s][i-63:i])/63 for s in universe}
+        scores = {s: closes[s][i-1]/closes[s][i-127] - closes["SPY"][i-1]/closes["SPY"][i-127] for s in universe}
+        broad = sum(trends[s] for s in SECTORS)
         used, actions = set(), {}
         for source in ANCHORS:
             short = sum(min(ZERO,r)**2 for r in returns[source][i-20:i])/20
             long = sum(min(ZERO,r)**2 for r in returns[source][i-63:i])/63
+            was_suspended = source in suspended
             if trends[source]:
                 suspended.discard(source)
             elif short > long:
                 suspended.add(source)
             if source not in suspended:
                 actions[source] = {"target":source, "candidates":{}, "status":"BASE"}
+                if audit:
+                    actions[source].update(first_block="RECOVERY" if was_suspended else
+                                           "SOURCE_TREND" if trends[source] else "SOURCE_DOWNSIDE",
+                                           source_trend_ok=trends[source], source_downside_elevated=short>long)
                 continue
             other = [s for s in ANCHORS if s != source]
             source_down = [k for k in range(i-63,i) if returns[source][k] < 0]
             account_down = [k for k in range(i-63,i)
                             if 7*returns["QQQ"][k]+sum(returns[s][k] for s in other)<0]
             checks, eligible = {}, []
-            for dest in DESTINATIONS:
+            for dest in destinations:
                 groups = (source_down, account_down)
                 joint = [D(sum(returns[dest][k]<0 for k in group))/len(group)
                          if len(group)>=5 else None for group in groups]
                 ok = trends[dest] and scores[dest]>0 and all(x is not None and x<=D(".6") for x in joint)
                 checks[dest] = {"score":scores[dest], "trend_ok":trends[dest], "co_down":joint, "eligible":ok}
+                if audit:
+                    failures = [name for name,blocked in (
+                        ("TREND", not trends[dest]), ("RELATIVE", scores[dest]<=0),
+                        ("SAMPLE", any(x is None for x in joint)),
+                        ("CO_DOWN", any(x is not None and x>D(".6") for x in joint)),
+                        ("OCCUPIED", dest in used)) if blocked]
+                    checks[dest].update(failures=failures, first_block=failures[0] if failures else None,
+                                        sample_sizes=[len(group) for group in groups])
                 if ok and dest not in used:
                     eligible.append(dest)
             target = min(eligible,key=lambda s:(-scores[s],s)) if eligible and broad>=4 and clock[day][0]>D(".75") else None
             if target:
                 used.add(target)
             actions[source] = {"target":target,"status":"TRANSFER" if target else "CASH", "candidates":checks}
+            if audit:
+                market_blocks = [name for name,blocked in (
+                    ("MARKET_G", clock[day][0]<=D(".75")), ("BREADTH", broad<4)) if blocked]
+                actions[source].update(market_blocks=market_blocks,
+                                       first_block=market_blocks[0] if market_blocks else
+                                       "NO_ELIGIBLE_CANDIDATE" if target is None else None,
+                                       source_trend_ok=trends[source], source_downside_elevated=short>long)
         out[day] = {"signal_day":sessions[i-1],"breadth":broad,"slots":actions}
     return out
 
