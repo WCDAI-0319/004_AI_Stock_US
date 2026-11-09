@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -39,18 +39,20 @@ holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_C1_WALK_FORWARD_POOL_RANKING
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
-reuse_decision: ORIGINAL_C11_USER_CONFIRMED_WAITING_READBACK
-status: PUBLISHED_NOT_ADMITTED
-writer: null
-writer_stopped: true
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
+status: RUNNING
+writer: C_AIStock_11
+writer_stopped: false
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: f4b3eb38480c5589ede7a7aa5eb292a3c5d42fa5
-accepted_input_blob_sha: null
-native_thread_id: null
-native_turn_id: null
+accepted_input_blob_sha: f4b3eb38480c5589ede7a7aa5eb292a3c5d42fa5
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1c116-4d11-7ae0-962e-995a5e7ed853
+native_started_utc: 2026-11-09T16:13:46Z
+native_receipt_item_id: 01a1c116-4d38-7162-a38a-e10c367d9844
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_executed: false
 ci: NOT_RUN
 completion_sha: null
 
-本單由 004 協調端發布。原 C11 依使用者指示在原回合讀回後接手，等本單原生受理回執。
+004 協調端正式發布後，原 C11 在同一使用者回合讀回並受理固定 INPUT。
