@@ -35,9 +35,9 @@ roadmap_alignment_publisher_review: PASS_C1_PIT_STOCK_SIGNAL_ABLATION
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 6c4430fcbd861872221f75777e6ff7fc9b533cfd
 accepted_input_blob_sha: 6c4430fcbd861872221f75777e6ff7fc9b533cfd
@@ -46,8 +46,21 @@ native_turn_id: 01a1c133-1f1e-73e1-9559-d2b660441181
 native_started_utc: 2026-11-09T16:45:15Z
 native_receipt_item_id: 01a1c133-1f5d-7563-b334-055e21234688
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+research_executed: true
+ci: SUCCESS
+completion_sha: 5026a6f53a38940f57c0d0eb468854aed9db05f0
+decision_gate: C1_PIT_SINGLE_STOCK_SIGNAL_REJECT_TESTED_MECHANISMS
+evidence_scope: SOURCE_LIMITED_ADJUSTED_PROXY
+preferred_horizon_2018: 5
+report_blob_sha: 704e05f520396948a80c8095cdc952f83a3bef2f
+metrics_blob_sha: 1c31da4d350ccf29f084fb5a2ce8119b9abc1adf
+sources_blob_sha: 815addc63475cb6b10587bc77f11b17cce117acc
+metrics_sha256: 9c952ffce97e2028aeab7a1e30c27e86cb037848068bd078b54a01fcf0e8f453
+local_predictions_sha256: f6139df17a7357e9f769ee10295396f6b2797a57905e56063915fb2192584beb
+ci_head_sha: 5026a6f53a38940f57c0d0eb468854aed9db05f0
+ci_run_id: 42658761050
+local_tests: 146_PASS
 
 原 C11 待核對並登記本單原生受理回執。
+
+原 C11 完成 2017–2018 初訓／校準及 2019–2025 驗證，共 76 個帳戶。九個訊號臂均未通過。原 C11 本單 Writer 停止，2026 封存。

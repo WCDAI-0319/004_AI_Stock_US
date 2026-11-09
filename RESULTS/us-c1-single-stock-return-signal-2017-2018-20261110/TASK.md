@@ -35,8 +35,8 @@ roadmap_alignment_publisher_review: PASS_C1_PIT_STOCK_SIGNAL_ABLATION
 roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
 roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
-writer_stopped: false
+status: DECISION_READY_NEGATIVE
+writer_stopped: true
 
 - **預計交付**：用 2017–2018 年當時可得的單股資訊，建立 5／10／20 個美股交易日的報酬與期末倍數預測。配對比較動能、基本面、合併模型與簡單基準，交 2019–2025 按時間驗證、扣成本帳戶與可重現判定。
 - **Roadmap 對應**：v3.0 C1 候選實證。前案的四格趨勢與相對動能排序未通過 5 日主測，10 日 ETF 毛排序訊號未通過同帳本驗收。本單固定資料邊界與交易口徑，直接驗基本面有無增量、合併後是否改善單股預測及扣費結果。
@@ -66,3 +66,9 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1c133-1f1e-73e1-9559-d2b660441181
 native_started_utc: 2026-11-09T16:45:15Z
 native_receipt_item_id: 01a1c133-1f5d-7563-b334-055e21234688
+
+## 終態驗收
+
+`DECISION_READY_NEGATIVE`。2018 選定 5 日優先。2019–2025 各帳戶 1,760 日，共 76 組，九個訊號臂均未通過預測或扣費驗收。合併 5 日 MAE 3.836%，均值 3.780%。合併年化 15.81%，同池等權 16.89%。結果限調價代理小池，2026 封存。原 C11 本單 Writer 停止。
+
+研究 `5026a6f53a38940f57c0d0eb468854aed9db05f0`，報告 blob `704e05f520396948a80c8095cdc952f83a3bef2f`。146 項測試及 [GitHub CI 42658761050](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42658761050) 通過。見 [報告](REPORT.md)、[數值](METRICS.json)、[來源及本機輸出雜湊](SOURCES.json)。

@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** 單股 5／10／20 日訊號已結案。2018 選 5 日，2019–2025 各 1,760 日、76 組。合併 MAE 3.836% 高於均值 3.780%，年化 15.81% 低於同池等權 16.89%。九個臂均未通過，原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-single-stock-return-signal-2017-2018-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** 5／10 日預期報酬排名已結案。96 組各 2,262 日。八個 5 日主測臂均未通過，四個直接換股臂平均輸給續抱。結果限調價代理小池。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-pool-forward-return-ranking-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 類股輪動門檻稽核結案。原 108 個槽與 5 次接手重現，64 個帳戶完成。季頻擴池選擇相同，月頻增加接手，所有成本下全額與半額仍落後配對現金。C11 本單停止，2026 封存。 [報告](../RESULTS/us-c1-sector-rotation-gate-audit-20261109/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
