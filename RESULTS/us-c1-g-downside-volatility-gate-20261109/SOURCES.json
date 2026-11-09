@@ -1,0 +1,90 @@
+{
+  "accepted_input_blob": "26a81fec5a72274a89ab5dce6a38f595bb4f6f18",
+  "dispatch_contract_blob": "c26a05a6a32f12cc89aa5ad755c9a517ca8bace7",
+  "holdout": "2026_SEALED",
+  "native_admission_commit": "91acf59",
+  "preflight": {
+    "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "assets": [
+      "QQQ",
+      "XLK",
+      "XLI",
+      "XLU",
+      "SPY"
+    ],
+    "bank_calendar_sha256": {
+      "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+      "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+      "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+      "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+      "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+      "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+      "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+      "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    },
+    "c2_ledgers_sha256": "1ecd2465d0e2bc268c09e8eff1fcd3a93f651e64696c4ad0ee500f9e3e972011",
+    "c2_metrics_sha256": "73c4af0cb72dcef6b986ae5570d703768524c2b13ce03af921c2ef60eda5d214",
+    "c3_ledgers_sha256": "b6ee4c477c756c3a0d3096fd92d5417749f6c9f397c45f3c3a2964787a77d787",
+    "c3_metrics_sha256": "4136312af0f22f9910ec9b5f38049d494c8e19a8faf97653d4224e6ae7c18dc4",
+    "costs": {
+      "25c_0s": [
+        25,
+        0
+      ],
+      "25c_10s": [
+        25,
+        10
+      ],
+      "25c_25s": [
+        25,
+        25
+      ],
+      "50c_10s": [
+        50,
+        10
+      ]
+    },
+    "extra_benchmark": "Same static SPY benchmark rerun only at 50 bps for a matched comparator.",
+    "full_panel_sessions": 2514,
+    "known_original_g_unknown": 0,
+    "last_study_day": "2025-12-31",
+    "matched_archived_controls": [
+      "25c_0s/A0",
+      "25c_0s/A1",
+      "25c_0s/QQQ",
+      "25c_0s/SPY",
+      "25c_10s/A0",
+      "25c_10s/A1",
+      "25c_10s/QQQ",
+      "25c_10s/SPY",
+      "25c_25s/A0",
+      "25c_25s/A1",
+      "25c_25s/QQQ",
+      "25c_25s/SPY",
+      "50c_10s/A0",
+      "50c_10s/A1",
+      "50c_10s/QQQ"
+    ],
+    "missing_rule": "No skipping missing prices or incomplete windows. Keep the prior cap for unconfirmed reductions.",
+    "original_g_sha256": "56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7",
+    "signal_source": "Frozen SPY adjusted proxy; 20 sessions, 120 earlier observations, nearest rank 72, strict >.",
+    "study_sessions": 2262,
+    "warmup_first": "2016-01-04"
+  },
+  "publication_commit": "00ddff0a03eca2093016b993b4d266ac1cd80ce3",
+  "registered_design_blob": "f10160c95e0c51b24775f41f4616c8243ce650a5",
+  "roadmap_blob": "165b845c080df7bcaeaa791baabed127d85d8b9f",
+  "source_policy": {
+    "controls_25bps": "../us-c2-soxx-g-frontier-interaction-20261109/SOURCES.json",
+    "controls_50bps": "../us-c3-frontier-rolling-cost-source-materiality-20261109/SOURCES.json",
+    "cost_and_timing": "../../DATA/US_TRADING_COSTS.md",
+    "execution": "../us-fubon-buyingpower-gim-replay-20261108/REPORT.md",
+    "limitations": "Adjusted proxy fills and mark returns do not verify SIP or actual broker prices, rates, dividend credits or taxes. 50 bps is a fixed fee sensitivity. No new access or 2026 inputs.",
+    "old_g": "../us-c1-quality-semiconductor-riskbudget-batch-20261109/REPORT.md",
+    "price": "Previously acquired Stooq adjusted proxy for personal research. No new price acquisition and no raw price output.",
+    "price_receipt": "../us-stooq-browser-acquisition-20261107/REPORT.md",
+    "prior_source_stop": "../us-c3-shared-price-extrema-joint-materiality-20261109/REPORT.md"
+  },
+  "spec_blob": "0bf3db03ef4d70d6cbcbe353551bb12ba6d82be0"
+}
