@@ -1,8 +1,20 @@
 {
   "accepted_input_blob": "26a81fec5a72274a89ab5dce6a38f595bb4f6f18",
+  "c3_source_repair_decision_preserved": "C3_JOINT_SOURCE_LIMITED_STOP",
+  "deterministic_hash_seeds": [
+    17,
+    71
+  ],
   "dispatch_contract_blob": "c26a05a6a32f12cc89aa5ad755c9a517ca8bace7",
+  "evidence_class": "EXPLORATORY_ADJUSTED_PROXY",
   "holdout": "2026_SEALED",
+  "local_outputs_sha256": {
+    "LEDGERS.json": "34c74fe9bf9c545b82afd8005177bb0b4c7dea89248a76b8bb3d5a6a63849517",
+    "METRICS.json": "9aa4fb4e2a8c59592370852ed2920e7669e4cdce453c2ad1ac3c18c304ddcd63",
+    "SIGNALS.json": "ab6356b5d3e1b720cbce0776135fa8ee6263471afe02ffd08584dd697eeb65ab"
+  },
   "native_admission_commit": "91acf59",
+  "pre_outcome_receipt_commit": "eebd969bc77c1247e8f1528fd81f1fae7bf8278e",
   "preflight": {
     "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
     "assets": [
