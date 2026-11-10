@@ -1,0 +1,251 @@
+{
+  "account_fingerprints": {
+    "25c_0s": {
+      "EFA": "02d415448fa1f69b5a044cade3924cceae8a311e8ccdd17932a4cd34a1754cac",
+      "GLD": "bd307ff1283c537eb862960e9bffa6b90a08a2f66f1c17bbe527841bdcc11823",
+      "IWM": "18907fd329788377d0cb6c34c9bb6c6795fa513e42dc5f3455c929a554e06a27",
+      "QQQ": "592e20cbada23f794b1194d13abcc4ff5c882390fa1ce18c8f22622f695606db",
+      "SMH": "cd08dad559015afdc9dcd2657c5904cc4b86f42b59ceb0ad192d010eeff0cb66",
+      "SOXL": "13767811a4ef112630561e54f5aa1e9210701d9344cd51ed4949bbadf27b2aca",
+      "SOXX": "d7157e114574b6350df24bf937450e575b17878f8a60a22fcf7dbcfbc89a856d",
+      "SPY": "c0a3a97ab7fb0fa15b574aeb4b1e30553448ba4a25edb9f0fe568f373a52e884",
+      "TLT": "7848782ff50c65109d959048cdc7d6b9be53a9b74663dd1652a49b54a7962199",
+      "TQQQ": "22188825f6cd075975d6b5435b4394d654a453e66eb2ce66c49ef7c9a4adf397",
+      "UPRO": "2b2c364b56e0648e5d6ce74016397ffe312088fd1d0deeaddc28b48f6e439a65",
+      "XLB": "b969d1c240be88dd7b977588ce8613a8f8082624e1dd5d9718d3027231f488d1",
+      "XLE": "1c3f557e6372a40c435c77683439fa6943b32fe3e4587febe3b308b73a5cebb4",
+      "XLF": "045b612ae75e9ba4e0ac6b4565dcfec461d8513f7702d1fccb988120c6b15d70",
+      "XLI": "465fe30b8d0ba7797776873004857153f4333f0fd1913fd06504286ad24173ab",
+      "XLK": "ae8c26c469e6cacc21464af011bc4a4998b9d93dd6bc4690e4365068d59e1fb8",
+      "XLP": "86311bdd9d31415a182adf754b16af26b113289cdefe2b0a73bc081500838d60",
+      "XLU": "a389397f92bb6dbd9d92df181f603ba359465a5898f0962cbb0ee080bd143c78",
+      "XLV": "a950c8a3b770efef3b32be0b9fa06aeeb06ea3b4e3788de5f3e710811e639dea",
+      "XLY": "f6b1fd1213a40e54b336d3243b43589590787358565aea4ff3ad95bc0390c7ac",
+      "equal_pool": "c3799041d485c4cfe8d8cae28aff7acddb302dc0268584a6742a6022355fda14",
+      "original_etf_70_30": "85bcc5b91bef4a8958466a29b8a2dcd2f04d6e7f8a34ccc5233fe70c56843b37",
+      "original_quality_70_30": "bb8fe6e94edffbc9e7fe66c2da70a51af133a7725f12275c2bcc42bc8d7bc79a",
+      "smh_70_30": "771a4bab688886afc3c66fd68064506ebed721da92d8a25d0b1ff9a7fbebf798",
+      "soxx_70_30": "e50bc0999d51ce0e00cc369831237cd5b4caa4c79dc093e264879d35943f251f"
+    },
+    "25c_10s": {
+      "EFA": "69ff25d971981e6cc848ec3f3d6b7117d12e030798cf92ab79cab071168b6eb3",
+      "GLD": "441159d7133860aab5221f2eb33e35830bee868943f82dd0b50e135e0ae7cdc0",
+      "IWM": "a7fc70eb9ce3cb226fbf35f91ff2cd22a66dc483b210d69f2f00c8d6ae41a2fa",
+      "QQQ": "a054433479b909caa236d0bd80cad28c02db1dfa83120f506fcde5c293755cae",
+      "SMH": "d593f304f4a97f52e30e4433ee6bb6c041583a5a7df34787693e5782c181b3b6",
+      "SOXL": "cd7956a76507c6e412972b5501422fb479294008987b67eab5f3ab4514ac9fbc",
+      "SOXX": "562bc868d5097a8208e5c2006410109a59e71ca150da4dabd18e7e112f7bfdec",
+      "SPY": "1890a9b018beb94f5c804186869789d3b1d0b1d7c32e80e50c0233c61801678c",
+      "TLT": "dc9a5ffafecebe4282e452c34b94a749618edf2399d2ef6da00e5892bcbf092d",
+      "TQQQ": "504047639c9477539d5e25685e72a18f20e4df6275542c1187bfaf23ea277643",
+      "UPRO": "9c2421e38f5ad301891d661802e2689383f918deca0518bf49b1a9829ce59613",
+      "XLB": "73898124be59b1133e1f1d7263f4e05871f4f7423a7007f9e0d08ad03724211f",
+      "XLE": "3c96eeb5730b7b9165da7daf5d48cbe405f49652101eca3648f070641608d38e",
+      "XLF": "2dd464ea5a5c19eb38e0a3cb98fbee6d6eee3838fa9bb4c29120b565126a9af7",
+      "XLI": "d5c99c6a58c595a5aa98110cc07334507de211fa93bedf7a3291ff46aa376b49",
+      "XLK": "1ea3880ae6286b8cd6e5f867bdb3017391e467b548c9bd252273ea0961349481",
+      "XLP": "aa0d9948c692865170c8d12597989e4a5bcfbef342983eab226c00a23902ea00",
+      "XLU": "6a74b0f3045793c85c920d5d3974f0c4e8986e4b78bb4854773226d7fc86b194",
+      "XLV": "382ce9dd9e70446479b506800d07b3c82cf977f101e7e3a0247698822743c9af",
+      "XLY": "039956a12cdd8375e02f8727427f4c198e4b7b45c1bb6634ff3325c5f99ebbd1",
+      "equal_pool": "d766c80cf71057308069f8d485460d4c69d26631bdad618b6e55dec3921c23b0",
+      "original_etf_70_30": "861c8b59c9bdac0355a21918d88808a5ffc8351ec1f36f0d87ee04a24b4a74df",
+      "original_quality_70_30": "4d56ac408fd61232321154d1fe9680083e6dfa1f52822af1909a025b12713393",
+      "smh_70_30": "b7a2ce6fc721734c508e2ceb430b838f161f4a1704b140f348af476de781686d",
+      "soxx_70_30": "26939445c7b0ad6f7f1cc2bb8316aed6539039108438a1b77f989e9ed05f065a"
+    },
+    "25c_25s": {
+      "EFA": "13b1fae316de15b0f55cff7c2629b26beac1210f0d4a73564e3e4a755281eb58",
+      "GLD": "ed1e06aa2678c30de82801882c960ea68e3e3d3aa75aca18418673e1c4e1c61a",
+      "IWM": "1a8542562bc1ca9451f2b01cf13cd95df4d91a1b22a80388938fb3fd7dd54a43",
+      "QQQ": "064c13a04a97b8a8ec6295e1f4f1f8b8cb9cd9a821faefea65cc6fab2a235244",
+      "SMH": "9b064710372e5a3ab8d200d420a7fb2deae8752c02018aa5b0e4ac5a1fb6b80a",
+      "SOXL": "486160243e5d044de2ce413c82c437f15a7497bd23da18234be000d3bfd77bf9",
+      "SOXX": "dfec28ba62f1948870ca46ac33e06a74e97056d9549281e5c48c483fb26b9fe5",
+      "SPY": "055fa04b059d7028dec9f471686ce8234c61cfcf34104fcadccf17e48244cc94",
+      "TLT": "73fa228503865c5d19f9cb79beb5c14fd6a55eae4807555f1fbf404c538bd42c",
+      "TQQQ": "078e31edc2d2fb4c9c3fa07d1ecafe297bf9f6bca073012874f965e2a9aed3ac",
+      "UPRO": "20288ad1c96fb8c789d6ab4a7c87f303cb81ad38c06a96768ac1bf059a375a64",
+      "XLB": "2f926ef8ad7e685b053fa55ea152e0c8254b951652e6b688db371d33b520d485",
+      "XLE": "46f672d8f3893f5cd27238522a2cd3e41fed81f7676a88bd49684eccdb2e0e65",
+      "XLF": "616e64d6513f5323ef53266453618ef2f5c19fb529a80ee28ed979c3193a1660",
+      "XLI": "7a45517a815739be454f5fd20c487d27d5812279ccc2ab154b641c6e6db125e5",
+      "XLK": "bd89644bf22a0c5868243a81749e9c0a63e6110a82cc7b4a12ac539eab22e895",
+      "XLP": "c7a269aca892fba78ff08eb1ca2d5f372733804dc04f020d7775e9fc118bba3b",
+      "XLU": "7a29b58ebabbabba954719cc6269fa3ccc8e5a4396a62a6044cddf68e51eb127",
+      "XLV": "e35bdcd12de393554953e5c4efa0efa8ccebe4c8dceb55b1254cea61b9ade76f",
+      "XLY": "1f8c164db1dc654e89210b16eb02f7e555fe41a963059f6a94e5e121a8c27087",
+      "equal_pool": "c608cb71634b732f119d6ab732f99c479cbcef5e963e3106d7dbaeb9afd133b7",
+      "original_etf_70_30": "20e48e702b21a8ed9ef0ff1103f1ad7e60ce4277a56dbe1ad9d8dbb6edeaacf0",
+      "original_quality_70_30": "c26f1a02acbeff5fcf2fde31ed956c06d1646fc2cf86e6aad46acc5660deefff",
+      "smh_70_30": "fdb59ece12df161550088dd7dc5a4934b5247430dc0b44d00e623ac7e94a67e9",
+      "soxx_70_30": "afa0639243ab132b7005277a5d9ceb7ce8fc11ac56a9afa9326ff35c5c3b1ff9"
+    },
+    "50c_10s": {
+      "EFA": "c013a25bd8232e8f661cdc6dcdf419221804603cbfd20b9f5fa7e5f922287053",
+      "GLD": "610e050ea294ab5e018b07a99603572554b18fadb2482a0217fd8dcc3b529cec",
+      "IWM": "63ea7b996d428337729a596ab0cbf90a55ec54775dcc7a130d90fcd14bdf8710",
+      "QQQ": "9fe2b6f39c06f40c1d947ea12f3b3ed67fa220e2f5b0aa30daab56ff8216ab8e",
+      "SMH": "9ad6fd851b65a21e855a3fec6069014e2aec168f0b2bdcd27df60b9dbca50ebf",
+      "SOXL": "35799e101251335ec69677b648e1beb077bb16ed0b7969eec23f226c14c78b03",
+      "SOXX": "f6f4ce4874a2c2eed81251b217cb0de423121c4d61192c9041c859955614a023",
+      "SPY": "e562590c5757696c20691c7c8a697b767b64f8c1c104c0b606b1ec95fa1cee33",
+      "TLT": "13f74a3a000ab65c5d87013569d0819c186f3b106e27510d4d60254ea743e26c",
+      "TQQQ": "4ab4119a4409b60f6063f195580829fc737f833c9ae5ad0a1de6662257dfceb8",
+      "UPRO": "3998a8c19bf660089b1d82c5deca9e4ae34bdc1445bbe46b800175789bf68606",
+      "XLB": "10b298c33cacff7e3bb68ca41024e06c22080ffee22545d8533d5896df35df0c",
+      "XLE": "743986aad8d1fc18b0676e1914a7282c58fc64721eb3a81ef809dfd01124ea43",
+      "XLF": "3f45c975f03876aa997bb3b3927f6d233a8b5b5b26e278d2a3fe6516510f0da9",
+      "XLI": "5a4b92013dd2130b5bd610be02d7de1aadb341336b4b39625f0b48827b40b2f1",
+      "XLK": "66cd85199b71ca1690e6bf0ba83cf9fcdfde660c9a717e796fe5bed4eba470fb",
+      "XLP": "481acb0ef3dc72c42f7443f75c0b0ed2329bd78abdc2b8b933bdbc0b03c0bcdd",
+      "XLU": "887f0559071449542e51d7d353ca24e45d1cd85d33029dac171cf13dd3f98fbb",
+      "XLV": "2d692a7502630d3971382a20232074f6009d6562f5682e960d06ac86a6178b45",
+      "XLY": "b29563607510183236070a13e932edd65defcff46d5ef21e555b58b4f6515928",
+      "equal_pool": "334e8b650eeddae6133de8f92a5f3e4b08e2eb35a9fb4801923adb5e6a5af3f7",
+      "original_etf_70_30": "0f49a5f267df42c1063d074e5db66678fb2c6067361f07e38ab2233e1fb8c94b",
+      "original_quality_70_30": "aa0f101b3d5513d6926a699d59c4ed0ec3401c823fd3a92eda1e6ee80de21dfd",
+      "smh_70_30": "7a4820288b87ca7520dbfae8a35abae2b72c010901a22017bfe44f30d96b6f3c",
+      "soxx_70_30": "ec03c38a59a47e4698c3142e1403db9336965f88c64da2e698a259852e6fb149"
+    }
+  },
+  "bank_calendar_sha256": {
+    "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+    "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+    "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+    "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+    "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+    "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+    "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+    "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+    "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+  },
+  "coverage": {
+    "EFA": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "GLD": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "IWM": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "QQQ": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "SMH": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "SOXL": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "SOXX": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "SPY": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "TLT": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "TQQQ": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "UPRO": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLB": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLE": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLF": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLI": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLK": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLP": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLU": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLV": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    },
+    "XLY": {
+      "admitted": true,
+      "first": "2016-01-04",
+      "last": "2025-12-31",
+      "sessions": 2514
+    }
+  },
+  "first_order": "2017-01-03",
+  "last_mark": "2025-12-31",
+  "last_order": "2025-12-29",
+  "local_ledgers_sha256": "ba72e275f3c778d4f722c10ab8283f61bfa064d88cf98621d6e7fc0646570962",
+  "metrics_sha256": "466c4779014aa85f23405b4e53d2ca584a2a80538311dc2dc62e648a395aa1d3",
+  "price_archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8"
+}
