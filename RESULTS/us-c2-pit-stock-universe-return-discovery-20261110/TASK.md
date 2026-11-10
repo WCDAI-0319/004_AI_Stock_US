@@ -50,9 +50,29 @@ native_receipt_item_id: msg_01a1c4b4-aba1-7613-a774-028af6c88f1d
 
 native_started_utc: 2026-11-10T09:05:36.736Z
 
-writer_stopped: false
+writer_stopped: true
 
-status: RUNNING
+status: DECISION_READY_NEGATIVE
+
+decision_gate: C2_NO_TESTED_CANDIDATE_EXCEEDS_MATCHED_SMH
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+research_executed: true
+ci: SUCCESS
+completion_sha: dc0422cc5e6dfd5d31b43325f9f3b8c3539b1ccc
+ci_head_sha: dc0422cc5e6dfd5d31b43325f9f3b8c3539b1ccc
+ci_run_id: 42789072463
+matrix_accounts: 30
+followup_accounts: 20
+account_days: 113100
+local_tests: 158_PASS
+report_blob_sha: d80d6aee320a4d0cde9d18f10d5f5db25c18f31a
+metrics_blob_sha: f761700d64a6607b8f36a78292de617403070e62
+followup_metrics_blob_sha: 8ae4e0789277e8d5fc08799e8a18f0369bbcb11b
+sources_blob_sha: 0a1f9965689792e70b5cb203a861eaece8b528ed
+audit_blob_sha: cd473182b235f10ea46d4dd264739b857cb8c586
+metrics_sha256: dbfc7b4701683d5e7284581f6e85022faeef1963f5df080d8fc4022e5610537c
+local_ledgers_sha256: 7954767d8596bfe99c09faea540c18e6931638888208b573e0de22d9580bb599
+followup_ledgers_sha256: 83e759920a554ecb939944ebd86e2641943772c2a3656bdd60d9f21b797a9721
 
 - **預計交付**：2017–2025 四組同引擎完整帳戶、擴池與財務各自增益及交互、最強可信候選與同口徑 SMH 長抱的逐年與全期差距、風險與資料歸因、可重播驗收及升階判定。
 - **Roadmap 對應**：v3.3 C2 報酬探索。直接檢驗擴大歷史時點個股池與加入財務能否提高扣成本後的複利，並用全期淨 CAGR 嚴格超過 SMH 長抱判定能否進 C3。
@@ -77,3 +97,7 @@ status: RUNNING
 - 報四臂和最強候選逐年／全期淨報酬、CAGR、終值、最大回撤、回到前高時間、集中度、現金與換手、成交容量、成本、各主要持股／產業與少數年份的貢獻。交按時序的後段與滾動結果、成本壓力及逐日／逐筆核帳。用同一淨口徑以 CAGR 嚴格高於 SMH 判定 C3 準備資格，另列相對 50% 研究目標差距。已知重大缺口可能翻轉時，保留受限結果，交所需證據與材料性。未勝出就交最強可信完整帳戶、差距及負結果，保留在 C2。
 - 原 C11 為唯一 Writer 與計算者。先讀回遠端固定 INPUT、STATE、TASK，以原執行緒和實際回執登記受理。可讀 004 研究、政策和依法可用的免費來源。寫入限 004 必要研究實作／測試、可公開來源身分、同單成果、研究索引及受理／結案狀態。原始資料與大帳本依政策留本機。研究零新增費用，不讀取 2026 資料或績效。
 - 例行 checkpoint 直接續跑。完成同單報告、可重播入口、核帳、相關測試、CI、推送及遠端讀回。記錄研究版本、來源、適用範圍、報告與帳本指紋及驗收狀態。正式採納、LIVE 與解封依原授權。
+
+## 結案
+
+四臂矩陣、同覆蓋與後續共 50 組帳戶驗收。最強同資格候選小池純動能季度更新年化 20.93%，同引擎 SMH 30.18%。所有已測情境未過升階門檻，留在 C2。擴池與財務加權未增益，無調價 USD 5 診斷仍未勝。原 C11 停止本單寫入，2026 封存。 [報告](REPORT.md) · [主核帳](AUDIT.json) · [後續核帳](FOLLOWUP_AUDIT.json) · [CI 42789072463](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42789072463)

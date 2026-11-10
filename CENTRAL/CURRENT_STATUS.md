@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-10｜**ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED。** 歷史股票池與財務矩陣結案。四臂矩陣、同覆蓋與後續共 50 組帳戶驗收。最強同資格候選小池純動能季度更新年化 20.93%，同引擎 SMH 30.18%。所有已測情境未過升階門檻，留在 C2。擴池與財務加權未增益，無調價 USD 5 診斷仍未勝。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c2-pit-stock-universe-return-discovery-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)
+
 2026-11-10｜**ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED。** C3 雙臂保留為歷史對照。主線回到 C2，發布歷史個股池 × 價格動能／加財務的四組報酬探索，以同口徑 SMH 長抱為唯一升階報酬基準。原 C11 單一 Writer 待原生受理，2026 封存。 [工單](../RESULTS/us-c2-pit-stock-universe-return-discovery-20261110/TASK.md) · [STATE](CODEX_JOB_STATE.md)
 
 2026-11-10｜**ACTIVE_C3_COORDINATOR_CONTROLLED。** C3 雙臂穩健性比較結案。每週補位與同池等權均保留探索。主情境 CAGR 16.38%／20.34%、MDD −19.15%／−37.28%。14 個原帳本逐位元重現，16 個壓力帳戶驗收。正式鎖定仍受原始成交與權益證據限制。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c3-weekly-refill-equal-weight-robustness-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)

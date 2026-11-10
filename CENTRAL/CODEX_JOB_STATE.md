@@ -37,7 +37,7 @@ roadmap_alignment_predecessor_reference_sha: 4c995d913c0ee77d58d8a2c6d9c844f1f7a
 roadmap_alignment_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad5e8d5
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 writer: C_AIStock_11
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: dca05c0cbbf96bb9bf52817d40f3aaaf27601037
@@ -47,11 +47,27 @@ native_turn_id: 01a1c4b4-a9b5-7b61-9be3-658b52a68ba6
 native_receipt_item_id: msg_01a1c4b4-aba1-7613-a774-028af6c88f1d
 native_started_utc: 2026-11-10T09:05:36.736Z
 
-writer_stopped: false
+writer_stopped: true
 
 project_research_status: ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+decision_gate: C2_NO_TESTED_CANDIDATE_EXCEEDS_MATCHED_SMH
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+research_executed: true
+ci: SUCCESS
+completion_sha: dc0422cc5e6dfd5d31b43325f9f3b8c3539b1ccc
+ci_head_sha: dc0422cc5e6dfd5d31b43325f9f3b8c3539b1ccc
+ci_run_id: 42789072463
+matrix_accounts: 30
+followup_accounts: 20
+account_days: 113100
+local_tests: 158_PASS
+report_blob_sha: d80d6aee320a4d0cde9d18f10d5f5db25c18f31a
+metrics_blob_sha: f761700d64a6607b8f36a78292de617403070e62
+followup_metrics_blob_sha: 8ae4e0789277e8d5fc08799e8a18f0369bbcb11b
+sources_blob_sha: 0a1f9965689792e70b5cb203a861eaece8b528ed
+audit_blob_sha: cd473182b235f10ea46d4dd264739b857cb8c586
+metrics_sha256: dbfc7b4701683d5e7284581f6e85022faeef1963f5df080d8fc4022e5610537c
+local_ledgers_sha256: 7954767d8596bfe99c09faea540c18e6931638888208b573e0de22d9580bb599
+followup_ledgers_sha256: 83e759920a554ecb939944ebd86e2641943772c2a3656bdd60d9f21b797a9721
 
-原 C11 已依本單原生回執受理。
+四臂矩陣、同覆蓋與後續共 50 組帳戶驗收。最強同資格候選小池純動能季度更新年化 20.93%，同引擎 SMH 30.18%。所有已測情境未過升階門檻，留在 C2。擴池與財務加權未增益，無調價 USD 5 診斷仍未勝。原 C11 停止本單寫入，2026 封存。
