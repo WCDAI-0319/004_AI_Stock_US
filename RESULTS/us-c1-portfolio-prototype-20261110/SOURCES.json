@@ -1,0 +1,442 @@
+{
+  "account_sha256": {
+    "0c_0s": {
+      "QQQ": "b73b7dc4f94a7f80b39e19ce73e73c8e41ddcffe7c46c63448115c219cc30e93",
+      "SMH": "5586439eda068e76b52a126b5c630197110df2650da235e72b0c1495b993298e",
+      "SPY": "a95181fab142af7291e51ad837838ca3dd03571d3d639d720216471834366f7b",
+      "etf_70_30": "34246888ae85e896c610c249bd2cfcc8b9ce99fa9d8a49b44fdf5baf3b7a2c91",
+      "passive": "10fd6905e8d04bcb285b7441296be3cfb48bd034e0d8bde0d1f125a18be28293",
+      "prototype": "6b9af4c86984efd3de2edf52187ae5e10e438a9af37f8340bbc19b791870c0d1",
+      "quality_70_30": "e826f9b465d9ee49d778cf268b5e235f500b8cf42f29105daf4c4fa44016a4a1"
+    },
+    "100c_10s": {
+      "QQQ": "14ddb6911a0dfcab764eac572880a508a9cecc8d115179cbdc0a5a59673f5e24",
+      "SMH": "77b618f073dfd4e6ce4597d559a2eeb8d15a0b8b2a8fac8884e23ac5b5182f59",
+      "SPY": "9f70bdc79b443f7ea73d3cd2a951c63bc5735ccd736195e398651931f89743a8",
+      "etf_70_30": "8ac6f10ab46ca1c91e4cb04b721114649c9414e99cef4ad7ca29dec9058b23c9",
+      "passive": "34706eae17014a1dbdb2f29f61137173ee1794d7acccc574aca9e0f951a000cb",
+      "prototype": "e75a235e812384e7be40931c6d5c1bb0cde60e6dad7893b6fe99e905815d192b",
+      "quality_70_30": "ee56f4039febbfffd0727d83ae4a3cb9860809ffdbdeec31c9ec9a41aad12447"
+    },
+    "25c_0s": {
+      "QQQ": "82f5ff5e442c52d9477a882cdec7b359f87b70d3e053892bbf575586492f2ebf",
+      "SMH": "a1358033ff869394d738d389c0974048e9fdf9cf1a12e2fcb0830db06bd9406b",
+      "SPY": "9b0d3f212e35c51a00b42604602c8f28d8b137a46a3070bf820110f858242add",
+      "etf_70_30": "f2a3158428a6d2cf29b5a6160d35d6785af35252ffe16f87644477322cef6ce4",
+      "passive": "1c4ef8e2f3af9658ea193fe8a82c8bc8b04d69cfc813ea024a473308471cfff1",
+      "prototype": "535bfa9bf0243293cb6ebd50c8b3b4a10412c460c8205a4cd48703342e7a0880",
+      "quality_70_30": "20bff827dc62e8b681dedbcbfb040b1b3c1dd2752a22a9e79e7e9dca32993ee7"
+    },
+    "25c_10s": {
+      "QQQ": "b143d56fc644e23114ea13cc7877698c1f67944e089532cc8cebd923a5658a65",
+      "SMH": "fc076e05ce58076bda95876d0961d0fe5e0141a858120337c82fcb71c834c8ed",
+      "SPY": "0bc84bc122b752587d1ce01f527444745ba6f06eff92993ea8f18c940ff0e691",
+      "etf_70_30": "8a5b3855f4c45ccf8e2b2149031ddf2485d11f872b859101ab847f53920b37f8",
+      "passive": "245858f56a2949446e6d66a5e48aca3017fd4eba4fd5c1fa02f55bb942e6129a",
+      "prototype": "5a3b58af72c0943b0c69feb42134c0cec7e3c3d8c4566117d21fe0b30970d6ab",
+      "quality_70_30": "fe4110964455d3dfe06184e19302bd35b82de5da0bf6687e8b05136f863f5d5e"
+    },
+    "25c_10s_low_capacity": {
+      "QQQ": "90cc8928cdcfbb0d511b1498ee1f8be6742efc89defad51ddb641caa1e9dfe11",
+      "SMH": "71f9da463e540880568b7a3ed02ac5f648138ba4f3569d779a118569dbf1018e",
+      "SPY": "4eb11420a85ae39fc9e72b22e2832d4184a2d1b01474903f92f140a2d8bc3cb0",
+      "etf_70_30": "0f37715e3a1263bdf9b36368bb98cbe802ad3ea1655c22b54ff0c1903487aa87",
+      "passive": "da7312032a04324257cedda37655e3c06a821fa9d4c3dad3e73ac0cec05ce38d",
+      "prototype": "ea6be08b9a11e0ad5460c827a3930130206654b4d4bb30db77a9c0e8efa1fc5b",
+      "quality_70_30": "a3ce465ddd37639e2217dc1feef2e471d373074955d0337a970bc750bf6dab1f"
+    },
+    "25c_25s": {
+      "QQQ": "d3324ab74d08fe9d7c4862b2dafc1c8f25525593bb770e533670c7be6c05bc22",
+      "SMH": "fa32a7a81169bc74c14485e3332cf5fdd1149278cca2ab78d99d1717209d03ab",
+      "SPY": "bdaf827f499e6009cbd301dfdf786c5dc9e6f486861a3a04a6005601283305e6",
+      "etf_70_30": "d976df74697a53d5f7d0091d62b4a87462e96465adfe2cc1db058e642a669bf1",
+      "passive": "d1b31dc26abc2f7432e210986243358b07ab046bdcd9a701eaf76214c2e66889",
+      "prototype": "a1c4b9f2a84d2aab1d4ef05a875bb594c2b972eb6d9b9fe3c78bf9bb4af3b800",
+      "quality_70_30": "d11d6458ddeba72be7f97ee285c5a8f9e7d6bd6fa4494367f6ff171488f0a4e7"
+    },
+    "50c_10s": {
+      "QQQ": "6069f44c5f5ad501493ff0729dc63c4d781386d6464ade62d8f3a9f8a09f8eb2",
+      "SMH": "30e1fbc17f70eb9802342e20737a5d8a3d90ec9c22e151b100b5f5830c3afb6d",
+      "SPY": "a870efe2cc6c5b2bee8f177c91ff4529d2a3978dd316165936a1d71ab36d6557",
+      "etf_70_30": "5b43d8bb8c9e51c2fb09bc8ab6bf035b1ff4549ae0f0e4d2247e196d30c5fc54",
+      "passive": "1cbffe28007ac552d7608efa84a6ca37887f5fd0806d4f38aec706cb646cc774",
+      "prototype": "28acd70ea5f91547bea7f3fa0eec46cec6cefe7b7984b444b00aef2f45a6ad14",
+      "quality_70_30": "5c612fef6adc67268064abfac2d55b7dd0eec68f5e8e687491fae13a93c71b3d"
+    }
+  },
+  "audit_sha256": "ed29a01d9dd9458d5b7a724b24d5b632e8aa2bd64719fede59afaf390df9fe57",
+  "candidates": [
+    "BA",
+    "DUK",
+    "EXC",
+    "GE",
+    "INTC",
+    "LMT",
+    "MU",
+    "NEE",
+    "NVDA",
+    "QQQ",
+    "SMH",
+    "XLI",
+    "XLK",
+    "XLU"
+  ],
+  "data": {
+    "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "bank_calendar_sha256": {
+      "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+      "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+      "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+      "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+      "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+      "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+      "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+      "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    },
+    "cap_days": {
+      "0.75": 244,
+      "0.875": 255,
+      "1": 1763
+    },
+    "changes": [
+      {
+        "cap": "1",
+        "execution_session": "2017-01-03",
+        "previous_completed_session": "2016-12-30"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-02-06",
+        "previous_completed_session": "2018-02-05"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2018-02-09",
+        "previous_completed_session": "2018-02-08"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-02-13",
+        "previous_completed_session": "2018-02-12"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-02-15",
+        "previous_completed_session": "2018-02-14"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-03-02",
+        "previous_completed_session": "2018-03-01"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-03-07",
+        "previous_completed_session": "2018-03-06"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-03-23",
+        "previous_completed_session": "2018-03-22"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-06-07",
+        "previous_completed_session": "2018-06-06"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-10-12",
+        "previous_completed_session": "2018-10-11"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2018-12-17",
+        "previous_completed_session": "2018-12-14"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-02-01",
+        "previous_completed_session": "2019-01-31"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-02-05",
+        "previous_completed_session": "2019-02-04"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-06-03",
+        "previous_completed_session": "2019-05-31"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-06-05",
+        "previous_completed_session": "2019-06-04"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-08-06",
+        "previous_completed_session": "2019-08-05"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-08-09",
+        "previous_completed_session": "2019-08-08"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-08-15",
+        "previous_completed_session": "2019-08-14"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-09-03",
+        "previous_completed_session": "2019-08-30"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-02-26",
+        "previous_completed_session": "2020-02-25"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2020-02-28",
+        "previous_completed_session": "2020-02-27"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-02",
+        "previous_completed_session": "2020-06-01"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-03",
+        "previous_completed_session": "2020-06-02"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-12",
+        "previous_completed_session": "2020-06-11"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-16",
+        "previous_completed_session": "2020-06-15"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-29",
+        "previous_completed_session": "2020-06-26"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-30",
+        "previous_completed_session": "2020-06-29"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-10-29",
+        "previous_completed_session": "2020-10-28"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-11-04",
+        "previous_completed_session": "2020-11-03"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-01-24",
+        "previous_completed_session": "2022-01-21"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-02-03",
+        "previous_completed_session": "2022-02-02"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-02-08",
+        "previous_completed_session": "2022-02-07"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-02-10",
+        "previous_completed_session": "2022-02-09"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-02-14",
+        "previous_completed_session": "2022-02-11"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-02-23",
+        "previous_completed_session": "2022-02-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-03-21",
+        "previous_completed_session": "2022-03-18"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-03-23",
+        "previous_completed_session": "2022-03-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-03-24",
+        "previous_completed_session": "2022-03-23"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-03-25",
+        "previous_completed_session": "2022-03-24"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-04-25",
+        "previous_completed_session": "2022-04-22"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-05-02",
+        "previous_completed_session": "2022-04-29"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-08-01",
+        "previous_completed_session": "2022-07-29"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-08-30",
+        "previous_completed_session": "2022-08-29"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-09-12",
+        "previous_completed_session": "2022-09-09"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-09-14",
+        "previous_completed_session": "2022-09-13"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-09-21",
+        "previous_completed_session": "2022-09-20"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-10-31",
+        "previous_completed_session": "2022-10-28"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-11-17",
+        "previous_completed_session": "2022-11-16"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2023-03-10",
+        "previous_completed_session": "2023-03-09"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2023-04-04",
+        "previous_completed_session": "2023-04-03"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2023-09-27",
+        "previous_completed_session": "2023-09-26"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2023-11-24",
+        "previous_completed_session": "2023-11-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2024-08-06",
+        "previous_completed_session": "2024-08-05"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2024-08-14",
+        "previous_completed_session": "2024-08-13"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2025-03-07",
+        "previous_completed_session": "2025-03-06"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2025-03-14",
+        "previous_completed_session": "2025-03-13"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2025-04-01",
+        "previous_completed_session": "2025-03-31"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2025-04-04",
+        "previous_completed_session": "2025-04-03"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2025-05-13",
+        "previous_completed_session": "2025-05-12"
+      }
+    ],
+    "path_sha256": "56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7",
+    "prior_v3_ledgers_sha256": "7d0623741dc6ba234a3a09dccab605abbee6bc96284805dc69e929eb836a5d42",
+    "prior_v3_metrics_sha256": "56cbf101328775ce6da9d327f4c04ccd58ddacd7497e20ffccfa74aae0268a3a",
+    "sessions": 2262,
+    "unknown_days": 0
+  },
+  "first_day": "2017-01-03",
+  "first_signal_asof": "2016-12-30",
+  "inputs": {
+    "broker_dates": "https://www.fbs.com.tw/wcm/new_web/trade/trade_20240430_465785.html",
+    "etf_reference": "../us-c1-autonomous-portfolio-discovery-20261110/SOURCES.json",
+    "frozen_price_archive": "../us-stooq-browser-acquisition-20261107/REPORT.md",
+    "fubon_public_fees": "https://www.fbs.com.tw/OverseasStocks/OverseasStocks",
+    "historical_regulatory_fee": "../../DATA/SEC_SECTION31_2017_2025.csv",
+    "i_event": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/pdf/2025-00637.pdf",
+    "pit_quarter_stock_pool": "../us-gim-satellite-defense-matched-20261108/REPORT.md",
+    "pit_validation": "tools.replay_gim_timing.inputs verifies frozen local identity, financial snapshots, archive, and historical selection",
+    "section31_charge_date": "https://www.sec.gov/rules-regulations/fee-rate-advisories/section-31-transaction-fees-basic-information-firms"
+  },
+  "last_day": "2025-12-31",
+  "last_order": "2025-12-29",
+  "local_ledgers_sha256": "d49ca35fcb379fda0b9ce1230bba69f10a461b8fafa47e32f5c93c6ce3c06004",
+  "metrics_sha256": "5b4de9b85ff3a72d5d48eacf2c50c18f6ec4f5d20de467b6736c742bba019338",
+  "preregistration_sha": "52c5c3680a10821df40097fa5bef1c9e23f8eda3",
+  "publication_sha": "57fef8594d875908a08193c669a1a5afe50f69bc",
+  "research_cost_twd": 0,
+  "seal": "2026_SEALED",
+  "stock_groups": {
+    "BA": "XLI",
+    "DUK": "XLU",
+    "EXC": "XLU",
+    "GE": "XLI",
+    "INTC": "XLK",
+    "LMT": "XLI",
+    "MU": "XLK",
+    "NEE": "XLU",
+    "NVDA": "XLK"
+  },
+  "unknown": {
+    "broker": "Historical actual account fee, minimum, pass-through TAF and supported opening expiry",
+    "corporate_actions": "Separate after-tax distribution and settlement cash flows. Adjusted proxy includes vendor adjustments and does not independently prove historical trade quantities.",
+    "price": "Independent historical executable auction prices, adjustment factors, raw volume and fill depth"
+  }
+}

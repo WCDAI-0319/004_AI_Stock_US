@@ -1,0 +1,1 @@
+{"account_days":110838,"accounts":49,"max_tickets":14,"prototype_diagnostics":{"g_half_target_days":389,"liquidation_events":84,"nonzero_stock_days":1935,"prototype_cutoff_rejections":0,"quick_reentry_mean_sessions":10.272727272727273,"same_symbol_reentries_within_20_sessions":22,"stocks_actually_held":["BA","DUK","EXC","GE","INTC","LMT","MU","NVDA"]},"status":"PASS"}
