@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 完整帳戶策略搜尋結案。148 個完整帳戶完成，均未達 50% 年化。無槓桿歷史對照首名 SMH 長抱年化 30.17%。槓桿探索首名 SOXL 趨勢年化 42.85%，回撤 −73.25%，早段優勢在成本壓力反轉。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-autonomous-portfolio-discovery-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)
+
 2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** 單股 5／10／20 日訊號已結案。2018 選 5 日，2019–2025 各 1,760 日、76 組。合併 MAE 3.836% 高於均值 3.780%，年化 15.81% 低於同池等權 16.89%。九個臂均未通過，原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-single-stock-return-signal-2017-2018-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** 5／10 日預期報酬排名已結案。96 組各 2,262 日。八個 5 日主測臂均未通過，四個直接換股臂平均輸給續抱。結果限調價代理小池。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-pool-forward-return-ranking-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。

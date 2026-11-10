@@ -37,14 +37,31 @@ roadmap_alignment_publisher_review: PASS_C1_COMPLETE_PORTFOLIO_SEARCH
 roadmap_alignment_reference_sha: ebc4a846d31378696540ce952e593edf8e2a3899
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 7654e5a2572ca5ae488eabee145baf9f6a61c18a
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1c38c-e192-7780-8838-0a199a577362
 native_started_utc: 2026-11-10T03:42:32Z
 native_receipt_item_id: 01a1c38c-e2fc-7c93-9a1a-37c6992e8c8d
+
+research_executed: true
+ci: SUCCESS
+completion_sha: a41badcdd30d75b0da5f7c8ed1e1a0e398e08826
+decision_gate: C1_PORTFOLIO_TARGET_NOT_MET
+evidence_scope: EXPLORATORY_PROXY
+report_blob_sha: a5431ffbe6b6c1fa5b4e35fb921ad119a3dd9a6e
+metrics_blob_sha: d5819aeba5c4a7d8ff2e2cf18d8c3bebc9ab6a8b
+attribution_blob_sha: 01ca79a60ddca42442599f4284e72981f39e4e5a
+sources_blob_sha: ff11a64338695c42fa27e753eaec483533df5f50
+rules_blob_sha: 911b4f3fd473a0ab3a1f10ff856eb253d2270471
+metrics_sha256: 6023e05d65e73291ce8ee74ed58e124d6a44f04558192d3eb95c655eb2c776bb
+local_ledgers_sha256: df0602d42c58c8b056a8bcb95d1bdcc6c2a97281d9a5bf942c0d3a888e0dbe81
+ci_head_sha: a41badcdd30d75b0da5f7c8ed1e1a0e398e08826
+ci_run_id: 42752150147
+local_tests: 148_PASS
+full_accounts: 148
 
 - **預計交付**：主動搜尋美股／ETF 基準與完整策略，交 2017–2025 同帳戶淨績效、最強可信候選、逐年和風險比較、報酬來源、淘汰原因與未達標差距。若有效資料有界，交可驗部分與具體阻塞。
 - **Roadmap 對應**：v3.1 C1 同帳戶策略搜尋。本單直接用完整策略帳戶評估可實現淨複利，將單項訊號回測作候選證據，交可重現的保留或淘汰判定。
@@ -67,3 +84,7 @@ native_receipt_item_id: 01a1c38c-e2fc-7c93-9a1a-37c6992e8c8d
 2. 用走時序或固定分段驗證，同一測試段不回填訊號或選參。列出 2017–2025 已曝光、嘗試次數、樣本敏感度及結果對少數標的和年度的依賴。區分不同曝險造成的報酬差及選股／擇時、配置、現金、成本的增量。已知資料不齊時，報可核範圍、缺口與替代路徑。
 3. 交主比較和成本壓力下的逐年 NAV、淨 CAGR、終值、最大回撤、恢復期、曝險、現金、集中、容量、換手、交易成本及持倉貢獻。與共同長抱、同池等權及自主發現的可比基準對照。指出最強可信候選，以及相對 >50% 目標與各基準的具體差距、風險與可驗程度。若可做的完整帳戶都不足以支持晉級，交已驗帳戶、負結果及可核阻塞，供決定是否續研。
 4. 原 C11 在同單交 REPORT、METRICS、SOURCES、事前比較規則、研究記錄、重跑指令、資料與帳戶指紋、測試及精確研究 SHA 的 CI 狀態。持續到完整帳戶比較與結案，依同一 Writer 流程推送和讀回。原 [I 事件設計](../us-c1-stock-event-increment-2017-2018-20261110/TASK.md) 保留為選項，按前案有無可驗增量自主採用。
+
+## 結案
+
+148 個完整帳戶完成，均未達 50% 年化。無槓桿歷史對照首名 SMH 長抱年化 30.17%。槓桿探索首名 SOXL 趨勢年化 42.85%，回撤 −73.25%，早段優勢在成本壓力反轉。原 C11 停止本單寫入，2026 封存。 [報告](REPORT.md) · [CI 42752150147](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42752150147)

@@ -37,9 +37,9 @@ roadmap_alignment_publisher_review: PASS_C1_COMPLETE_PORTFOLIO_SEARCH
 roadmap_alignment_reference_sha: ebc4a846d31378696540ce952e593edf8e2a3899
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 7654e5a2572ca5ae488eabee145baf9f6a61c18a
 accepted_input_blob_sha: 7654e5a2572ca5ae488eabee145baf9f6a61c18a
@@ -48,8 +48,21 @@ native_turn_id: 01a1c38c-e192-7780-8838-0a199a577362
 native_started_utc: 2026-11-10T03:42:32Z
 native_receipt_item_id: 01a1c38c-e2fc-7c93-9a1a-37c6992e8c8d
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+research_executed: true
+ci: SUCCESS
+completion_sha: a41badcdd30d75b0da5f7c8ed1e1a0e398e08826
+decision_gate: C1_PORTFOLIO_TARGET_NOT_MET
+evidence_scope: EXPLORATORY_PROXY
+report_blob_sha: a5431ffbe6b6c1fa5b4e35fb921ad119a3dd9a6e
+metrics_blob_sha: d5819aeba5c4a7d8ff2e2cf18d8c3bebc9ab6a8b
+attribution_blob_sha: 01ca79a60ddca42442599f4284e72981f39e4e5a
+sources_blob_sha: ff11a64338695c42fa27e753eaec483533df5f50
+rules_blob_sha: 911b4f3fd473a0ab3a1f10ff856eb253d2270471
+metrics_sha256: 6023e05d65e73291ce8ee74ed58e124d6a44f04558192d3eb95c655eb2c776bb
+local_ledgers_sha256: df0602d42c58c8b056a8bcb95d1bdcc6c2a97281d9a5bf942c0d3a888e0dbe81
+ci_head_sha: a41badcdd30d75b0da5f7c8ed1e1a0e398e08826
+ci_run_id: 42752150147
+local_tests: 148_PASS
+full_accounts: 148
 
-原 C11 已在原執行緒接手，先核對共同基準與資料覆蓋。
+148 個完整帳戶完成，均未達 50% 年化。無槓桿歷史對照首名 SMH 長抱年化 30.17%。槓桿探索首名 SOXL 趨勢年化 42.85%，回撤 −73.25%，早段優勢在成本壓力反轉。原 C11 停止本單寫入，2026 封存。
