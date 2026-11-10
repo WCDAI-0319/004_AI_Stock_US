@@ -99,10 +99,10 @@ def control_weights(name, candidates, pool, facts):
     return target_weights("quality", pool, facts)
 
 
-def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidates, context, stock_group, end, *, policy=None):
+def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidates, context, stock_group, end, *, policy=None, rebalance_calendar=None):
     commission, slip, fraction = scenario
     book = BrokerExecution(sessions, bank, "BANK_ONLY", commission_bps=commission).book
-    monthly = fixed_calendar(sessions, "month")
+    monthly = fixed_calendar(sessions, "month") if rebalance_calendar is None else rebalance_calendar
     rows, selected = [], ()
     desired, old_weights = {}, {}
     old_nav, old_positions = CAPITAL, {}

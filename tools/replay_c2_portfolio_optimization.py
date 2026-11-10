@@ -199,7 +199,7 @@ def run(output, arms):
     }))
 
 
-def audit(output):
+def audit(output, *, scenarios=SCENARIOS):
     receipt = json.loads((output/"RECEIPT.json").read_bytes())
     metrics_bytes = (output/"METRICS.json").read_bytes()
     if hashlib.sha256(metrics_bytes).hexdigest() != receipt["metrics_sha256"]:
@@ -244,7 +244,7 @@ def audit(output):
             account_metrics = metrics[fee][name]
             if nav!=D(account_metrics["end_nav"]) or any(v!=D(account_metrics[k]) for k,v in totals.items()):
                 raise ValueError("C2 fees or terminal NAV did not reconcile")
-    if seen!={(fee,arm) for fee in SCENARIOS for arm in receipt["arms"]} or digest.hexdigest()!=receipt["ledgers_sha256"]:
+    if seen!={(fee,arm) for fee in scenarios for arm in receipt["arms"]} or digest.hexdigest()!=receipt["ledgers_sha256"]:
         raise ValueError("C2 saved ledger coverage mismatch")
     evidence = {"status":"PASS","accounts":len(seen),"account_days":2262*len(seen),"max_tickets":maximum}
     (output/"AUDIT.json").write_bytes(serialize(evidence))
