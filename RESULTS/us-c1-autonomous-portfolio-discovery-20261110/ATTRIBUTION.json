@@ -1,0 +1,2922 @@
+{
+  "25c_0s": {
+    "rotation_vs_rotation_equal_control": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.04694817063751195789091606494",
+        "fee_plus_slippage_usd_difference": "8703.1800",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "0.539195716",
+        "log_contribution": {
+          "commission": "-0.07697086338735506581073561882",
+          "fill_timing": "0.01903552655551623661454351940",
+          "held_mark": "-0.4047121444113769872870550194",
+          "rounding": "0E-31",
+          "section31": "-0.0002742236900166525525650723227",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.4629217049332324690358121879",
+        "right_return": "1.445334009",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1010500623973325189626444737",
+        "fee_plus_slippage_usd_difference": "17821.5900",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "1.453021133",
+        "log_contribution": {
+          "commission": "-0.1397436993748185692287552961",
+          "fill_timing": "0.06274481762222756289236108247",
+          "held_mark": "-0.3523639728281836392449348359",
+          "rounding": "0E-31",
+          "section31": "-0.0004615404331125656547265916101",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.4298243950138872112360556417",
+        "right_return": "2.770263057",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.1689606124727204415840862148",
+        "fee_plus_slippage_usd_difference": "9118.4100",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.593703196741485733189241803",
+        "log_contribution": {
+          "commission": "-0.06277283598746350341801967717",
+          "fill_timing": "0.04370929106671132627781756307",
+          "held_mark": "0.05234817158319334804212018574",
+          "rounding": "0E-28",
+          "section31": "-0.0001873167430959131021615192874",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "0.03309730991934525779975654673",
+        "right_return": "0.541819253780312511901109375",
+        "sessions": 1003
+      }
+    },
+    "rotation_without_semis_vs_rotation": {
+      "2017-2021": {
+        "average_exposure_difference": "0.005357805597648272899215864558",
+        "fee_plus_slippage_usd_difference": "-1874.8000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "0.475585813",
+        "log_contribution": {
+          "commission": "0.01508609722100929634704588453",
+          "fill_timing": "-0.04416517724235768910194853509",
+          "held_mark": "-0.01318582253696055918566844505",
+          "rounding": "0E-31",
+          "section31": "0.00005995719693068680685794921466",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.04220494536137826513371315005",
+        "right_return": "0.539195716",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.004099055176156435960271698803",
+        "fee_plus_slippage_usd_difference": "-3034.7000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.916358474",
+        "log_contribution": {
+          "commission": "0.01823872773499255497595089710",
+          "fill_timing": "-0.07868801435298982994697829504",
+          "held_mark": "-0.1865031055869136901104456878",
+          "rounding": "0E-31",
+          "section31": "0.00005876883871066227736041354189",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.2468936233662003028041126697",
+        "right_return": "1.453021133",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.01596963116241778038110404413",
+        "fee_plus_slippage_usd_difference": "-1159.9000",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.298710286529435479195678605",
+        "log_contribution": {
+          "commission": "0.003152630513983258628905012614",
+          "fill_timing": "-0.03452283711063214084502975994",
+          "held_mark": "-0.1733172830499531309247772430",
+          "rounding": "0E-28",
+          "section31": "-0.000001188358220024529497535672755",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "-0.2046886780048220376703995195",
+        "right_return": "0.593703196741485733189241803",
+        "sessions": 1003
+      }
+    },
+    "trend_70_30_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.08554931148461482148289452772",
+        "fee_plus_slippage_usd_difference": "6428.3600",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.011555268",
+        "log_contribution": {
+          "commission": "-0.04717331851765364559946208382",
+          "fill_timing": "-0.08757725882998498393362105574",
+          "held_mark": "-0.08725788435837767863347104108",
+          "rounding": "0E-31",
+          "section31": "-0.0001505261831322979020007110091",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.2221589878891486060685548906",
+        "right_return": "2.760739575",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1773364861578217657709156799",
+        "fee_plus_slippage_usd_difference": "20518.2300",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "3.946382648",
+        "log_contribution": {
+          "commission": "-0.09557974166470558774440327148",
+          "fill_timing": "-0.04153411154042428757991200995",
+          "held_mark": "-0.1804565649246237199730744633",
+          "rounding": "0E-31",
+          "section31": "-0.0002888727212528951623478444394",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.3178592908510064904597375876",
+        "right_return": "5.79723439",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2925508958423357666269661593",
+        "fee_plus_slippage_usd_difference": "14089.8700",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.642467830678377575104824541",
+        "log_contribution": {
+          "commission": "-0.04840642314705194214494118768",
+          "fill_timing": "0.04604314728956069635370904579",
+          "held_mark": "-0.09319868056624604133960342213",
+          "rounding": "0E-28",
+          "section31": "-0.0001383465381205972603471334304",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "-0.09570030296185788439118269697",
+        "right_return": "0.807419592461410997862036219",
+        "sessions": 1003
+      }
+    },
+    "trend_core_only_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.05499806780311628632351128837",
+        "fee_plus_slippage_usd_difference": "4238.8600",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.193879917",
+        "log_contribution": {
+          "commission": "-0.03121624347859838181478816134",
+          "fill_timing": "-0.06313373676841276917204414332",
+          "held_mark": "-0.06893538604550359119449269626",
+          "rounding": "0E-31",
+          "section31": "-0.00009381459074301030976726548728",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.1633791808832577524910922733",
+        "right_return": "2.760739575",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1226492234767265597049903759",
+        "fee_plus_slippage_usd_difference": "13653.9100",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "4.541591799",
+        "log_contribution": {
+          "commission": "-0.06241086105032985669129778102",
+          "fill_timing": "-0.04102452577651907269069202195",
+          "held_mark": "-0.1006272471496674332276130962",
+          "rounding": "0E-31",
+          "section31": "-0.0001714002970758945929695282734",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.2042340342735922572025724369",
+        "right_return": "5.79723439",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2075672743172802328727692106",
+        "fee_plus_slippage_usd_difference": "9415.0500",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.735065795524710079449114116",
+        "log_contribution": {
+          "commission": "-0.03119461757173147487650961970",
+          "fill_timing": "0.02210921099189369648135212137",
+          "held_mark": "-0.03169186110416384203312039964",
+          "rounding": "0E-28",
+          "section31": "-0.00007758570633288428320226278617",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "-0.04085485339033450471148016363",
+        "right_return": "0.807419592461410997862036219",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_tqqq_vs_QQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.02277527771122171043498098007",
+        "fee_plus_slippage_usd_difference": "2456.09000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "4.1946513446",
+        "log_contribution": {
+          "commission": "-0.01391110175846870280135016077",
+          "fill_timing": "-0.06488905335801808050443574337",
+          "held_mark": "0.4872728718469938034846771957",
+          "rounding": "0E-32",
+          "section31": "-0.00004464761587744835976366898758",
+          "slippage": "0E-32"
+        },
+        "log_growth_difference": "0.4084280691146295718191276131",
+        "right_return": "2.45285505",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.05145730987759188930041946905",
+        "fee_plus_slippage_usd_difference": "8912.80000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "8.0642776014",
+        "log_contribution": {
+          "commission": "-0.02739547784555344004260720477",
+          "fill_timing": "-0.04461801545446112796154624249",
+          "held_mark": "0.5776199263714650016909564211",
+          "rounding": "0E-32",
+          "section31": "-0.00007836513520909873463577161204",
+          "slippage": "0E-32"
+        },
+        "log_growth_difference": "0.5055280679362413349521672024",
+        "right_return": "4.46745412",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08745998036359393834487316519",
+        "fee_plus_slippage_usd_difference": "6456.71000",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.744925116258783301750834506",
+        "log_contribution": {
+          "commission": "-0.01348437608708473724125704400",
+          "fill_timing": "0.02027103790355695254288950089",
+          "held_mark": "0.09034705452447119820627922583",
+          "rounding": "0E-28",
+          "section31": "-0.00003371751933165037487210262444",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "0.09709999882161176313303958932",
+        "right_return": "0.583458917570258270760598537",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_tqqq_vs_fixed_qqq_tqqq": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.01974142527115130245323212642",
+        "fee_plus_slippage_usd_difference": "1573.24000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "4.1946513446",
+        "log_contribution": {
+          "commission": "-0.01019969218125257367315129170",
+          "fill_timing": "-0.06764530528701897857345997609",
+          "held_mark": "-0.08257394980365357446537972756",
+          "rounding": "0E-33",
+          "section31": "-0.00003024686542125102822836780244",
+          "slippage": "0E-33"
+        },
+        "log_growth_difference": "-0.1604491941373463777402193602",
+        "right_return": "5.0987187174",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.04801816887357199913168264973",
+        "fee_plus_slippage_usd_difference": "6294.90000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "8.0642776014",
+        "log_contribution": {
+          "commission": "-0.02050737523315965962708181160",
+          "fill_timing": "-0.04484040730458878355254128649",
+          "held_mark": "-0.02780267384460254506876890540",
+          "rounding": "0E-33",
+          "section31": "-0.00005516995775349148686342715562",
+          "slippage": "0E-33"
+        },
+        "log_growth_difference": "-0.09320562634010447973525542469",
+        "right_return": "8.9497435444",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08351210725387873603912951831",
+        "fee_plus_slippage_usd_difference": "4721.66000",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.744925116258783301750834506",
+        "log_contribution": {
+          "commission": "-0.01030768305190708595393051989",
+          "fill_timing": "0.02280489798243019502091868961",
+          "held_mark": "0.05477127595905102939661082248",
+          "rounding": "0E-28",
+          "section31": "-0.00002492309233224045863505935319",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "0.06724356779724189800496393501",
+        "right_return": "0.631448178781028495249355276",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_vs_QQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.07867089522883316168891464527",
+        "fee_plus_slippage_usd_difference": "5983.440",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "1.70653335",
+        "log_contribution": {
+          "commission": "-0.04497113486306685793677780449",
+          "fill_timing": "-0.09090972913614937338053586383",
+          "held_mark": "-0.1075181792214303144822735119",
+          "rounding": "0E-30",
+          "section31": "-0.0001337869496499498328684326026",
+          "slippage": "0E-30"
+        },
+        "log_growth_difference": "-0.2435328301702964956324556191",
+        "right_return": "2.45285505",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1760809487671201002237857199",
+        "fee_plus_slippage_usd_difference": "17187.280",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "2.9505497",
+        "log_contribution": {
+          "commission": "-0.08997408560459645517648168945",
+          "fill_timing": "-0.05771002716005912991288993713",
+          "held_mark": "-0.1770283835908501737964927916",
+          "rounding": "0E-30",
+          "section31": "-0.0002458519868187755812486593428",
+          "slippage": "0E-30"
+        },
+        "log_growth_difference": "-0.3249583483423245344671130787",
+        "right_return": "4.46745412",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2983533888515700061214952747",
+        "fee_plus_slippage_usd_difference": "11203.840",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.459634591238271643687671537",
+        "log_contribution": {
+          "commission": "-0.04500295074152959723970388497",
+          "fill_timing": "0.03319970197609024346764592670",
+          "held_mark": "-0.06951020436941985931421927985",
+          "rounding": "0E-28",
+          "section31": "-0.0001120650371688257483802267403",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "-0.08142551817202803883465745979",
+        "right_return": "0.583458917570258270760598537",
+        "sessions": 1003
+      }
+    },
+    "trend_satellite_only_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.03108858481550381910997109823",
+        "fee_plus_slippage_usd_difference": "2377.4600",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.571881817",
+        "log_contribution": {
+          "commission": "-0.01567836654075326945925533597",
+          "fill_timing": "-0.02001422865333029744694272857",
+          "held_mark": "-0.01577373632042203023609960928",
+          "rounding": "0E-31",
+          "section31": "-0.00005672550334954197676647454164",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.05152305701785513911906413649",
+        "right_return": "2.760739575",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.05459651751739055381474322683",
+        "fee_plus_slippage_usd_difference": "8715.5100",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "5.249757517",
+        "log_contribution": {
+          "commission": "-0.03261035770447354627017424267",
+          "fill_timing": "0.004325155953632693505141127763",
+          "held_mark": "-0.05557105471930208157241900490",
+          "rounding": "0E-31",
+          "section31": "-0.0001168999154337919725832791952",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.08397315638557672631003539048",
+        "right_return": "5.79723439",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08410448089892136038833057487",
+        "fee_plus_slippage_usd_difference": "6338.0500",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.749710051227039239971583864",
+        "log_contribution": {
+          "commission": "-0.01693199116372027681091890669",
+          "fill_timing": "0.02433938460696299095208385632",
+          "held_mark": "-0.03979731839888005133631939563",
+          "rounding": "0E-28",
+          "section31": "-0.00006017441208424999581680465360",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "-0.03245009936772158719097125373",
+        "right_return": "0.807419592461410997862036219",
+        "sessions": 1003
+      }
+    },
+    "trend_smh_vs_SMH": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.1032223033180778593014962419",
+        "fee_plus_slippage_usd_difference": "7692.1900",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.683888334",
+        "log_contribution": {
+          "commission": "-0.05496595489161342971507850472",
+          "fill_timing": "-0.07775548263611582142826605032",
+          "held_mark": "-0.06524679546366552436670569605",
+          "rounding": "0E-31",
+          "section31": "-0.0001981596369721556081026031352",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.1981663926283669311181528481",
+        "right_return": "3.491268594",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1825701348753100963113540550",
+        "fee_plus_slippage_usd_difference": "31470.6600",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "6.663719614",
+        "log_contribution": {
+          "commission": "-0.1148271508788474708344631080",
+          "fill_timing": "0.00080172073605942519335493754",
+          "held_mark": "-0.2229730177813449154791049485",
+          "rounding": "0E-31",
+          "section31": "-0.0004116114330089667837296631022",
+          "slippage": "0E-31"
+        },
+        "log_growth_difference": "-0.3374100593571419279039427832",
+        "right_return": "9.739274274",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2821702544471499631063799636",
+        "fee_plus_slippage_usd_difference": "23778.470",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "1.080334396476850429962028268",
+        "log_contribution": {
+          "commission": "-0.05986119598723404111938460326",
+          "fill_timing": "0.07855720337217524662162098786",
+          "held_mark": "-0.1577262223176793911123992523",
+          "rounding": "0E-28",
+          "section31": "-0.0002134517960368111756270599670",
+          "slippage": "0E-27"
+        },
+        "log_growth_difference": "-0.1392436667287749967857899353",
+        "right_return": "1.391144962549527715910192122",
+        "sessions": 1003
+      }
+    },
+    "trend_soxl_vs_SOXL": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.1032570248590414837490224207",
+        "fee_plus_slippage_usd_difference": "11582.34000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "17.2418075517",
+        "log_contribution": {
+          "commission": "-0.05498842272523496148968062839",
+          "fill_timing": "-0.2257085227622044541123085263",
+          "held_mark": "0.3130756768275687635337614377",
+          "rounding": "0E-32",
+          "section31": "-0.0001969981871881555093742865960",
+          "slippage": "0E-32"
+        },
+        "log_growth_difference": "0.03218173315294119242239799425",
+        "right_return": "16.6641002385",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1825811174321960344446133593",
+        "fee_plus_slippage_usd_difference": "72958.37000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "24.9609233907",
+        "log_contribution": {
+          "commission": "-0.1146445113284829486183977559",
+          "fill_timing": "0.06279535572631195452633919997",
+          "held_mark": "0.8884482581314700875904024033",
+          "rounding": "0E-32",
+          "section31": "-0.0004107876670658381067309740191",
+          "slippage": "0E-32"
+        },
+        "log_growth_difference": "0.8361883148622332553916128668",
+        "right_return": "10.2504052035",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2821514390170430726557290044",
+        "fee_plus_slippage_usd_difference": "61376.0300",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.423155206364439260251950923",
+        "log_contribution": {
+          "commission": "-0.05965608860324798712871712755",
+          "fill_timing": "0.2885038784885164086386477263",
+          "held_mark": "0.5753725813039013240566409641",
+          "rounding": "0E-28",
+          "section31": "-0.0002137894798776825973566874231",
+          "slippage": "0E-27"
+        },
+        "log_growth_difference": "0.8040065817092920629692148720",
+        "right_return": "-0.3630920878166754635516613891",
+        "sessions": 1003
+      }
+    },
+    "trend_soxl_vs_trend_smh": {
+      "2017-2021": {
+        "average_exposure_difference": "0.00006695746542700753299618922597",
+        "fee_plus_slippage_usd_difference": "3890.19000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "17.2418075517",
+        "log_contribution": {
+          "commission": "-0.0005150415425791460085216472582",
+          "fill_timing": "-0.1643537469812573244826503352",
+          "held_mark": "1.764619928291396068312902166",
+          "rounding": "0E-32",
+          "section31": "-0.000003868660864670641966301749066",
+          "slippage": "0E-32"
+        },
+        "log_growth_difference": "1.599747271106694927179763891",
+        "right_return": "2.683888334",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "0.00006079429290077170589517970424",
+        "fee_plus_slippage_usd_difference": "41487.75000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "24.9609233907",
+        "log_contribution": {
+          "commission": "-0.0007142593347892271744962696813",
+          "fill_timing": "0.04518996851587044482723691153",
+          "held_mark": "1.175623364308237345787193080",
+          "rounding": "0E-32",
+          "section31": "-0.000004067723613369152503216789317",
+          "slippage": "0E-32"
+        },
+        "log_growth_difference": "1.220095005765705194287430524",
+        "right_return": "6.663719614",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "0.00005305806736684258693189855982",
+        "fee_plus_slippage_usd_difference": "37597.5600",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.423155206364439260251950923",
+        "log_contribution": {
+          "commission": "-0.0001992177922100811659746224231",
+          "fill_timing": "0.2095437154971277693098872468",
+          "held_mark": "-0.5889965639831587225257090858",
+          "rounding": "0E-28",
+          "section31": "-1.990627486985105369150402511E-7",
+          "slippage": "0E-27"
+        },
+        "log_growth_difference": "-0.3796522653409897328923333675",
+        "right_return": "1.080334396476850429962028268",
+        "sessions": 1003
+      }
+    },
+    "trend_tqqq_vs_TQQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.07863515065022219427245072217",
+        "fee_plus_slippage_usd_difference": "8840.24000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "10.0668623358",
+        "log_contribution": {
+          "commission": "-0.04502375995787740105394337623",
+          "fill_timing": "-0.2793314215895107552606981017",
+          "held_mark": "-0.005433403529725335498758356020",
+          "rounding": "0E-33",
+          "section31": "-0.0001327438013547345747289875549",
+          "slippage": "0E-33"
+        },
+        "log_growth_difference": "-0.3299213288784682263881288276",
+        "right_return": "14.3924418029",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1759527308339748728884177566",
+        "fee_plus_slippage_usd_difference": "45142.39000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "19.8170813388",
+        "log_contribution": {
+          "commission": "-0.09016025591691461390178080038",
+          "fill_timing": "-0.1835348805320865428422702035",
+          "held_mark": "0.2942876178602273419793609739",
+          "rounding": "0E-33",
+          "section31": "-0.0002444630148251896939517538731",
+          "slippage": "0E-33"
+        },
+        "log_growth_difference": "0.02034801839640099554135820957",
+        "right_return": "19.3977754739",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2981090951922446858271041938",
+        "fee_plus_slippage_usd_difference": "36302.15000",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.881028308399498795543696529",
+        "log_contribution": {
+          "commission": "-0.04513649595903721284783742416",
+          "fill_timing": "0.09579654105742421241842789829",
+          "held_mark": "0.2997210213899526774781193301",
+          "rounding": "0E-28",
+          "section31": "-0.0001117192134704551192227663181",
+          "slippage": "0E-27"
+        },
+        "log_growth_difference": "0.3502693472748692219294870366",
+        "right_return": "0.325181263316972511559587623",
+        "sessions": 1003
+      }
+    },
+    "trend_tqqq_vs_trend_qqq": {
+      "2017-2021": {
+        "average_exposure_difference": "0.0002002005407108771888428747736",
+        "fee_plus_slippage_usd_difference": "2856.86000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "10.0668623358",
+        "log_contribution": {
+          "commission": "-0.0001758840376270230368978387016",
+          "fill_timing": "-0.1872493886225770248315202834",
+          "held_mark": "1.595713323828008034036594424",
+          "rounding": "0E-33",
+          "section31": "-0.000001392490298577475504220079274",
+          "slippage": "0E-33"
+        },
+        "log_growth_difference": "1.408286658677505408692672085",
+        "right_return": "1.70653335",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "0.0002555025541208489188103716482",
+        "fee_plus_slippage_usd_difference": "27955.17000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "19.8170813388",
+        "log_contribution": {
+          "commission": "-0.00001431013198241572776695899684",
+          "fill_timing": "-0.1283973812629808521438075498",
+          "held_mark": "1.790331447142308569963914256",
+          "rounding": "0E-33",
+          "section31": "-6.216312178493313898974502086E-7",
+          "slippage": "0E-33"
+        },
+        "log_growth_difference": "1.661919134116127452760949852",
+        "right_return": "2.9505497",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "0.0003249195380522092458583064090",
+        "fee_plus_slippage_usd_difference": "25098.31000",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.881028308399498795543696529",
+        "log_contribution": {
+          "commission": "0.0001615739056446073091308797049",
+          "fill_timing": "0.05885200735959617268771273357",
+          "held_mark": "0.1946181233143005359273198285",
+          "rounding": "0E-28",
+          "section31": "7.708590807281441143226290656E-7",
+          "slippage": "0E-28"
+        },
+        "log_growth_difference": "0.2536324754386220440682777676",
+        "right_return": "0.459634591238271643687671537",
+        "sessions": 1003
+      }
+    }
+  },
+  "25c_10s": {
+    "rotation_vs_rotation_equal_control": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.04688845656081503030821747860",
+        "fee_plus_slippage_usd_difference": "11938.6247535",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "0.488411721353",
+        "log_contribution": {
+          "commission": "-0.07695142533263037242092257180",
+          "fill_timing": "0.01949195074395880413901081063",
+          "held_mark": "-0.4060912184547409341581857009",
+          "rounding": "0E-34",
+          "section31": "-0.0002740674058186637567972445598",
+          "slippage": "-0.03078050651323431000132114702"
+        },
+        "log_growth_difference": "-0.4946052669624654761982158416",
+        "right_return": "1.440773163888",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1010632160270702544879027696",
+        "fee_plus_slippage_usd_difference": "24049.8893429",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "1.310082080924",
+        "log_contribution": {
+          "commission": "-0.1397428666326691221135263087",
+          "fill_timing": "0.06305496539845894014719282717",
+          "held_mark": "-0.3536198838401172445125184656",
+          "rounding": "0E-34",
+          "section31": "-0.0004616299342687230177764979812",
+          "slippage": "-0.05589699440635574765652938926"
+        },
+        "log_growth_difference": "-0.4866664094149518971531578240",
+        "right_return": "2.758235127353",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.1690652321467266126556233891",
+        "fee_plus_slippage_usd_difference": "12111.2645894",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.552045074479850920704092349",
+        "log_contribution": {
+          "commission": "-0.06279144130003874969260373692",
+          "fill_timing": "0.04356301465450013600818201655",
+          "held_mark": "0.05247133461462368964566723547",
+          "rounding": "0E-28",
+          "section31": "-0.0001875625284500592609792534213",
+          "slippage": "-0.02511648789312143765520824227"
+        },
+        "log_growth_difference": "0.007938857547513579045058018011",
+        "right_return": "0.539772389731770464373213787",
+        "sessions": 1003
+      }
+    },
+    "rotation_without_semis_vs_rotation": {
+      "2017-2021": {
+        "average_exposure_difference": "0.005486332122799063769121486617",
+        "fee_plus_slippage_usd_difference": "-2546.3828398",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "0.435046244751",
+        "log_contribution": {
+          "commission": "0.01509906386303221224145102975",
+          "fill_timing": "-0.04427319756215782878811292888",
+          "held_mark": "-0.01343812854057735270414759859",
+          "rounding": "0E-34",
+          "section31": "0.00005990937204980420592423729881",
+          "slippage": "0.006039835271588659643582234669"
+        },
+        "log_growth_difference": "-0.03651251759606450540130302614",
+        "right_return": "0.488411721353",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.004110771769917009719559765913",
+        "fee_plus_slippage_usd_difference": "-4019.5037223",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.818024087147",
+        "log_contribution": {
+          "commission": "0.01827570008905694369437790300",
+          "fill_timing": "-0.07877749497494797083346764658",
+          "held_mark": "-0.1864007612819707481460864192",
+          "rounding": "0E-34",
+          "section31": "0.00005911710746222603196339710615",
+          "slippage": "0.007310627213734347269697221725"
+        },
+        "log_growth_difference": "-0.2395328118466652019835155440",
+        "right_return": "1.310082080924",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.01615738572896938910365717063",
+        "fee_plus_slippage_usd_difference": "-1473.1208825",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.266874913471831601813282379",
+        "log_contribution": {
+          "commission": "0.003176636226024731452926873268",
+          "fill_timing": "-0.03450429741279014204535471770",
+          "held_mark": "-0.1729626327413933954419388202",
+          "rounding": "0E-28",
+          "section31": "-7.922645875781739608401926493E-7",
+          "slippage": "0.001270791942145687626114987054"
+        },
+        "log_growth_difference": "-0.2030202942506006965822125177",
+        "right_return": "0.552045074479850920704092349",
+        "sessions": 1003
+      }
+    },
+    "trend_70_30_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.08540880523105786945347654917",
+        "fee_plus_slippage_usd_difference": "8897.8037817",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "1.951233623916",
+        "log_contribution": {
+          "commission": "-0.04718875398746479321796705069",
+          "fill_timing": "-0.08765485098744727854351887877",
+          "held_mark": "-0.08724272256516048340657027515",
+          "rounding": "0E-34",
+          "section31": "-0.0001505823123910380038103560112",
+          "slippage": "-0.01887556189947051863152224934"
+        },
+        "log_growth_difference": "-0.2411124717519341118033888048",
+        "right_return": "2.755929278733",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1772363454433551867082663367",
+        "fee_plus_slippage_usd_difference": "27979.7574120",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "3.750799391726",
+        "log_contribution": {
+          "commission": "-0.09559577086671571652277073016",
+          "fill_timing": "-0.04173698459681186893341755381",
+          "held_mark": "-0.1804946535461235524972439582",
+          "rounding": "0E-34",
+          "section31": "-0.0002889670420273758695157846322",
+          "slippage": "-0.03823842175046592831037379242"
+        },
+        "log_growth_difference": "-0.3563547978021444421333218186",
+        "right_return": "5.784683835846",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2925014233369567045784361697",
+        "fee_plus_slippage_usd_difference": "19081.9536303",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.609767303146319958526025141",
+        "log_contribution": {
+          "commission": "-0.04840701687925092330480367946",
+          "fill_timing": "0.04591786639063540961010132495",
+          "held_mark": "-0.09325193098096306909067368389",
+          "rounding": "0E-28",
+          "section31": "-0.0001383847296363378657054286212",
+          "slippage": "-0.01936285985099540967885154309"
+        },
+        "log_growth_difference": "-0.1152423260502103303299330139",
+        "right_return": "0.806392861085685765360194392",
+        "sessions": 1003
+      }
+    },
+    "trend_core_only_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.05497537201454379623742796492",
+        "fee_plus_slippage_usd_difference": "5881.4641154",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.149910387579",
+        "log_contribution": {
+          "commission": "-0.03119925132455264314105749162",
+          "fill_timing": "-0.06311055620371856662556056814",
+          "held_mark": "-0.06907835836071965609032705799",
+          "rounding": "0E-34",
+          "section31": "-0.00009373846595074146495615224498",
+          "slippage": "-0.01247982389022171123557649968"
+        },
+        "log_growth_difference": "-0.1759617282451633185574777779",
+        "right_return": "2.755929278733",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1226202407668503705527663593",
+        "fee_plus_slippage_usd_difference": "18763.2099016",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "4.39589923483",
+        "log_contribution": {
+          "commission": "-0.06238112652741568231900248268",
+          "fill_timing": "-0.04098027466256895680273417424",
+          "held_mark": "-0.1005431709962900774990368486",
+          "rounding": "0E-34",
+          "section31": "-0.0001712179182402365629165244966",
+          "slippage": "-0.02495264045759780755526081601"
+        },
+        "log_growth_difference": "-0.2290284305621127607389508536",
+        "right_return": "5.784683835846",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2075304000481604174750106656",
+        "fee_plus_slippage_usd_difference": "12881.7457862",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.713032617088910889929238039",
+        "log_contribution": {
+          "commission": "-0.03118187520286303917794499104",
+          "fill_timing": "0.02213028154114960982282639390",
+          "held_mark": "-0.03146481263557042140870979057",
+          "rounding": "0E-28",
+          "section31": "-0.00007747945228949509796037225152",
+          "slippage": "-0.01247281656737609631968431633"
+        },
+        "log_growth_difference": "-0.05306670231694944218147307553",
+        "right_return": "0.806392861085685765360194392",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_tqqq_vs_QQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.02265786109497236983213283458",
+        "fee_plus_slippage_usd_difference": "3414.55903248",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "4.1605399933552",
+        "log_contribution": {
+          "commission": "-0.01387987567963989376611347319",
+          "fill_timing": "-0.06476497701521167891220228869",
+          "held_mark": "0.4871665614045060764127541441",
+          "rounding": "0E-35",
+          "section31": "-0.00004458117531079847800481016520",
+          "slippage": "-0.005552041868388954070519154088"
+        },
+        "log_growth_difference": "0.4029250856659547511859144169",
+        "right_return": "2.44910969468",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.05132427682385488706262312869",
+        "fee_plus_slippage_usd_difference": "12351.66793794",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "7.9562201679006",
+        "log_contribution": {
+          "commission": "-0.02734961971418395353751936343",
+          "fill_timing": "-0.04464523286834214699222792281",
+          "held_mark": "0.5776465469247315482784981985",
+          "rounding": "0E-35",
+          "section31": "-0.00007827194503723906667772009786",
+          "slippage": "-0.01093997099141238266789779895"
+        },
+        "log_growth_difference": "0.4946334514057558260141753951",
+        "right_return": "4.46145277468",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08730734502192376960817375701",
+        "fee_plus_slippage_usd_difference": "8937.10890546",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.735519960979429097868849087",
+        "log_contribution": {
+          "commission": "-0.01346974403454405977140589025",
+          "fill_timing": "0.02011974414686953191997436589",
+          "held_mark": "0.09047998552022547186574405551",
+          "rounding": "0E-28",
+          "section31": "-0.00003369076972644058867290993266",
+          "slippage": "-0.005387929123023428597378644857"
+        },
+        "log_growth_difference": "0.09170836573980107482826097782",
+        "right_return": "0.583438411107623612868143226",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_tqqq_vs_fixed_qqq_tqqq": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.01974497192032774030004222465",
+        "fee_plus_slippage_usd_difference": "2182.59422256",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "4.1605399933552",
+        "log_contribution": {
+          "commission": "-0.01017248689024038729993786829",
+          "fill_timing": "-0.06745827662435010328694448053",
+          "held_mark": "-0.08310422294791763162503265234",
+          "rounding": "0E-35",
+          "section31": "-0.00003011614832180343540487693841",
+          "slippage": "-0.004069006080612279471888931337"
+        },
+        "log_growth_difference": "-0.1648341086914422051192088135",
+        "right_return": "5.0852957755808",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.04798168338558569501839925606",
+        "fee_plus_slippage_usd_difference": "8693.44450787",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "7.9562201679006",
+        "log_contribution": {
+          "commission": "-0.02046070960171981265311825674",
+          "fill_timing": "-0.04482039182425279480818806741",
+          "held_mark": "-0.02822973560039145643659382248",
+          "rounding": "0E-35",
+          "section31": "-0.00005501712934601786719760851425",
+          "slippage": "-0.008184323185449709266197911228"
+        },
+        "log_growth_difference": "-0.1017501773411597910312956734",
+        "right_return": "8.9154927588793",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08342537205433919949537981726",
+        "fee_plus_slippage_usd_difference": "6510.85028531",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.735519960979429097868849087",
+        "log_contribution": {
+          "commission": "-0.01028822271147942535318038848",
+          "fill_timing": "0.02263788480009730847875641313",
+          "held_mark": "0.05487448734752617518843883066",
+          "rounding": "0E-28",
+          "section31": "-0.00002490098102421443179273157583",
+          "slippage": "-0.004115317104837429794308979891"
+        },
+        "log_growth_difference": "0.06308393135028241408791314044",
+        "right_return": "0.629418375795042404054425665",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_vs_QQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.07892088194668569842702909651",
+        "fee_plus_slippage_usd_difference": "8287.267638",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "1.6540285583",
+        "log_contribution": {
+          "commission": "-0.04496394296356254595767799838",
+          "fill_timing": "-0.09088584551790389560835141871",
+          "held_mark": "-0.1080682526255587533053480860",
+          "rounding": "0E-33",
+          "section31": "-0.0001337751968141842060552438236",
+          "slippage": "-0.01798562559642245978906389762"
+        },
+        "log_growth_difference": "-0.2620374419002618388664966501",
+        "right_return": "2.44910969468",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1762428870880319540819633539",
+        "fee_plus_slippage_usd_difference": "23509.968962",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "2.80474569506",
+        "log_contribution": {
+          "commission": "-0.08996118912747833546410186310",
+          "fill_timing": "-0.05766624591231234885125766656",
+          "held_mark": "-0.1776078444131050560515822530",
+          "rounding": "0E-33",
+          "section31": "-0.0002458149194973211261338546190",
+          "slippage": "-0.03598458127369583336155111528"
+        },
+        "log_growth_difference": "-0.3614656756460888948546267464",
+        "right_return": "4.46145277468",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2984048058048364763846176211",
+        "fee_plus_slippage_usd_difference": "15222.701324",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.433573758338559623177359990",
+        "log_contribution": {
+          "commission": "-0.04499724616391578950642386472",
+          "fill_timing": "0.03321959960559154675709375214",
+          "held_mark": "-0.06953959178754630274623416674",
+          "rounding": "0E-28",
+          "section31": "-0.0001120397226831369200786107954",
+          "slippage": "-0.01799895567727337357248721766"
+        },
+        "log_growth_difference": "-0.09942823374582705598813009677",
+        "right_return": "0.583438411107623612868143226",
+        "sessions": 1003
+      }
+    },
+    "trend_satellite_only_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.03098123050220540733866007257",
+        "fee_plus_slippage_usd_difference": "3306.0055648",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.545628209085",
+        "log_contribution": {
+          "commission": "-0.01566293442496554258482044883",
+          "fill_timing": "-0.01996619289075244749562919409",
+          "held_mark": "-0.01566943997808807328374831501",
+          "rounding": "0E-34",
+          "section31": "-0.00005660747149419159571818416390",
+          "slippage": "-0.006265203343812809133488899240"
+        },
+        "log_growth_difference": "-0.05762037810911306409340503734",
+        "right_return": "2.755929278733",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.05443653421066201312877260778",
+        "fee_plus_slippage_usd_difference": "12037.3875681",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "5.158579153165",
+        "log_contribution": {
+          "commission": "-0.03254960692897388431599834107",
+          "fill_timing": "0.004255031081358908294217938446",
+          "held_mark": "-0.05539054808915434681277570880",
+          "rounding": "0E-34",
+          "section31": "-0.0001165727934219984474831276224",
+          "slippage": "-0.01301990396748462003556006345"
+        },
+        "log_growth_difference": "-0.09682160069767594131759929832",
+        "right_return": "5.784683835846",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08387843587461701481347019659",
+        "fee_plus_slippage_usd_difference": "8731.3820033",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.736950066390155811273566262",
+        "log_contribution": {
+          "commission": "-0.01688667250400834173117789223",
+          "fill_timing": "0.02422122397211135578984713253",
+          "held_mark": "-0.03972110811106627352902739358",
+          "rounding": "0E-28",
+          "section31": "-0.00005996532192780685176494345850",
+          "slippage": "-0.006754700623671810902071164222"
+        },
+        "log_growth_difference": "-0.03920122258856287722419426109",
+        "right_return": "0.806392861085685765360194392",
+        "sessions": 1003
+      }
+    },
+    "trend_smh_vs_SMH": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.1032842180849406237118573778",
+        "fee_plus_slippage_usd_difference": "10625.4276711",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.599682793592",
+        "log_contribution": {
+          "commission": "-0.05496311357226064066633602021",
+          "fill_timing": "-0.07776909187169787494784788565",
+          "held_mark": "-0.06536893441303931158526990586",
+          "rounding": "0E-34",
+          "section31": "-0.0001980987158534344874595102414",
+          "slippage": "-0.02198529927899387138706725454"
+        },
+        "log_growth_difference": "-0.2202845378518451330739805683",
+        "right_return": "3.486757437303",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1826201781242740063259307313",
+        "fee_plus_slippage_usd_difference": "42676.4199351",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "6.310981110952",
+        "log_contribution": {
+          "commission": "-0.1148216333962982163821738501",
+          "fill_timing": "0.00079543043974176658575493675",
+          "held_mark": "-0.2231576973595037688949960681",
+          "rounding": "0E-34",
+          "section31": "-0.0004114182290201727523373934797",
+          "slippage": "-0.04592884690546682264462583863"
+        },
+        "log_growth_difference": "-0.3835241654505472140883781996",
+        "right_return": "9.728477397303",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2822053961596884915812830264",
+        "fee_plus_slippage_usd_difference": "32050.992264",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "1.031007044278093930869138222",
+        "log_contribution": {
+          "commission": "-0.05985851982403757571583782989",
+          "fill_timing": "0.07856452231143964153360282239",
+          "held_mark": "-0.1577887629464644573097261613",
+          "rounding": "0E-28",
+          "section31": "-0.0002133195131667382648778832383",
+          "slippage": "-0.02394354762647295125755858408"
+        },
+        "log_growth_difference": "-0.1632396275987020810143976315",
+        "right_return": "1.391142723274096119773801999",
+        "sessions": 1003
+      }
+    },
+    "trend_soxl_vs_SOXL": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.1032644872036228984932056349",
+        "fee_plus_slippage_usd_difference": "16002.61369131",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "16.8270215982028",
+        "log_contribution": {
+          "commission": "-0.05498851937445651617783770206",
+          "fill_timing": "-0.2257281422865766449620372055",
+          "held_mark": "0.3130627136147266513268918463",
+          "rounding": "0E-35",
+          "section31": "-0.0001969702878581377915619333092",
+          "slippage": "-0.02199528924412280435591072312"
+        },
+        "log_growth_difference": "0.01015379242171254803954427456",
+        "right_return": "16.6469255974159",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1825879424432551120000820722",
+        "fee_plus_slippage_usd_difference": "98846.56069281",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "23.7686012121878",
+        "log_contribution": {
+          "commission": "-0.1146442610496633254477895251",
+          "fill_timing": "0.06278737000273217807300197631",
+          "held_mark": "0.8882717455727535016495182266",
+          "rounding": "0E-35",
+          "section31": "-0.0004106349516199268681234210692",
+          "slippage": "-0.04585791909239889828810851866"
+        },
+        "log_growth_difference": "0.7901463004818035291184987181",
+        "right_return": "10.2394562884159",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2821574640252062154947554865",
+        "fee_plus_slippage_usd_difference": "82843.9470015",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.389385269757276964695424959",
+        "log_contribution": {
+          "commission": "-0.05965574167520680926995182293",
+          "fill_timing": "0.2885155122893088230350391817",
+          "held_mark": "0.5752090319580268503226263794",
+          "rounding": "0E-28",
+          "section31": "-0.0002136646637617890765614877600",
+          "slippage": "-0.02386262984827609393219779554"
+        },
+        "log_growth_difference": "0.7799925080600909810789544442",
+        "right_return": "-0.3630926686707551917775467071",
+        "sessions": 1003
+      }
+    },
+    "trend_soxl_vs_trend_smh": {
+      "2017-2021": {
+        "average_exposure_difference": "0.0001360120899209531680980559608",
+        "fee_plus_slippage_usd_difference": "5377.24569892",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "16.8270215982028",
+        "log_contribution": {
+          "commission": "-0.0005178912826584490597272250316",
+          "fill_timing": "-0.1644532491097095719731672794",
+          "held_mark": "1.765051997972598360749620106",
+          "rounding": "0E-35",
+          "section31": "-0.000003903050714888758482243508712",
+          "slippage": "-0.0002073097048654249592075635672"
+        },
+        "log_growth_difference": "1.599869644824650025999035786",
+        "right_return": "2.599682793592",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "0.0001149766293401799240293064040",
+        "fee_plus_slippage_usd_difference": "56170.20043642",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "23.7686012121878",
+        "log_contribution": {
+          "commission": "-0.0007197063991246266010505382794",
+          "fill_timing": "0.04519260721446755561845329965",
+          "held_mark": "1.176018601517228322565139057",
+          "rounding": "0E-35",
+          "section31": "-0.000004110292231433160289008933347",
+          "slippage": "-0.0002881008399204380661644553086"
+        },
+        "log_growth_difference": "1.220199291200419380356088344",
+        "right_return": "6.310981110952",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "0.00008857219776371580211250112772",
+        "fee_plus_slippage_usd_difference": "50792.9547375",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.389385269757276964695424959",
+        "log_contribution": {
+          "commission": "-0.0002018151164661775413233132478",
+          "fill_timing": "0.2096458563241771275916205790",
+          "held_mark": "-0.5890333964553700381844810508",
+          "rounding": "0E-28",
+          "section31": "-2.072415165444018067654246360E-7",
+          "slippage": "-0.00008079113505501310695689174113"
+        },
+        "log_growth_difference": "-0.3796703536242306456429474420",
+        "right_return": "1.031007044278093930869138222",
+        "sessions": 1003
+      }
+    },
+    "trend_tqqq_vs_TQQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.07863356235632186386860080639",
+        "fee_plus_slippage_usd_difference": "12253.85056778",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "9.8584467844102",
+        "log_contribution": {
+          "commission": "-0.04502428625036994453581536760",
+          "fill_timing": "-0.2793555961095588170445898172",
+          "held_mark": "-0.005408720114939897971318559153",
+          "rounding": "0E-36",
+          "section31": "-0.0001327546470942505161684453968",
+          "slippage": "-0.01800957462082943103087558762"
+        },
+        "log_growth_difference": "-0.3479309317427923410987677786",
+        "right_return": "14.377020417488",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1759495302287380384755632468",
+        "fee_plus_slippage_usd_difference": "61581.61856194",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "19.0607991730686",
+        "log_contribution": {
+          "commission": "-0.09016121273005902595852482404",
+          "fill_timing": "-0.1835141200330520509635405142",
+          "held_mark": "0.2943283913029921091566463349",
+          "rounding": "0E-36",
+          "section31": "-0.0002444396938680363804373873170",
+          "slippage": "-0.03606441554176893645452019112"
+        },
+        "log_growth_difference": "-0.01565579669575594060037659266",
+        "right_return": "19.377338337488",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2981038707585206544577823028",
+        "fee_plus_slippage_usd_difference": "49327.76799416",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.847483306900807881466271466",
+        "log_contribution": {
+          "commission": "-0.04513692647968908142270945644",
+          "fill_timing": "0.09584147607650676608104930296",
+          "held_mark": "0.2997371114179320071279648939",
+          "rounding": "0E-28",
+          "section31": "-0.0001116850467737858642689419202",
+          "slippage": "-0.01805484092093950542364460352"
+        },
+        "log_growth_difference": "0.3322751350470364004983911860",
+        "right_return": "0.325181197933068438313738541",
+        "sessions": 1003
+      }
+    },
+    "trend_tqqq_vs_trend_qqq": {
+      "2017-2021": {
+        "average_exposure_difference": "0.0005231303944698224796794624546",
+        "fee_plus_slippage_usd_difference": "3966.71144898",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "9.8584467844102",
+        "log_contribution": {
+          "commission": "-0.0001838604671658973460721470052",
+          "fill_timing": "-0.1874028998517599793123055308",
+          "held_mark": "1.596526312117746049726488172",
+          "rounding": "0E-36",
+          "section31": "-0.000001411753045794748218622304360",
+          "slippage": "-0.00007355378879177703987828152324"
+        },
+        "log_growth_difference": "1.408864586256982601280013578",
+        "right_return": "1.6540285583",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "0.0004757939446195312998979090986",
+        "fee_plus_slippage_usd_difference": "38071.77811914",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "19.0607991730686",
+        "log_contribution": {
+          "commission": "-0.00002844436805567009984103174640",
+          "fill_timing": "-0.1285063174189080683197162145",
+          "held_mark": "1.791065163361937623726207172",
+          "rounding": "0E-36",
+          "section31": "-6.317050017171697241691464940E-7",
+          "slippage": "-0.00001130366123337080763791278612"
+        },
+        "log_growth_difference": "1.662518466208738797329287841",
+        "right_return": "2.80474569506",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "0.0004163756092640810552867668505",
+        "fee_plus_slippage_usd_difference": "34105.06667016",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.847483306900807881466271466",
+        "log_contribution": {
+          "commission": "0.0001554160991102272462311152589",
+          "fill_timing": "0.05889658243285191099258931635",
+          "held_mark": "0.1945388512441915739997190099",
+          "rounding": "0E-28",
+          "section31": "7.800480440775784944531578656E-7",
+          "slippage": "0.00006225012755840623224036873712"
+        },
+        "log_growth_difference": "0.2536538799517561960492742628",
+        "right_return": "0.433573758338559623177359990",
+        "sessions": 1003
+      }
+    }
+  },
+  "25c_25s": {
+    "rotation_vs_rotation_equal_control": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.04685364674577255209268506443",
+        "fee_plus_slippage_usd_difference": "16586.72017450",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "0.41481150987",
+        "log_contribution": {
+          "commission": "-0.07699567265355026997935597136",
+          "fill_timing": "0.01940684103872405202211776067",
+          "held_mark": "-0.4065338224847153388676857832",
+          "rounding": "0E-35",
+          "section31": "-0.0002736122576965265671601343835",
+          "slippage": "-0.07699591198165006143639788363"
+        },
+        "log_growth_difference": "-0.5413921783388881448284820059",
+        "right_return": "1.431208580615",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1010914529653195901421304574",
+        "fee_plus_slippage_usd_difference": "32545.16633475",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "1.109843309165",
+        "log_contribution": {
+          "commission": "-0.1397610339915906034625535225",
+          "fill_timing": "0.06312307325547964311395491300",
+          "held_mark": "-0.3544444759865324806173018803",
+          "rounding": "0E-35",
+          "section31": "-0.0004614548631047511370362062106",
+          "slippage": "-0.1397618584571602774186695609"
+        },
+        "log_growth_difference": "-0.5713057500429084695216062505",
+        "right_return": "2.7356410375125",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.1691726075320291822699986025",
+        "fee_plus_slippage_usd_difference": "15958.44616025",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.491253989981225851560650196",
+        "log_contribution": {
+          "commission": "-0.06276536133804033348319755128",
+          "fill_timing": "0.04371623221675559109183715230",
+          "held_mark": "0.05208934649818285825038390193",
+          "rounding": "0E-28",
+          "section31": "-0.0001878426054082245698760718269",
+          "slippage": "-0.06276594647551021598227167764"
+        },
+        "log_growth_difference": "-0.02991357170402032469312424491",
+        "right_return": "0.536536629270833674418192984",
+        "sessions": 1003
+      }
+    },
+    "rotation_without_semis_vs_rotation": {
+      "2017-2021": {
+        "average_exposure_difference": "0.005341306365381609787432509088",
+        "fee_plus_slippage_usd_difference": "-3475.94261750",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "0.377457464045",
+        "log_contribution": {
+          "commission": "0.01513796920830644504538905522",
+          "fill_timing": "-0.04411246029263508867582598311",
+          "held_mark": "-0.01298020306622832869988014493",
+          "rounding": "0E-35",
+          "section31": "0.00005971130017065486618140844924",
+          "slippage": "0.01513805167264805165644768357"
+        },
+        "log_growth_difference": "-0.02675693117773826580768797473",
+        "right_return": "0.41481150987",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.004092577373083895723946943512",
+        "fee_plus_slippage_usd_difference": "-5253.56893250",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.68118711849",
+        "log_contribution": {
+          "commission": "0.01832865204654554087425110248",
+          "fill_timing": "-0.07879854639945099912899544732",
+          "held_mark": "-0.1850320261181007179135195448",
+          "rounding": "0E-35",
+          "section31": "0.00005928608152273346378568108930",
+          "slippage": "0.01832911274515665550766153970"
+        },
+        "log_growth_difference": "-0.2271135216443267871968166566",
+        "right_return": "1.109843309165",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.01593431179654159406774228835",
+        "fee_plus_slippage_usd_difference": "-1777.62631500",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.220500205903329070591431484",
+        "log_contribution": {
+          "commission": "0.003190682838239095828862047281",
+          "fill_timing": "-0.03468608610681591045316946420",
+          "held_mark": "-0.1720518230518723892136394000",
+          "rounding": "0E-28",
+          "section31": "-4.252186479214023957273599442E-7",
+          "slippage": "0.003191061072508603851213856070"
+        },
+        "log_growth_difference": "-0.2003565904665885213891286816",
+        "right_return": "0.491253989981225851560650196",
+        "sessions": 1003
+      }
+    },
+    "trend_70_30_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.08541052266365472222380704790",
+        "fee_plus_slippage_usd_difference": "12496.12290250",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "1.8630984073525",
+        "log_contribution": {
+          "commission": "-0.04717528636954205061991684644",
+          "fill_timing": "-0.08766153829363061138690010236",
+          "held_mark": "-0.08726908587969667321446334457",
+          "rounding": "0E-35",
+          "section31": "-0.0001504313797246211526508056880",
+          "slippage": "-0.04717511687716205669930234842"
+        },
+        "log_growth_difference": "-0.2694314587997560130732334548",
+        "right_return": "2.7484253923775",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1772638537690014995598409273",
+        "fee_plus_slippage_usd_difference": "38464.04102075",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "3.4739239431025",
+        "log_contribution": {
+          "commission": "-0.09558439539370344249027244293",
+          "fill_timing": "-0.04188198132138016097315525586",
+          "held_mark": "-0.1803993523801284956848276011",
+          "rounding": "0E-35",
+          "section31": "-0.0002887337398717580053078393272",
+          "slippage": "-0.09558476235030068117996963239"
+        },
+        "log_growth_difference": "-0.4137392251853845383335327804",
+        "right_return": "5.76664292231",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2925613052761117614402663054",
+        "fee_plus_slippage_usd_difference": "25967.91811825",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.562616196360336206488965954",
+        "log_contribution": {
+          "commission": "-0.04840910902416139187035559647",
+          "fill_timing": "0.04577955697225045041374484650",
+          "held_mark": "-0.09313026650043182247036425702",
+          "rounding": "0E-28",
+          "section31": "-0.0001383023601471368526570336393",
+          "slippage": "-0.04840964547313862448066728396"
+        },
+        "log_growth_difference": "-0.1443077663856285252602993256",
+        "right_return": "0.805196106095670816528521762",
+        "sessions": 1003
+      }
+    },
+    "trend_core_only_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.05489719112334426687530095139",
+        "fee_plus_slippage_usd_difference": "8297.80240275",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.08562851535",
+        "log_contribution": {
+          "commission": "-0.03118007453613403163096949400",
+          "fill_timing": "-0.06306045408665763014521605802",
+          "held_mark": "-0.06906566412703469740308282498",
+          "rounding": "0E-35",
+          "section31": "-0.00009373710135624867539804174419",
+          "slippage": "-0.03118055728728981496031445831"
+        },
+        "log_growth_difference": "-0.1945804871384724228149808761",
+        "right_return": "2.7484253923775",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1225534051849053157569265082",
+        "fee_plus_slippage_usd_difference": "26101.84043500",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "4.18424926596",
+        "log_contribution": {
+          "commission": "-0.06235913867672226784277033357",
+          "fill_timing": "-0.04098675757647127431332478897",
+          "held_mark": "-0.1005026964814551964039456036",
+          "rounding": "0E-35",
+          "section31": "-0.0001712310217812906826861801474",
+          "slippage": "-0.06236022299340998074855854025"
+        },
+        "log_growth_difference": "-0.2663800467498400099912854477",
+        "right_return": "5.76664292231",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2074778054875028835953777306",
+        "fee_plus_slippage_usd_difference": "17804.03803225",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.680127481376984676173196229",
+        "log_contribution": {
+          "commission": "-0.03117906414058823621180083955",
+          "fill_timing": "0.02207369651018635583189126905",
+          "held_mark": "-0.03143703235442049900086277931",
+          "rounding": "0E-28",
+          "section31": "-0.00007749392042504200728813840333",
+          "slippage": "-0.03117966570612016578824408193"
+        },
+        "log_growth_difference": "-0.07179955961136758717630457138",
+        "right_return": "0.805196106095670816528521762",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_tqqq_vs_QQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.02280730919267511284244985327",
+        "fee_plus_slippage_usd_difference": "4840.796266300",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "4.109263475612",
+        "log_contribution": {
+          "commission": "-0.01386287920926064302711559501",
+          "fill_timing": "-0.06440309231308685920484389164",
+          "held_mark": "0.4863434804707554300412062085",
+          "rounding": "0E-36",
+          "section31": "-0.00004440394971649050660519505043",
+          "slippage": "-0.01386339715632212057190472402"
+        },
+        "log_growth_difference": "0.3941697078423693167307367956",
+        "right_return": "2.444867878475",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.05138494117993353512012112458",
+        "fee_plus_slippage_usd_difference": "17400.874824050",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "7.7959653140345",
+        "log_contribution": {
+          "commission": "-0.02731027778125899201700448943",
+          "fill_timing": "-0.04449569662411419629490872328",
+          "held_mark": "0.5769636391182107046072975748",
+          "rounding": "0E-36",
+          "section31": "-0.00007801248757343764030153541012",
+          "slippage": "-0.02731088707925995886582772443"
+        },
+        "log_growth_difference": "0.4777687651460041197892551131",
+        "right_return": "4.454954968475",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08725656498049021871691886192",
+        "fee_plus_slippage_usd_difference": "12560.078557750",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.721572073160877241944455238",
+        "log_contribution": {
+          "commission": "-0.01344739857199834898988889442",
+          "fill_timing": "0.01990739568897266290993516836",
+          "held_mark": "0.09062015864745527456609136590",
+          "rounding": "0E-28",
+          "section31": "-0.00003360853785694713369634035968",
+          "slippage": "-0.01344748992293783829392300043"
+        },
+        "log_growth_difference": "0.08359905730363480305851831769",
+        "right_return": "0.583501939961146045009060759",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_tqqq_vs_fixed_qqq_tqqq": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.01965337801657482008780361971",
+        "fee_plus_slippage_usd_difference": "3093.755242300",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "4.109263475612",
+        "log_contribution": {
+          "commission": "-0.01017002284268893540400146488",
+          "fill_timing": "-0.06718429731829907982157783299",
+          "held_mark": "-0.08282316765956542197249840914",
+          "rounding": "0E-36",
+          "section31": "-0.00003005378880254303431475354408",
+          "slippage": "-0.01017018320889342823200807923"
+        },
+        "log_growth_difference": "-0.1703777248182494084644005363",
+        "right_return": "5.058322731035",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.04790341927862700043314001291",
+        "fee_plus_slippage_usd_difference": "12221.918519300",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "7.7959653140345",
+        "log_contribution": {
+          "commission": "-0.02044711327732180003644286079",
+          "fill_timing": "-0.04474353686409296256986793859",
+          "held_mark": "-0.02698256832059071146907355382",
+          "rounding": "0E-36",
+          "section31": "-0.00005488191366382983180883035506",
+          "slippage": "-0.02044733513856274105631991876"
+        },
+        "log_growth_difference": "-0.1126754355142320449635130962",
+        "right_return": "8.8450477752275",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08336383996549010617070583462",
+        "fee_plus_slippage_usd_difference": "9128.163277000",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.721572073160877241944455238",
+        "log_contribution": {
+          "commission": "-0.01027709043463286463244139594",
+          "fill_timing": "0.02244076045420611725170989439",
+          "held_mark": "0.05584059933897471050342485506",
+          "rounding": "0E-28",
+          "section31": "-0.00002482812486128679749407681097",
+          "slippage": "-0.01027715192966931282431183951"
+        },
+        "log_growth_difference": "0.05770228930401736350088744055",
+        "right_return": "0.625045117651825442325084036",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_vs_QQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.07909642095214160226195754806",
+        "fee_plus_slippage_usd_difference": "11660.5122225",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "1.58009146625",
+        "log_contribution": {
+          "commission": "-0.04495708525607182454508156360",
+          "fill_timing": "-0.09088828678902523664880839380",
+          "held_mark": "-0.1081245859136306195080037819",
+          "rounding": "0E-34",
+          "section31": "-0.0001335606086387585171420508328",
+          "slippage": "-0.04495718314646734456498347789"
+        },
+        "log_growth_difference": "-0.2890607017138337837840192700",
+        "right_return": "2.444867878475",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1762793703377115930221220357",
+        "fee_plus_slippage_usd_difference": "32497.6985975",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "2.6011736225",
+        "log_contribution": {
+          "commission": "-0.08996590765285009087575775914",
+          "fill_timing": "-0.05767554011094470145364883865",
+          "held_mark": "-0.1774111453271376976352820961",
+          "rounding": "0E-34",
+          "section31": "-0.0002455157553262581065908438486",
+          "slippage": "-0.08996645672946961005101670380"
+        },
+        "log_growth_difference": "-0.4152645655757283581222962394",
+        "right_return": "4.454954968475",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2982667415006553800281510389",
+        "fee_plus_slippage_usd_difference": "20837.1863750",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.395754247322897597681242670",
+        "log_contribution": {
+          "commission": "-0.04500882239677826633067619554",
+          "fill_timing": "0.03321274667808053519515955515",
+          "held_mark": "-0.06928655941350707812727831567",
+          "rounding": "0E-28",
+          "section31": "-0.0001119551466874995894487930158",
+          "slippage": "-0.04500927358300226548603322592"
+        },
+        "log_growth_difference": "-0.1262038638618945743382769690",
+        "right_return": "0.583501939961146045009060759",
+        "sessions": 1003
+      }
+    },
+    "trend_satellite_only_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.03103115756460245462251533301",
+        "fee_plus_slippage_usd_difference": "4686.06484075",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.50576724897",
+        "log_contribution": {
+          "commission": "-0.01565404403575190164072113072",
+          "fill_timing": "-0.01995300670516484328534320160",
+          "held_mark": "-0.01560888154958506767228327446",
+          "rounding": "0E-35",
+          "section31": "-0.00005648942384043636667836100855",
+          "slippage": "-0.01565403691474662200840020451"
+        },
+        "log_growth_difference": "-0.06692645862908887097342617656",
+        "right_return": "2.7484253923775",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.05439342567949765767869119324",
+        "fee_plus_slippage_usd_difference": "16914.61159150",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "5.024079438395",
+        "log_contribution": {
+          "commission": "-0.03252577991673956215812692630",
+          "fill_timing": "0.004033683965541295628657850938",
+          "held_mark": "-0.05510586558348735272539836369",
+          "rounding": "0E-35",
+          "section31": "-0.0001164453892799507531489010365",
+          "slippage": "-0.03252600403607647675586842148"
+        },
+        "log_growth_difference": "-0.1162404109600420467638847629",
+        "right_return": "5.76664292231",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08371854587556252372826786975",
+        "fee_plus_slippage_usd_difference": "12228.54675075",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.718334107937394911534847831",
+        "log_contribution": {
+          "commission": "-0.01687173588098766051740579555",
+          "fill_timing": "0.02398669067070613891400105256",
+          "held_mark": "-0.03949698403390228505311508917",
+          "rounding": "0E-28",
+          "section31": "-0.00005995596543951438647054002790",
+          "slippage": "-0.01687196712132985474746821697"
+        },
+        "log_growth_difference": "-0.04931395233095317579045858584",
+        "right_return": "0.805196106095670816528521762",
+        "sessions": 1003
+      }
+    },
+    "trend_smh_vs_SMH": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.1033318167036584954335946251",
+        "fee_plus_slippage_usd_difference": "14892.71010000",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.4777349081875",
+        "log_contribution": {
+          "commission": "-0.05496715752623600159095101442",
+          "fill_timing": "-0.07780061585178759024350750952",
+          "held_mark": "-0.06543848453614985603482096803",
+          "rounding": "0E-35",
+          "section31": "-0.0001978599104402113424838994895",
+          "slippage": "-0.05496709181789596782911659038"
+        },
+        "log_growth_difference": "-0.2533712096425096270408799821",
+        "right_return": "3.4805795551875",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1826978863275712722058944321",
+        "fee_plus_slippage_usd_difference": "58199.06041500",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "5.8120723450375",
+        "log_contribution": {
+          "commission": "-0.1148238820287354881432399785",
+          "fill_timing": "0.00074007174820844066559378734",
+          "held_mark": "-0.2235275206429031638490595215",
+          "rounding": "0E-35",
+          "section31": "-0.0004111286151098573118187661978",
+          "slippage": "-0.1148248531942293062857243033"
+        },
+        "log_growth_difference": "-0.4528473127327693749242487765",
+        "right_return": "9.7139185551875",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2823208989462215074564681680",
+        "fee_plus_slippage_usd_difference": "43306.3503150",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.958766991986679390976311186",
+        "log_contribution": {
+          "commission": "-0.05985672450249948655228896405",
+          "fill_timing": "0.07854068759999603090910129686",
+          "held_mark": "-0.1580890361067533078142385529",
+          "rounding": "0E-28",
+          "section31": "-0.0002132687046696459693348667083",
+          "slippage": "-0.05985776137633333845660771292"
+        },
+        "log_growth_difference": "-0.1994761030902597478833687947",
+        "right_return": "1.391190341165396807920641440",
+        "sessions": 1003
+      }
+    },
+    "trend_soxl_vs_SOXL": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.1032604607375824932373937214",
+        "fee_plus_slippage_usd_difference": "22431.521123825",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "16.2228996623415",
+        "log_contribution": {
+          "commission": "-0.05498890308298957347946753592",
+          "fill_timing": "-0.2257707789699642597831385750",
+          "held_mark": "0.3131191888040733028167415396",
+          "rounding": "0E-36",
+          "section31": "-0.0001968276930030017966820013985",
+          "slippage": "-0.05498835715002532468613984533"
+        },
+        "log_growth_difference": "-0.02282567809190885692868641262",
+        "right_return": "16.62054502367975",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1825851005564363756781519120",
+        "fee_plus_slippage_usd_difference": "134573.786041325",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "22.0834465661665",
+        "log_contribution": {
+          "commission": "-0.1146436739856970038450867706",
+          "fill_timing": "0.06276449803582614210204519056",
+          "held_mark": "0.8881162520672704568267613615",
+          "rounding": "0E-36",
+          "section31": "-0.0004103447362480884147811720001",
+          "slippage": "-0.1146453617533821141139467724"
+        },
+        "log_growth_difference": "0.7211813696277693925549918448",
+        "right_return": "10.22265375467975",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2821561090628541603171494810",
+        "fee_plus_slippage_usd_difference": "112142.26491750",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.340276435369318218891762468",
+        "log_contribution": {
+          "commission": "-0.05965477090270743036561923470",
+          "fill_timing": "0.2885352770057904018851837655",
+          "held_mark": "0.5749970632631971540100198210",
+          "rounding": "0E-28",
+          "section31": "-0.0002135170432450866180991706017",
+          "slippage": "-0.05965700460335678942780692717"
+        },
+        "log_growth_difference": "0.7440070477196782494836782572",
+        "right_return": "-0.3630927000499732349931086858",
+        "sessions": 1003
+      }
+    },
+    "trend_soxl_vs_trend_smh": {
+      "2017-2021": {
+        "average_exposure_difference": "0.00009894036886938676123073296569",
+        "fee_plus_slippage_usd_difference": "7538.842264600",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "16.2228996623415",
+        "log_contribution": {
+          "commission": "-0.0005139143454445711128349856626",
+          "fill_timing": "-0.1646008605556000748313780925",
+          "held_mark": "1.765492598620599154188953930",
+          "rounding": "0E-36",
+          "section31": "-0.000003994712186917418473960116474",
+          "slippage": "-0.0005151483798823959089521392236"
+        },
+        "log_growth_difference": "1.599858680627485194917314756",
+        "right_return": "2.4777349081875",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "0.0001323336209200820761852535098",
+        "fee_plus_slippage_usd_difference": "76374.756867100",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "22.0834465661665",
+        "log_contribution": {
+          "commission": "-0.0007168905159847503477917797471",
+          "fill_timing": "0.04523599552205298948131014208",
+          "held_mark": "1.176622898081972901944359581",
+          "rounding": "0E-36",
+          "section31": "-0.000004105498800714823505400706559",
+          "slippage": "-0.0007185187869992355913420517801"
+        },
+        "log_growth_difference": "1.220419378802241190663030497",
+        "right_return": "5.8120723450375",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "0.0001742499761861093957542877721",
+        "fee_plus_slippage_usd_difference": "68835.91460250",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.340276435369318218891762468",
+        "log_contribution": {
+          "commission": "-0.0002029761705401792349567940845",
+          "fill_timing": "0.2098368560776530643126882346",
+          "held_mark": "-0.5888697005386262522445943447",
+          "rounding": "0E-28",
+          "section31": "-1.107866137974050314405900864E-7",
+          "slippage": "-0.0002033704071168396823899125565"
+        },
+        "log_growth_difference": "-0.3794393018252440042542842594",
+        "right_return": "0.958766991986679390976311186",
+        "sessions": 1003
+      }
+    },
+    "trend_tqqq_vs_TQQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.07863672586443200642792882845",
+        "fee_plus_slippage_usd_difference": "17257.865576425",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "9.55349951499125",
+        "log_contribution": {
+          "commission": "-0.04502403338227312798574893816",
+          "fill_timing": "-0.2793834033359202347874007631",
+          "held_mark": "-0.005360195294100143098525252582",
+          "rounding": "0E-37",
+          "section31": "-0.0001325934770818520702482288350",
+          "slippage": "-0.04502330274752658421547419014"
+        },
+        "log_growth_difference": "-0.3749235282369019421573973801",
+        "right_return": "14.3540769902555",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1759523562257782134414940863",
+        "fee_plus_slippage_usd_difference": "84688.435638375",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "17.97800579617175",
+        "log_contribution": {
+          "commission": "-0.09016065418329439550954827352",
+          "fill_timing": "-0.1834803816810482098383904122",
+          "held_mark": "0.2943960454370364866927926224",
+          "rounding": "0E-37",
+          "section31": "-0.0002441816253268532575123716179",
+          "slippage": "-0.09016042418631974643480919873"
+        },
+        "log_growth_difference": "-0.06964959623895271834746763017",
+        "right_return": "19.3469355882555",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2981062731000901522551318330",
+        "fee_plus_slippage_usd_difference": "67430.570061950",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.798266609972690640033374848",
+        "log_contribution": {
+          "commission": "-0.04513662080102126752379933536",
+          "fill_timing": "0.09590302165487202494901035091",
+          "held_mark": "0.2997562407311366297913178750",
+          "rounding": "0E-28",
+          "section31": "-0.0001115881482450011872641427828",
+          "slippage": "-0.04513712143879316221933500859"
+        },
+        "log_growth_difference": "0.3052739319979492238099297501",
+        "right_return": "0.325181292315306814142361488",
+        "sessions": 1003
+      }
+    },
+    "trend_tqqq_vs_trend_qqq": {
+      "2017-2021": {
+        "average_exposure_difference": "0.0004726662884182953416761318560",
+        "fee_plus_slippage_usd_difference": "5597.357195875",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "9.55349951499125",
+        "log_contribution": {
+          "commission": "-0.0001893723901936762205248348394",
+          "fill_timing": "-0.1875881833286381337154370451",
+          "held_mark": "1.596601365349795286992281306",
+          "rounding": "0E-36",
+          "section31": "-0.000001470132818541489603723164954",
+          "slippage": "-0.0001896773367587897654541905937"
+        },
+        "log_growth_difference": "1.408632662161386145801261526",
+        "right_return": "1.58009146625",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "0.0003373164567516037119703814805",
+        "fee_plus_slippage_usd_difference": "52190.740882825",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "17.97800579617175",
+        "log_contribution": {
+          "commission": "-0.00002206135910643043154960530575",
+          "fill_timing": "-0.1285936860125078262003142873",
+          "held_mark": "1.790659155989671501442090659",
+          "rounding": "0E-36",
+          "section31": "-6.780478497020817530260877294E-7",
+          "slippage": "-0.00002181018695085804405586226456"
+        },
+        "log_growth_difference": "1.662020920383256684684417900",
+        "right_return": "2.6011736225",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "0.0001674207059356867012031434718",
+        "fee_plus_slippage_usd_difference": "46593.383686950",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.798266609972690640033374848",
+        "log_contribution": {
+          "commission": "0.0001673110310872457889752295336",
+          "fill_timing": "0.05899449731613030751512275789",
+          "held_mark": "0.1940577906398762144498093573",
+          "rounding": "0E-28",
+          "section31": "7.920849688394078506970772235E-7",
+          "slippage": "0.0001678671498079317213983283291"
+        },
+        "log_growth_difference": "0.2533882582218705388831563742",
+        "right_return": "0.395754247322897597681242670",
+        "sessions": 1003
+      }
+    }
+  },
+  "50c_10s": {
+    "rotation_vs_rotation_equal_control": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.04706120525991276584298074855",
+        "fee_plus_slippage_usd_difference": "19518.8429858",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "0.368893128658",
+        "log_contribution": {
+          "commission": "-0.1538980395382391684814787997",
+          "fill_timing": "0.01937137147747183011459724087",
+          "held_mark": "-0.4062649684811236194229290363",
+          "rounding": "0E-34",
+          "section31": "-0.0002738894376634224571744621221",
+          "slippage": "-0.03077977286345136545796286468"
+        },
+        "log_growth_difference": "-0.5718452988430057457049479281",
+        "right_return": "1.425039412516",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1010861659298188114197439591",
+        "fee_plus_slippage_usd_difference": "37702.9976523",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.988603118709",
+        "log_contribution": {
+          "commission": "-0.2794519902161761415509763934",
+          "fill_timing": "0.06302053982510652660298703075",
+          "held_mark": "-0.3539697222671473989021851519",
+          "rounding": "0E-34",
+          "section31": "-0.0004617238082102278059816382062",
+          "slippage": "-0.05589071343147892274202923227"
+        },
+        "log_growth_difference": "-0.6267536098979061643981853925",
+        "right_return": "2.721720464232",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.1689001494626320829861895046",
+        "fee_plus_slippage_usd_difference": "18184.1546665",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.452708817859678522579544670",
+        "log_contribution": {
+          "commission": "-0.1255539506779369730694975933",
+          "fill_timing": "0.04364916834763469648838978989",
+          "held_mark": "0.05229524621397622052074388440",
+          "rounding": "0E-28",
+          "section31": "-0.0001878343705468053488071760841",
+          "slippage": "-0.02511094056802755728406636761"
+        },
+        "log_growth_difference": "-0.05490831105490041869323746449",
+        "right_return": "0.534705145418928203779573479",
+        "sessions": 1003
+      }
+    },
+    "rotation_without_semis_vs_rotation": {
+      "2017-2021": {
+        "average_exposure_difference": "0.005488938448384163983552712648",
+        "fee_plus_slippage_usd_difference": "-4056.7447106",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "0.340006291764",
+        "log_contribution": {
+          "commission": "0.03035019859273139248797635834",
+          "fill_timing": "-0.04414050193403447922254014896",
+          "held_mark": "-0.01366798979502263857524968232",
+          "rounding": "0E-34",
+          "section31": "0.00006000283478308452680430053746",
+          "slippage": "0.006070121601321706426372060198"
+        },
+        "log_growth_difference": "-0.02132816870022093435663711130",
+        "right_return": "0.368893128658",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.004014532860596226030873327575",
+        "fee_plus_slippage_usd_difference": "-5988.5664718",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.593761383427",
+        "log_contribution": {
+          "commission": "0.03675094218237422098194655585",
+          "fill_timing": "-0.07863190523010635475789919743",
+          "held_mark": "-0.1868636738421577671848422457",
+          "rounding": "0E-34",
+          "section31": "0.00005875532539349189928117824463",
+          "slippage": "0.007350312149638271937887200610"
+        },
+        "log_growth_difference": "-0.2213355694148581371236265048",
+        "right_return": "0.988603118709",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.01594361598921667570999833731",
+        "fee_plus_slippage_usd_difference": "-1931.8217612",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.189368582239232489669876018",
+        "log_contribution": {
+          "commission": "0.006400743589642828493970197508",
+          "fill_timing": "-0.03449140329607187553535904847",
+          "held_mark": "-0.1731956840471351286095925635",
+          "rounding": "0E-28",
+          "section31": "-0.000001247509389592627523122292847",
+          "slippage": "0.001280190548316565511515140413"
+        },
+        "log_growth_difference": "-0.2000074007146372027669893939",
+        "right_return": "0.452708817859678522579544670",
+        "sessions": 1003
+      }
+    },
+    "trend_70_30_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.08533854451081868713100745139",
+        "fee_plus_slippage_usd_difference": "14828.8474072",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "1.805708649736",
+        "log_contribution": {
+          "commission": "-0.09433940261017044661497310312",
+          "fill_timing": "-0.08756600106870239719957662742",
+          "held_mark": "-0.08707117298085864779830297951",
+          "rounding": "0E-34",
+          "section31": "-0.0001508173243631890155321748156",
+          "slippage": "-0.01886793192926553026276437888"
+        },
+        "log_growth_difference": "-0.2879953259133602108911492555",
+        "right_return": "2.742116913808",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1771933346738116226340039130",
+        "fee_plus_slippage_usd_difference": "44965.4429415",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "3.298566271566",
+        "log_contribution": {
+          "commission": "-0.1910760157820830423713062912",
+          "fill_timing": "-0.04183769538133285681797381783",
+          "held_mark": "-0.1801359086669691074434802011",
+          "rounding": "0E-34",
+          "section31": "-0.0002893219887464305184479699399",
+          "slippage": "-0.03821534319266097979116308641"
+        },
+        "log_growth_difference": "-0.4515542850117924169423713521",
+        "right_return": "5.751980213981",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2924926176401208008974860118",
+        "fee_plus_slippage_usd_difference": "30136.5955343",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.532078632601595592973212396",
+        "log_contribution": {
+          "commission": "-0.09673661317191259575633318802",
+          "fill_timing": "0.04572830568736954038160280957",
+          "held_mark": "-0.09306473568611045964517722187",
+          "rounding": "0E-28",
+          "section31": "-0.0001385046643832415029157951244",
+          "slippage": "-0.01934741126339544952839870751"
+        },
+        "log_growth_difference": "-0.1635589590984322060512220962",
+        "right_return": "0.804321021897240925221469512",
+        "sessions": 1003
+      }
+    },
+    "trend_core_only_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.05476394745370141838069688114",
+        "fee_plus_slippage_usd_difference": "9867.3267762",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.042160276046",
+        "log_contribution": {
+          "commission": "-0.06232044235337859257236379725",
+          "fill_timing": "-0.06290442238170971821255897537",
+          "held_mark": "-0.06930071149913375668757840820",
+          "rounding": "0E-34",
+          "section31": "-0.00009379225869756906107394336079",
+          "slippage": "-0.01246422236980091018405166651"
+        },
+        "log_growth_difference": "-0.2070835908627205467176267877",
+        "right_return": "2.742116913808",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1224214753611293696052732336",
+        "fee_plus_slippage_usd_difference": "30737.3169956",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "4.044165300025",
+        "log_contribution": {
+          "commission": "-0.1246447598995297667899931621",
+          "fill_timing": "-0.04083555070027629108236068174",
+          "held_mark": "-0.1010228554299880589003686736",
+          "rounding": "0E-34",
+          "section31": "-0.0001712506166565768083546910525",
+          "slippage": "-0.02492922106861710513334371912"
+        },
+        "log_growth_difference": "-0.2916036377150677987144209200",
+        "right_return": "5.751980213981",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2073475248481201877426028720",
+        "fee_plus_slippage_usd_difference": "20869.9902194",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.658086636572966681758631817",
+        "log_contribution": {
+          "commission": "-0.06232431754615117421762936481",
+          "fill_timing": "0.02206887168143342713019829363",
+          "held_mark": "-0.03172214393085430221279026552",
+          "rounding": "0E-28",
+          "section31": "-0.00007745835795900774728074769159",
+          "slippage": "-0.01246499869881619494929205260"
+        },
+        "log_growth_difference": "-0.08452004685234725199679413200",
+        "right_return": "0.804321021897240925221469512",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_tqqq_vs_QQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.02277530033750194252917642936",
+        "fee_plus_slippage_usd_difference": "5773.58964284",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "4.0757834482716",
+        "log_contribution": {
+          "commission": "-0.02766941344550709566364799247",
+          "fill_timing": "-0.06430905995054035511837304920",
+          "held_mark": "0.4862373816182921773406846901",
+          "rounding": "0E-35",
+          "section31": "-0.00004434916403550887990921225857",
+          "slippage": "-0.005533963766773827475346157485"
+        },
+        "log_growth_difference": "0.3886805952914353902034082853",
+        "right_return": "2.4411313281",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.05135510370595126627200111459",
+        "fee_plus_slippage_usd_difference": "20677.26976794",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "7.6895516410206",
+        "log_contribution": {
+          "commission": "-0.05452931653173305532346857657",
+          "fill_timing": "-0.04445800148493072203874462056",
+          "held_mark": "0.5766674569129674299337540501",
+          "rounding": "0E-35",
+          "section31": "-0.00007801745831570810217801279135",
+          "slippage": "-0.01090598869642030709763188547"
+        },
+        "log_growth_difference": "0.4666961327415676373717309586",
+        "right_return": "4.4489624281",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08722945309865086606483887963",
+        "fee_plus_slippage_usd_difference": "14903.68012510",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.711962641743425092335122360",
+        "log_contribution": {
+          "commission": "-0.02685990308622595965982058408",
+          "fill_timing": "0.01985105846560963307962842864",
+          "held_mark": "0.09043007529467525259306936004",
+          "rounding": "0E-28",
+          "section31": "-0.00003366829428019922226880053277",
+          "slippage": "-0.005372024929646479622285727977"
+        },
+        "log_growth_difference": "0.07801553745013224716832267279",
+        "right_return": "0.583479939752433652548106596",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_tqqq_vs_fixed_qqq_tqqq": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.01974855422192576324199009514",
+        "fee_plus_slippage_usd_difference": "3681.08604218",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "4.0757834482716",
+        "log_contribution": {
+          "commission": "-0.02028574220596568614249472095",
+          "fill_timing": "-0.06705191670014960580503728523",
+          "held_mark": "-0.08322451164353959547562172079",
+          "rounding": "0E-35",
+          "section31": "-0.00002997439521658497832823063906",
+          "slippage": "-0.004057200403620827838192741722"
+        },
+        "log_growth_difference": "-0.1746493453484923002396747021",
+        "right_return": "5.0443879646934",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.04798728488184089212887195747",
+        "fee_plus_slippage_usd_difference": "14480.68682073",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "7.6895516410206",
+        "log_contribution": {
+          "commission": "-0.04080638708818596135851517331",
+          "fill_timing": "-0.04471454303660105240399815068",
+          "held_mark": "-0.02789269401706549197413517699",
+          "rounding": "0E-35",
+          "section31": "-0.00005486137482450860746232501391",
+          "slippage": "-0.008161377497875402326615758386"
+        },
+        "log_growth_difference": "-0.1216298630145524166707265894",
+        "right_return": "8.8134236257279",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08343350811298062021320322842",
+        "fee_plus_slippage_usd_difference": "10799.60077855",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.711962641743425092335122360",
+        "log_contribution": {
+          "commission": "-0.02052064488222027521602045238",
+          "fill_timing": "0.02233737366354855340103913454",
+          "held_mark": "0.05533181762647410350148654318",
+          "rounding": "0E-28",
+          "section31": "-0.00002488697960792362913409437486",
+          "slippage": "-0.004104177094254574488423016664"
+        },
+        "log_growth_difference": "0.05301948233393988356894811240",
+        "right_return": "0.623559520508985618858774726",
+        "sessions": 1003
+      }
+    },
+    "trend_qqq_vs_QQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.07869830610056582645981622831",
+        "fee_plus_slippage_usd_difference": "13858.510962",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "1.53254729848",
+        "log_contribution": {
+          "commission": "-0.08994663351778892180780515826",
+          "fill_timing": "-0.09093007822506843018553459703",
+          "held_mark": "-0.1075748085671347634909337426",
+          "rounding": "0E-33",
+          "section31": "-0.0001338370533749468126619534366",
+          "slippage": "-0.01798930083972238709723969224"
+        },
+        "log_growth_difference": "-0.3065746582030894493941751458",
+        "right_return": "2.4411313281",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1762244142588987043511684915",
+        "fee_plus_slippage_usd_difference": "38155.988654",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "2.47008548156",
+        "log_contribution": {
+          "commission": "-0.1799390357018953959714149817",
+          "fill_timing": "-0.05770418748360356920952858949",
+          "held_mark": "-0.1773689767892341006508754917",
+          "rounding": "0E-33",
+          "section31": "-0.0002459430065033109139515280505",
+          "slippage": "-0.03598783929349863857991135296"
+        },
+        "log_growth_difference": "-0.4512459822747350153256819510",
+        "right_return": "4.4489624281",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2986425300827681891619486497",
+        "fee_plus_slippage_usd_difference": "24297.477692",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.370195724929874953132527842",
+        "log_contribution": {
+          "commission": "-0.08999240218410647416360982353",
+          "fill_timing": "0.03322589074146486097600600753",
+          "held_mark": "-0.06979416822209933715994174920",
+          "rounding": "0E-28",
+          "section31": "-0.0001121059531283641012895746138",
+          "slippage": "-0.01799853845377625148267166072"
+        },
+        "log_growth_difference": "-0.1446713240716455659315068051",
+        "right_return": "0.583479939752433652548106596",
+        "sessions": 1003
+      }
+    },
+    "trend_satellite_only_vs_smh_70_30": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.03091331763462104438188272874",
+        "fee_plus_slippage_usd_difference": "5584.6153409",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.478066373399",
+        "log_contribution": {
+          "commission": "-0.03125781978104515312845209543",
+          "fill_timing": "-0.01991050007086477447412837970",
+          "held_mark": "-0.01569846917729373898062912308",
+          "rounding": "0E-34",
+          "section31": "-0.00005662001214194646573217458971",
+          "slippage": "-0.006251562457610943299447215468"
+        },
+        "log_growth_difference": "-0.07317497149895655634838898705",
+        "right_return": "2.742116913808",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.05430801296486749335457318603",
+        "fee_plus_slippage_usd_difference": "20051.6549032",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "4.934030264949",
+        "log_contribution": {
+          "commission": "-0.06495118239067109277100635732",
+          "fill_timing": "0.004097280489960643281243229283",
+          "held_mark": "-0.05517141609470480566775754867",
+          "rounding": "0E-34",
+          "section31": "-0.0001166003514778780950336712611",
+          "slippage": "-0.01299028643199814194704990987"
+        },
+        "log_growth_difference": "-0.1291322047788912751996042523",
+        "right_return": "5.751980213981",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.08367383691380097217473000199",
+        "fee_plus_slippage_usd_difference": "14467.0395623",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.706129103899149335625470370",
+        "log_contribution": {
+          "commission": "-0.03369336260962593964255426190",
+          "fill_timing": "0.02400778056082541775537160895",
+          "held_mark": "-0.03947294691741106668712842571",
+          "rounding": "0E-28",
+          "section31": "-0.00005998033933593162930149667139",
+          "slippage": "-0.006738723974387198647602694419"
+        },
+        "log_growth_difference": "-0.05595723327993471885121526491",
+        "right_return": "0.804321021897240925221469512",
+        "sessions": 1003
+      }
+    },
+    "trend_smh_vs_SMH": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.1033790005283374496071564303",
+        "fee_plus_slippage_usd_difference": "17648.1966034",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "2.39826192137",
+        "log_contribution": {
+          "commission": "-0.1099282449867627041118705885",
+          "fill_timing": "-0.07782899334534199492856977093",
+          "held_mark": "-0.06554177995604766130570205465",
+          "rounding": "0E-34",
+          "section31": "-0.0001982658439669269395357403612",
+          "slippage": "-0.02198559864174302662517820098"
+        },
+        "log_growth_difference": "-0.2754828827738623139108563557",
+        "right_return": "3.476076959404",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1826757969360301931190718605",
+        "fee_plus_slippage_usd_difference": "67738.2895494",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "5.50040629191",
+        "log_contribution": {
+          "commission": "-0.2296468038518463939328501193",
+          "fill_timing": "0.00074355053536870549506486581",
+          "held_mark": "-0.2234270361906746619611658755",
+          "rounding": "0E-34",
+          "section31": "-0.0004118170626437713211752468904",
+          "slippage": "-0.04592945645775802622699899135"
+        },
+        "log_growth_difference": "-0.4986715630275541479471253720",
+        "right_return": "9.703130239404",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2822118554378100177267503520",
+        "fee_plus_slippage_usd_difference": "50090.092946",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.912862057816125892024210873",
+        "log_contribution": {
+          "commission": "-0.1197185588650836898209795308",
+          "fill_timing": "0.07857254388071070042363463674",
+          "held_mark": "-0.1578852562346270006554638206",
+          "rounding": "0E-28",
+          "section31": "-0.0002135512186768443816395065293",
+          "slippage": "-0.02394385781601499960182079036"
+        },
+        "log_growth_difference": "-0.2231886802536918340362690164",
+        "right_return": "1.391185481500109539442339098",
+        "sessions": 1003
+      }
+    },
+    "trend_soxl_vs_SOXL": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.1032576147740277941690629696",
+        "fee_plus_slippage_usd_difference": "26586.79983066",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "15.8312010446826",
+        "log_contribution": {
+          "commission": "-0.1099764548988520510798985043",
+          "fill_timing": "-0.2257959138858192927222127845",
+          "held_mark": "0.3131436329268483570710763722",
+          "rounding": "0E-35",
+          "section31": "-0.0001971815371231550876829951406",
+          "slippage": "-0.02199524964255190272033755365"
+        },
+        "log_growth_difference": "-0.04482116703749804453905546798",
+        "right_return": "16.6027569737892",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1825825847867629511365726027",
+        "fee_plus_slippage_usd_difference": "156446.03073276",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "21.0235922246616",
+        "log_contribution": {
+          "commission": "-0.2292900751215178294337605985",
+          "fill_timing": "0.06275617459511260808639367751",
+          "held_mark": "0.8879926561835280484319186256",
+          "rounding": "0E-35",
+          "section31": "-0.0004111127007279281562491265377",
+          "slippage": "-0.04585834309774385366401631960"
+        },
+        "log_growth_difference": "0.6751892998586510452642862626",
+        "right_return": "10.2113308817892",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2821540077638652069911036377",
+        "fee_plus_slippage_usd_difference": "129859.2309021",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.308497959604576587860399633",
+        "log_contribution": {
+          "commission": "-0.1193136202226657783538620942",
+          "fill_timing": "0.2885520884809319008086064620",
+          "held_mark": "0.5748490232566796913608422548",
+          "rounding": "0E-28",
+          "section31": "-0.0002139311636047730685661313971",
+          "slippage": "-0.02386309345519195094367876594"
+        },
+        "log_growth_difference": "0.7200104668961490898033417307",
+        "right_return": "-0.3630923327247510440882587123",
+        "sessions": 1003
+      }
+    },
+    "trend_soxl_vs_trend_smh": {
+      "2017-2021": {
+        "average_exposure_difference": "0.0001515000356531355833300014288",
+        "fee_plus_slippage_usd_difference": "8938.62750874",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "15.8312010446826",
+        "log_contribution": {
+          "commission": "-0.001035750184775607570639659908",
+          "fill_timing": "-0.1646905107898942163768476864",
+          "held_mark": "1.765907936852488690560670977",
+          "rounding": "0E-35",
+          "section31": "-0.000003957804447681228240133462592",
+          "slippage": "-0.0002074504144772709098357374238"
+        },
+        "log_growth_difference": "1.599970267658893914475107762",
+        "right_return": "2.39826192137",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "0.0001142118600704309878260766245",
+        "fee_plus_slippage_usd_difference": "88707.76546484",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "21.0235922246616",
+        "log_contribution": {
+          "commission": "-0.001439653065449289757640904183",
+          "fill_timing": "0.04522921126900719216814743338",
+          "held_mark": "1.176752539247706946821759795",
+          "rounding": "0E-35",
+          "section31": "-0.000004199856218084260786718105693",
+          "slippage": "-0.0002883263664075242925576674098"
+        },
+        "log_growth_difference": "1.220249571228639240678921943",
+        "right_return": "5.50040629191",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "0.00006740646320240996515464957697",
+        "fee_plus_slippage_usd_difference": "79769.1379561",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.308497959604576587860399633",
+        "log_contribution": {
+          "commission": "-0.0004039028806736821870012442772",
+          "fill_timing": "0.2099197220589014085449951198",
+          "held_mark": "-0.5891553976047817437389111780",
+          "rounding": "0E-28",
+          "section31": "-2.420517704030325465846431004E-7",
+          "slippage": "-0.00008087595193025338272192998610"
+        },
+        "log_growth_difference": "-0.3797206964302546737961858182",
+        "right_return": "0.912862057816125892024210873",
+        "sessions": 1003
+      }
+    },
+    "trend_tqqq_vs_TQQQ": {
+      "2017-2021": {
+        "average_exposure_difference": "-0.07863680199025699850595928046",
+        "fee_plus_slippage_usd_difference": "20518.49596747",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "9.3549732011837",
+        "log_contribution": {
+          "commission": "-0.09004735891857281965081631318",
+          "fill_timing": "-0.2794055187118508203171673617",
+          "held_mark": "-0.005338731216378728699953089010",
+          "rounding": "0E-35",
+          "section31": "-0.0001329577223944929141140399841",
+          "slippage": "-0.01800935082148862679933324310"
+        },
+        "log_growth_difference": "-0.3929339173906854883813840517",
+        "right_return": "14.3390340443584",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "-0.1759535518383989834432987940",
+        "fee_plus_slippage_usd_difference": "99110.83182167",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "17.2887627546417",
+        "log_contribution": {
+          "commission": "-0.1803215617529208618079199737",
+          "fill_timing": "-0.1834608949304795772288365445",
+          "held_mark": "0.2944280264056219282563841980",
+          "rounding": "0E-35",
+          "section31": "-0.0002447942770432412594794157643",
+          "slippage": "-0.03606428350199944045904571822"
+        },
+        "log_growth_difference": "-0.1056635080568211924988974513",
+        "right_return": "19.3270055003584",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "-0.2981088739309321430007369270",
+        "fee_plus_slippage_usd_difference": "78592.33585420",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.766181563130561350339598612",
+        "log_contribution": {
+          "commission": "-0.09027420283434804215710366056",
+          "fill_timing": "0.09594462378137124308833081717",
+          "held_mark": "0.2997667576220006569563372870",
+          "rounding": "0E-28",
+          "section31": "-0.0001118365546487483453653757801",
+          "slippage": "-0.01805493268051081365971247512"
+        },
+        "log_growth_difference": "0.2872704093338642958824866001",
+        "right_return": "0.325181588460881241049263308",
+        "sessions": 1003
+      }
+    },
+    "trend_tqqq_vs_trend_qqq": {
+      "2017-2021": {
+        "average_exposure_difference": "0.0001570081878708853210893149997",
+        "fee_plus_slippage_usd_difference": "6660.08081963",
+        "first_included_close": "2017-01-03",
+        "last_close": "2021-12-31",
+        "left_return": "9.3549732011837",
+        "log_contribution": {
+          "commission": "-0.0003482735474967691834776793950",
+          "fill_timing": "-0.1876739338510406492816990346",
+          "held_mark": "1.596334776217822601382692263",
+          "rounding": "0E-35",
+          "section31": "-0.000001562867027629976815495927246",
+          "slippage": "-0.00006973267797209538189493292390"
+        },
+        "log_growth_difference": "1.408241273274285457558805122",
+        "right_return": "1.53254729848",
+        "sessions": 1259
+      },
+      "2017-2025": {
+        "average_exposure_difference": "0.0003446125185444706383737767406",
+        "fee_plus_slippage_usd_difference": "60954.93898183",
+        "first_included_close": "2017-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "17.2887627546417",
+        "log_contribution": {
+          "commission": "-0.00003866769005618595149530965858",
+          "fill_timing": "-0.1286305269375929285963972769",
+          "held_mark": "1.790785397668614071076038618",
+          "rounding": "0E-35",
+          "section31": "-8.677729268686230287806453358E-7",
+          "slippage": "-0.000007749265034244126768893047041"
+        },
+        "log_growth_difference": "1.662107586003003843778348371",
+        "right_return": "2.47008548156",
+        "sessions": 2262
+      },
+      "2022-2025": {
+        "average_exposure_difference": "0.0005800999086920717495015308103",
+        "fee_plus_slippage_usd_difference": "54294.85816220",
+        "first_included_close": "2022-01-03",
+        "last_close": "2025-12-31",
+        "left_return": "0.766181563130561350339598612",
+        "log_contribution": {
+          "commission": "0.0003096058574405832319823697364",
+          "fill_timing": "0.05904340691344772068530175755",
+          "held_mark": "0.1944506214507914696933463586",
+          "rounding": "0E-28",
+          "section31": "6.950941007613537867152819084E-7",
+          "slippage": "0.00006198341293785125512603987686"
+        },
+        "log_growth_difference": "0.2538663127287183862195432485",
+        "right_return": "0.370195724929874953132527842",
+        "sessions": 1003
+      }
+    }
+  }
+}

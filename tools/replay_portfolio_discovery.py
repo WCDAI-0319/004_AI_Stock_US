@@ -1,16 +1,17 @@
 """Reproduce the C1 ETF discovery accounts from frozen 004 proxy inputs."""
 import argparse
-from collections import Counter, defaultdict
+from datetime import date
+from collections import defaultdict
 from decimal import Decimal as D
 import hashlib
 import json
 from pathlib import Path
 from statistics import mean
 
-from tools.evaluate_watchlist_timing import CAPITAL, LOCAL, build_panel, load_prices
+from tools.evaluate_watchlist_timing import CAPITAL, LOCAL, load_prices
 from tools.replay_forward_pool import audit_settlement, last_execution_day
 from tools.replay_fubon_buying_power import BrokerExecution, plain
-from tools.replay_g_downside_gate import COSTS, annual_detail, daily_economics
+from tools.replay_g_downside_gate import COSTS, annual_detail, compare, daily_economics
 from tools.replay_g_etf_priority import prepare
 from tools.replay_gim_satellite import BREADTH, ONE, ZERO, replay
 from tools.replay_gim_timing import ARCHIVE, inputs
@@ -117,7 +118,7 @@ def account_summary(case, panel, sessions, index, commission, settlement):
         traded_notional=dict(notionals), max_trade_to_prior_adv20_proxy=dict(max_participation),
         symbol_net_pnl=dict(contribution), settlement_lags=dict(settlement),
         **{k: case[k] for k in ("tickets", "pending_buy", "commission", "section31", "slippage")})
-    return summary
+    return summary, economics
 
 
 def fixed_calendar(sessions, frequency):
@@ -143,12 +144,102 @@ def benchmark_specs(panel):
     return specs
 
 
+ROTATION_ETFS = ("SPY", "QQQ", "SMH", "SOXX", "IWM", "EFA", "TLT", "GLD")
+TECH_GROUP = {"QQQ", "SMH", "SOXX"}
+
+
+def prior_trend(panel, symbol, i):
+    completed = panel[symbol][i-200:i]
+    if i < 200 or len(completed) != 200:
+        raise ValueError("Trend signal requires 200 completed sessions")
+    return completed[-1].close > mean(bar.close for bar in completed)
+
+
+def rotation_weights(panel, symbols, i):
+    eligible = []
+    for s in symbols:
+        if prior_trend(panel, s, i):
+            change = panel[s][i-1].close / panel[s][i-127].close - ONE
+            if change > ZERO:
+                eligible.append((change, s))
+    weights = dict.fromkeys(symbols, ZERO)
+    used_tech = False
+    selected = 0
+    for _, symbol in sorted(eligible, key=lambda pair: (-pair[0], pair[1])):
+        if used_tech and symbol in TECH_GROUP:
+            continue
+        weights[symbol] = D(".5")
+        used_tech = used_tech or symbol in TECH_GROUP
+        selected += 1
+        if selected == 2:
+            break
+    return weights
+
+
+def trend_weights(panel, sleeves, i):
+    return {s: weight if signal is None or prior_trend(panel, signal, i) else ZERO
+            for s, (weight, signal) in sleeves.items()}
+
+
+def strategy_specs(sessions, panel):
+    month = fixed_calendar(sessions, "month")
+    quarter = fixed_calendar(sessions, "quarter")
+    index = {d: i for i, d in enumerate(sessions)}
+    specs = {}
+    for key, symbols in (("rotation", ROTATION_ETFS),
+                         ("rotation_without_semis", tuple(s for s in ROTATION_ETFS if s not in {"SMH", "SOXX"}))):
+        schedule, target = {}, None
+        for d, i in index.items():
+            if d in month:
+                target = rotation_weights(panel, symbols, i)
+            if target is not None:
+                schedule[d] = target
+        specs[key] = (month, schedule)
+    specs["rotation_equal_control"] = (month, dict.fromkeys(
+        (d for d in index if d.year >= 2017), dict.fromkeys(ROTATION_ETFS, ONE/len(ROTATION_ETFS))))
+    sleeves = {
+        "trend_70_30": {"QQQ": (D(".7"), "QQQ"), "SMH": (D(".3"), "SMH")},
+        "trend_core_only": {"QQQ": (D(".7"), "QQQ"), "SMH": (D(".3"), None)},
+        "trend_satellite_only": {"QQQ": (D(".7"), None), "SMH": (D(".3"), "SMH")},
+        "trend_qqq": {"QQQ": (ONE, "QQQ")},
+        "trend_tqqq": {"TQQQ": (ONE, "QQQ")},
+        "fixed_qqq_tqqq": {"QQQ": (D(".7"), None), "TQQQ": (D(".3"), None)},
+        "trend_qqq_tqqq": {"QQQ": (D(".7"), None), "TQQQ": (D(".3"), "QQQ")},
+        "trend_smh": {"SMH": (ONE, "SMH")},
+        "trend_soxl": {"SOXL": (ONE, "SMH")},
+    }
+    for key, weights in sleeves.items():
+        if weights.keys() <= panel.keys():
+            specs[key] = (quarter, {d: trend_weights(panel, weights, i) for d, i in index.items() if d.year >= 2017})
+    return specs
+
+
+def paired_attribution(ledgers, economics):
+    pairs = (
+        ("rotation", "rotation_equal_control"), ("rotation_without_semis", "rotation"),
+        ("trend_70_30", "smh_70_30"), ("trend_core_only", "smh_70_30"),
+        ("trend_satellite_only", "smh_70_30"), ("trend_qqq", "QQQ"), ("trend_smh", "SMH"),
+        ("trend_tqqq", "TQQQ"), ("trend_tqqq", "trend_qqq"),
+        ("trend_qqq_tqqq", "fixed_qqq_tqqq"), ("trend_qqq_tqqq", "QQQ"),
+        ("trend_soxl", "SOXL"), ("trend_soxl", "trend_smh"),
+    )
+    windows = ((2017, 2025), (2017, 2021), (2022, 2025))
+    return {
+        f"{left}_vs_{right}": {
+            f"{first}-{last}": compare(ledgers[left], ledgers[right], economics[left], economics[right],
+                                     date(first, 1, 1), date(last, 12, 31))
+            for first, last in windows
+        }
+        for left, right in pairs if left in ledgers and right in ledgers
+    }
+
+
 def run(output, benchmark_only):
     sessions, panel, bank, frozen, coverage, original = load_data()
     index = {d: i for i,d in enumerate(sessions)}
     clock = {d: (ONE, False) for d in sessions if d.year >= 2017}
     execution_end = last_execution_day(sessions, bank)
-    metrics, ledgers = {}, {}
+    metrics, ledgers, attribution = {}, {}, {}
     specs = benchmark_specs(panel)
 
     def run_case(key, price_panel, calendar, commission, slip, builder, schedule=None, pool=None):
@@ -156,35 +247,40 @@ def run(output, benchmark_only):
         case = replay(sessions, price_panel, calendar, pool, clock, key, slip, False, execution=execution,
                       weight_builder=builder, weight_schedule=schedule, execution_end=execution_end)
         settlement = audit_settlement(case, execution.book, index)
-        stats = account_summary(case, price_panel, sessions, index, commission, settlement)
+        stats, economics = account_summary(case, price_panel, sessions, index, commission, settlement)
         if stats["sessions"] != 2262:
             raise ValueError("Research calendar changed")
-        return case, stats
+        return case, stats, economics
 
+    strategies = {} if benchmark_only else strategy_specs(sessions, panel)
     for cost, (commission, slip) in COSTS.items():
-        metrics[cost], ledgers[cost] = {}, {}
+        metrics[cost], ledgers[cost], economics = {}, {}, {}
         for key, (weights, frequency) in specs.items():
-            case, stats = run_case(key, panel, fixed_calendar(sessions, frequency), commission, slip,
+            case, stats, economics[key] = run_case(key, panel, fixed_calendar(sessions, frequency), commission, slip,
                                    lambda _variant, _pool, _rows: weights)
             metrics[cost][key], ledgers[cost][key] = stats, case
         original_panel, quarters, pool, broker = original
-        case, stats = run_case("quality", original_panel, quarters, commission, slip, None, pool=pool)
+        case, stats, economics["original_quality_70_30"] = run_case("quality", original_panel, quarters, commission, slip, None, pool=pool)
         if (commission, slip) == (25, 10):
             archived = broker["modes"]["B_PHASE"]["quality/hold/10"]
             if plain(case) != {field: archived[field] for field in case}:
                 raise ValueError("Archived original quality account changed")
         metrics[cost]["original_quality_70_30"], ledgers[cost]["original_quality_70_30"] = stats, case
-        if not benchmark_only:
-            for key, (calendar, schedule) in strategy_specs(sessions, panel).items():
-                case, stats = run_case(key, panel, calendar, commission, slip,
-                                       lambda _v, _p, _r: {}, schedule)
-                metrics[cost][key], ledgers[cost][key] = stats, case
+        for key, (calendar, schedule) in strategies.items():
+            case, stats, economics[key] = run_case(key, panel, calendar, commission, slip,
+                                   lambda _v, _p, _r: {}, lambda d, _scaled: schedule[d])
+            metrics[cost][key], ledgers[cost][key] = stats, case
+        if strategies:
+            attribution[cost] = paired_attribution(ledgers[cost], economics)
     output.mkdir(parents=True, exist_ok=True)
     metrics_file = output / ("BENCHMARK.json" if benchmark_only else "METRICS.json")
     encoded = json.dumps(plain(metrics), sort_keys=True, separators=(",", ":")).encode()
     metrics_file.write_bytes(encoded + b"\n")
     ledger_file = output / ("BENCHMARK_LEDGERS.json" if benchmark_only else "LEDGERS.json")
     ledger_file.write_bytes(json.dumps(plain(ledgers), separators=(",", ":"), sort_keys=True).encode()+b"\n")
+    if attribution:
+        bridge = output / "ATTRIBUTION.json"
+        bridge.write_bytes((json.dumps(plain(attribution), indent=2, sort_keys=True)+"\n").encode())
     receipt = {"price_archive_sha256": frozen["archive_sha256"], "coverage": coverage,
                "bank_calendar_sha256": frozen["bank_calendar_sha256"], "first_order": next(iter(clock)),
                "last_order": execution_end, "last_mark": sessions[-1],
@@ -192,6 +288,8 @@ def run(output, benchmark_only):
                "local_ledgers_sha256": hashlib.sha256(ledger_file.read_bytes()).hexdigest(),
                "account_fingerprints": {cost: {k: fingerprint(case) for k,case in cases.items()}
                                         for cost,cases in ledgers.items()}}
+    if attribution:
+        receipt["attribution_sha256"] = hashlib.sha256(bridge.read_bytes()).hexdigest()
     receipt_file = output / ("BENCHMARK_RECEIPT.json" if benchmark_only else "RECEIPT.json")
     receipt_file.write_bytes((json.dumps(plain(receipt), indent=2, sort_keys=True)+"\n").encode())
     for name, stats in metrics[next(k for k,c in COSTS.items() if c == (25,10))].items():
