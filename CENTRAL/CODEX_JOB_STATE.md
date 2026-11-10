@@ -37,7 +37,7 @@ roadmap_alignment_predecessor_reference_sha: 8dc94f2bf45a326f6efd1301926be651607
 roadmap_alignment_reference_sha: 4c995d913c0ee77d58d8a2c6d9c844f1f7ac66fb
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_LIMITED
 writer: C_AIStock_11
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 415923862233bccd244cd1d857a730934708dd52
@@ -47,11 +47,28 @@ native_turn_id: 01a1c499-7c2e-7a52-9641-a416cdde1736
 native_receipt_item_id: msg_01a1c499-7c68-7d93-9611-0b340d5741c7
 native_started_utc: 2026-11-10T08:35:55.599Z
 
-writer_stopped: false
+writer_stopped: true
 
 project_research_status: ACTIVE_C3_COORDINATOR_CONTROLLED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+decision_gate: C3_RETAIN_BOTH_FORMAL_FREEZE_SOURCE_LIMITED
+evidence_scope: EXPLORATORY_PROXY
+formal_freeze: SOURCE_LIMITED
+research_executed: true
+ci: SUCCESS
+completion_sha: 8eac04dd9f00f5904648ce09b57a4fac960c23fa
+ci_head_sha: 8eac04dd9f00f5904648ce09b57a4fac960c23fa
+ci_run_id: 42784652361
+matched_accounts: 14
+stress_accounts: 16
+rolling_windows_per_cost: 73
+local_tests: 156_PASS
+hash_seed_replay: PASS
+report_blob_sha: 0c8f95d9235254bc177c808d953f3333d12b2a2a
+metrics_blob_sha: 8c0d6237ac025e950d1c97d9e9c819b90ee6aa12
+sources_blob_sha: df763f9a9917ab391d63ccd91a2dfc459a2816ff
+audit_blob_sha: 4a61aaff5805ae50a3d4488fdeda447b4ed2aca3
+metrics_sha256: d20127ee5517102099a84f17028176349132b566fbf76116aa4ee3408d360265
+local_ledgers_sha256: 434348b15d3e31963bad18d56bc7223f25258b4d6002f5d1a36988b28b9e1442
+local_stress_ledgers_sha256: 1f846ba37268977989e19cb7ba790a61d31408b96840f877412ca3c43a656189
 
-原 C11 已依本單原生回執受理。
+每週補位與同池等權均保留探索。主情境 CAGR 16.38%／20.34%、MDD −19.15%／−37.28%。14 個原帳本逐位元重現，16 個壓力帳戶驗收。正式鎖定仍受原始成交與權益證據限制。原 C11 停止本單寫入，2026 封存。

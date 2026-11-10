@@ -50,9 +50,30 @@ native_receipt_item_id: msg_01a1c499-7c68-7d93-9611-0b340d5741c7
 
 native_started_utc: 2026-11-10T08:35:55.599Z
 
-writer_stopped: false
+writer_stopped: true
 
-status: RUNNING
+status: DECISION_READY_LIMITED
+
+decision_gate: C3_RETAIN_BOTH_FORMAL_FREEZE_SOURCE_LIMITED
+evidence_scope: EXPLORATORY_PROXY
+formal_freeze: SOURCE_LIMITED
+research_executed: true
+ci: SUCCESS
+completion_sha: 8eac04dd9f00f5904648ce09b57a4fac960c23fa
+ci_head_sha: 8eac04dd9f00f5904648ce09b57a4fac960c23fa
+ci_run_id: 42784652361
+matched_accounts: 14
+stress_accounts: 16
+rolling_windows_per_cost: 73
+local_tests: 156_PASS
+hash_seed_replay: PASS
+report_blob_sha: 0c8f95d9235254bc177c808d953f3333d12b2a2a
+metrics_blob_sha: 8c0d6237ac025e950d1c97d9e9c819b90ee6aa12
+sources_blob_sha: df763f9a9917ab391d63ccd91a2dfc459a2816ff
+audit_blob_sha: 4a61aaff5805ae50a3d4488fdeda447b4ed2aca3
+metrics_sha256: d20127ee5517102099a84f17028176349132b566fbf76116aa4ee3408d360265
+local_ledgers_sha256: 434348b15d3e31963bad18d56bc7223f25258b4d6002f5d1a36988b28b9e1442
+local_stress_ledgers_sha256: 1f846ba37268977989e19cb7ba790a61d31408b96840f877412ca3c43a656189
 
 - **預計交付**：完成「每週補位」與「同池等權季調」的同口徑歷史回測、逐年／分段／滾動比較、成本與成交壓力及來源影響檢查，交兩臂風險報酬與可鎖定性判定、可重播證據及驗收回執。
 - **Roadmap 對應**：v3.2 C3 穩健性與鎖定。用已驗 C2 候選及同池基準直接完成 C3 配對驗收，明示能否進入鎖定準備、50% 目標差距及會影響結論的缺口。
@@ -72,3 +93,7 @@ status: RUNNING
 - 同口徑報告 CAGR、累計／期末 NAV、回撤與恢復、集中度、平均曝險／現金、換手、委託／成交與費用。用既有成本與成交容量情境核對兩臂排序是否翻轉，另外只對可能改變結果的行情、存續／退市、公司行動、權益或成交問題做有來源的檢查。來源不同的敏感度另列。附 50% 年化目標差距、收益與回撤取捨、可鎖定性及缺口影響。
 - 原 C11 是唯一 Writer 與計算者。先 fresh 讀回遠端 INPUT、STATE 和同 TASK，以原執行緒和實際回執登記受理。研究零新增費用。寫入限 004 的實作、必要測試、同單成果、研究索引和接手／結案狀態。原始及大帳留本機，Git 保存非敏感來源與成果指紋、可重播入口、報告與核帳回執。
 - 同單完成相關回測、逐日與逐筆核帳、測試、CI、推送及遠端讀回。遇局部資料阻塞先完成仍可核驗的兩臂比較，再交受影響區間與可鎖定性限制。例行 checkpoint 直接往下做，不需再確認。正式採納、實盤與解封 2026 依原授權界線處理。
+
+## 結案
+
+每週補位與同池等權均保留探索。主情境 CAGR 16.38%／20.34%、MDD −19.15%／−37.28%。14 個原帳本逐位元重現，16 個壓力帳戶驗收。正式鎖定仍受原始成交與權益證據限制。原 C11 停止本單寫入，2026 封存。 [報告](REPORT.md) · [帳本驗收](AUDIT.json) · [CI 42784652361](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42784652361)
