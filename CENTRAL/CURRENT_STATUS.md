@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-10｜**ACTIVE_C2_COORDINATOR_CONTROLLED。** C2 同帳戶自主優化結案。四輪五個規則變體、35 組帳戶驗收通過。保留每週補位作探索候選，年化 16.38%、最大回撤 −19.15%、期末 USD 391,713.21。距 50% 目標 33.62 個百分點。兩日退出確認、SPY 暫放、排名加權與較淺 G 均未達各輪門檻。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c2-autonomous-portfolio-optimization-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)
+
 2026-11-10｜**ACTIVE_C2_COORDINATOR_CONTROLLED。** 已發布 C2 自主續跑工單，原 C11 單一 Writer 待原生受理。承接 14.30% 年化雛形，先以完整帳本配對退出緩衝，後續按證據自主選案與轉向，普通研究節點留同單。2026 封存。 [工單](../RESULTS/us-c2-autonomous-portfolio-optimization-20261110/TASK.md) · [STATE](CODEX_JOB_STATE.md)
 
 2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 盤前 15 票策略雛形結案。49 組同口徑帳戶完成，盤前批次與帳本驗收通過。雛形年化 14.30%、回撤 −19.15%、終值 USD 333,066.58，未達 50% 目標。84 次清倉中 22 次在 20 個交易日內買回同一標的，保留退出緩衝為後續配對項目。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-portfolio-prototype-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)

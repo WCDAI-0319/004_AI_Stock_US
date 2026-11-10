@@ -50,9 +50,27 @@ native_receipt_item_id: msg_01a1c3fd-5046-7090-83fe-ae79a9fe0589
 
 native_started_utc: 2026-11-10T05:45:20.088Z
 
-writer_stopped: false
+writer_stopped: true
 
-status: RUNNING
+status: DECISION_READY
+
+decision_gate: C2_RETAIN_WEEKLY_REFILL_EXPLORATORY_TARGET_NOT_MET
+evidence_scope: EXPLORATORY_PROXY
+research_executed: true
+ci: SUCCESS
+completion_sha: 1b1512d0713762c5b77a36ed98229e8f2873e319
+ci_head_sha: 1b1512d0713762c5b77a36ed98229e8f2873e319
+ci_run_id: 42765015479
+c1_parity_accounts: 49
+new_accounts: 35
+new_account_days: 79170
+local_tests: 154_PASS
+report_blob_sha: d55f7efa51c98080f5b3761d4601b4dfb37a14c4
+metrics_blob_sha: 8d0eeda167ffd47418a29dc91b3676745b802cc1
+sources_blob_sha: af65675ffd99dcdf071d94ac097de172d0761761
+audit_blob_sha: 63d97d8277e00c9a7c0776ee3cd4f7d1cf32efdc
+metrics_sha256: 386838bed4a355ef02990023e0bc084c95f0f5307931af9f3897adcf40c3196f
+local_ledgers_sha256: 8d276808257e829eb7cff1ad74debaed9f0e9fc18e3968986f875f9923fc5ce0
 
 - **預計交付**：以已驗 C1 雛形作同帳戶對照，完成退出／再進場配對與有證據的後續優化。交逐年 NAV、扣費績效與風險比較、可重播候選和採否依據。沿本單自主推進至真正需使用者決策的取捨，或完成現有授權內可判定的研究範圍。
 - **Roadmap 對應**：v3.2 C2 快速優化、交互與復原。以 C1 帳本中的退出後短期買回為第一個可驗問題，直接交同口徑帳戶及改善、否決或資料限制證據。
@@ -74,3 +92,7 @@ status: RUNNING
 C11 在已授權研究範圍內自主選假說、取捨候選、轉向及續跑，普通 checkpoint 記在同一 TASK。遇單一假說失敗、測試通過或完成一輪比較，直接按證據往下一個有價值的比較走。只有需要使用者改目標或硬限制、接受重大風險／報酬取捨、授權付費／權限／正式採納或實盤，或可核資料缺口使現有授權內的替代路徑皆無法支持決策，才回報具體選項、影響與建議。
 
 若本單已完成所有有證據的比較且無待決選項，可如實結案，保留負結果與剩餘限制；若仍有原授權內可推進的路徑，不以一輪結果或例行驗收作終止理由。重大取捨回報須交目前最佳可重播候選、可選方案及各自的績效、風險、資料與權限差異、建議選項。研究、測試、CI、推送與正式採納分開留證。原 C11 先用固定 INPUT blob 登記真實受理，最終回報同單結案或具體決策點。
+
+## 結案
+
+四輪五個規則變體、35 組帳戶驗收通過。保留每週補位作探索候選，年化 16.38%、最大回撤 −19.15%、期末 USD 391,713.21。距 50% 目標 33.62 個百分點。兩日退出確認、SPY 暫放、排名加權與較淺 G 均未達各輪門檻。原 C11 停止本單寫入，2026 封存。 [報告](REPORT.md) · [帳本驗收](AUDIT.json) · [CI 42765015479](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42765015479)
