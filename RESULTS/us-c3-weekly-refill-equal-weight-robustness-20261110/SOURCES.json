@@ -1,0 +1,402 @@
+{
+  "account_sha256": {
+    "0c_0s": {
+      "passive": "10fd6905e8d04bcb285b7441296be3cfb48bd034e0d8bde0d1f125a18be28293",
+      "weekly": "393a94d345afca357e691c954036f865a30bb85411c967c0a3ce7973156533f0"
+    },
+    "100c_10s": {
+      "passive": "34706eae17014a1dbdb2f29f61137173ee1794d7acccc574aca9e0f951a000cb",
+      "weekly": "34f42d9ca43d9663f44427db70be2c67138d99b6aff28b4b3a4d7db76d2e5112"
+    },
+    "25c_0s": {
+      "passive": "1c4ef8e2f3af9658ea193fe8a82c8bc8b04d69cfc813ea024a473308471cfff1",
+      "weekly": "38b48671fb7162ba47337ba976ef4e81795d9b3ef93c0d62b41b49673677b636"
+    },
+    "25c_10s": {
+      "passive": "245858f56a2949446e6d66a5e48aca3017fd4eba4fd5c1fa02f55bb942e6129a",
+      "weekly": "b767ff2051b247569253f8153ac2023636f46eee590de732c6e9c828c7d13730"
+    },
+    "25c_10s_low_capacity": {
+      "passive": "da7312032a04324257cedda37655e3c06a821fa9d4c3dad3e73ac0cec05ce38d",
+      "weekly": "0020c0e286924ba4a38233082566b51ecb12d726f7b017c759ad5fe5bc478028"
+    },
+    "25c_25s": {
+      "passive": "d1b31dc26abc2f7432e210986243358b07ab046bdcd9a701eaf76214c2e66889",
+      "weekly": "cb95b9a81105ab88aa7e212ddc5684e943290b2ddd3364df9a0252c3207173be"
+    },
+    "50c_10s": {
+      "passive": "1cbffe28007ac552d7608efa84a6ca37887f5fd0806d4f38aec706cb646cc774",
+      "weekly": "956dec7762869683e0da0785a699f05033116cd697dd0daff848d829268c2920"
+    }
+  },
+  "arms": [
+    "weekly",
+    "passive"
+  ],
+  "audit_sha256": "9b28aeb2a06bab59118a4e0aa4388c89f6a10a1208da41b4feb10d759d82f565",
+  "authoritative_source_changes_admitted": 0,
+  "both_candidates_retained": true,
+  "candidates": [
+    "BA",
+    "DUK",
+    "EXC",
+    "GE",
+    "INTC",
+    "LMT",
+    "MU",
+    "NEE",
+    "NVDA",
+    "QQQ",
+    "SMH",
+    "XLI",
+    "XLK",
+    "XLU"
+  ],
+  "equal_weight_research_sha": "e45448ab73cd94a4aac75595518ff61a27a71074",
+  "event_confirmation_links": [
+    "https://www.sec.gov/Archives/edgar/data/1109357/000110465922010604/tm224978d1_8k.htm",
+    "https://www.nasdaqtrader.com/TraderNews.aspx?id=eca2022-5",
+    "https://www.ge.com/news/press-releases/ge-completes-separation-of-ge-healthcare",
+    "https://www.vaneck.com/us/en/press-releases/smh-vaneck-semiconductor-etf-share-split-press-release.pdf",
+    "https://www.ge.com/news/reports/ge-board-of-directors-approves-spin-off-of-ge-vernova-ge-vernova-and-ge-aerospace-to-launch",
+    "https://www.ge.com/news/reports/investor-update",
+    "https://investor.nvidia.com/files/doc_downloads/2024/06/nvidia-2024-stock-split_faq_investors.pdf"
+  ],
+  "execution_and_fees": "../us-c1-portfolio-prototype-20261110/SOURCES.json",
+  "formal_freeze": "SOURCE_LIMITED",
+  "frozen": {
+    "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "bank_calendar_sha256": {
+      "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+      "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+      "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+      "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+      "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+      "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+      "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+      "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    },
+    "cap_days": {
+      "0.75": 244,
+      "0.875": 255,
+      "1": 1763
+    },
+    "changes": [
+      {
+        "cap": "1",
+        "execution_session": "2017-01-03",
+        "previous_completed_session": "2016-12-30"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-02-06",
+        "previous_completed_session": "2018-02-05"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2018-02-09",
+        "previous_completed_session": "2018-02-08"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-02-13",
+        "previous_completed_session": "2018-02-12"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-02-15",
+        "previous_completed_session": "2018-02-14"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-03-02",
+        "previous_completed_session": "2018-03-01"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-03-07",
+        "previous_completed_session": "2018-03-06"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-03-23",
+        "previous_completed_session": "2018-03-22"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-06-07",
+        "previous_completed_session": "2018-06-06"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-10-12",
+        "previous_completed_session": "2018-10-11"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2018-12-17",
+        "previous_completed_session": "2018-12-14"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-02-01",
+        "previous_completed_session": "2019-01-31"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-02-05",
+        "previous_completed_session": "2019-02-04"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-06-03",
+        "previous_completed_session": "2019-05-31"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-06-05",
+        "previous_completed_session": "2019-06-04"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-08-06",
+        "previous_completed_session": "2019-08-05"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-08-09",
+        "previous_completed_session": "2019-08-08"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-08-15",
+        "previous_completed_session": "2019-08-14"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-09-03",
+        "previous_completed_session": "2019-08-30"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-02-26",
+        "previous_completed_session": "2020-02-25"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2020-02-28",
+        "previous_completed_session": "2020-02-27"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-02",
+        "previous_completed_session": "2020-06-01"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-03",
+        "previous_completed_session": "2020-06-02"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-12",
+        "previous_completed_session": "2020-06-11"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-16",
+        "previous_completed_session": "2020-06-15"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-29",
+        "previous_completed_session": "2020-06-26"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-30",
+        "previous_completed_session": "2020-06-29"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-10-29",
+        "previous_completed_session": "2020-10-28"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-11-04",
+        "previous_completed_session": "2020-11-03"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-01-24",
+        "previous_completed_session": "2022-01-21"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-02-03",
+        "previous_completed_session": "2022-02-02"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-02-08",
+        "previous_completed_session": "2022-02-07"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-02-10",
+        "previous_completed_session": "2022-02-09"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-02-14",
+        "previous_completed_session": "2022-02-11"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-02-23",
+        "previous_completed_session": "2022-02-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-03-21",
+        "previous_completed_session": "2022-03-18"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-03-23",
+        "previous_completed_session": "2022-03-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-03-24",
+        "previous_completed_session": "2022-03-23"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-03-25",
+        "previous_completed_session": "2022-03-24"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-04-25",
+        "previous_completed_session": "2022-04-22"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-05-02",
+        "previous_completed_session": "2022-04-29"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-08-01",
+        "previous_completed_session": "2022-07-29"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-08-30",
+        "previous_completed_session": "2022-08-29"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-09-12",
+        "previous_completed_session": "2022-09-09"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-09-14",
+        "previous_completed_session": "2022-09-13"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-09-21",
+        "previous_completed_session": "2022-09-20"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-10-31",
+        "previous_completed_session": "2022-10-28"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-11-17",
+        "previous_completed_session": "2022-11-16"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2023-03-10",
+        "previous_completed_session": "2023-03-09"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2023-04-04",
+        "previous_completed_session": "2023-04-03"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2023-09-27",
+        "previous_completed_session": "2023-09-26"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2023-11-24",
+        "previous_completed_session": "2023-11-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2024-08-06",
+        "previous_completed_session": "2024-08-05"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2024-08-14",
+        "previous_completed_session": "2024-08-13"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2025-03-07",
+        "previous_completed_session": "2025-03-06"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2025-03-14",
+        "previous_completed_session": "2025-03-13"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2025-04-01",
+        "previous_completed_session": "2025-03-31"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2025-04-04",
+        "previous_completed_session": "2025-04-03"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2025-05-13",
+        "previous_completed_session": "2025-05-12"
+      }
+    ],
+    "path_sha256": "56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7",
+    "prior_v3_ledgers_sha256": "7d0623741dc6ba234a3a09dccab605abbee6bc96284805dc69e929eb836a5d42",
+    "prior_v3_metrics_sha256": "56cbf101328775ce6da9d327f4c04ccd58ddacd7497e20ffccfa74aae0268a3a",
+    "sessions": 2262,
+    "unknown_days": 0
+  },
+  "holdout": "2026_SEALED",
+  "ledgers_sha256": "434348b15d3e31963bad18d56bc7223f25258b4d6002f5d1a36988b28b9e1442",
+  "metrics_sha256": "d20127ee5517102099a84f17028176349132b566fbf76116aa4ee3408d360265",
+  "preregistration_sha": "26ce044df4c46ec0845cb6a1d91be3e68b8eaf21",
+  "prior_source_limit": "../us-c3-shared-price-extrema-joint-materiality-20261109/REPORT.md",
+  "source_class": "EXPLORATORY_PROXY",
+  "stress_ledgers_sha256": "1f846ba37268977989e19cb7ba790a61d31408b96840f877412ca3c43a656189",
+  "unresolved": [
+    "Same-session unadjusted auction-quality price and depth",
+    "PIT daily symbol lifecycle beyond the fixed survivor sample",
+    "Broker-correct fractional child-share disposition, splits, distributions and withholding",
+    "Historical personal fee and pass-through schedule"
+  ],
+  "weekly_research_sha": "1b1512d0713762c5b77a36ed98229e8f2873e319"
+}
