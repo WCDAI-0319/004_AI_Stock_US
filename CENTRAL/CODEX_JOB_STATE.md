@@ -37,7 +37,7 @@ roadmap_alignment_predecessor_reference_sha: ebc4a846d31378696540ce952e593edf8e2
 roadmap_alignment_reference_sha: dd30ccb69c1900afd3bb86f5c800035a14d5a2de
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 writer: C_AIStock_11
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: bd373af251fdb6bb4ad7491891be2f29f493e47d
@@ -47,11 +47,27 @@ native_turn_id: 01a1c3b2-5372-7ad3-940c-760992d964ec
 native_receipt_item_id: msg_01a1c3b2-53ae-7242-9353-43f80d68d81d
 native_started_utc: 2026-11-10T04:23:26.350Z
 
-writer_stopped: false
+writer_stopped: true
 
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+prototype_acceptance: PASS_EXPLORATORY_REPLAY_SCOPE
+decision_gate: C1_PORTFOLIO_PROTOTYPE_TARGET_NOT_MET
+evidence_scope: EXPLORATORY_PROXY
+research_executed: true
+ci: SUCCESS
+completion_sha: e45448ab73cd94a4aac75595518ff61a27a71074
+ci_head_sha: e45448ab73cd94a4aac75595518ff61a27a71074
+ci_run_id: 42756339827
+full_accounts: 49
+account_days: 110838
+local_tests: 151_PASS
+hash_seed_replay: PASS
+report_blob_sha: 5f21e12974f23458e2b80c9e788daca18db5e3ae
+metrics_blob_sha: acdf98835bf2332883259baf41129bd4e7eea743
+sources_blob_sha: dfe90fd057b626e8afdfad2557782861534e301e
+audit_blob_sha: a4bb5ca32ac4e674165c15cb4ab5c2f2f6384003
+rules_blob_sha: 0886c3f839e26d408e09298b262b602e823c2f53
+metrics_sha256: 5b4de9b85ff3a72d5d48eacf2c50c18f6ec4f5d20de467b6736c742bba019338
+local_ledgers_sha256: d49ca35fcb379fda0b9ce1230bba69f10a461b8fafa47e32f5c93c6ce3c06004
 
-原 C11 已依本單原生回執受理。
+49 組同口徑帳戶完成，盤前批次與帳本驗收通過。雛形年化 14.30%、回撤 −19.15%、終值 USD 333,066.58，未達 50% 目標。84 次清倉中 22 次在 20 個交易日內買回同一標的，保留退出緩衝為後續配對項目。原 C11 停止本單寫入，2026 封存。

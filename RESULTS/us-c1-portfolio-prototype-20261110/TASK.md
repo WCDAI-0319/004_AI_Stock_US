@@ -50,9 +50,29 @@ native_receipt_item_id: msg_01a1c3b2-53ae-7242-9353-43f80d68d81d
 
 native_started_utc: 2026-11-10T04:23:26.350Z
 
-writer_stopped: false
+writer_stopped: true
 
-status: RUNNING
+status: DECISION_READY_NEGATIVE
+
+prototype_acceptance: PASS_EXPLORATORY_REPLAY_SCOPE
+decision_gate: C1_PORTFOLIO_PROTOTYPE_TARGET_NOT_MET
+evidence_scope: EXPLORATORY_PROXY
+research_executed: true
+ci: SUCCESS
+completion_sha: e45448ab73cd94a4aac75595518ff61a27a71074
+ci_head_sha: e45448ab73cd94a4aac75595518ff61a27a71074
+ci_run_id: 42756339827
+full_accounts: 49
+account_days: 110838
+local_tests: 151_PASS
+hash_seed_replay: PASS
+report_blob_sha: 5f21e12974f23458e2b80c9e788daca18db5e3ae
+metrics_blob_sha: acdf98835bf2332883259baf41129bd4e7eea743
+sources_blob_sha: dfe90fd057b626e8afdfad2557782861534e301e
+audit_blob_sha: a4bb5ca32ac4e674165c15cb4ab5c2f2f6384003
+rules_blob_sha: 0886c3f839e26d408e09298b262b602e823c2f53
+metrics_sha256: 5b4de9b85ff3a72d5d48eacf2c50c18f6ec4f5d20de467b6736c742bba019338
+local_ledgers_sha256: d49ca35fcb379fda0b9ce1230bba69f10a461b8fafa47e32f5c93c6ce3c06004
 
 - **預計交付**：一套可重播的個股＋ETF 策略雛形、2017–2025 連續帳戶與同口徑基準，含逐日委託／成交／未成／持倉／買力／交割／NAV、逐筆費用證據及敏感度、績效差距和一項有帳本證據的下一輪優化重點。
 - **Roadmap 對應**：Roadmap v3.2 C1 策略雛形與同帳戶實證。直接交付完整策略、共用交易引擎與扣費基準比較，承接 v3.1 C1 已有完整帳戶驗收。
@@ -83,3 +103,7 @@ status: RUNNING
 2. 交每一交易日的決策與批次、送出票數及超額排除理由、全部成交或未成、持股、費用、買力與交割、NAV。至少核對 15 票邊界、票位溢出與退出殘倉、盤中不改單、未成買賣和含費買力、歷史交割與已知費用分項。檢查日初、逐日與跨年度接續及費用加總。
 3. 報告逐年與全期淨績效、50% 差距、最大回撤及恢復、集中、換手、現金、成交及成本。交一項有帳本證據的優化重點。若仍不能建可比帳戶，保留同口徑支持窗、真實來源阻塞與結果會受影響的路徑。
 4. 原 C11 以 INPUT blob、原執行緒、真實受理回執登記接手，做完回測、驗收、推送、讀回及結案。實際研究／測試／CI／Writer 停止分開記錄；2026 封存。
+
+## 結案
+
+49 組同口徑帳戶完成，盤前批次與帳本驗收通過。雛形年化 14.30%、回撤 −19.15%、終值 USD 333,066.58，未達 50% 目標。84 次清倉中 22 次在 20 個交易日內買回同一標的，保留退出緩衝為後續配對項目。原 C11 停止本單寫入，2026 封存。 [報告](REPORT.md) · [帳本驗收](AUDIT.json) · [CI 42756339827](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/42756339827)
