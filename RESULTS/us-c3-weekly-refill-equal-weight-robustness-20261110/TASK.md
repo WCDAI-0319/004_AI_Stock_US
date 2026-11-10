@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -36,7 +36,23 @@ roadmap_alignment_publisher_review: PASS_C3_MATCHED_ROBUSTNESS_AND_LOCKABILITY
 roadmap_alignment_predecessor_reference_sha: 8dc94f2bf45a326f6efd1301926be651607b258d
 roadmap_alignment_reference_sha: 4c995d913c0ee77d58d8a2c6d9c844f1f7ac66fb
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
+
+writer: C_AIStock_11
+
+accepted_input_blob_sha: 415923862233bccd244cd1d857a730934708dd52
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+
+native_turn_id: 01a1c499-7c2e-7a52-9641-a416cdde1736
+
+native_receipt_item_id: msg_01a1c499-7c68-7d93-9611-0b340d5741c7
+
+native_started_utc: 2026-11-10T08:35:55.599Z
+
+writer_stopped: false
+
+status: RUNNING
 
 - **預計交付**：完成「每週補位」與「同池等權季調」的同口徑歷史回測、逐年／分段／滾動比較、成本與成交壓力及來源影響檢查，交兩臂風險報酬與可鎖定性判定、可重播證據及驗收回執。
 - **Roadmap 對應**：v3.2 C3 穩健性與鎖定。用已驗 C2 候選及同池基準直接完成 C3 配對驗收，明示能否進入鎖定準備、50% 目標差距及會影響結論的缺口。
