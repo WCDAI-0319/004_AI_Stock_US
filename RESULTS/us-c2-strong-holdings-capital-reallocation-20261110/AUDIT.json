@@ -1,0 +1,1 @@
+{"account_days":33930,"accounts":15,"funding_reconciliation":{"25c_0s":{"exit_source_fills":33,"funded_fills":63},"25c_10s":{"exit_source_fills":33,"funded_fills":63},"25c_10s_low_capacity":{"exit_source_fills":48,"funded_fills":74},"25c_25s":{"exit_source_fills":33,"funded_fills":60},"50c_10s":{"exit_source_fills":33,"funded_fills":64}},"max_tickets":4,"status":"PASS"}

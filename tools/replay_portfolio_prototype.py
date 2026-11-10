@@ -99,7 +99,7 @@ def control_weights(name, candidates, pool, facts):
     return target_weights("quality", pool, facts)
 
 
-def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidates, context, stock_group, end, *, policy=None, rebalance_calendar=None):
+def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidates, context, stock_group, end, *, policy=None, rebalance_calendar=None, allocation=None):
     commission, slip, fraction = scenario
     book = BrokerExecution(sessions, bank, "BANK_ONLY", commission_bps=commission).book
     monthly = fixed_calendar(sessions, "month") if rebalance_calendar is None else rebalance_calendar
@@ -137,7 +137,11 @@ def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidate
             if refresh or weight != old_weights.get(symbol, ZERO):
                 desired[symbol] = int(nav_reference*weight / marks[symbol])
         old_weights = weights
-        demands = {s: target-book.positions.get(s, 0) for s,target in desired.items()
+        planned_shares = desired
+        if allocation is not None:
+            planned_shares = allocation.plan(day, info, book.positions, desired, weights,
+                                             nav_reference, buying_power, refresh)
+        demands = {s: target-book.positions.get(s, 0) for s,target in planned_shares.items()
                    if target != book.positions.get(s, 0)}
         tickets, excluded = (), []
         if day <= end:
@@ -191,6 +195,9 @@ def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidate
                          tickets=[asdict(t) for t in tickets], excluded=excluded, executions=fills))
         if policy is not None:
             rows[-1]["policy_trace"] = trace
+        if allocation is not None:
+            rows[-1]["allocation"] = allocation.observe(day, tickets, fills, book.available)
+            rows[-1]["effective_target_shares"] = planned_shares
         old_nav, old_positions, last_day = nav, book.positions.copy(), day
     return rows
 
