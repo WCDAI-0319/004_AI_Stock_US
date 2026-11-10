@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -36,7 +36,23 @@ roadmap_alignment_publisher_review: PASS_C2_MATCHED_PORTFOLIO_AND_AUTONOMOUS_CON
 roadmap_alignment_predecessor_reference_sha: dd30ccb69c1900afd3bb86f5c800035a14d5a2de
 roadmap_alignment_reference_sha: 8dc94f2bf45a326f6efd1301926be651607b258d
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
+
+writer: C_AIStock_11
+
+accepted_input_blob_sha: 0e07916be3b3c5a108830aab43d73ed28aec106b
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+
+native_turn_id: 01a1c3fd-4db9-7733-adfe-8d02197ab4ea
+
+native_receipt_item_id: msg_01a1c3fd-5046-7090-83fe-ae79a9fe0589
+
+native_started_utc: 2026-11-10T05:45:20.088Z
+
+writer_stopped: false
+
+status: RUNNING
 
 - **預計交付**：以已驗 C1 雛形作同帳戶對照，完成退出／再進場配對與有證據的後續優化。交逐年 NAV、扣費績效與風險比較、可重播候選和採否依據。沿本單自主推進至真正需使用者決策的取捨，或完成現有授權內可判定的研究範圍。
 - **Roadmap 對應**：v3.2 C2 快速優化、交互與復原。以 C1 帳本中的退出後短期買回為第一個可驗問題，直接交同口徑帳戶及改善、否決或資料限制證據。
