@@ -1,5 +1,5 @@
 # 主線與順序
 
-[研究 Roadmap v3.2](../RESEARCH_ROADMAP.md) 是階段、交付與驗收入口。[Spec](SPEC.md) 定義固定護欄，[目前狀態](CURRENT_STATUS.md) 與 [STATE](CODEX_JOB_STATE.md) 記實際執行狀態。
+[研究 Roadmap v3.3](../RESEARCH_ROADMAP.md) 是階段、交付與驗收入口。[Spec](SPEC.md) 定義共同護欄，[目前狀態](CURRENT_STATUS.md) 與 [STATE](CODEX_JOB_STATE.md) 記實際執行狀態。
 
-目前階段 **C3｜穩健性與鎖定**。C2 已交探索候選，固定「每週補位」和「同池等權季調」兩臂並列，依原 C3 交全期、分段、滾動及有證據的成本／成交／來源敏感度。原 C11 在同單完成回測、驗收、推送與讀回。2026 維持封存。後續依序 C4 封存評價 → C5 紙上與實盤邊界。發布新工單依[派工契約](DISPATCH_CONTRACT.md)核對當期交付。
+目前階段 **C2｜報酬探索**。以舊小池／歷史時點擴池、價格動能／價格動能加財務的四組完整帳戶，找出選股增益及其可實現性。每週補位與同池等權季調留作歷史對照。候選同口徑淨 CAGR 嚴格高於 SMH 長抱才進 C3 穩健性準備，50% 以上仍是研究目標。2026 維持封存。[本輪工單](../RESULTS/us-c2-pit-stock-universe-return-discovery-20261110/TASK.md) · [派工契約](DISPATCH_CONTRACT.md)
