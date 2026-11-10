@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -36,7 +36,23 @@ roadmap_alignment_publisher_review: PASS_C1_PORTFOLIO_PROTOTYPE_MATCHED_LEDGER
 roadmap_alignment_predecessor_reference_sha: ebc4a846d31378696540ce952e593edf8e2a3899
 roadmap_alignment_reference_sha: dd30ccb69c1900afd3bb86f5c800035a14d5a2de
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
+
+writer: C_AIStock_11
+
+accepted_input_blob_sha: bd373af251fdb6bb4ad7491891be2f29f493e47d
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+
+native_turn_id: 01a1c3b2-5372-7ad3-940c-760992d964ec
+
+native_receipt_item_id: msg_01a1c3b2-53ae-7242-9353-43f80d68d81d
+
+native_started_utc: 2026-11-10T04:23:26.350Z
+
+writer_stopped: false
+
+status: RUNNING
 
 - **預計交付**：一套可重播的個股＋ETF 策略雛形、2017–2025 連續帳戶與同口徑基準，含逐日委託／成交／未成／持倉／買力／交割／NAV、逐筆費用證據及敏感度、績效差距和一項有帳本證據的下一輪優化重點。
 - **Roadmap 對應**：Roadmap v3.2 C1 策略雛形與同帳戶實證。直接交付完整策略、共用交易引擎與扣費基準比較，承接 v3.1 C1 已有完整帳戶驗收。

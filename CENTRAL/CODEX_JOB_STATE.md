@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -36,18 +36,22 @@ roadmap_alignment_publisher_review: PASS_C1_PORTFOLIO_PROTOTYPE_MATCHED_LEDGER
 roadmap_alignment_predecessor_reference_sha: ebc4a846d31378696540ce952e593edf8e2a3899
 roadmap_alignment_reference_sha: dd30ccb69c1900afd3bb86f5c800035a14d5a2de
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
-status: PUBLISHED_NOT_ADMITTED
-writer: null
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
+status: RUNNING
+writer: C_AIStock_11
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: bd373af251fdb6bb4ad7491891be2f29f493e47d
-accepted_input_blob_sha: null
-native_thread_id: null
-native_turn_id: null
-native_receipt_item_id: null
+accepted_input_blob_sha: bd373af251fdb6bb4ad7491891be2f29f493e47d
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1c3b2-5372-7ad3-940c-760992d964ec
+native_receipt_item_id: msg_01a1c3b2-53ae-7242-9353-43f80d68d81d
+native_started_utc: 2026-11-10T04:23:26.350Z
+
+writer_stopped: false
+
 project_research_status: ACTIVE_C1_COORDINATOR_CONTROLLED
 research_executed: false
 ci: NOT_RUN
 completion_sha: null
 
-已發布 Roadmap v3.2 首版雛形工單，指定原 C11 為唯一預定 Writer，待原生受理回執。前案 Writer 已停止。2026 封存。
+原 C11 已依本單原生回執受理。
