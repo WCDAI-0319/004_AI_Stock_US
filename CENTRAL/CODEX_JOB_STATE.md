@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: NATIVE_ACCEPTED
+native_codex_started: true
+native_routing_status: NATIVE_ACCEPTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -36,18 +36,22 @@ roadmap_alignment_publisher_review: PASS_C2_MATCHED_REALLOCATION_AND_SMH_RETURN_
 roadmap_alignment_predecessor_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad5e8d5
 roadmap_alignment_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad5e8d5
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
-status: PUBLISHED_NOT_ADMITTED
-writer: null
+reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
+status: RUNNING
+writer: C_AIStock_11
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 592a204c9558cc2ad00bd65e2d393cc2f5a2a503
-accepted_input_blob_sha: null
-native_thread_id: null
-native_turn_id: null
-native_receipt_item_id: null
+accepted_input_blob_sha: 592a204c9558cc2ad00bd65e2d393cc2f5a2a503
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1c54e-1e1b-7d33-bec2-0480a98e9c5b
+native_receipt_item_id: msg_01a1c54e-1fad-7713-bce5-3eeba038d9de
+native_started_utc: 2026-11-10T11:53:13.538Z
+
+writer_stopped: false
+
 project_research_status: ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED
 research_executed: false
 ci: NOT_RUN
 completion_sha: null
 
-原 C11 為唯一預定 Writer，待原生受理。固定 A_q 選股與退出，以資金再配置開關進行完整帳戶配對，對照同引擎 SMH 長抱。2026 封存。
+原 C11 已依本單原生回執受理。
