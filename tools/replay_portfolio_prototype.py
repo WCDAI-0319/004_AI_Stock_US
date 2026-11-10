@@ -99,7 +99,7 @@ def control_weights(name, candidates, pool, facts):
     return target_weights("quality", pool, facts)
 
 
-def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidates, context, stock_group, end):
+def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidates, context, stock_group, end, *, policy=None):
     commission, slip, fraction = scenario
     book = BrokerExecution(sessions, bank, "BANK_ONLY", commission_bps=commission).book
     monthly = fixed_calendar(sessions, "month")
@@ -118,10 +118,13 @@ def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidate
                 (a for d, a in book.unsettled if a < ZERO), ZERO):
             raise ValueError(f"cash or purchase reserve mismatch before trading {day}")
         if name == "prototype":
-            selected = select_targets(selected, info, stock_group, day in monthly)
-            weights = dict.fromkeys(selected, D(".2")*info["cap"])
             refresh = day in monthly
-            blocked = info["issuer_block"]
+            if policy is None:
+                selected = select_targets(selected, info, stock_group, refresh)
+                blocked = info["issuer_block"]
+                weights = dict.fromkeys(selected, D(".2")*info["cap"])
+            else:
+                selected, blocked, weights, trace = policy(day, info, selected, book.positions, refresh)
         else:
             refresh = not rows or (name not in ("SPY","QQQ","SMH") and day in quarter_facts)
             weights = control_weights(name, candidates, pool, quarter_facts[day]) if refresh else old_weights
@@ -186,6 +189,8 @@ def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidate
                          candidate_rejects=info["rejected"] if name == "prototype" else {},
                          filings=info["filings"] if name == "prototype" else {},
                          tickets=[asdict(t) for t in tickets], excluded=excluded, executions=fills))
+        if policy is not None:
+            rows[-1]["policy_trace"] = trace
         old_nav, old_positions, last_day = nav, book.positions.copy(), day
     return rows
 
@@ -219,7 +224,7 @@ def serialize(data):
     return (json.dumps(plain(data), sort_keys=True, separators=(",", ":"))+"\n").encode()
 
 
-def run(output):
+def replay_inputs():
     sessions, panel, quarter_facts, pool, _, _, _, _ = inputs()
     confirmed, _, _, bank, frozen, _, _ = prepare()
     if sessions != confirmed:
@@ -233,6 +238,12 @@ def run(output):
     panel = {s: panel[s] for s in (*candidates, "SPY")}
     context, stock_group = market_context(sessions, panel, pool, quarter_facts, candidates)
     end = last_execution_day(sessions, bank)
+    return sessions, panel, bank, pool, quarter_facts, candidates, context, stock_group, end, frozen
+
+
+def run(output):
+    *args, frozen = replay_inputs()
+    sessions, _, _, _, _, candidates, context, stock_group, end = args
     results, hashes = {}, {}
     output.mkdir(parents=True, exist_ok=True)
     with (output/"LEDGERS.jsonl").open("wb") as stream:
@@ -240,8 +251,7 @@ def run(output):
         for fee_name, scenario in SCENARIOS.items():
             results[fee_name], hashes[fee_name] = {}, {}
             for name in ("prototype", *BENCHMARKS):
-                rows = replay(name, scenario, sessions, panel, bank, pool, quarter_facts,
-                              candidates, context, stock_group, end)
+                rows = replay(name, scenario, *args)
                 if len(rows) != 2262:
                     raise ValueError("incomplete calendar")
                 results[fee_name][name] = {
