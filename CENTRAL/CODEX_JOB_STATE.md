@@ -37,7 +37,7 @@ roadmap_alignment_predecessor_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad
 roadmap_alignment_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad5e8d5
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
 reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 writer: C_AIStock_11
 input_path: CENTRAL/CODEX_INPUT.md
 input_blob_sha: 592a204c9558cc2ad00bd65e2d393cc2f5a2a503
@@ -47,11 +47,26 @@ native_turn_id: 01a1c54e-1e1b-7d33-bec2-0480a98e9c5b
 native_receipt_item_id: msg_01a1c54e-1fad-7713-bce5-3eeba038d9de
 native_started_utc: 2026-11-10T11:53:13.538Z
 
-writer_stopped: false
+writer_stopped: true
 
 project_research_status: ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED
-research_executed: false
-ci: NOT_RUN
-completion_sha: null
+decision_gate: C2_RETAIN_REALLOCATION_CANDIDATE_SMH_GATE_NOT_MET
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+research_executed: true
+ci: SUCCESS
+completion_sha: b7abe8318bbb8e19882a50fa47ef7391c0a6b6c7
+ci_head_sha: b7abe8318bbb8e19882a50fa47ef7391c0a6b6c7
+ci_run_id: 42811965899
+matched_accounts: 15
+matched_account_days: 33930
+funded_trades_main: 63
+local_tests: 160_PASS
+hash_seed_replay: PASS
+report_blob_sha: f4ebc6431ab510ce7636eae66775b1e8fe16c89d
+metrics_blob_sha: 2f1dd98e326142364d26730f37ec870a185da9b5
+sources_blob_sha: 42457a1b4a501b0d07307a9f736a299bdd6b681f
+audit_blob_sha: 5d534af8b255c9c70517d2e5b307d90bc7331522
+metrics_sha256: 60b07c17ccacd7ae6a05d17cd672e5ea49c3dafdd7d7b22f6962da0b91674e43
+local_ledgers_sha256: ed686c418590e15281e4e05f3c47b128190210f76f1e3f7dfa57bfffca099c11
 
-原 C11 已依本單原生回執受理。
+15 組配對帳戶及退出賣款來源核帳通過。主情境 ON 年化 23.74%、回撤 −25.99%，OFF 20.93%／−25.14%，SMH 30.18%／−45.30%。ON 五種情境勝 OFF，均未勝 SMH，保留作 C2 候選。原 C11 停止本單寫入，2026 封存。
