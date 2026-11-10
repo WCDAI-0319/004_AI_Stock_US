@@ -1,6 +1,6 @@
-# 004 C1｜用 2017–2018 建立單股報酬預測
+# 004 C1｜以績效目標自主搜尋完整美股策略
 
-task_id: us-c1-single-stock-return-signal-2017-2018-20261110
+task_id: us-c1-autonomous-portfolio-discovery-20261110
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
@@ -11,32 +11,34 @@ publication_status: PUBLISHED_NOT_ADMITTED
 native_codex_started: false
 native_routing_status: BLOCKED_NATIVE
 work_class: L3
+recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_type: bounded_c1_single_stock_forward_return
-task_path: RESULTS/us-c1-single-stock-return-signal-2017-2018-20261110/TASK.md
-report_path: RESULTS/us-c1-single-stock-return-signal-2017-2018-20261110/REPORT.md
-predecessor_task_id: us-c1-pool-forward-return-ranking-20261110
+task_type: bounded_c1_goal_driven_portfolio_discovery
+task_path: RESULTS/us-c1-autonomous-portfolio-discovery-20261110/TASK.md
+report_path: RESULTS/us-c1-autonomous-portfolio-discovery-20261110/REPORT.md
+predecessor_task_id: us-c1-single-stock-return-signal-2017-2018-20261110
 predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
-predecessor_state_blob_sha: 583c4307c5f59ec4a5ac0982ec4238056d207580
-predecessor_task_blob_sha: 8e3bbd9b088ccab205beef64db1ba6bc7e8b769c
-predecessor_research_sha: e82006a844b492d6008a4371d6172ab7468fd565
-predecessor_completion_sha: 1ff9937fc8e15c4de3c609e849d2288f6b883388
-predecessor_ci_run_id: 42654207828
-continuation_authorization: USER_REQUESTED_BOUNDED_C1_OPTIMIZATION
+predecessor_state_blob_sha: b11b9e819ef26f37de46fa367ba0ecdf121e8b1a
+predecessor_task_blob_sha: 24f8d91b33a6c7e097acaf6dff4dbebe46c95baf
+predecessor_research_sha: 5026a6f53a38940f57c0d0eb468854aed9db05f0
+predecessor_completion_sha: 5b292af0819e4b76e051c1e413b0220c48ec63b4
+predecessor_ci_run_id: 42658761050
+deferred_research_option: us-c1-stock-event-increment-2017-2018-20261110
+continuation_authorization: USER_REQUESTED_GOAL_DRIVEN_C1_AND_RELAXED_RESEARCH
 research_budget_twd: 0
 research_window: 2017-2025
 holdout: 2026_SEALED
-roadmap_alignment_publisher_review: PASS_C1_PIT_STOCK_SIGNAL_ABLATION
-roadmap_alignment_reference_sha: 165b845c080df7bcaeaa791baabed127d85d8b9f
-roadmap_alignment_contract_sha: c26a05a6a32f12cc89aa5ad755c9a517ca8bace7
+roadmap_alignment_publisher_review: PASS_C1_COMPLETE_PORTFOLIO_SEARCH
+roadmap_alignment_reference_sha: ebc4a846d31378696540ce952e593edf8e2a3899
+roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
 reuse_decision: ORIGINAL_C11_PREFERRED_PENDING_NATIVE_RECEIPT
 
-- **預計交付**：用 2017–2018 年當時可得的單股資訊，建立 5／10／20 個美股交易日的報酬與期末倍數預測。配對比較動能、基本面、合併模型與簡單基準，交 2019–2025 按時間驗證、扣成本帳戶與可重現判定。
-- **Roadmap 對應**：v3.0 C1 候選實證。前案的四格趨勢與相對動能排序未通過 5 日主測，10 日 ETF 毛排序訊號未通過同帳本驗收。本單固定資料邊界與交易口徑，直接驗基本面有無增量、合併後是否改善單股預測及扣費結果。
+- **預計交付**：主動搜尋美股／ETF 基準與完整策略，交 2017–2025 同帳戶淨績效、最強可信候選、逐年和風險比較、報酬來源、淘汰原因與未達標差距。若有效資料有界，交可驗部分與具體阻塞。
+- **Roadmap 對應**：v3.1 C1 同帳戶策略搜尋。本單直接用完整策略帳戶評估可實現淨複利，將單項訊號回測作候選證據，交可重現的保留或淘汰判定。
 
-依 [同一 TASK](../RESULTS/us-c1-single-stock-return-signal-2017-2018-20261110/TASK.md) 執行。單股預測僅用決策時已知的自身價量及財報；2017–2018 用於建立及校準規律，2019–2025 只驗證已固定的規格。5／10／20 個交易日均輸出報酬及倍數。原 C11 先保存原生受理回執，再一次完成研究、驗收、推送與結案。
+依 [同一 TASK](../RESULTS/us-c1-autonomous-portfolio-discovery-20261110/TASK.md) 與 [Roadmap v3.1](../RESEARCH_ROADMAP.md) 執行。C11 自行選擇標的池、訊號、部位配置、持有週期與防禦，主動尋找可比的強基準，核對完整帳戶後交最強可信候選及目標差距。個別分支失效就在同單按證據轉向。接手先登記本單原生受理，完成研究、驗收、推送、讀回與結案。

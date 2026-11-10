@@ -6,9 +6,9 @@ branch: main
 task_type: bounded_c1_issuer_event_increment
 task_path: RESULTS/us-c1-stock-event-increment-2017-2018-20261110/TASK.md
 report_path: RESULTS/us-c1-stock-event-increment-2017-2018-20261110/REPORT.md
-status: QUEUED_BEHIND_CURRENT_TASK
-publication_status: QUEUED_NOT_ADMITTED
-native_routing_status: BLOCKED_NATIVE
+status: DEFERRED_TO_MAIN_RESEARCH
+publication_status: DEFERRED_NOT_ADMITTED
+native_routing_status: DEFERRED_TO_MAIN_RESEARCH
 native_codex_started: false
 writer_stopped: true
 executor_intended: C_AIStock_11
@@ -37,7 +37,7 @@ holdout: 2026_SEALED
 
 ## 接手
 
-本單在 GitHub 排隊。動能＋M 前單的固定 INPUT 已發布，遠端尚待原 C11 受理。前單正式結案且原 Writer 已停止後，由 004 協調端讀回前單成果、遠端 HEAD 與原 C11 狀態，再依派工契約發布本單固定 INPUT、初始 STATE 和 TASK。原 C11 為唯一預定 Writer，核對並記錄本單原生回執後執行。讀取限 004 合法歷史資料與既有研究，寫入限本單、直接需要的研究程式／測試、來源 manifest 與本單狀態。原始資料與完整帳本留本機。發布者已核對 Roadmap v3.0 C1 與 [既有 I 事件驗證](../us-gim-cross-sector-blind-audit-20261108/REPORT.md)。
+2026-11-10 轉列[完整帳戶策略搜尋](../us-c1-autonomous-portfolio-discovery-20261110/TASK.md)的候選研究。由原 C11 依主線證據選擇是否納入 I 事件研究，原配對設計保留供參考。
 
 ## 事前固定事件與樣本
 
