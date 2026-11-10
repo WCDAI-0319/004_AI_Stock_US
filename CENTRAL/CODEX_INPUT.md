@@ -1,6 +1,6 @@
-# 004 C1｜先建可交易策略雛形，再做快速優化
+# 004 C2｜同帳戶自主優化至決策點
 
-task_id: us-c1-portfolio-prototype-20261110
+task_id: us-c2-autonomous-portfolio-optimization-20261110
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
@@ -17,28 +17,28 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_type: bounded_c1_portfolio_prototype
-task_path: RESULTS/us-c1-portfolio-prototype-20261110/TASK.md
-report_path: RESULTS/us-c1-portfolio-prototype-20261110/REPORT.md
-predecessor_task_id: us-c1-autonomous-portfolio-discovery-20261110
+task_type: c2_autonomous_matched_portfolio_optimization
+task_path: RESULTS/us-c2-autonomous-portfolio-optimization-20261110/TASK.md
+report_path: RESULTS/us-c2-autonomous-portfolio-optimization-20261110/REPORT.md
+predecessor_task_id: us-c1-portfolio-prototype-20261110
 predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
-predecessor_state_blob_sha: c453c445e603677a4f2c1e66e9b65a2d01ec2e3c
-predecessor_task_blob_sha: b53abf5f56efa69c9cd1a015efb81925a12b4f34
-predecessor_research_sha: a41badcdd30d75b0da5f7c8ed1e1a0e398e08826
-predecessor_completion_sha: cfc7895b63c150895f7e077ccd8b32ad1f741aef
-predecessor_ci_run_id: 42752150147
-continuation_authorization: USER_REQUESTED_C1_PROTOTYPE_PREOPEN15_REAL_COST_AND_ROADMAP_UPDATE
+predecessor_state_blob_sha: 1460b1f93c2cb80002e0ce699d1a8b2a47fba699
+predecessor_task_blob_sha: f3e07cceb7a23102eb0a2057ad663ea8b75f2d7a
+predecessor_research_sha: e45448ab73cd94a4aac75595518ff61a27a71074
+predecessor_completion_sha: e7912156976a02376e0a37cfa6aa8dd2da7516ef
+predecessor_ci_run_id: 42756339827
+continuation_authorization: USER_DIRECTED_C11_AUTONOMOUS_CONTINUATION_TO_MATERIAL_DECISION
 research_budget_twd: 0
 research_window: 2017-2025
 holdout: 2026_SEALED
-roadmap_alignment_publisher_review: PASS_C1_PORTFOLIO_PROTOTYPE_MATCHED_LEDGER
-roadmap_alignment_predecessor_reference_sha: ebc4a846d31378696540ce952e593edf8e2a3899
-roadmap_alignment_reference_sha: dd30ccb69c1900afd3bb86f5c800035a14d5a2de
+roadmap_alignment_publisher_review: PASS_C2_MATCHED_PORTFOLIO_AND_AUTONOMOUS_CONTINUATION
+roadmap_alignment_predecessor_reference_sha: dd30ccb69c1900afd3bb86f5c800035a14d5a2de
+roadmap_alignment_reference_sha: 8dc94f2bf45a326f6efd1301926be651607b258d
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
 reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
 
-- **預計交付**：一套可重播的個股＋ETF 策略雛形、2017–2025 連續帳戶與同口徑基準，含逐日委託／成交／未成／持倉／買力／交割／NAV、逐筆費用證據及敏感度、績效差距和一項有帳本證據的下一輪優化重點。
-- **Roadmap 對應**：Roadmap v3.2 C1 策略雛形與同帳戶實證。直接交付完整策略、共用交易引擎與扣費基準比較，承接 v3.1 C1 已有完整帳戶驗收。
+- **預計交付**：以已驗 C1 雛形作同帳戶對照，完成退出／再進場配對與有證據的後續優化。交逐年 NAV、扣費績效與風險比較、可重播候選和採否依據。沿本單自主推進至真正需使用者決策的取捨，或完成現有授權內可判定的研究範圍。
+- **Roadmap 對應**：v3.2 C2 快速優化、交互與復原。以 C1 帳本中的退出後短期買回為第一個可驗問題，直接交同口徑帳戶及改善、否決或資料限制證據。
 
-依 [同一 TASK](../RESULTS/us-c1-portfolio-prototype-20261110/TASK.md) 與 [Roadmap v3.2](../RESEARCH_ROADMAP.md) 執行。先按 002 的研究順序接好選股、持有退出、風控與資金競爭；第一版即採盤前一批、全日買賣最多 15 票及逐筆摩擦。完成完整帳本比較後才進 003 式優化。原 C11 先讀回本單並登記原生受理，再完成研究、驗收、推送、讀回與同單結案。
+依 [同一 TASK](../RESULTS/us-c2-autonomous-portfolio-optimization-20261110/TASK.md) 執行。原 C11 讀回本單、登記原生受理後，以 C1 已驗雛形為基線，先配對退出緩衝，再用帳本自主決定保留、淘汰或轉向。本單內完成一般研究判斷及驗收，遇真正需要使用者決策才回報。

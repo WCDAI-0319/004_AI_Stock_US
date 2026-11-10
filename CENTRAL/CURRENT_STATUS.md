@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-10｜**ACTIVE_C2_COORDINATOR_CONTROLLED。** 已發布 C2 自主續跑工單，原 C11 單一 Writer 待原生受理。承接 14.30% 年化雛形，先以完整帳本配對退出緩衝，後續按證據自主選案與轉向，普通研究節點留同單。2026 封存。 [工單](../RESULTS/us-c2-autonomous-portfolio-optimization-20261110/TASK.md) · [STATE](CODEX_JOB_STATE.md)
+
 2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** C1 盤前 15 票策略雛形結案。49 組同口徑帳戶完成，盤前批次與帳本驗收通過。雛形年化 14.30%、回撤 −19.15%、終值 USD 333,066.58，未達 50% 目標。84 次清倉中 22 次在 20 個交易日內買回同一標的，保留退出緩衝為後續配對項目。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c1-portfolio-prototype-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)
 
 2026-11-10｜**ACTIVE_C1_COORDINATOR_CONTROLLED。** Roadmap v3.2 首套策略雛形工單已發布，指定原 C11 單一 Writer，待原生受理。首版即核盤前一批、最多 15 票及逐筆摩擦，交 2017–2025 同帳戶比較；2026 封存。 [Roadmap](../RESEARCH_ROADMAP.md) · [工單](../RESULTS/us-c1-portfolio-prototype-20261110/TASK.md) · [STATE](CODEX_JOB_STATE.md)
