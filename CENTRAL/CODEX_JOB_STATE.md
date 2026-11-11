@@ -1,15 +1,15 @@
-# Codex Job State — 2026-11-10
+# Codex Job State — 2026-11-11
 
-task_id: us-c2-strong-holdings-capital-reallocation-20261110
+task_id: us-c2-idle-cash-quarter-carry-20261111
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: NATIVE_ACCEPTED
-native_codex_started: true
-native_routing_status: NATIVE_ACCEPTED
+publication_status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_routing_status: BLOCKED_NATIVE
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -17,56 +17,37 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_type: c2_matched_strong_holdings_capital_reallocation
-task_path: RESULTS/us-c2-strong-holdings-capital-reallocation-20261110/TASK.md
-report_path: RESULTS/us-c2-strong-holdings-capital-reallocation-20261110/REPORT.md
-predecessor_task_id: us-c2-pit-stock-universe-return-discovery-20261110
+task_type: c2_idle_cash_and_quarter_budget_carry
+task_path: RESULTS/us-c2-idle-cash-quarter-carry-20261111/TASK.md
+report_path: RESULTS/us-c2-idle-cash-quarter-carry-20261111/REPORT.md
+predecessor_task_id: us-c2-strong-holdings-capital-reallocation-20261110
 predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
-predecessor_state_blob_sha: 1267c8ea92e6f75764842008a74964a9ef990a5d
-predecessor_task_blob_sha: fccb74386fd40f90f6d060b7cea02dc4aa27250b
-predecessor_research_sha: dc0422cc5e6dfd5d31b43325f9f3b8c3539b1ccc
-predecessor_completion_sha: 07e23ac8c58176f531e9555f4da2e0b792526a58
-predecessor_ci_run_id: 42789072463
-continuation_authorization: USER_DIRECTED_MATCHED_STRONG_HOLDINGS_CAPITAL_REALLOCATION_2026_SEALED
+predecessor_state_blob_sha: b5ac4e7602d5580bfd4246b87ea9f145428ffa56
+predecessor_task_blob_sha: 83d0a2c33e56ca3fc7afe78af5fed68a09e231bb
+predecessor_research_sha: b7abe8318bbb8e19882a50fa47ef7391c0a6b6c7
+predecessor_completion_sha: b4f3be6b0710c1acb34ea9818e3553ed951ccd95
+predecessor_ci_run_id: 42811965899
+continuation_authorization: USER_DIRECTED_IDLE_CASH_AND_QUARTER_CARRY_2026_SEALED
 research_budget_twd: 0
 research_window: 2017-2025
 holdout: 2026_SEALED
-roadmap_alignment_publisher_review: PASS_C2_MATCHED_REALLOCATION_AND_SMH_RETURN_GATE
+roadmap_alignment_publisher_review: PASS_C2_CASH_ATTRIBUTION_AND_MATCHED_FULL_ACCOUNT
 roadmap_alignment_predecessor_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad5e8d5
 roadmap_alignment_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad5e8d5
 roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
-reuse_decision: ORIGINAL_C11_NATIVE_ACCEPTED
-status: DECISION_READY_NEGATIVE
-writer: C_AIStock_11
+reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
+status: PUBLISHED_NOT_ADMITTED
+writer: null
 input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 592a204c9558cc2ad00bd65e2d393cc2f5a2a503
-accepted_input_blob_sha: 592a204c9558cc2ad00bd65e2d393cc2f5a2a503
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a1c54e-1e1b-7d33-bec2-0480a98e9c5b
-native_receipt_item_id: msg_01a1c54e-1fad-7713-bce5-3eeba038d9de
-native_started_utc: 2026-11-10T11:53:13.538Z
-
-writer_stopped: true
-
+input_blob_sha: 6222ed2194c6721bac5dff7502da87ab2fae60b6
+accepted_input_blob_sha: null
+native_thread_id: null
+native_turn_id: null
+native_receipt_item_id: null
 project_research_status: ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED
-decision_gate: C2_RETAIN_REALLOCATION_CANDIDATE_SMH_GATE_NOT_MET
-evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
-research_executed: true
-ci: SUCCESS
-completion_sha: b7abe8318bbb8e19882a50fa47ef7391c0a6b6c7
-ci_head_sha: b7abe8318bbb8e19882a50fa47ef7391c0a6b6c7
-ci_run_id: 42811965899
-matched_accounts: 15
-matched_account_days: 33930
-funded_trades_main: 63
-local_tests: 160_PASS
-hash_seed_replay: PASS
-report_blob_sha: f4ebc6431ab510ce7636eae66775b1e8fe16c89d
-metrics_blob_sha: 2f1dd98e326142364d26730f37ec870a185da9b5
-sources_blob_sha: 42457a1b4a501b0d07307a9f736a299bdd6b681f
-audit_blob_sha: 5d534af8b255c9c70517d2e5b307d90bc7331522
-metrics_sha256: 60b07c17ccacd7ae6a05d17cd672e5ea49c3dafdd7d7b22f6962da0b91674e43
-local_ledgers_sha256: ed686c418590e15281e4e05f3c47b128190210f76f1e3f7dfa57bfffca099c11
+research_executed: false
+ci: NOT_RUN
+completion_sha: null
 
-15 組配對帳戶及退出賣款來源核帳通過。主情境 ON 年化 23.74%、回撤 −25.99%，OFF 20.93%／−25.14%，SMH 30.18%／−45.30%。ON 五種情境勝 OFF，均未勝 SMH，保留作 C2 候選。原 C11 停止本單寫入，2026 封存。
+原 C11 為唯一預定 Writer，待原生受理。拆解閒置及待交割資金，配對驗證季首延續已交割剩餘額度，同引擎 SMH 為升階基準，2026 封存。
