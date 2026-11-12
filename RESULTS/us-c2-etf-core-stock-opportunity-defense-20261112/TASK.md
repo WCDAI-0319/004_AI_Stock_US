@@ -31,11 +31,11 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_C2_ETF_BASE_STOCK_EXCESS_OPPORTUNITY_AND_DEFENSE
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 native_codex_started: true
 writer: C_AIStock_11
-completion_sha: null
-ci: PENDING_RESEARCH_COMMIT
+completion_sha: 5a75bf043aa645d7ee699119e774dd870c7579eb
+ci: SUCCESS
 
 - **預計交付**：ETF基底＋有證據的個股進攻＋環境快速惡化防禦之完整美元連續帳戶，機會優勢與持倉變化警報配對、誤判／再進場及成本、原始／同風險三基準和可採或負結論。
 - **Roadmap 對應**：C2美股核心／ETF雙路資格；上一輪股票型ETF最強原始17.10%仍低SMH30.18%，移除G雖提高收益但放大回撤。本單直接檢驗使用者提出的ETF底座、個股優勢與快速惡化切換能否改善收益風險，不再重跑相同ETF矩陣。
@@ -130,3 +130,15 @@ Git發布不代表受理；本環境無原thread直接啟動工具，不另開�
 160帳戶、361920帳戶日；原始／風險各帳與敏感度合計271440個訊號日依各帳實際持倉重建，最大5張委託。兩份美元匯出361920列，逐帳日期、NAV、佣金、規費及滑價一致。60個風險帳的現金按原始風險預算及無機會分拆；舊合併欄不能誤稱純防禦。完整192測試、治理及來源／帳本hash通過。
 
 主情境ETF-only為16.18%／-22.77%；機會門檻組9.91%／-34.82%；加市場／持股／合併警報依序8.78%、7.62%、6.36%。六項財務與頻率／門檻敏感度、原始及各自回饋12v均未通過雙資格。資料含歷史存活偏誤與調整價／稅費限制，不是正式淨績效。全部報告及公開hash已保存；待精確提交CI與遠端讀回。
+
+
+## 最終驗收與停止
+
+writer_stopped: true
+research_executed: true
+ci_head_sha: 5a75bf043aa645d7ee699119e774dd870c7579eb
+ci_run_id: 43242501503
+completed_at_utc: 2026-11-12T14:57:36Z
+decision_gate: C2_NO_ROBUST_STOCK_OPPORTUNITY_DEFENSE_ADVANTAGE
+
+160帳戶361920日、271440個原始及風險帳自己持股的訊號日完成重建，193測試及治理PASS。主研究初次提交因Windows換行造成REPORT／ANNUAL遠端hash不符，已改為固定LF並加入六成果hash測試；最終精確提交5a75bf0的CI 43242501503成功，遠端六檔hash讀回一致。6主要及6追加設定均未達v3.4兩路資格。原C11停止本單，不自動啟動下一工單、不Champion／FREEZE／LIVE，2026封存；資料及帳務限制留REPORT。

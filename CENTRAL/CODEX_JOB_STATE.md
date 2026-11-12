@@ -31,13 +31,13 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_C2_ETF_BASE_STOCK_EXCESS_OPPORTUNITY_AND_DEFENSE
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 native_codex_started: true
 native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
 accepted_input_blob_sha: c0816c9242e400fd353cfd8693aa14c6df5c0bcd
-completion_sha: null
-ci: PENDING_RESEARCH_COMMIT
+completion_sha: 5a75bf043aa645d7ee699119e774dd870c7579eb
+ci: SUCCESS
 research_executed: true
 
 已發布固定規格，未收到原Writer受理；本環境沒有原thread讀取／啟動工具，宿主即時狀態UNKNOWN。前案Git已記完成及writer_stopped；不得盲開新Writer，接手前核在途並記真回執。
@@ -46,4 +46,19 @@ input_blob_sha: c0816c9242e400fd353cfd8693aa14c6df5c0bcd
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1d026-4279-72f2-84d2-1e87fbaefb55
 native_receipt_item_id: msg_01a1d026-4487-7c32-9689-a5764d09ddb5
-writer_stopped: false
+writer_stopped: true
+
+completed_at_utc: 2026-11-12T14:57:36Z
+ci_head_sha: 5a75bf043aa645d7ee699119e774dd870c7579eb
+ci_run_id: 43242501503
+accounts: 160
+account_days: 361920
+local_tests: 193_PASS
+decision_gate: C2_NO_ROBUST_STOCK_OPPORTUNITY_DEFENSE_ADVANTAGE
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+report_blob_sha: bacb68326cd98182b343731b54930c6536e03859
+metrics_blob_sha: ab7784aa1ff23c53002a47578febd7658e9d3a30
+sources_blob_sha: 0b33261af8daf37cb8d20a6185b9818a3a4e2113
+audit_blob_sha: 8dd455ef85a71ede2c06142bcd5d2663b747abdf
+
+Original C11 stopped this task after local audits, exact research CI and remote six-hash readback. No candidate qualified. ETF core remains research direction; no Champion/FREEZE/LIVE and 2026 SEALED.
