@@ -1,0 +1,37 @@
+{
+  "basis": "GE and GEV opening prices from GE Form 8937, prior GE consolidated CTA. Opening comparison only; similar return does not prove complete event accounting or license adjusted OHLCV. Do not add GEV again to adjusted proxy.",
+  "cta_prior": {
+    "close": "175.360000",
+    "time": "_20:04:00.908",
+    "header": "Mon Apr 01 21:12:29 EDT 2024 prod",
+    "sha256": "4e7c7c5a42ee481271454f67da1e8e8a78301378d65b9e8c1fce14a0f3e34715",
+    "symbol": "GE",
+    "open_is_missing": true
+  },
+  "ge_open": "140.53",
+  "gev_open": "142.85",
+  "distribution_ratio": "1/4",
+  "accounts": {
+    "ON": {
+      "proxy_parent_overnight": "0.004118664012900788865805646",
+      "raw_parent_overnight": "-0.1986199817518248175182481752",
+      "raw_parent_plus_child_overnight": "0.005032504562043795620437956",
+      "difference_in_account_nav_fraction": "0.0002352943100273482399046933671",
+      "difference_in_usd_at_open_proxy_scale": "96.99548001254562043795613471",
+      "prior_proxy_exposure": "0.2574785177217246383075214249",
+      "prior_nav": "412230.45300701",
+      "prior_proxy_shares": "771"
+    },
+    "OFF": {
+      "proxy_parent_overnight": "0.004118664012900788865805646",
+      "raw_parent_overnight": "-0.1986199817518248175182481752",
+      "raw_parent_plus_child_overnight": "0.005032504562043795620437956",
+      "difference_in_account_nav_fraction": "0E-22",
+      "difference_in_usd_at_open_proxy_scale": "0E-30",
+      "prior_proxy_exposure": "0E+5",
+      "prior_nav": "360475.20501382",
+      "prior_proxy_shares": "0"
+    }
+  },
+  "official_source_sha256": "245126b0d010219c0a26dc85532f84c7c3c9f2d0e1391039a0a1315d8993c8ad"
+}

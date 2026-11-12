@@ -1,0 +1,116 @@
+{
+  "official_checked_utc": "2026-11-12T17:36:58.059088+00:00",
+  "issuer_exchange": {
+    "gehc_8937.pdf": {
+      "url": "https://www.ge.com/sites/default/files/general-electric-form-8937-attachment.pdf",
+      "status": 200,
+      "bytes": 158766,
+      "sha256": "76aba18012fd0e8f5a4914604d7193837079fea42dddadbd036ed95d77c43f03"
+    },
+    "gehc_complete.html": {
+      "url": "https://www.ge.com/news/press-releases/ge-completes-separation-of-ge-healthcare",
+      "status": 200,
+      "bytes": 47032,
+      "sha256": "a4c9611b327dadcbf6eda4c1b550d41e36c59780f8d69594b7890cd9756fdff1"
+    },
+    "gev_announcement.html": {
+      "url": "https://www.ge.com/news/press-releases/ge-board-of-directors-approves-spin-off-of-ge-vernova-ge-vernova-and-ge-aerospace-to",
+      "status": 200,
+      "bytes": 51252,
+      "sha256": "c9b0515081f2f2b377b6e44d5418a5b8914371bcdc3489a3580902d9829ac4d2"
+    },
+    "exc_nasdaq.html": {
+      "url": "https://nasdaqtrader.com/TraderNews.aspx?id=eca2022-5",
+      "status": 200,
+      "bytes": 73746,
+      "sha256": "4ede2f1fddafc85fad7710326d6c603596f8e18eea93fbb7b1b0bc7a7ecb2ec0"
+    },
+    "nvda_2024.pdf": {
+      "url": "https://investor.nvidia.com/files/doc_downloads/2024/06/nvidia-2024-stock-split_faq_investors.pdf",
+      "status": 200,
+      "bytes": 88832,
+      "sha256": "7f6b7651d7874784cd7666464431395e62a9570a139932183470094c4d51faf3"
+    },
+    "nvda_2021.pdf": {
+      "url": "https://investor.nvidia.com/files/doc_downloads/doc_faq/06/21/NVIDIA-2021-Stock-Split-FAQ.pdf",
+      "status": 200,
+      "bytes": 714329,
+      "sha256": "8e2663a19f7f9623144a7888e8232ba46327d147dd397c1505f4082100581b95"
+    },
+    "smh_2023.pdf": {
+      "url": "https://www.vaneck.com/us/en/press-releases/smh-vaneck-semiconductor-etf-share-split-press-release.pdf",
+      "status": 200,
+      "bytes": 98024,
+      "sha256": "724e66f9ddbc6c81b7789f83a453d864dc7eab5753412467da3c4ce5a9afca0e"
+    },
+    "gev_8937.pdf": {
+      "url": "https://www.geaerospace.com/sites/default/files/ge-form-8937-attachment.pdf",
+      "status": 200,
+      "bytes": 179657,
+      "sha256": "245126b0d010219c0a26dc85532f84c7c3c9f2d0e1391039a0a1315d8993c8ad"
+    },
+    "gehc_form10.pdf": {
+      "url": "https://www.ge.com/sites/default/files/gehc-form-10-as-filed-12.2.2022.pdf",
+      "status": 200,
+      "bytes": 5813679,
+      "sha256": "a0567e0ca2da907abb4ec2ec34caed91a8d47ca8fc0ed9b7b1297b5c439863f6"
+    }
+  },
+  "cta_eod": {
+    "CTA.Summary.EODSUM.20230103.csv": {
+      "url": "https://ftp.nyse.com/cts_summary_files/CTA.Summary.EODSUM.20230103.csv",
+      "sha256": "39d3456f72167accb3227aff06ac8899e772f3cea46d188d18f44fc6b776e27a",
+      "bytes": 34883287,
+      "status": 200
+    },
+    "CTA.Summary.EODSUM.20230104.csv": {
+      "url": "https://ftp.nyse.com/cts_summary_files/CTA.Summary.EODSUM.20230104.csv",
+      "sha256": "f948272b04a9090ebe3781a0bdb2affb15eabb03346897365411c93befe176af",
+      "bytes": 34548795,
+      "status": 200
+    },
+    "CTA.Summary.EODSUM.20240401.csv": {
+      "url": "https://ftp.nyse.com/cts_summary_files/CTA.Summary.EODSUM.20240401.csv",
+      "sha256": "4e7c7c5a42ee481271454f67da1e8e8a78301378d65b9e8c1fce14a0f3e34715",
+      "bytes": 35117294,
+      "status": 200
+    },
+    "CTA.Summary.EODSUM.20240402.csv": {
+      "url": "https://ftp.nyse.com/cts_summary_files/CTA.Summary.EODSUM.20240402.csv",
+      "sha256": "1257025d8c9a343be869e67f48169c46c0ef0dd340fe1736a1bd39869c95a501",
+      "bytes": 34633599,
+      "status": 200
+    }
+  },
+  "price_gate_source": {
+    "educational_source": "AlgoSeek educational S&P 500 sample, attributable via source README; isolated diagnostic only",
+    "source_sha256": "137d6ebf613a8f6892dd271aebfe70af6a881f3c2439fb8c7bd79a3a67580688",
+    "proxy_archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "ledger_sha256": "ed686c418590e15281e4e05f3c47b128190210f76f1e3f7dfa57bfffca099c11",
+    "summary": {
+      "MU": {
+        "days": 0,
+        "first": null,
+        "last": null
+      },
+      "NVDA": {
+        "days": 474,
+        "first": "20170103",
+        "last": "20200316"
+      },
+      "GE": {
+        "days": 0,
+        "first": null,
+        "last": null
+      },
+      "EXC": {
+        "days": 0,
+        "first": null,
+        "last": null
+      }
+    }
+  },
+  "corrected_account_status": "NOT_RUN_NO_ADMITTED_CONSISTENT_FULL_PERIOD_INPUT",
+  "research_period": "2017-2025",
+  "holdout": "2026_SEALED"
+}

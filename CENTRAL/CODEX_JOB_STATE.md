@@ -40,8 +40,8 @@ writer_stopped: false
 input_blob_sha: 7a67af24f671860825edc67a4f23258c9efb2126
 accepted_input_blob_sha: 7a67af24f671860825edc67a4f23258c9efb2126
 completion_sha: null
-ci: NOT_RUN_DISPATCH_ONLY
-research_executed: false
+ci: PENDING_RESEARCH_COMMIT
+research_executed: true
 
 ## 發布與接球
 

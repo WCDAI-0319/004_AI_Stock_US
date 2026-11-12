@@ -1,0 +1,28 @@
+{
+  "educational_source": "AlgoSeek educational S&P 500 sample, attributable via source README; isolated diagnostic only",
+  "source_sha256": "137d6ebf613a8f6892dd271aebfe70af6a881f3c2439fb8c7bd79a3a67580688",
+  "proxy_archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+  "ledger_sha256": "ed686c418590e15281e4e05f3c47b128190210f76f1e3f7dfa57bfffca099c11",
+  "summary": {
+    "MU": {
+      "days": 0,
+      "first": null,
+      "last": null
+    },
+    "NVDA": {
+      "days": 474,
+      "first": "20170103",
+      "last": "20200316"
+    },
+    "GE": {
+      "days": 0,
+      "first": null,
+      "last": null
+    },
+    "EXC": {
+      "days": 0,
+      "first": null,
+      "last": null
+    }
+  }
+}

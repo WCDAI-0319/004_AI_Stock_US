@@ -88,3 +88,7 @@ native_receipt_item_id: 01a1d0ce-7a02-7a41-b146-fc84a6d01ba5
 accepted_at_utc: 2026-11-12T17:29:15.007Z
 
 原 thread 實際 turn_context 為 terra/high；請求 SOL_HIGH，兩者不混稱。
+
+## 執行結果與驗收中
+
+已依預登錄 protocol 核對原帳 hash、官方事件與價格來源。GEHC／GEV 開盤事件敏感度及 NVDA 歷史價格門檻診斷保存在同單；原始／同風險及逐年基準精確引用前案。全期一致原始價、完整權益不足，修正帳 NOT_RUN，排序翻轉 UNKNOWN；結論與限制詳 REPORT。未讀 2026，未新增子代理或策略。199 項本機測試及治理通過，精確研究 commit CI 待核。
