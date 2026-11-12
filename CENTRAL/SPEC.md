@@ -1,5 +1,10 @@
 # 研究目標與共同限制
 
+## 2026-11-12 最新發布：九股池與既有研究歸因
+
+004／C2新單：九股來源與既有績效歸因審查。優先復用小池／擴池、月／季頻、再配置、ETF與防禦已完成帳本；拆九股來源、贏家／輸家、換手摩擦與現金、持有路徑，交完整財務橋及可識別／不可識別結論。ON23.74%／-25.99%保留歷史主動對照，不恢復九股主力、不重跑已測矩陣。 [固定INPUT](../RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/INPUT.md)／[STATE](../RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/STATE.md)／[TASK](../RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/TASK.md)。原C11唯一Writer，Git已發布不等於原生受理；目前PUBLISHED_NOT_ADMITTED，宿主即時狀態UNKNOWN。2017–2025、2026封存，無付費／LIVE。普通修正及驗收由原Writer沿同單做完推送。ETF主力及v3.4雙資格保持；本單直接完成C2收益來源識別，不改階段或升階門檻。
+
+
 ## 2026-11-12 接續：ETF基底、個股機會與持倉惡化防禦
 
 使用者授權[us-c2-etf-core-stock-opportunity-defense-20261112](../RESULTS/us-c2-etf-core-stock-opportunity-defense-20261112/TASK.md)由原C11唯一Writer執行：股票型ETF為基底，個股只有在當時資料支持相對ETF成本後優勢時才增加；持倉／市場變化快速惡化則減個股風險、轉合格相對穩定股票型ETF或現金。ETF不等於保本，現金保留；非股票資產、BIL／IEF／TLT／GLD、SOXX及槓桿反向排除，2026封存。每候選用自身當時持倉完整重算警報、交易、交割及恢復，交ETF-only與個股／防禦增量矩陣、三基準原始／同風險驗收，不回到九股主力。前案17.10%仍未達雙資格，保留負結論。發布未受理，原thread啟動未發生，不另開Writer。

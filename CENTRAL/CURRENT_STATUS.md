@@ -1,5 +1,10 @@
 # 目前狀態
 
+## 2026-11-12 最新發布：九股池與既有研究歸因
+
+004／C2新單：九股來源與既有績效歸因審查。優先復用小池／擴池、月／季頻、再配置、ETF與防禦已完成帳本；拆九股來源、贏家／輸家、換手摩擦與現金、持有路徑，交完整財務橋及可識別／不可識別結論。ON23.74%／-25.99%保留歷史主動對照，不恢復九股主力、不重跑已測矩陣。 [固定INPUT](../RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/INPUT.md)／[STATE](../RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/STATE.md)／[TASK](../RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/TASK.md)。原C11唯一Writer，Git已發布不等於原生受理；目前PUBLISHED_NOT_ADMITTED，宿主即時狀態UNKNOWN。2017–2025、2026封存，無付費／LIVE。普通修正及驗收由原Writer沿同單做完推送。ETF主力及v3.4雙資格保持；本單直接完成C2收益來源識別，不改階段或升階門檻。
+
+
 2026-11-12｜**ETF基底＋個股機會＋惡化防禦結案，原C11停止本單寫入。** 160帳戶361920日、193測試，精確提交5a75bf0的CI 43242501503及遠端六檔hash通過；六個主方案與六個追加敏感度均未達升階資格。各原始及12v帳戶均以自己的實際持倉產生警報，2026封存。 [報告](../RESULTS/us-c2-etf-core-stock-opportunity-defense-20261112/REPORT.md)
 
 ## 2026-11-12 接續：ETF基底、個股機會與持倉惡化防禦
