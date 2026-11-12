@@ -3,6 +3,9 @@ from decimal import Decimal as D
 from tools.replay_etf_opportunity_defense import choose_opportunities, holding_alarm, market_alarm, own_risk_policy, good_quality, make_policy, risk_cash_partition
 from tools.evaluate_watchlist_timing import Bar
 from datetime import date, timedelta
+from pathlib import Path
+import hashlib
+import json
 
 
 class OpportunityDefenseTests(unittest.TestCase):
@@ -62,6 +65,16 @@ class OpportunityDefenseTests(unittest.TestCase):
         result=risk_cash_partition(D(100),D(100),D(1),D('.5'),{},D(0),D(0))
         self.assertEqual(result['preopen']['defense'],D(50))
         self.assertEqual(result['preopen']['no_opportunity'],D(50))
+
+    def test_saved_public_result_hashes_match_actual_bytes(self):
+        root=Path(__file__).resolve().parents[1]/'RESULTS/us-c2-etf-core-stock-opportunity-defense-20261112'
+        source=json.loads((root/'SOURCES.json').read_bytes())
+        expected={'REPORT.md':source['report_sha256'],'ANNUAL.md':source['annual_sha256'],
+                  'METRICS.json':source['metrics_sha256'],'SENSITIVITY_METRICS.json':source['sensitivity']['metrics_sha256'],
+                  'EVENT_DIAGNOSTICS.json':source['event_diagnostics_sha256'],
+                  'RISK_CASH_RECLASSIFICATION.json':source['risk_cash_reclassification_sha256']}
+        for name,digest in expected.items():
+            with self.subTest(name=name):self.assertEqual(hashlib.sha256((root/name).read_bytes()).hexdigest(),digest)
 
 
 if __name__=='__main__':unittest.main()

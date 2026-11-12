@@ -182,7 +182,7 @@ def main():
         raw=sensitivity['accounts']['25c_10s'][n+'_raw'];risk=sensitivity['accounts']['25c_10s'][n+'_12v']
         lines.append(f'|{n}|{pct(raw["cagr"])}|{pct(raw["mdd"])}|{pct(risk["cagr"])}|{pct(risk["mdd"])}|')
     lines+=['',f'追加敏感度相同資格檢查：`{sensitivity_qualification}`。08/12為相對ETF過去126日優勢門檻；monthly_core為月初選ETF，資格失效可立即退出，月中不重新入場。']
-    (out/'REPORT.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
+    (out/'REPORT.md').write_text('\n'.join(lines)+'\n',encoding='utf-8',newline='\n')
     annual=['# 逐年、成本與風險','','|成本|帳戶|年|報酬|期末USD|最大回撤|曝險|佣金|滑價|','|---|---|---:|---:|---:|---:|---:|---:|---:|']
     for cost,accounts in m['accounts'].items():
         for name,v in accounts.items():
@@ -192,7 +192,7 @@ def main():
         for name,v in accounts.items():
             for year,x in v['annual'].items():
                 annual.append(f'|{cost}|{name}|{year}|{pct(x["net_return"])}|{number(x["end_nav"])}|{pct(x["mdd"])}|{pct(x["avg_exposure"])}|{number(x["commission"])}|{number(x["slippage"])}|')
-    (out/'ANNUAL.md').write_text('\n'.join(annual)+'\n',encoding='utf-8')
+    (out/'ANNUAL.md').write_text('\n'.join(annual)+'\n',encoding='utf-8',newline='\n')
     shutil.copy2(work/'METRICS.json',out/'METRICS.json');shutil.copy2(work/'sensitivity/METRICS.json',out/'SENSITIVITY_METRICS.json')
     if len(risk_cash)!=60 or any(v['sessions']!=2262 for v in risk_cash.values()):raise ValueError('risk cash classification coverage')
     (out/'RISK_CASH_RECLASSIFICATION.json').write_bytes(serialize(risk_cash))
