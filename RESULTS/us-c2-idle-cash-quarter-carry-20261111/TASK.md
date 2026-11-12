@@ -6,8 +6,8 @@
 
 dispatch_instruction_status: WITHDRAWN_SUPERSEDED
 superseded_by: us-core-etf-relative-return-risk-validation-20261112
-native_execution_status: UNKNOWN
-writer_stop_confirmed: UNKNOWN
+native_execution_status: NOT_STARTED
+writer_stop_confirmed: true
 
 本舊案不再作獨立必做工作，也不是新單必須先完成的前置。若原Writer核實尚未受理／未開始，直接保存本案取消及未執行事實，再接受[新工單](../us-core-etf-relative-return-risk-validation-20261112/TASK.md)；不為了結舊案而先跑舊研究。若已有本機受理或在途工作，由原Writer保存已有成果與狀態、在安全checkpoint停止並同步真實停止回執，然後接新單，不開第二Writer。協調端沒有宿主原thread控制工具，本段只證明撤回舊派工指示，不能冒稱已停止原生執行。
 
@@ -77,3 +77,10 @@ reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
 ## 接手與交付
 
 原 C11 為唯一預定 Writer 及帳戶計算者，先讀最新 INPUT、STATE、同 TASK 並保存真實受理回執。研究零新增費用。可讀 004 既有研究與合法資料，寫入限本 repo 必要程式及測試、同單成果、研究索引及接手／結案狀態。原始資料與大型帳本按政策留本機。例行 checkpoint 直接續行，完成報告、來源與帳本指紋、核帳、相關測試、CI、推送與遠端讀回。
+
+## 原 C11 核實取消
+
+final_status: CANCELLED_SUPERSEDED
+research_executed: false
+
+原執行緒歷史及本機無受理／研究輸出，依 7fbdf1d 撤回指示核實取消，未執行舊研究。2026 封存。

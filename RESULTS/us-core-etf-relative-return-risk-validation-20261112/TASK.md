@@ -22,7 +22,7 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_USER_APPROVED_ROLE_AND_ACCEPTANCE_UPDATE
 
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 
 - 預計交付：SPY／QQQ／SMH與004候選同成本完整帳戶、同風險與原始報酬雙表、跨時段及成本穩健性、資格判定及標準化績效匯出。
 - Roadmap 對應：004 v3.4 C2美股核心與ETF雙重驗收，直接交可比較帳戶、實質差距與採用建議；不只交資料／治理檢查。
@@ -68,3 +68,14 @@ C2有兩種明確且分開標記的C3準備資格：
 使用者本回合：「之前有未受理派工？還需要嗎 roadmap都調整了」，接續前回合核准新分工並分別派工。協調端據此撤回已被取代的獨立待辦，避免重複研究。
 
 前案 us-c2-idle-cash-quarter-carry-20261111 的獨立派工指示已撤回並由本單取代。前案檢查只防止在途雙寫，不要求前案先完成回測。未開始則直接記取消並接本單；已執行則原Writer保存後停止並核實回執。成本／資料／帳戶的可用精確成果直接復用，季首延續不是必要前置，策略選路依ETF雙重驗收而定。固定INPUT保留，本次較新使用者優先序留TASK；不重開Writer、不偽造原生停止。
+
+## 原 C11 受理
+
+accepted_input_blob_sha: 7a916a55da13bca3155390373bac9686fc39149e
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1ce0c-2264-7191-9153-3dd1f504f1c5
+native_receipt_item_id: msg_01a1ce0c-2758-7811-83dd-ed5b8292ff35
+writer: C_AIStock_11
+writer_stopped: false
+
+舊案核實未執行並取消，本單為唯一計算方向。
