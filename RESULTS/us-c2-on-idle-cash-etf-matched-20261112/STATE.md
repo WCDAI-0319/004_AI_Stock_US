@@ -57,3 +57,7 @@ withdrawal_scope: COORDINATOR_DISPATCH_ONLY
 native_execution_status: UNKNOWN
 
 使用者要求ETF為主力、先驗篩選×續抱／輪動並以Go授權。舊固定INPUT原文保留，本單不再作獨立研究主線。發布前Git顯示PUBLISHED_NOT_ADMITTED／writer=null，不能據此認定宿主未啟動。若原C11已在途，原C11先保存／停止並記真實回執後再受理新單；若未啟動則記取消直接接新單。協調端沒有聲稱已停止原生執行，不另開Writer。早期欄位為當時快照，以本節及原Writer後續回執為準。
+
+## Original C11 verified cancellation
+
+At native turn01a1cee8-3bb2-79a0-981c-8eab71592643 on2026-11-12T08:38:08.585Z, the original sole Writer verified this task had never been admitted or calculated in this thread. No local task output directory exists; prior completed dynamic-pool task remained stopped. This is Writer verification, not an inference from publisher status alone. CANCELLED_SUPERSEDED_NOT_STARTED, no research executed, no account results to preserve, writer remains stopped. Its fixed INPUT is unchanged. Proceed only with us-c2-etf-core-selection-rotation-20261112.

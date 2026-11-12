@@ -13,7 +13,7 @@ predecessor_input_blob_sha: 3d51c1f97dc1b863cfa4d10eaf689e093e779bef
 predecessor_state_blob_sha: 33eb6766d92a9d543f46db71d980558dacbfff9c
 predecessor_task_blob_sha: f72e1dd4cc5d1c6e790bc760de9ca6b9240b4b9f
 predecessor_native_execution_status: UNKNOWN
-last_observed_predecessor_publication_status: PUBLISHED_NOT_ADMITTED
+last_observed_predecessor_publication_status: NATIVE_ACCEPTED
 roadmap_reference_sha: fae14bd87668c245bed297f8b039a9721ca0f141
 spec_reference_sha: 16640284b089b68915489c6d18c820f0a9668113
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
@@ -27,18 +27,28 @@ observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
-reuse_decision: ORIGINAL_C11_ONLY_CHECK_OLD_SCOPE_BEFORE_START
+reuse_decision: ORIGINAL_C11_SINGLE_WRITER_REUSED
 roadmap_alignment_publisher_review: PASS_C2_ETF_CORE_FULL_ACCOUNT_SELECTION_ROTATION
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
-writer: null
-accepted_input_blob_sha: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
+accepted_input_blob_sha: 3a8f5f9d3e291005916223c78d3846ece7b12541
 completion_sha: null
 ci: NOT_RUN
 research_executed: false
 task_path: RESULTS/us-c2-etf-core-selection-rotation-20261112/TASK.md
 
 使用者明確改向並撤回舊ON獨立工單。舊宿主狀態UNKNOWN，原C11受理前須核在途範圍：若已啟動先保存／停止／記真回執，再接本單；未啟動則記取消。發布不是原生啟動，不並開Writer。
+
+input_blob_sha: 3a8f5f9d3e291005916223c78d3846ece7b12541
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1cee8-3bb2-79a0-981c-8eab71592643
+native_receipt_item_id: msg_01a1cee8-3d37-7bb2-b46d-d603172d308e
+accepted_at_utc: 2026-11-12T08:38:08.585Z
+writer_stopped: false
+verified_predecessor_execution: CANCELLED_SUPERSEDED_NOT_STARTED
+
+Original C11 admitted fixed INPUT atHEADfc59cf7. Original requested L3 profile retained; observed model/effort UNKNOWN. No parallel account Writer.

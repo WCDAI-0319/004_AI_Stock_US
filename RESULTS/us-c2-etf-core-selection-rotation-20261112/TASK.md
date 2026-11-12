@@ -13,7 +13,7 @@ predecessor_input_blob_sha: 3d51c1f97dc1b863cfa4d10eaf689e093e779bef
 predecessor_state_blob_sha: 33eb6766d92a9d543f46db71d980558dacbfff9c
 predecessor_task_blob_sha: f72e1dd4cc5d1c6e790bc760de9ca6b9240b4b9f
 predecessor_native_execution_status: UNKNOWN
-last_observed_predecessor_publication_status: PUBLISHED_NOT_ADMITTED
+last_observed_predecessor_publication_status: NATIVE_ACCEPTED
 roadmap_reference_sha: fae14bd87668c245bed297f8b039a9721ca0f141
 spec_reference_sha: 16640284b089b68915489c6d18c820f0a9668113
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
@@ -27,14 +27,14 @@ observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
-reuse_decision: ORIGINAL_C11_ONLY_CHECK_OLD_SCOPE_BEFORE_START
+reuse_decision: ORIGINAL_C11_SINGLE_WRITER_REUSED
 roadmap_alignment_publisher_review: PASS_C2_ETF_CORE_FULL_ACCOUNT_SELECTION_ROTATION
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 completion_sha: null
 ci: NOT_RUN
 
@@ -99,3 +99,24 @@ ETF主體建立後，現金拆成防禦預算、無合格機會、已交割可�
 ## 發布回執
 
 僅正式發布，尚無原C11原生受理；無法從PUBLISHED_NOT_ADMITTED推定宿主idle。依本單交接條款先處置舊scope再接新單。原thread唯一Writer不變，observed配置UNKNOWN。完成後在本TASK追加真實證據。
+
+## Original native admission and bounded calculation protocol
+
+Original sole Writer C_AIStock_11 admitted fixed INPUT blob3a8f5f9d3e291005916223c78d3846ece7b12541 atHEADfc59cf7. Native thread01a1ac22-3621-7291-ac3e-3f6bf34c5f8a, turn01a1cee8-3bb2-79a0-981c-8eab71592643, user receiptmsg_01a1cee8-3d37-7bb2-b46d-d603172d308e,2026-11-12T08:38:08.585Z. Old ON-cash task verified not started and cancelled in its own TASK/STATE. Original C11 reused as sole calculator/Writer. Requested SOL_HIGH/gpt-6.1-sol/high retained, observed UNKNOWN.
+
+Protocol before performance calculation, no separate plan/registry. Use existing execution, TDD and verification procedures in this same TASK.
+
+- Economic category source set21: original12 equity ETFs plus real estateXLRE, communicationXLC, small-capIWM, developedEFA, emergingEEM, TreasuryBIL/IEF/TLT, goldGLD. No SOXX, leverage/inverse, duplicateSPY/VOO or QQQ/QQQM. This is a finite source-category sample, not complete historical ETF listings or closure coverage. Identity/inception evidence from issuers; current product metadata only, no2026 performance input. XLC cannot exist before2018-06-19 and source starts2018-06-21. XLRE misses2016-01-25/02-16 in the archive; retain it after252 valid consecutive past sessions, do not reject its entire history. No full-period completeness selection. Unknown missing held prices stop only the affected account; no invented fills/quotes.
+- Daily admission uses prior252 consecutive observed closes, prior close>=USD5 and prior20 average close*volume>=USD10m. Signal candidates also require positive126-session return and prior close above200MA. Signals use only completed sessions; no lookahead. Asset names enter as their history becomes eligible; liquidity changes affect membership.
+- Nine main designs,3 selectors x3 holding rules. L=126-session return. C=.5*R126+.5*R63+.25*(R21-R63/3), a multi-horizon/change score, not predicted return. P=R126 times the fraction of positive21-session returns during the last63 completed sessions, a persistence adjustment without changing target exposure. No fitted score weights or expected-return claims.
+- Common allocation uses at most2 selected ETFs, each half of G; two leaders chosen to test concentration versus a broad equal-weight control without importing old three-slot or0.85 exclusion rules. G stays the prior SPY200MA path1/.5 across all nine; no borrowing. Unused opportunity slots stay cash. Correlation is diagnosed, not an entry veto. Volatility matching for every design/benchmark uses the same prior63-session12% target method with actual trading/costs; MDD25% research budget unchanged. Raw and matched results separate.
+- Q holds selected ETFs between quarter-first-session reviews; monthly sizing only for G changes is disabled by passing its explicit calendar, so holdings drift, not daily constant-weight churn. All designs exit lost historical trading qualification; Q does not exit merely on a negative score between reviews.
+- B reviews monthly: keep ranks1-4, replace only an incumbent outside rank4 when a challenger leads by at least max(.05,4*estimated roundtrip friction), and fill vacancies. Roundtrip friction uses the scenario's two commissions+two slips, score gap is a conservative hurdle, not calibrated expected profit. B exits candidates no longer positive/trending at its monthly review.
+- T reviews weekly with two consecutive top2 weekly confirmations, the same score/cost hurdle before replacement, and exits after five consecutive completed closes below200MA. It holds trends between these events. These are the three holding mechanisms; no daily forced rotation.
+- Same-pool annual equal-weight no timing plus same-G annual equal-weight controls. Original ON and SPY/QQQ/SMH raw/12v source accounts reused byte-exact with source SHA verification. No new stock satellites.
+- All main designs/controls run the prior five fee/slippage/capacity scenarios. Adjacent robustness, separate from the nine primary designs: L_Q monthly and half-year calendars, L_B gap.03/.07, at25c10s and50c10s, both raw/12v. These four diagnostics do not replace the registered matrix or authorize a new main design sweep.
+- Past-only annual meta-selection: defaultL_Q in2017-18; each later year select the best prior two calendar years CAGR among the nine with historical MDD<=25%, otherwise the least drawdown design. Copy the chosen shadow's prior-day actual weights into a new traded continuous account, pay switching costs, no stitched annual winner NAV. All five scenarios, raw/12v.
+- Report selection/holding main effects and their interaction, annual and12/36-month rolling, net PNL/fees, actual tickets and deduplicated symbol-days, tail/concentration, ETF contributions, correlations/co-decline, and raw/matched gaps to all three fixed ETFs. Preregistered primary qualification requires full and19-21/22-25 dominance plus budget under25c10s/50c10s; raw path strictly beats all three within budget. Existing history is exposed, no newOOS claim.
+- Record each replacement signal and actual fills. Diagnose retained-old versus new ETF after5/10/20/60 sessions, both gross and hypothetical same-cost roundtrip. Ex-post forward returns are diagnostic only, overlap/dependence and incomplete end windows remain explicit. Report trend capture and failed rotations, not sum event returns into portfolio performance. Friction break-even is paired-account log benefit before direct modeled trading friction divided by normalized incremental notional, locally linear, not a claim of an independently replayed exact breakeven tariff.
+- Cash uses the prior audited observer's separate bank-available, submission reserve, and end cash/pending clocks. Only if the best2017-21 main design has vacancy cash amount-days/NAV amount-days>5%, permit one BIL vacant-slot interaction at the existing risk cap; otherwise quantify nonmateriality and do not launch cash repair. Do not sweep defense or use unexecuted/unsettled sale proceeds.
+- Complete saved-ledger and causal signal reconstruction, actual-cost and old-source identity audits, tests, one read-only final review per applicable skill, exact commit CI and remote readback, then close this same task. No next task, governance/spec goal change, paid source, LIVE,2026 or cross-repo writes.
