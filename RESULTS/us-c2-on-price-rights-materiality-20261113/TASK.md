@@ -23,22 +23,22 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.1-terra
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_routing_status: BLOCKED_NATIVE_ORIGINAL_THREAD_TOOL_UNAVAILABLE
-writer: null
-writer_stopped: UNKNOWN
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: 7a67af24f671860825edc67a4f23258c9efb2126
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 7a67af24f671860825edc67a4f23258c9efb2126
 completion_sha: null
 ci: NOT_RUN_DISPATCH_ONLY
 research_executed: false
@@ -79,3 +79,12 @@ research_executed: false
 Roadmap Alignment Gate: PASS；現行C2收益比較與前案已證價格／權益限制直接對應，交完整績效或可核材料性範圍，不改階段／門檻過關。兩必填欄各一次非空且在首個二級標題前，手工檢查未執行dispatch-draft，不稱工具PASS。
 reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。前案Git停止已核，即時宿主狀態／完整配置UNKNOWN待原端核。主L3/SOL_HIGH，無L6。fix_priority: 必修；fix_reason: 已授權材料性與績效重核；governance_impact: boundary。
 工作包：復用／實際持股事件→合法證據／材料性→有限修正帳與歸因→驗收結案，同Writer計算一次。與003原Writer獨立，不共享repo／資料／資金，不另派子代理。時間／tokens UNKNOWN。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1d0ce-79d3-77c1-ae82-662cf38cd68b
+native_receipt_item_id: 01a1d0ce-7a02-7a41-b146-fc84a6d01ba5
+accepted_at_utc: 2026-11-12T17:29:15.007Z
+
+原 thread 實際 turn_context 為 terra/high；請求 SOL_HIGH，兩者不混稱。
