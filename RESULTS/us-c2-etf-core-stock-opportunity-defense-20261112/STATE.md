@@ -1,0 +1,43 @@
+# us-c2-etf-core-stock-opportunity-defense-20261112 狀態
+
+task_id: us-c2-etf-core-stock-opportunity-defense-20261112
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: ff5d45ed1ca5c332be4d6ee81577d9465ab4c178
+predecessor_task_id: us-c2-equity-etf-rotation-research-20261112
+predecessor_status: DECISION_READY_NEGATIVE
+predecessor_writer_stopped: true
+predecessor_input_blob_sha: 5b9372393f83b8f48a2ee371a6eabf387b3adf44
+predecessor_state_blob_sha: ac4789b7d4422bd1c1407714874d4c865d1b635e
+predecessor_task_blob_sha: fef213869d8d4402922a7ffe6476f0ee426a60f9
+predecessor_research_sha: 1296d5e39bc9e6f51ed637f93836f0a86689cc11
+predecessor_ci_run_id: 43230519700
+roadmap_reference_sha: 4f2c54b0ccee5ccf2257de6f43e2d9a1ef0cc4d3
+spec_reference_sha: f3667316d2fa881eb14abfe393026519915cd39f
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+roadmap_alignment_publisher_review: PASS_C2_ETF_BASE_STOCK_EXCESS_OPPORTUNITY_AND_DEFENSE
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_routing_status: BLOCKED_NATIVE
+writer: null
+accepted_input_blob_sha: null
+completion_sha: null
+ci: NOT_RUN
+research_executed: false
+
+已發布固定規格，未收到原Writer受理；本環境沒有原thread讀取／啟動工具，宿主即時狀態UNKNOWN。前案Git已記完成及writer_stopped；不得盲開新Writer，接手前核在途並記真回執。

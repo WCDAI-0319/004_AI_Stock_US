@@ -1,5 +1,10 @@
 # 主線與順序
 
+## 2026-11-12 接續：ETF基底、個股機會與持倉惡化防禦
+
+使用者授權[us-c2-etf-core-stock-opportunity-defense-20261112](../RESULTS/us-c2-etf-core-stock-opportunity-defense-20261112/TASK.md)由原C11唯一Writer執行：股票型ETF為基底，個股只有在當時資料支持相對ETF成本後優勢時才增加；持倉／市場變化快速惡化則減個股風險、轉合格相對穩定股票型ETF或現金。ETF不等於保本，現金保留；非股票資產、BIL／IEF／TLT／GLD、SOXX及槓桿反向排除，2026封存。每候選用自身當時持倉完整重算警報、交易、交割及恢復，交ETF-only與個股／防禦增量矩陣、三基準原始／同風險驗收，不回到九股主力。前案17.10%仍未達雙資格，保留負結論。發布未受理，原thread啟動未發生，不另開Writer。
+
+
 2026-11-12｜**us-c2-equity-etf-rotation-research-20261112 已發布待原C11受理。** ETF主體、個股與股票型ETF範圍，對股票母體完整比較篩選×持有×市場防禦，交真實成本情境、三基準與年度表；非股票工具排除、2026封存。[TASK](../RESULTS/us-c2-equity-etf-rotation-research-20261112/TASK.md) · [STATE](CODEX_JOB_STATE.md)。發布不是原生啟動。
 
 2026-11-12｜**使用者收斂後續範圍為個股＋股票型ETF，ETF為主力。** 排除債券／國庫券ETF BIL／IEF／TLT、黃金GLD及其他非股票資產；現金可作交割及防禦餘額。上一輪21檔結果保留歷史母體，不能當新股票限定池績效；後續須做同股票子池公平配對。2026封存；本次僅修訂範圍，沒有新工單或原生啟動。詳見[SPEC](SPEC.md)。
