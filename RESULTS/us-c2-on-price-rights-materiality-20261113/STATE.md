@@ -31,16 +31,16 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_WITH_MATERIAL_DATA_LIMITATIONS
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: ORIGINAL_THREAD_COMPLETED
 native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 7a67af24f671860825edc67a4f23258c9efb2126
 accepted_input_blob_sha: 7a67af24f671860825edc67a4f23258c9efb2126
-completion_sha: null
-ci: PENDING_RESEARCH_COMMIT
+completion_sha: cb83a2ddf0e2898aef59b9e1d6a89534066684bd
+ci: SUCCESS
 research_executed: true
 
 ## 發布與接球
@@ -57,3 +57,23 @@ native_receipt_item_id: 01a1d0ce-7a02-7a41-b146-fc84a6d01ba5
 accepted_at_utc: 2026-11-12T17:29:15.007Z
 
 原 thread 實際 turn_context 為 terra/high；請求 SOL_HIGH，兩者不混稱。
+
+## 完成與證據
+
+completed_at_utc: 2026-11-12T17:43:12Z
+ci_head_sha: cb83a2ddf0e2898aef59b9e1d6a89534066684bd
+ci_run_id: 43272277362
+local_tests: 199_PASS
+decision_gate: MATERIAL_RIGHTS_AND_PRICE_INPUT_LIMITATIONS
+corrected_continuous_accounts: NOT_RUN_INSUFFICIENT_CONSISTENT_INPUT
+corrected_performance_and_ranking: UNKNOWN
+holdout_status: 2026_SEALED
+report_md_blob_sha: 51880a9b81181062b813450ddabc298b6a06617b
+source_manifest_json_blob_sha: 64ef112371cc8bdf23b07b552bbf76a4f9362e34
+event_windows_csv_blob_sha: 476adf09e989862327a0159941a369ea4663ee87
+gehc_open_materiality_json_blob_sha: 1c5392f7456d5e26eb1d610670cf01e643fcad69
+gev_open_materiality_json_blob_sha: 4033386d41c87b23208511fda31a215490734fd4
+price_gate_diagnostic_csv_blob_sha: c267cce3695d5aa0d9110bc24d11bc29819ed40b
+reconciliation_md_blob_sha: 3359a8368032b5e875721310a73cc08245b81e0f
+
+原C11 完成事件材料性、來源及原帳比較；沒有合格全期原始 OHLCV／分派股數與現金時鐘，不能算修正後績效或宣稱排名。2026未解封，ETF主線與兩個C3候選保留，無LIVE。
