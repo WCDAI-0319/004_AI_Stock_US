@@ -1,0 +1,532 @@
+{
+  "account_sha256": {
+    "25c_0s": {
+      "ON_12v": "0c40706aa5f987e5135ed135608a379ce9eaefa81e46bd66872d0bca9c0744dc",
+      "ON_16v": "7909abbb2ba3d34abdd1c30367c11f097352a78ba4430cbcfbf0f6174a497a9f",
+      "ON_raw": "10eefdd34285aeafcb8d2adfd1e7031f975421192760d569a8028bcc1b5bbebc",
+      "QQQ_12v": "60adc29477ea4e39f3839036f21540d152ad19e20cef3ce0ad0f41204619df58",
+      "QQQ_16v": "c487a1473f1ba1da18ad6f007c5149b53af427fe5994006bd73f301edb1f82c6",
+      "QQQ_raw": "85f1799b1c650a10e733c45cdb34e7199f646f740f2d4822b9a14b3e60fc1dc9",
+      "SMH_12v": "c0dfa5c1bf41b1ea5b4c56d907a778fe468c073342cdc4e8e93baf591a794667",
+      "SMH_16v": "942ec9009effe9964355b83d6f42ce7364fc3866c18c60d794e6ff800acbca09",
+      "SMH_raw": "4192a64180a5bd486c37fd8c454704f43e62a3c45af33c231627070e7b2070a2",
+      "SPY_12v": "765bd4892ed4c281228dc577f04422fd5065b5d838a53bc61bb28c6e32ffb8cb",
+      "SPY_16v": "7c2128ea800044221ad3bc10d85a5438a07ca0c123162c2261aa4e5f634a0188",
+      "SPY_raw": "5b0121dc9b11b51e0d102da240d548cb0003d83ee7d39dceff57238d489121cd"
+    },
+    "25c_10s": {
+      "ON_12v": "5aeeb165e46a67657768d147048bc427308db9eab8052cb8f12e20c7e3886f3d",
+      "ON_16v": "3b7fcadef5a6772802a24227cf2a7be8ff8482e8aa18becfc90a29db7c695945",
+      "ON_raw": "a09fd741a5f56722c22085344f1681609cfdd944e1a97251c32864748d0ea49f",
+      "QQQ_12v": "55fd824045b8bff32597ae5e40ff91bc9325b9e587e86c542f0ee93c04c552f7",
+      "QQQ_16v": "d82d7fc30d6e0346204630d7b3c559757b3eef4135de967f9c605c77c064bb1b",
+      "QQQ_raw": "9d44d58efad18e2a82f7154b22dd8f8cd52bfd8c58a0694f2b8ec4eedfeb55c2",
+      "SMH_12v": "37b314986a930d401f633f221290e483d7874c83026eacd0e65ac27240dee2c1",
+      "SMH_16v": "5c68beed5b160085dd48e5d0fdd87f8817090909a311b35f190fcef056f56bcc",
+      "SMH_raw": "0dc28d37fdd09b3767ce22d676274280d5595be9ba2a3d1ce2da6b14310961f1",
+      "SPY_12v": "abadb0855d1e9691656d62984e0917e37d6c177ae4cc8add9f50063d67525e04",
+      "SPY_16v": "d24133459ffa73d501bb5fba271a4b35ff1f0c7802af1c0740210e67b53b3978",
+      "SPY_raw": "852dfaf5f6ab0c5f61a27ee7d71695da24a32df388be9ce5bd4b1a1a6331843a"
+    },
+    "25c_10s_low_capacity": {
+      "ON_12v": "dad1d1926e7af58209869689d23cfde03d1438972bde917b3e6f1cf453cae774",
+      "ON_16v": "d6087e07005f3782440845f67050e514c57442e9f1748e24e3c31bf07826e426",
+      "ON_raw": "6bec96c1a005517288f1bcf236ee2de0433e4e2d63acd472d057ce62d1a82676",
+      "QQQ_12v": "eb0e43ba623c69a76f04483aa8b75446c671b8331e7bc3f85d2095f2dac14bbb",
+      "QQQ_16v": "9c81ce29261a95ebb9a03d03a5b2aef0d8f9768651d43b590181c3d47d9bef3f",
+      "QQQ_raw": "4a26a482aef77f11948aa7806af7034ad4776a07dd12f746fcb301ddb22fc08d",
+      "SMH_12v": "908f6b17a5df14bd2e30a08da6288ad8214ffcf6ed58bbae891222cd61caccd0",
+      "SMH_16v": "e8c92d7784c183a7e865046348ee89ef17a92e035edd631eef04a16e3c33cfd1",
+      "SMH_raw": "2515875e60bb35422f56b5cfe52578e5044023e43cc7068218c4dc88a6719cad",
+      "SPY_12v": "e38324fcb8023134f1548f1e3d977f35ac7fb305062eeee3dbb050c390ee6520",
+      "SPY_16v": "0580d6da560aa01103b45893ab655d142c4dad710b2e64d044c77130f1f8a81c",
+      "SPY_raw": "3bb0eaecd16fee8d826bcf36e644d807bb735a11cf3dffbaef0b31a82e1b797c"
+    },
+    "25c_25s": {
+      "ON_12v": "d057753ee471f44616bc262b252155a92e9a76b3e643ea5830fc40659db6175c",
+      "ON_16v": "525fd9186316c303c5f4e7d75152e64c5e54470bb5b79c3fc23ecf8514c05b18",
+      "ON_raw": "65529e9b26f338da4fb62f5d3edfde75ec9fe5ced3242cb14daf5dedf44acbda",
+      "QQQ_12v": "3fa1b3bfc774b0b8f99172a77d88b98aae0bd8905e8fcfad32fee55e973d8e0c",
+      "QQQ_16v": "d98d4eae70b9efe90dd8da7c434b08eab6a578b363af91281e48633e84c8e6b5",
+      "QQQ_raw": "a2048204e8f809fad58efe54019e9cf6cabc6eac3f4f08a148e591af63941457",
+      "SMH_12v": "523c3563fbdf3a4ac2976b6f8646b9920b9eb81a34f5ecbaeea19d2db914d698",
+      "SMH_16v": "1d5bc0bf2a83d7c8bfee7ff27afc5bb80f8693d214ea987adc921fade8e885b7",
+      "SMH_raw": "ef0ec0fcdd548c803ad6dd956e9a7ba352058ff5dab69ceca9f8e8ea74d4a7be",
+      "SPY_12v": "1f670a371dd909ef92ed9933ba2c6c33a08dbc7b6ef83b48510858fceb3af060",
+      "SPY_16v": "0fdbc798337665f5f1b6d0da58f8f31b582c307f1d0a7581d6b6d0bb4e95f7cb",
+      "SPY_raw": "5a08746f19f9757294471de277e17d0bfcd88f899ad3133251429218cfe370b1"
+    },
+    "50c_10s": {
+      "ON_12v": "ce4916cf91408ce53019ca7c0ba849d80641195feb86b5557d5c8987635b59e5",
+      "ON_16v": "0b11be24d89edf14c14b2fb93e603407785f44e898116cf5a1151db7c33b8847",
+      "ON_raw": "865056aebdfd51685f4ed23d4c255b8407b56f53fdd7b226ab441662b44317d8",
+      "QQQ_12v": "e3f0c801e927b6e062e9507b44ba50253f3e9c03203601e8b359d3e8f853ef8e",
+      "QQQ_16v": "a7f22c88d441b730c8bdb4fd6901ccb37a1c99fcb554586ec812016d42d3140e",
+      "QQQ_raw": "373a15073dcaa7aa03df0f6f8a79a45741e26b31f7049d6a86f272193a35be4f",
+      "SMH_12v": "b6dde10d338a1d13f5388124de864fa316b0301174b3b3448251d998c7fc0516",
+      "SMH_16v": "087ccb9022a981e56028073993e4738d5d0e924f11b0dd83bebf8cc1ed1ec28c",
+      "SMH_raw": "73f4c7f062b4aad445d355565946a6e28b80a37b03ab70d86299e99ce9039922",
+      "SPY_12v": "bef4eb8d6e8bacb723d84572fbc2b368cd7533072b0f222de9c195cdfe88aac8",
+      "SPY_16v": "fe5a7d1da05493cb22fe0068e8da83e53ae81e24a7f7c7708b506f63abb9090c",
+      "SPY_raw": "5b39ca4f780af193e37650c019eb67556902a8d07a3221c0f09e9b5ab13d1d35"
+    }
+  },
+  "arms": [
+    "ON_raw",
+    "ON_12v",
+    "ON_16v",
+    "SPY_raw",
+    "SPY_12v",
+    "SPY_16v",
+    "QQQ_raw",
+    "QQQ_12v",
+    "QQQ_16v",
+    "SMH_raw",
+    "SMH_12v",
+    "SMH_16v"
+  ],
+  "audit_sha256": "fff3aa0187b3d6915e2bc83efcd6c0c4b894b754e15799248624aa9689ea0a13",
+  "baseline_sources": [
+    "../us-c2-strong-holdings-capital-reallocation-20261110/SOURCES.json",
+    "../us-c1-portfolio-prototype-20261110/SOURCES.json"
+  ],
+  "budgets": [
+    "0.12",
+    "0.16"
+  ],
+  "evidence_scope": "RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY",
+  "export_metadata_path": "DATA/local/us-core-etf-relative-return-risk-validation-20261112/EXPORT_METADATA.json",
+  "frozen": {
+    "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+    "bank_calendar_sha256": {
+      "tw-2017.csv": "3ae4986782e2a78798b20d9406d005f532174750ea85b1b1a397b419cf0494d4",
+      "tw-2018.csv": "9a75b3d0cc02bdff25734319bb7988b0d812e6b6d0692a7db125cfc700d3cf36",
+      "tw-2019.csv": "370d67f60dac03608c1539b6faddf675f639f0ae61cea4da5129fdbdf897b4d4",
+      "tw-2020.csv": "3f87acd7bffd5288deb5fcdcae9c412d83f22244504744972d2a354cbef6ba13",
+      "tw-2021.csv": "946631b85f9093977c120b8a53eea8d0146f02bf3a9c4d0c435be0d584879fae",
+      "tw-2022.csv": "8dc31b7e0ceb9ab90856be82bab7be8947606eec2c8f01728d0e165e079ed5df",
+      "tw-2023.csv": "6cdc13b2e33a38abeabf3ae1e31555f828f2f0f7f9263e531fb36bba531dacea",
+      "tw-2024.csv": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "tw-2025.csv": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6"
+    },
+    "cap_days": {
+      "0.75": 244,
+      "0.875": 255,
+      "1": 1763
+    },
+    "changes": [
+      {
+        "cap": "1",
+        "execution_session": "2017-01-03",
+        "previous_completed_session": "2016-12-30"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-02-06",
+        "previous_completed_session": "2018-02-05"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2018-02-09",
+        "previous_completed_session": "2018-02-08"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-02-13",
+        "previous_completed_session": "2018-02-12"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-02-15",
+        "previous_completed_session": "2018-02-14"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-03-02",
+        "previous_completed_session": "2018-03-01"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-03-07",
+        "previous_completed_session": "2018-03-06"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-03-23",
+        "previous_completed_session": "2018-03-22"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2018-06-07",
+        "previous_completed_session": "2018-06-06"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2018-10-12",
+        "previous_completed_session": "2018-10-11"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2018-12-17",
+        "previous_completed_session": "2018-12-14"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-02-01",
+        "previous_completed_session": "2019-01-31"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-02-05",
+        "previous_completed_session": "2019-02-04"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-06-03",
+        "previous_completed_session": "2019-05-31"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-06-05",
+        "previous_completed_session": "2019-06-04"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-08-06",
+        "previous_completed_session": "2019-08-05"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-08-09",
+        "previous_completed_session": "2019-08-08"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2019-08-15",
+        "previous_completed_session": "2019-08-14"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2019-09-03",
+        "previous_completed_session": "2019-08-30"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-02-26",
+        "previous_completed_session": "2020-02-25"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2020-02-28",
+        "previous_completed_session": "2020-02-27"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-02",
+        "previous_completed_session": "2020-06-01"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-03",
+        "previous_completed_session": "2020-06-02"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-12",
+        "previous_completed_session": "2020-06-11"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-16",
+        "previous_completed_session": "2020-06-15"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-06-29",
+        "previous_completed_session": "2020-06-26"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-06-30",
+        "previous_completed_session": "2020-06-29"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2020-10-29",
+        "previous_completed_session": "2020-10-28"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2020-11-04",
+        "previous_completed_session": "2020-11-03"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-01-24",
+        "previous_completed_session": "2022-01-21"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-02-03",
+        "previous_completed_session": "2022-02-02"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-02-08",
+        "previous_completed_session": "2022-02-07"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-02-10",
+        "previous_completed_session": "2022-02-09"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-02-14",
+        "previous_completed_session": "2022-02-11"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-02-23",
+        "previous_completed_session": "2022-02-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-03-21",
+        "previous_completed_session": "2022-03-18"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-03-23",
+        "previous_completed_session": "2022-03-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-03-24",
+        "previous_completed_session": "2022-03-23"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-03-25",
+        "previous_completed_session": "2022-03-24"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-04-25",
+        "previous_completed_session": "2022-04-22"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-05-02",
+        "previous_completed_session": "2022-04-29"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-08-01",
+        "previous_completed_session": "2022-07-29"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-08-30",
+        "previous_completed_session": "2022-08-29"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-09-12",
+        "previous_completed_session": "2022-09-09"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-09-14",
+        "previous_completed_session": "2022-09-13"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2022-09-21",
+        "previous_completed_session": "2022-09-20"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2022-10-31",
+        "previous_completed_session": "2022-10-28"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2022-11-17",
+        "previous_completed_session": "2022-11-16"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2023-03-10",
+        "previous_completed_session": "2023-03-09"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2023-04-04",
+        "previous_completed_session": "2023-04-03"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2023-09-27",
+        "previous_completed_session": "2023-09-26"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2023-11-24",
+        "previous_completed_session": "2023-11-22"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2024-08-06",
+        "previous_completed_session": "2024-08-05"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2024-08-14",
+        "previous_completed_session": "2024-08-13"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2025-03-07",
+        "previous_completed_session": "2025-03-06"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2025-03-14",
+        "previous_completed_session": "2025-03-13"
+      },
+      {
+        "cap": "0.875",
+        "execution_session": "2025-04-01",
+        "previous_completed_session": "2025-03-31"
+      },
+      {
+        "cap": "0.75",
+        "execution_session": "2025-04-04",
+        "previous_completed_session": "2025-04-03"
+      },
+      {
+        "cap": "1",
+        "execution_session": "2025-05-13",
+        "previous_completed_session": "2025-05-12"
+      }
+    ],
+    "path_sha256": "56858a9c022ef819bda5b1ed973c33937de9df8d656be2738cce49ca824a76a7",
+    "prior_v3_ledgers_sha256": "7d0623741dc6ba234a3a09dccab605abbee6bc96284805dc69e929eb836a5d42",
+    "prior_v3_metrics_sha256": "56cbf101328775ce6da9d327f4c04ccd58ddacd7497e20ffccfa74aae0268a3a",
+    "sessions": 2262,
+    "unknown_days": 0
+  },
+  "holdout": "2026_SEALED",
+  "ledgers_sha256": "dc9cc83c9fc4a82588d8569cd2d7606a9e1e18ff83cc3e4ad07a388d4bb9f575",
+  "local_exports_sha256": {
+    "EXPORT_METADATA.json": "00dc54116e767a5b514317e5e1e4fa9b01d414727288787fb90e8f46a6c8126d",
+    "RISK_DECISIONS.json": "0f415942684867244078bcedb1e57cddab7e5677118acd1a9f954d71a1afc917",
+    "USD_NAV_EXPORT.csv": "acaaafa52b7f4b10035aedcaaf08b96c4d72e184a2c3fa79862893c8691c1cec"
+  },
+  "metrics_sha256": "b5632e3eab59871e8982e881042acc76aa5483677a40ff3b4603b568becd1e23",
+  "preregistration_sha": "3a24955",
+  "real_fx": "UNKNOWN_NOT_CONVERTED",
+  "risk_limit": "0.25",
+  "source": {
+    "us-c1-portfolio-prototype-20261110": {
+      "account_sha256": {
+        "0c_0s": {
+          "QQQ": "b73b7dc4f94a7f80b39e19ce73e73c8e41ddcffe7c46c63448115c219cc30e93",
+          "SMH": "5586439eda068e76b52a126b5c630197110df2650da235e72b0c1495b993298e",
+          "SPY": "a95181fab142af7291e51ad837838ca3dd03571d3d639d720216471834366f7b",
+          "etf_70_30": "34246888ae85e896c610c249bd2cfcc8b9ce99fa9d8a49b44fdf5baf3b7a2c91",
+          "passive": "10fd6905e8d04bcb285b7441296be3cfb48bd034e0d8bde0d1f125a18be28293",
+          "prototype": "6b9af4c86984efd3de2edf52187ae5e10e438a9af37f8340bbc19b791870c0d1",
+          "quality_70_30": "e826f9b465d9ee49d778cf268b5e235f500b8cf42f29105daf4c4fa44016a4a1"
+        },
+        "100c_10s": {
+          "QQQ": "14ddb6911a0dfcab764eac572880a508a9cecc8d115179cbdc0a5a59673f5e24",
+          "SMH": "77b618f073dfd4e6ce4597d559a2eeb8d15a0b8b2a8fac8884e23ac5b5182f59",
+          "SPY": "9f70bdc79b443f7ea73d3cd2a951c63bc5735ccd736195e398651931f89743a8",
+          "etf_70_30": "8ac6f10ab46ca1c91e4cb04b721114649c9414e99cef4ad7ca29dec9058b23c9",
+          "passive": "34706eae17014a1dbdb2f29f61137173ee1794d7acccc574aca9e0f951a000cb",
+          "prototype": "e75a235e812384e7be40931c6d5c1bb0cde60e6dad7893b6fe99e905815d192b",
+          "quality_70_30": "ee56f4039febbfffd0727d83ae4a3cb9860809ffdbdeec31c9ec9a41aad12447"
+        },
+        "25c_0s": {
+          "QQQ": "82f5ff5e442c52d9477a882cdec7b359f87b70d3e053892bbf575586492f2ebf",
+          "SMH": "a1358033ff869394d738d389c0974048e9fdf9cf1a12e2fcb0830db06bd9406b",
+          "SPY": "9b0d3f212e35c51a00b42604602c8f28d8b137a46a3070bf820110f858242add",
+          "etf_70_30": "f2a3158428a6d2cf29b5a6160d35d6785af35252ffe16f87644477322cef6ce4",
+          "passive": "1c4ef8e2f3af9658ea193fe8a82c8bc8b04d69cfc813ea024a473308471cfff1",
+          "prototype": "535bfa9bf0243293cb6ebd50c8b3b4a10412c460c8205a4cd48703342e7a0880",
+          "quality_70_30": "20bff827dc62e8b681dedbcbfb040b1b3c1dd2752a22a9e79e7e9dca32993ee7"
+        },
+        "25c_10s": {
+          "QQQ": "b143d56fc644e23114ea13cc7877698c1f67944e089532cc8cebd923a5658a65",
+          "SMH": "fc076e05ce58076bda95876d0961d0fe5e0141a858120337c82fcb71c834c8ed",
+          "SPY": "0bc84bc122b752587d1ce01f527444745ba6f06eff92993ea8f18c940ff0e691",
+          "etf_70_30": "8a5b3855f4c45ccf8e2b2149031ddf2485d11f872b859101ab847f53920b37f8",
+          "passive": "245858f56a2949446e6d66a5e48aca3017fd4eba4fd5c1fa02f55bb942e6129a",
+          "prototype": "5a3b58af72c0943b0c69feb42134c0cec7e3c3d8c4566117d21fe0b30970d6ab",
+          "quality_70_30": "fe4110964455d3dfe06184e19302bd35b82de5da0bf6687e8b05136f863f5d5e"
+        },
+        "25c_10s_low_capacity": {
+          "QQQ": "90cc8928cdcfbb0d511b1498ee1f8be6742efc89defad51ddb641caa1e9dfe11",
+          "SMH": "71f9da463e540880568b7a3ed02ac5f648138ba4f3569d779a118569dbf1018e",
+          "SPY": "4eb11420a85ae39fc9e72b22e2832d4184a2d1b01474903f92f140a2d8bc3cb0",
+          "etf_70_30": "0f37715e3a1263bdf9b36368bb98cbe802ad3ea1655c22b54ff0c1903487aa87",
+          "passive": "da7312032a04324257cedda37655e3c06a821fa9d4c3dad3e73ac0cec05ce38d",
+          "prototype": "ea6be08b9a11e0ad5460c827a3930130206654b4d4bb30db77a9c0e8efa1fc5b",
+          "quality_70_30": "a3ce465ddd37639e2217dc1feef2e471d373074955d0337a970bc750bf6dab1f"
+        },
+        "25c_25s": {
+          "QQQ": "d3324ab74d08fe9d7c4862b2dafc1c8f25525593bb770e533670c7be6c05bc22",
+          "SMH": "fa32a7a81169bc74c14485e3332cf5fdd1149278cca2ab78d99d1717209d03ab",
+          "SPY": "bdaf827f499e6009cbd301dfdf786c5dc9e6f486861a3a04a6005601283305e6",
+          "etf_70_30": "d976df74697a53d5f7d0091d62b4a87462e96465adfe2cc1db058e642a669bf1",
+          "passive": "d1b31dc26abc2f7432e210986243358b07ab046bdcd9a701eaf76214c2e66889",
+          "prototype": "a1c4b9f2a84d2aab1d4ef05a875bb594c2b972eb6d9b9fe3c78bf9bb4af3b800",
+          "quality_70_30": "d11d6458ddeba72be7f97ee285c5a8f9e7d6bd6fa4494367f6ff171488f0a4e7"
+        },
+        "50c_10s": {
+          "QQQ": "6069f44c5f5ad501493ff0729dc63c4d781386d6464ade62d8f3a9f8a09f8eb2",
+          "SMH": "30e1fbc17f70eb9802342e20737a5d8a3d90ec9c22e151b100b5f5830c3afb6d",
+          "SPY": "a870efe2cc6c5b2bee8f177c91ff4529d2a3978dd316165936a1d71ab36d6557",
+          "etf_70_30": "5b43d8bb8c9e51c2fb09bc8ab6bf035b1ff4549ae0f0e4d2247e196d30c5fc54",
+          "passive": "1cbffe28007ac552d7608efa84a6ca37887f5fd0806d4f38aec706cb646cc774",
+          "prototype": "28acd70ea5f91547bea7f3fa0eec46cec6cefe7b7984b444b00aef2f45a6ad14",
+          "quality_70_30": "5c612fef6adc67268064abfac2d55b7dd0eec68f5e8e687491fae13a93c71b3d"
+        }
+      },
+      "sha256": "d49ca35fcb379fda0b9ce1230bba69f10a461b8fafa47e32f5c93c6ce3c06004"
+    },
+    "us-c2-strong-holdings-capital-reallocation-20261110": {
+      "account_sha256": {
+        "25c_0s": {
+          "OFF": "74a165caf9d6483427ac6fe8a320fd7bf2d934530e0e8a9304d42ec954f3a447",
+          "ON": "88f173b004660dc6f5b4a93cada7e1b0ab5afe62973128a6fc3e0165a656146f",
+          "SMH": "a1358033ff869394d738d389c0974048e9fdf9cf1a12e2fcb0830db06bd9406b"
+        },
+        "25c_10s": {
+          "OFF": "bd9a3d9cf9deff1f8e645b6aa122ffbea5a15116aee798d21f53a40aa1f49603",
+          "ON": "43646c99bfdf13edbad8849f65bb11881260fc24097e7e79847f88e3944515df",
+          "SMH": "fc076e05ce58076bda95876d0961d0fe5e0141a858120337c82fcb71c834c8ed"
+        },
+        "25c_10s_low_capacity": {
+          "OFF": "e534a3fd56387bf6d79f3837dff0fe096eb1b5c3f9963b569ccdfed68f017496",
+          "ON": "c16872f2041ab1917394c5bdcd208f81cb2fda68676e641bccfe9fd5e99ff95d",
+          "SMH": "71f9da463e540880568b7a3ed02ac5f648138ba4f3569d779a118569dbf1018e"
+        },
+        "25c_25s": {
+          "OFF": "ec0ade635d80b59d98de8ca9ae47fec07580b91298dc1f855fe851fc4e027485",
+          "ON": "7467b6ea4c8fed92aecbaaa44cb87984d8e7c567eea90e1e6bca9295578f33da",
+          "SMH": "fa32a7a81169bc74c14485e3332cf5fdd1149278cca2ab78d99d1717209d03ab"
+        },
+        "50c_10s": {
+          "OFF": "18178b50e63de19ae7b45eda9325f62c3adb3edce72043ef8be454e285fbfc31",
+          "ON": "967c2216dcdf7fce204dd9afb839e4e483da122ebf22dd3515293e6ebc6ffb11",
+          "SMH": "30e1fbc17f70eb9802342e20737a5d8a3d90ec9c22e151b100b5f5830c3afb6d"
+        }
+      },
+      "sha256": "ed686c418590e15281e4e05f3c47b128190210f76f1e3f7dfa57bfffca099c11"
+    }
+  },
+  "standard_export_path": "DATA/local/us-core-etf-relative-return-risk-validation-20261112/USD_NAV_EXPORT.csv"
+}
