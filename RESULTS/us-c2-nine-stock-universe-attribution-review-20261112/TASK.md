@@ -29,7 +29,7 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
 publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 native_codex_started: false
 native_routing_status: BLOCKED_NATIVE_ORIGINAL_THREAD_TOOL_UNAVAILABLE
 native_host_status: UNKNOWN
@@ -81,3 +81,12 @@ REPORT.md、PROVENANCE／來源矩陣、EXPERIMENT_COVERAGE、逐股年度淨貢
 - L3理由：已授權固定範圍的PIT／帳務／財務歸因及部位管理整合；主請求SOL_HIGH，映射blob見前文，observed未知不回填。無L6。
 - fix_priority: 必修；fix_reason: 正式發布使用者本次已授權研究及固定範圍；governance_impact: boundary；不改治理政策。
 - 單Writer、共享帳本計算一次；兩repo獨立。原已完成帳本、來源／CI引用與未受影響測試可復用，僅驗新增差異。牆鐘／tokens估計與實測皆UNKNOWN。
+
+
+## 原生受理及研究方法
+
+原 C11 在原 thread 於2026-11-12T16:02:45.443Z受理 INPUT blob 50cc21de45b983fe1b417b61179c43cbf8b5f112；turn 01a1d07f-4a33-7be1-9c98-d02622c929ed，user receipt msg_01a1d07f-4baa-75f3-a8a7-022d01015ad0。原生 turn_context 實際 model gpt-6.1-terra／high，requested SOL_HIGH 保留不變。前案已停止，唯一 Writer。先核查現有報告／來源與帳本hash，再以實際持倉 PnL、成交與同帳對數橋重建；未知保持未知，後視診斷不得偽作因果。2026封存。
+
+## 歸因執行及本機驗收
+
+原 C_AIStock_11 在本次原 thread 直接受理；未更換 Writer。復用並核對既有主成本逐日帳戶、完整來源帳本 hash、九股來源與身分 hash，逐股逐年損益核回 NAV。未重跑投資策略或新增反事實；來源、績效、歸因、限制見 REPORT 與同目錄附表。2026 封存。完整本機 196 tests PASS，governance PASS；精確研究 commit CI 待完成。

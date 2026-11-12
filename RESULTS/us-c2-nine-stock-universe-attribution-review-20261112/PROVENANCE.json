@@ -1,0 +1,42 @@
+{
+  "cohort_prior_replay_sha256": "9977168216c9100cff770d547a3f2ca2509286375cca4f6e95845dec61e9f1ee",
+  "identity_sha256": {
+    "NVDA": "4d2f8cb48564f6c3901b2ba27f7140e2a4803fbf3796f7dab483f6f4871deb43",
+    "INTC": "bffe92815d4d89a43b842e77bc671c89ef69f2b41a3da0702e8ed20ef08f2622",
+    "MU": "60c127bbd88b1e833afaf100813d4b3593fa7e9ef579e2d4a05a0fd69ade2f39",
+    "GE": "c6a5a41d4fc23b53480e94b5f24f21756c72e4c50ec77549ec14a8f6a3589397",
+    "BA": "298a84b7f5bdfbfb9f8f833088335c920b2238c63436c7ac0a2842ea6487e448",
+    "LMT": "cf7fc75b4a9bf95160968c3f2db5a174c79e020c129a649d4fb57033af6a8f24",
+    "NEE": "acc7706be28d368fc1358c6cf50978b9212c5b30ca8c0d4b85653e4c3c69ab23",
+    "EXC": "f12ee80f38d790bcc8872d6f32100a19c6d2d21da1a2d8aa3f3b4533a369e288",
+    "DUK": "624dce65c86bd642f0e24d380b2aae5b113ce658d54ccf4c83a3fa6e8714c182"
+  },
+  "ledgers": {
+    "us-c2-strong-holdings-capital-reallocation-20261110": "ed686c418590e15281e4e05f3c47b128190210f76f1e3f7dfa57bfffca099c11",
+    "us-c2-pit-stock-universe-return-discovery-20261110/matrix": "7954767d8596bfe99c09faea540c18e6931638888208b573e0de22d9580bb599",
+    "us-c2-pit-stock-universe-return-discovery-20261110/followup": "83e759920a554ecb939944ebd86e2641943772c2a3656bdd60d9f21b797a9721"
+  },
+  "audit_sha256": "24ed02a34114bc0739f3b0738f94504edd567e494e6937a0d9444031b1e537d2",
+  "sic_sha256": "52712e7458e52616eb5cc0aee6c825e207c6ec66799f6e102e87a9b52b109ea4",
+  "account_25c_10s_sha256": {
+    "us-c2-strong-holdings-capital-reallocation-20261110": {
+      "OFF": "bd9a3d9cf9deff1f8e645b6aa122ffbea5a15116aee798d21f53a40aa1f49603",
+      "ON": "43646c99bfdf13edbad8849f65bb11881260fc24097e7e79847f88e3944515df",
+      "SMH": "fc076e05ce58076bda95876d0961d0fe5e0141a858120337c82fcb71c834c8ed"
+    },
+    "us-c2-pit-stock-universe-return-discovery-20261110/matrix": {
+      "A": "4d008736feb9d709f711c9295d3b6a2a28d663db853177f36eddd92c6a5373d9",
+      "A_match": "916c26a18dd465990ec07889b182e3033ac0ee88afc4cb9c9d1c14d2fdd9ab4e",
+      "B": "2f04a2000f14e5b5571b0d3561644195145eef8430b6384f6e84a269644e09a9",
+      "C": "1eb9717146d8d25c6d2ba8c158ef536782ec0b74f7afff096332bbcedf58b813",
+      "C_match": "f31b69975e5c4848410de36dd9b91096ed01ac81bb9ff12144cb2d795a20eef0",
+      "D": "9709ab1056f4d95d6e99e3373cfc52a11749ef0b8270913939c19bf488236a2a"
+    },
+    "us-c2-pit-stock-universe-return-discovery-20261110/followup": {
+      "A_no5": "156f843d77acee69a4a17f59653680a7d8c1277464fa943add9a522d39288dc7",
+      "A_q": "2205f63b74f3e785c7b8dfdfb31917860eb85a2aa5b6bd5a173c365261c48e90",
+      "C_no5": "54743424e5d230846c2c85b5cb4f5470f92eee0a1bbeede6a956a2ec1bba84f1",
+      "C_q": "ffe3cb8378688a22cf4ea104e497093ca521a31d4882d5737e2a2ed1a223a276"
+    }
+  }
+}

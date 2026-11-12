@@ -1,0 +1,120 @@
+{
+  "us-c2-pit-stock-universe-return-discovery-20261110/METRICS.json": {
+    "metrics_sha256": "dbfc7b4701683d5e7284581f6e85022faeef1963f5df080d8fc4022e5610537c",
+    "ledgers_sha256": "7954767d8596bfe99c09faea540c18e6931638888208b573e0de22d9580bb599",
+    "account_25c_10s_sha256": {
+      "A": "4d008736feb9d709f711c9295d3b6a2a28d663db853177f36eddd92c6a5373d9",
+      "B": "2f04a2000f14e5b5571b0d3561644195145eef8430b6384f6e84a269644e09a9",
+      "C": "1eb9717146d8d25c6d2ba8c158ef536782ec0b74f7afff096332bbcedf58b813",
+      "D": "9709ab1056f4d95d6e99e3373cfc52a11749ef0b8270913939c19bf488236a2a",
+      "A_match": "916c26a18dd465990ec07889b182e3033ac0ee88afc4cb9c9d1c14d2fdd9ab4e",
+      "C_match": "f31b69975e5c4848410de36dd9b91096ed01ac81bb9ff12144cb2d795a20eef0"
+    }
+  },
+  "us-c2-pit-stock-universe-return-discovery-20261110/FOLLOWUP_METRICS.json": {
+    "metrics_sha256": "a8091ce94c13f5a4ef44544f3a80208ed3ba297b5be6f9593379b3853653380d",
+    "ledgers_sha256": "83e759920a554ecb939944ebd86e2641943772c2a3656bdd60d9f21b797a9721",
+    "account_25c_10s_sha256": {
+      "A_q": "2205f63b74f3e785c7b8dfdfb31917860eb85a2aa5b6bd5a173c365261c48e90",
+      "C_q": "ffe3cb8378688a22cf4ea104e497093ca521a31d4882d5737e2a2ed1a223a276",
+      "A_no5": "156f843d77acee69a4a17f59653680a7d8c1277464fa943add9a522d39288dc7",
+      "C_no5": "54743424e5d230846c2c85b5cb4f5470f92eee0a1bbeede6a956a2ec1bba84f1"
+    }
+  },
+  "us-c2-strong-holdings-capital-reallocation-20261110/METRICS.json": {
+    "metrics_sha256": "60b07c17ccacd7ae6a05d17cd672e5ea49c3dafdd7d7b22f6962da0b91674e43",
+    "ledgers_sha256": "ed686c418590e15281e4e05f3c47b128190210f76f1e3f7dfa57bfffca099c11",
+    "account_25c_10s_sha256": {
+      "ON": "43646c99bfdf13edbad8849f65bb11881260fc24097e7e79847f88e3944515df",
+      "OFF": "bd9a3d9cf9deff1f8e645b6aa122ffbea5a15116aee798d21f53a40aa1f49603"
+    }
+  },
+  "us-c3-weekly-refill-equal-weight-robustness-20261110/METRICS.json": {
+    "metrics_sha256": "d20127ee5517102099a84f17028176349132b566fbf76116aa4ee3408d360265",
+    "ledgers_sha256": "434348b15d3e31963bad18d56bc7223f25258b4d6002f5d1a36988b28b9e1442",
+    "account_25c_10s_sha256": {
+      "passive": "245858f56a2949446e6d66a5e48aca3017fd4eba4fd5c1fa02f55bb942e6129a",
+      "weekly": "b767ff2051b247569253f8153ac2023636f46eee590de732c6e9c828c7d13730"
+    }
+  },
+  "us-core-etf-relative-return-risk-validation-20261112/METRICS.json": {
+    "metrics_sha256": "b5632e3eab59871e8982e881042acc76aa5483677a40ff3b4603b568becd1e23",
+    "ledgers_sha256": "dc9cc83c9fc4a82588d8569cd2d7606a9e1e18ff83cc3e4ad07a388d4bb9f575",
+    "account_25c_10s_sha256": {
+      "ON_raw": "a09fd741a5f56722c22085344f1681609cfdd944e1a97251c32864748d0ea49f",
+      "ON_12v": "5aeeb165e46a67657768d147048bc427308db9eab8052cb8f12e20c7e3886f3d",
+      "SPY_raw": "852dfaf5f6ab0c5f61a27ee7d71695da24a32df388be9ce5bd4b1a1a6331843a",
+      "SPY_12v": "abadb0855d1e9691656d62984e0917e37d6c177ae4cc8add9f50063d67525e04",
+      "QQQ_raw": "9d44d58efad18e2a82f7154b22dd8f8cd52bfd8c58a0694f2b8ec4eedfeb55c2",
+      "QQQ_12v": "55fd824045b8bff32597ae5e40ff91bc9325b9e587e86c542f0ee93c04c552f7",
+      "SMH_raw": "0dc28d37fdd09b3767ce22d676274280d5595be9ba2a3d1ce2da6b14310961f1",
+      "SMH_12v": "37b314986a930d401f633f221290e483d7874c83026eacd0e65ac27240dee2c1"
+    }
+  },
+  "us-c2-etf-core-selection-rotation-20261112/METRICS.json": {
+    "metrics_sha256": "1ec3ac7f29dd6ebc6462cfc04d9c12d11015e350d4f1878e6c26db2e21f8b87a",
+    "ledgers_sha256": "34df47dbb744894073624340f71ae564e719307e16b7068613093e4113d4c909",
+    "account_25c_10s_sha256": {
+      "L_Q_raw": "c4dac5fc9bd58784f8597e8951840861ebfb0cce1882bb1553d6058dba0a0910",
+      "L_Q_12v": "1ad9ab585545d19f0b72a49e69bad4a040c3e3ab0c50db08fec46337abe2c133",
+      "L_B_raw": "c6fba5d32a139b49e0fb2acf115e7e8eeae30a439047509c0bc75bd15b0aa13a",
+      "L_B_12v": "2e079bc4301881432940a5d907ba28d29a32b3fc0fa91bba571219406837b443",
+      "L_T_raw": "4f3377bd6db83769fedfc6336950b85d497897d5d6bc995547188c6bdb8fe353",
+      "L_T_12v": "d60e122baf34efbcfee3203d2bbb95b132fe0477786fcf5093844429b806b6ac",
+      "C_Q_raw": "eb263d118168df7bf353d07370e23ed266c3ba3153bf868d3eddde5fb6608b98",
+      "C_Q_12v": "0c84da18244731880c4af548a9e150021045e37cf7c3bbb65b3ac6755ac677a7",
+      "C_B_raw": "29a853f6843b27fdb55f7ef5c1f063e37c6d29ff96a45c01a1f1ce6116af4c0e",
+      "C_B_12v": "dbcb7e6082a93362b3a069e500871d3351c59abc111dd519b12c7a4b21707d88",
+      "C_T_raw": "f80d9f741952f3e0e05db6c132cc3a4d91b9702d6b1f65353e83d08ec37cb528",
+      "C_T_12v": "7c9bee7104be0532de0d64cc2fbd5fe509b5ea0dc025b0355752abe8dd56681f",
+      "P_Q_raw": "29de1eb2d5d47eb127632193bce468be956d80b32c17c489f9985c7d5dbf39ab",
+      "P_Q_12v": "6e752656d13b12700dba810a2884319a109f3c62b95a486feae416ee7a80f6b9",
+      "P_B_raw": "35b7b39f52f44b1737ce146ea5838a5c6812ba2ade8fa8d0bf3d24655d1ba292",
+      "P_B_12v": "76edbd3be28c31c942b198027e85eb0ad9b76ec4a55c821f2f2b9e15ecf3a39d",
+      "P_T_raw": "22efc949a6f8f5c2d10b3fe4514b23c83552ec19b9f72b6609ae7f90e20eed18",
+      "P_T_12v": "c3f7f0524cd191f52820fcfc63c9e0fe063bed382095de6be5024f8bc4903d8d"
+    }
+  },
+  "us-c2-equity-etf-rotation-research-20261112/METRICS.json": {
+    "metrics_sha256": "f8e648324dac544992426164499f662d9b379d7d4c844344e697f0ec630b2e9b",
+    "ledgers_sha256": "d17a1ee4bf33fd07c847fa45a4146d0b9d3202a0632a3ecc7001a822f7311a55",
+    "account_25c_10s_sha256": {
+      "L_Q_raw": "3177abb2479c54eb3a6672280421009b7fa0b0b6693f5c90d9249fb9c3af5824",
+      "L_Q_12v": "f6ce8dca05316f7c36e6b870266caa5f1975f39b3732e1d039c07377d6a0c809",
+      "L_B_raw": "9040f30d24c527b956a70af33b3d340ed91f1135e20c6e1ca8a94385a56bd462",
+      "L_B_12v": "f13fe97bfbd1e169ad3b5302a9e6f830666d5bcba3ad368effd0db6a96abe219",
+      "L_T_raw": "c21f5f0e00fc3c0abd2667c6992d2089dfa390ece8abb2aa2cb19ab777e25f76",
+      "L_T_12v": "f335037558b70f1e66aabbd482eb52d60637af34d894d530afe05380c220094c",
+      "C_Q_raw": "7f297f24d0ec00fe1664352ec297b92b255580e2bece4597db558457d6a55306",
+      "C_Q_12v": "e0b9606e73ed7123a8ef6ac135c8d2f6d0359d15789b143e4222b6707b2baa48",
+      "C_B_raw": "52c91e8e8c13208511c6cc0c3f777ee8e63146480dfd7726abb8168054472cd2",
+      "C_B_12v": "b87bb8731282367b4e5ebf6c449c98d62f8cb2d3622cd1950a27d17d090672af",
+      "C_T_raw": "8d85bfd247e742f180455aab03a72ae0788a767c4ee0f13727d1b90076152a55",
+      "C_T_12v": "ac66efff65a57734a31a712370b7ad903b288f5045c4f9497fd0e2505748df8b",
+      "P_Q_raw": "a336fba03d84153b0b4668b4ea052233acd33842e8aa45426ce2787fe745176e",
+      "P_Q_12v": "5c6fac7fa56525d9552b328442574517f088dfe27d6e5de5009537a5adb17c4a",
+      "P_B_raw": "8fa27365c2977b3b7a1b3cac835a6e2c12cac7fc99590c5f67089c91e519f7a8",
+      "P_B_12v": "9a4455e3ec4cbf081a7a513989ff936c7acc7a2cecc3af060f62b25dfb36a5be",
+      "P_T_raw": "773f28d89f229735d0f8e94dc6c27433ca3803a8896cf6afc0ace0154326e1ec",
+      "P_T_12v": "94dd9273502f9c0d2b7d93eb491feafd04f03353ea317e17d3a419b2fe1ed2ac"
+    }
+  },
+  "us-c2-etf-core-stock-opportunity-defense-20261112/METRICS.json": {
+    "metrics_sha256": "f39c537f56ee5f9453e853ae6ae65fb08c2cfa6195787a6036c9f5420b7ee7a7",
+    "ledgers_sha256": "4fffd4620edfd1d1432f25aad1ac3d365d5da3d1a8d0eb11d8051724e04c0ca0",
+    "account_25c_10s_sha256": {
+      "etf_only_raw": "7ac1e93d6c0f00f332ff4ae7b114df02e07c90ac49eac72b4d056e7dfa2ffc74",
+      "etf_only_12v": "ce6473da4e4f17ba5f9ecc14cc26de6803a2d8d86bebb5b4df80c03052afe594",
+      "unfiltered_raw": "f7076de69579c00200d33a176dbed3e253b66d5a2e5d760f4bb1097e2c950d56",
+      "unfiltered_12v": "b8d250dd7c0c2063037c44ac93dc9bd8d7bd6209d4fb8dd93f962f4298e57e18",
+      "opportunity_raw": "929dd18a8194534255fd54cea0084b7d1a0f0d6e500c3ac3a91d7ab1ff9b673b",
+      "opportunity_12v": "6989a514f235528992f9354bd1531dd0d6b55bd2f79e8952fe2804d29fc5185e",
+      "market_defense_raw": "55d3d964bdb61ddba01a850371a8b752268683882df40def1794f6a637f18eb6",
+      "market_defense_12v": "e6ae18f46f90e11deeaedf4eb058fc62a51611ebb8e753d85300705f12a7ff46",
+      "holding_defense_raw": "ce1ab31250e6c7861156c539bbb1324c2c1c00ef59f2cb19025ce2c1cac6ff81",
+      "holding_defense_12v": "10d159f118df7e3a07ae09df2374395512a6582323ac1db5d7d1ed6ab0a11e39",
+      "combined_defense_raw": "51c2c943a9b7171bd04f28c8e5d35566798f2ec5665693730a1f0a272e7f3a49",
+      "combined_defense_12v": "59a8e9f976f5e612b059e419373c69575e3767f8db2a311c89d8a390ef7910b0"
+    }
+  }
+}
