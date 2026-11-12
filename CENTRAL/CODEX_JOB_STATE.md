@@ -22,22 +22,27 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-terra
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_EQUITY_ONLY_C2_FULL_ACCOUNT
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 input_blob_sha: 5b9372393f83b8f48a2ee371a6eabf387b3adf44
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 5b9372393f83b8f48a2ee371a6eabf387b3adf44
 completion_sha: null
-ci: NOT_RUN
-research_executed: false
+ci: PENDING_RESEARCH_COMMIT
+research_executed: true
 
 僅發布固定規格；原生執行緒不可由本環境直接啟動，原執行者收到後先核同scope在途狀態並記真實受理，Git發布不是受理。前案Git紀錄顯示完成且writer_stopped，宿主即時狀態UNKNOWN。
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1cffb-d1e6-7741-9e6d-f69c7ec610d7
+native_receipt_item_id: msg_01a1cffb-d236-7860-a7f8-383d7177bc57
+writer_stopped: false

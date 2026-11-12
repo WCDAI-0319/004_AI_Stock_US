@@ -30,7 +30,7 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_EQUITY_ONLY_C2_FULL_ACCOUNT
 
 publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 native_codex_started: false
 writer: null
 completion_sha: null
@@ -57,3 +57,15 @@ PASS：依最新Roadmap及前案已確認結果，本單直接交完整帳戶和
 6. 原C11唯一Writer／共享帳務計算者，先核前案終態與原thread在途，不另開Writer；原thread如本環境不可用需保持原生未受理，不假裝執行。前案input與已結案結果保留；完成新帳戶／因果資料／帳務核驗／必要測試／來源CI／推送遠端讀回後報結果。缺少的ETF原始價、退市、股利扣稅、實際滑價與個人費率按材料性標未認證，不因局部缺口停止其餘研究；不付費、不碰2026、券商實單、003／002、Library或正式排程，不自動Champion／LIVE。
 
 單線理由：同一資料池與帳戶、矩陣和穩健性有先後依賴，交原C11；可有有界只讀獨立審查但不能雙Writer。普通決策自主繼續到完整比較，不用等一般Go；若現有合法資料根本無法形成可比帳戶，交最小受限成果與精確缺口。工單中記錄預計交付／Roadmap對應、來源、驗證、結果、下一步及接球人。
+
+## 原生受理與事前比較
+
+原 C11 原 thread 於 2026-11-12T13:39:09.446Z 受理固定 INPUT 5b9372393f83b8f48a2ee371a6eabf387b3adf44，turn 01a1cffb-d1e6-7741-9e6d-f69c7ec610d7，user receipt msg_01a1cffb-d236-7860-a7f8-383d7177bc57。前案已停止。單一 Writer；requested SOL_HIGH，實際本環境模型 gpt-6.1-terra，effort UNKNOWN。
+
+先登錄有限配對：沿前案 3 個選擇×3 個持有機制，以相同歷史資料與帳務改用 17 個股票型 ETF；排除 BIL/IEF/TLT/GLD。另沿用同池等權、年度過去資料選模、月／半年／排名緩衝敏感度，5 種成本及 12% 風險帳戶。進一步獨立配對無 G 與 G，並依證據作有限調整。2016 暖機、2017–2025；2026 封存。逐筆帳戶、來源限制、既有 ETF 基準及 ON 作歷史對照；不將前案混合池績效冒稱本池結果。
+
+## 計算與核帳
+
+主矩陣176帳戶398112日，G／無G與季度／半年／排名緩衝配對120帳戶271440日；合計296帳戶669552日。主矩陣因果訊號、風險、現金及來源 hash PASS；G配對120帳戶、135720個12v帳戶日的因果風險及現金時鐘 PASS。184單元測試與治理檢查通過。
+
+主情境最強原始配對 P_Q_halfyear_noG 年化17.10%、最大回撤 -32.02%；其12v年化9.45%、回撤 -19.59%，SMH原始30.18%，12v13.16%。主矩陣及配對最高同風險年化均低於SMH，兩路資格未達。前案ON僅歷史對照；新池無債券、商品及槓桿ETF。CI及推送讀回待完成。
