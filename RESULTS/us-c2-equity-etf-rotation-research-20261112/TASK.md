@@ -34,7 +34,7 @@ status: DECISION_READY_NEGATIVE
 native_codex_started: false
 writer: null
 completion_sha: null
-ci: NOT_RUN
+ci: SUCCESS
 
 - **預計交付**：股票與股票型ETF範圍內，ETF主體篩選×續抱輪動完整連續帳戶、條件交互與SPY／QQQ／SMH基準比較、逐年／風險／真實費用情境及明確候選或負結論。
 - **Roadmap 對應**：最新股票及股票型ETF研究範圍與C2 ETF主體雙重驗收；前案21檔含BIL／IEF／TLT／GLD，不能視為新股票範圍績效。本單直接交符合新範圍的完整帳戶，並量化篩選、持有及市場防禦交互，非僅池清單。
@@ -73,7 +73,6 @@ PASS：依最新Roadmap及前案已確認結果，本單直接交完整帳戶和
 ## 結案
 
 writer_stopped: true
-ci: SUCCESS
 ci_head_sha: 1296d5e39bc9e6f51ed637f93836f0a86689cc11
 ci_run_id: 43230519700
 
