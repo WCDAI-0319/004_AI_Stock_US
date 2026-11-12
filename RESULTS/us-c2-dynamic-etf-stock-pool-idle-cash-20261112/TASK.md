@@ -68,3 +68,6 @@ status: PUBLISHED_NOT_ADMITTED
 | 核帳／驗收 | 同一Writer | 自主修正，依v3.4判定 | 逐年／滾動表、原始／風險匹配、來源hash、測試CI和push |
 
 沿用原thread，尚無原生啟動回執；不另開Writer。自動routing尚未驗證，requested不是observed。
+## Native admission
+
+RUNNING at 2026-11-12T06:07:44.277Z. Original Writer C_AIStock_11, thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`, turn `01a1ce5e-8872-7d32-9fc2-afc04ae5aa1e`, user receipt `msg_01a1ce5e-88ba-7351-9558-0c31616b49db`. Accepted INPUT blob `6d95ab78e9520276c758783500dc32201a3f92b3`, admission HEAD `f457c4355cdb9766555e7f5aaa39ebafdeea2a94`. Predecessor stopped verified. writer_stopped false. Original thread remains the sole Writer/calculator; no delegated account writing. Requested configuration retained, observed model/effort UNKNOWN. Planning/data/research/validation procedures apply. See PLAN.md for preregistration before calculation.

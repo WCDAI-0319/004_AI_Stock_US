@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: RUNNING
+native_codex_started: true
+native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -34,14 +34,17 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_C2_FULL_ACCOUNT_ETF_CORE_CASH_ROTATION
 
-status: PUBLISHED_NOT_ADMITTED
-writer: null
-accepted_input_blob_sha: null
-native_thread_id: null
-native_turn_id: null
-native_receipt_item_id: null
+status: RUNNING
+writer: C_AIStock_11
+accepted_input_blob_sha: 6d95ab78e9520276c758783500dc32201a3f92b3
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1ce5e-8872-7d32-9fc2-afc04ae5aa1e
+native_receipt_item_id: msg_01a1ce5e-88ba-7351-9558-0c31616b49db
 research_executed: false
 ci: NOT_RUN
 completion_sha: null
 
-已發布，待原 C11 原生受理；研究未執行。前案已完成並停止，舊idle工單取消並未執行，其內容供本單選路參考。
+accepted_at_utc: 2026-11-12T06:07:44.277Z
+writer_stopped: false
+
+Original C11 directly admitted fixed INPUT in the original native thread. Model and effort observed UNKNOWN.
