@@ -16,6 +16,6 @@
 | Review fix isolation | All120 unrelated noncore control/matrix account fingerprints unchanged |
 | ETF/stock net contribution | Every account reconciles to ending NAV minus USD100000 |
 | `git diff --check` | PASS |
-| CI and remote completion | Pending exact research commit; recorded in TASK/STATE after actual readback |
+| CI and remote completion | SUCCESS for23f2875dcd5d32f88c56e08199ca9fa0f0f78604; run43170244982; unittest/governance steps SUCCESS; fetched remote hashes PASS |
 
 Checks use retained legal 2016–2025 sources and synthetic regression inputs. CI provides code/governance evidence, not historical data certification or formal net performance. Source limitations remain in REPORT. Rejected pre-review outputs are preserved locally and excluded from the final candidate results.

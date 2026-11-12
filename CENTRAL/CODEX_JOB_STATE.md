@@ -34,7 +34,7 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_C2_FULL_ACCOUNT_ETF_CORE_CASH_ROTATION
 
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 writer: C_AIStock_11
 input_blob_sha: 6d95ab78e9520276c758783500dc32201a3f92b3
 accepted_input_blob_sha: 6d95ab78e9520276c758783500dc32201a3f92b3
@@ -42,10 +42,27 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1ce5e-8872-7d32-9fc2-afc04ae5aa1e
 native_receipt_item_id: msg_01a1ce5e-88ba-7351-9558-0c31616b49db
 research_executed: true
-ci: PENDING_RESEARCH_COMMIT
-completion_sha: null
+ci: SUCCESS
+completion_sha: 23f2875dcd5d32f88c56e08199ca9fa0f0f78604
 
 accepted_at_utc: 2026-11-12T06:07:44.277Z
-writer_stopped: false
+writer_stopped: true
 
 Original C11 directly admitted fixed INPUT in the original native thread. Model and effort observed UNKNOWN.
+
+completed_at_utc: 2026-11-12T06:45:12Z
+decision_gate: C2_NO_NEW_ROBUST_ACTIVE_ADVANTAGE
+ci_head_sha: 23f2875dcd5d32f88c56e08199ca9fa0f0f78604
+ci_run_id: 43170244982
+accounts: 160
+account_days: 361920
+local_tests: 176_PASS
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+report_blob_sha: a8edf6956573e9b6bd8a2c9f1a994ee8f4788663
+metrics_blob_sha: 9bfeb800010255994f1fdc4ab265cc80c06df50a
+sources_blob_sha: a471d7bfa8c90ecabadac6a3153fad4f7e60f4cb
+audit_blob_sha: 1868c7a425ca1e6d91a42f9ae157a291b9bae64f
+metrics_sha256: e3136331722478c198e945eca24eb796bff45444b880abb58e4b2fa1374fc19a
+local_ledgers_sha256: aa4279c2a5ce3f338f06bc0f936c18f45585c2caaf25da72092df1215a5a10e2
+
+Complete paired research and acceptance. No new design qualifies; ON retained as strongest prior active reference. Original C11 stopped this task. 2026 sealed. Exact research CI and fetched remote result hashes verified; closure documentation follows the same task.

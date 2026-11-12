@@ -34,7 +34,7 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_C2_FULL_ACCOUNT_ETF_CORE_CASH_ROTATION
 
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 
 - **預計交付**：動態候選池／ETF股共同配置 × 現金使用的同引擎完整帳戶、逐年與滾動風險報酬、來源限制、交易與閒置歸因及可重播驗收。
 - **Roadmap 對應**：004 v3.4 C2 美股核心與ETF雙重驗收；前案主動策略未過報酬及穩健風險門檻，本單直接測可持有ETF、池成員更新及閒置資金對完整帳戶的增量，對事前SPY／QQQ／SMH交資格判定；負結果保留。
@@ -83,3 +83,16 @@ Native reviewer `/root/review_dynamic_pool_cash` confirmed that core volatility-
 ## Computation and acceptance checkpoint
 
 Final160 accounts /361920 account-days saved and audited, max9 tickets. Main candidate/weight tape reconstructed113100 days and new cash clocks226200 days;40082 causal risk decisions. Parking20 accounts45240days audited. All120 unrelated noncore account fingerprints preserved across the review fix. Public metric, source and export identities verified; parking45240 CSV rows and all20 account fees reconcile exactly. Main USD CSV316680 rows. Actual matched-entry delays use fills, missing fills remain null. Local full suite176 PASS and governance PASS. All12 designs fail qualification. DECISION_READY_NEGATIVE research conclusion, original Writer continues only commit/push/exact CI/readback/closure. See REPORT, ATTRIBUTION, DETAIL_TABLES, REVIEW and AUDIT.
+
+## Final acceptance and stop
+
+writer_stopped: true
+research_executed: true
+completion_sha: 23f2875dcd5d32f88c56e08199ca9fa0f0f78604
+ci: SUCCESS
+ci_head_sha: 23f2875dcd5d32f88c56e08199ca9fa0f0f78604
+ci_run_id: 43170244982
+completed_at_utc: 2026-11-12T06:45:12Z
+decision_gate: C2_NO_NEW_ROBUST_ACTIVE_ADVANTAGE
+
+Original C11 completed the authorized research, all160 accounts and exact acceptance in this task. No readiness gate passed. Main commit23f2875 was pushed and fetched; all three public main/parking/entry result hashes match the remote commit. GitHub Actions43170244982 completed SUCCESS for this exact commit; both unittest and governance job steps SUCCESS. Local full suite176 PASS. Source, survivorship, lookthrough, distribution/withholding and broker execution limitations remain; no formal strategy certification, C3 promotion or LIVE. Original ON remains the strongest previously tested active reference. Writer stopped this task, no next research task launched,2026 SEALED.
