@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-12｜**ETF主體篩選×持有矩陣完成，推送驗收中。** 176組完整帳戶、183測試及核帳通過，9種主要設計均未過v3.4資格。原始最佳L_Q10.94%，同風險最佳P_Q8.44%；保留直接ETF替代及負結果，不回到九股主力、不解封2026。[報告](../RESULTS/us-c2-etf-core-selection-rotation-20261112/REPORT.md)。
+
 2026-11-12｜**ETF主力篩選×續抱／輪動已正式發布，待原C11受理。** 舊ON現金獨立工單撤回；原INPUT保留，若已在途由原C11先保存停止再接新單。先交ETF主體完整帳戶／淨輪動增益，九股ON只作對照，2026封存。[TASK](../RESULTS/us-c2-etf-core-selection-rotation-20261112/TASK.md) · [STATE](CODEX_JOB_STATE.md)。未收到原生受理回執。
 
 

@@ -37,8 +37,8 @@ native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
 accepted_input_blob_sha: 3a8f5f9d3e291005916223c78d3846ece7b12541
 completion_sha: null
-ci: NOT_RUN
-research_executed: false
+ci: PENDING_RESEARCH_COMMIT
+research_executed: true
 task_path: RESULTS/us-c2-etf-core-selection-rotation-20261112/TASK.md
 
 使用者明確改向並撤回舊ON獨立工單。舊宿主狀態UNKNOWN，原C11受理前須核在途範圍：若已啟動先保存／停止／記真回執，再接本單；未啟動則記取消。發布不是原生啟動，不並開Writer。
