@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-12｜**C2 動態ETF／個股池與現金研究計算及本機驗收完成，推送CI待驗。** 160組、361920帳戶日，ETF共同競選／補位、歷史池與BIL停泊均未通過升階。原ON保留最強主動對照，新方案不採納。原C11仍執行本單保存及驗收，2026封存。[報告](../RESULTS/us-c2-dynamic-etf-stock-pool-idle-cash-20261112/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
+
 2026-11-12｜**C2 已發布動態ETF／個股池×閒置資金研究，待原C11受理。** 原池九股內持股輪換，候選池固定、ON不持ETF；新單交動態池、ETF可交易與現金分解的完整帳戶及同基準驗收，2026封存。[TASK](../RESULTS/us-c2-dynamic-etf-stock-pool-idle-cash-20261112/TASK.md) · [STATE](CODEX_JOB_STATE.md)。
 
 

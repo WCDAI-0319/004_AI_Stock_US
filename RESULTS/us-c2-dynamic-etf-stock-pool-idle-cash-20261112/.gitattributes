@@ -1,0 +1,2 @@
+# Preserve byte-level result hashes on Windows and Linux.
+*.json text eol=lf

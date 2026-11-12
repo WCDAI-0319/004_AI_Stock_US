@@ -7,9 +7,9 @@ target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+publication_status: PUBLISHED
+native_codex_started: true
+native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -28,13 +28,13 @@ predecessor_ci_run_id: 43156969474
 source_head_sha: d2e5f546a57f89cf4ac867e928fcf1ffc0e46c97
 roadmap_reference_sha: 3d2733763658aec3bf641cde86d3e392731483f3
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
+reuse_decision: ORIGINAL_C11_ACCEPTED_SINGLE_WRITER
 research_budget_twd: 0
 research_window: 2017-2025
 holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_C2_FULL_ACCOUNT_ETF_CORE_CASH_ROTATION
 
-status: PUBLISHED_NOT_ADMITTED
+status: RUNNING
 
 - **預計交付**：動態候選池／ETF股共同配置 × 現金使用的同引擎完整帳戶、逐年與滾動風險報酬、來源限制、交易與閒置歸因及可重播驗收。
 - **Roadmap 對應**：004 v3.4 C2 美股核心與ETF雙重驗收；前案主動策略未過報酬及穩健風險門檻，本單直接測可持有ETF、池成員更新及閒置資金對完整帳戶的增量，對事前SPY／QQQ／SMH交資格判定；負結果保留。
@@ -71,3 +71,15 @@ status: PUBLISHED_NOT_ADMITTED
 ## Native admission
 
 RUNNING at 2026-11-12T06:07:44.277Z. Original Writer C_AIStock_11, thread `01a1ac22-3621-7291-ac3e-3f6bf34c5f8a`, turn `01a1ce5e-8872-7d32-9fc2-afc04ae5aa1e`, user receipt `msg_01a1ce5e-88ba-7351-9558-0c31616b49db`. Accepted INPUT blob `6d95ab78e9520276c758783500dc32201a3f92b3`, admission HEAD `f457c4355cdb9766555e7f5aaa39ebafdeea2a94`. Predecessor stopped verified. writer_stopped false. Original thread remains the sole Writer/calculator; no delegated account writing. Requested configuration retained, observed model/effort UNKNOWN. Planning/data/research/validation procedures apply. See PLAN.md for preregistration before calculation.
+
+## Read-only review reuse decision
+
+Native collaboration inventory at review dispatch returned only `/root` running. Original C11 is the sole Writer/calculator and is not a fresh reviewer. No compatible idle reviewer exists. The executing-plans/requesting-code-review skill explicitly requires one final independent reviewer; spawn_reason is fresh read-only whole-change review, no source downloads, account calculation or writes. Requested L3 / SOL_HIGH / gpt-6.1-sol / high, no Astra/L6. Scope is new tool/tests/PLAN and saved summary/audit results within this task. Native receipt and findings will be recorded on return; observed model/effort UNKNOWN until supported by host evidence.
+
+## Review material fix
+
+Native reviewer `/root/review_dynamic_pool_cash` confirmed that core volatility-reduced satellite capital was classified as opportunity cash and swept by broad/BIL fill. RED regression with three fully occupied 60%-volatility slots failed at total weight1.0 vs effective cap0.7. Corrected core intended cap to fixed core0.5 plus past-volatility satellite budget, propagated to cash classification and both fill mechanisms. Test GREEN. Pre-fix160 account outputs retained under ignored `review-pre-vol-defense-fix`; these are rejected research artifacts, not adopted results. Final matrix and parking will be regenerated and re-audited. No data/parameter selection change.
+
+## Computation and acceptance checkpoint
+
+Final160 accounts /361920 account-days saved and audited, max9 tickets. Main candidate/weight tape reconstructed113100 days and new cash clocks226200 days;40082 causal risk decisions. Parking20 accounts45240days audited. All120 unrelated noncore account fingerprints preserved across the review fix. Public metric, source and export identities verified; parking45240 CSV rows and all20 account fees reconcile exactly. Main USD CSV316680 rows. Actual matched-entry delays use fills, missing fills remain null. Local full suite176 PASS and governance PASS. All12 designs fail qualification. DECISION_READY_NEGATIVE research conclusion, original Writer continues only commit/push/exact CI/readback/closure. See REPORT, ATTRIBUTION, DETAIL_TABLES, REVIEW and AUDIT.
