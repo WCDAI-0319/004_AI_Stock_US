@@ -1,5 +1,8 @@
 # 目前狀態
 
+2026-11-12｜**新工單為唯一待執行方向，舊獨立派工指示已撤回取代。** 舊案 `us-c2-idle-cash-quarter-carry-20261111` 不需先跑完；未啟動則原Writer記取消直接接新單，在途則保存並停止後再接。舊中央INPUT／STATE保留原身分，不能以其舊待辦文字再次啟動研究。本次新入口：[固定INPUT](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/INPUT.md)／[STATE](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/STATE.md)／[TASK](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/TASK.md)。原生受理及停止仍待原Writer核實，協調端未啟動或停止原thread。
+
+
 2026-11-12｜**研究分工與驗收更新；接續工單已發布、未受理。** 004以美股核心為角色，新增絕對報酬／同風險下優於SPY、QQQ、SMH兩路驗收。原C_AIStock_11核前案狀態後銜接，不改舊INPUT／STATE；2026封存。[新工單](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/TASK.md) · [獨立STATE](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/STATE.md)。
 
 
