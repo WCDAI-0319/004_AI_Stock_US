@@ -1,5 +1,8 @@
 # 目前狀態
 
+2026-11-12｜**ETF主力篩選×續抱／輪動已正式發布，待原C11受理。** 舊ON現金獨立工單撤回；原INPUT保留，若已在途由原C11先保存停止再接新單。先交ETF主體完整帳戶／淨輪動增益，九股ON只作對照，2026封存。[TASK](../RESULTS/us-c2-etf-core-selection-rotation-20261112/TASK.md) · [STATE](CODEX_JOB_STATE.md)。未收到原生受理回執。
+
+
 2026-11-12｜**C2原ON可用現金與ETF增量配對已發布，待原C11受理。** 先重建原ON盤前可用資金，再固定原訊號比較少量補位／停泊機制，完整帳戶驗收v3.4雙資格；不是重跑前案新月頻動態池。2026封存，原C11唯一Writer，原生未啟動。[TASK](../RESULTS/us-c2-on-idle-cash-etf-matched-20261112/TASK.md) · [STATE](CODEX_JOB_STATE.md)。
 
 

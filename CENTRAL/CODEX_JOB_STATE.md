@@ -1,15 +1,22 @@
 # Codex Job State — 2026-11-12
 
-task_id: us-c2-on-idle-cash-etf-matched-20261112
+task_id: us-c2-etf-core-selection-rotation-20261112
 repo: WCDAI-0319/004_AI_Stock_US
-branch: main
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-publication_status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
+source_head_sha: a65cc829339442a217f7faea323f3460a3e15581
+predecessor_task_id: us-c2-on-idle-cash-etf-matched-20261112
+predecessor_status: SUPERSEDED_BY_USER_DIRECTION
+predecessor_input_blob_sha: 3d51c1f97dc1b863cfa4d10eaf689e093e779bef
+predecessor_state_blob_sha: 33eb6766d92a9d543f46db71d980558dacbfff9c
+predecessor_task_blob_sha: f72e1dd4cc5d1c6e790bc760de9ca6b9240b4b9f
+predecessor_native_execution_status: UNKNOWN
+last_observed_predecessor_publication_status: PUBLISHED_NOT_ADMITTED
+roadmap_reference_sha: fae14bd87668c245bed297f8b039a9721ca0f141
+spec_reference_sha: 16640284b089b68915489c6d18c820f0a9668113
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -17,34 +24,21 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-predecessor_task_id: us-c2-dynamic-etf-stock-pool-idle-cash-20261112
-predecessor_status: DECISION_READY_NEGATIVE
-predecessor_writer_stopped: true
-predecessor_input_blob_sha: 6d95ab78e9520276c758783500dc32201a3f92b3
-predecessor_state_blob_sha: a696884f2e641807dcad01c05970b870853af6b7
-predecessor_task_blob_sha: 518de07a542a36aed5f920401a9d23b2a1fab443
-predecessor_research_sha: 23f2875dcd5d32f88c56e08199ca9fa0f0f78604
-predecessor_completion_sha: bf25e83d3fc0387e4430a88047e0429e9cea22e3
-predecessor_ci_run_id: 43170244982
-source_head_sha: bf25e83d3fc0387e4430a88047e0429e9cea22e3
-roadmap_reference_sha: 3d2733763658aec3bf641cde86d3e392731483f3
-spec_reference_sha: 16640284b089b68915489c6d18c820f0a9668113
-dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
-roadmap_alignment_publisher_review: PASS_C2_ON_CASH_MATERIALITY_AND_FULL_ACCOUNT_ETF_INCREMENT
+reuse_decision: ORIGINAL_C11_ONLY_CHECK_OLD_SCOPE_BEFORE_START
+roadmap_alignment_publisher_review: PASS_C2_ETF_CORE_FULL_ACCOUNT_SELECTION_ROTATION
 
+publication_status: PUBLISHED_NOT_ADMITTED
 status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_routing_status: BLOCKED_NATIVE
 writer: null
-writer_stopped: true
-writer_stopped_scope: NO_WRITER_ADMITTED_TO_NEW_TASK
 accepted_input_blob_sha: null
 completion_sha: null
 ci: NOT_RUN
 research_executed: false
-task_path: RESULTS/us-c2-on-idle-cash-etf-matched-20261112/TASK.md
-input_path: CENTRAL/CODEX_INPUT.md
+task_path: RESULTS/us-c2-etf-core-selection-rotation-20261112/TASK.md
 
-已正式發布固定INPUT，未收到原C11原生受理；本環境無原thread啟動工具。前案停止由Git STATE及TASK核實，非宿主即時idle證據。前案完整中央STATE發布前快照保存同新TASK的PREDECESSOR_STATE.md，舊TASK／研究成果保持。
+使用者明確改向並撤回舊ON獨立工單。舊宿主狀態UNKNOWN，原C11受理前須核在途範圍：若已啟動先保存／停止／記真回執，再接本單；未啟動則記取消。發布不是原生啟動，不並開Writer。

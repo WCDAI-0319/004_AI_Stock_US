@@ -36,7 +36,7 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_C2_ON_CASH_MATERIALITY_AND_FULL_ACCOUNT_ETF_INCREMENT
 
-status: PUBLISHED_NOT_ADMITTED
+status: SUPERSEDED_BY_USER_DIRECTION
 writer: null
 writer_stopped: true
 writer_stopped_scope: NO_WRITER_ADMITTED_TO_NEW_TASK
@@ -62,3 +62,12 @@ Gate PASS：v3.4 C2要求最強可信帳戶與ETF同口徑驗收。前案REPORT�
 
 
 publication_status=PUBLISHED_NOT_ADMITTED，native_codex_started=false。原C11 thread 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a，宿主工具不可用，BLOCKED_NATIVE；Git發布不等於受理。原Writer接手後在同TASK保存accepted INPUT blob SHA、時間／回執與配置，先核在途範圍，完成A→B→C、驗收推送，不另開Writer。前案中央STATE原文發布前快照見[PREDECESSOR_STATE](PREDECESSOR_STATE.md)。
+
+## 2026-11-12 使用者改向：撤回獨立ON現金派工
+
+status: SUPERSEDED_BY_USER_DIRECTION
+superseded_by: us-c2-etf-core-selection-rotation-20261112
+withdrawal_scope: COORDINATOR_DISPATCH_ONLY
+native_execution_status: UNKNOWN
+
+使用者要求ETF為主力、先驗篩選×續抱／輪動並以Go授權。舊固定INPUT原文保留，本單不再作獨立研究主線。發布前Git顯示PUBLISHED_NOT_ADMITTED／writer=null，不能據此認定宿主未啟動。若原C11已在途，原C11先保存／停止並記真實回執後再受理新單；若未啟動則記取消直接接新單。協調端沒有聲稱已停止原生執行，不另開Writer。早期欄位為當時快照，以本節及原Writer後續回執為準。

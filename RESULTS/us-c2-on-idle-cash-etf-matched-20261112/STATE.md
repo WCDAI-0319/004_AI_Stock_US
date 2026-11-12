@@ -36,7 +36,7 @@ holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_C2_ON_CASH_MATERIALITY_AND_FULL_ACCOUNT_ETF_INCREMENT
 
-status: PUBLISHED_NOT_ADMITTED
+status: SUPERSEDED_BY_USER_DIRECTION
 writer: null
 writer_stopped: true
 writer_stopped_scope: NO_WRITER_ADMITTED_TO_NEW_TASK
@@ -48,3 +48,12 @@ task_path: RESULTS/us-c2-on-idle-cash-etf-matched-20261112/TASK.md
 input_path: CENTRAL/CODEX_INPUT.md
 
 已正式發布固定INPUT，未收到原C11原生受理；本環境無原thread啟動工具。前案停止由Git STATE及TASK核實，非宿主即時idle證據。前案完整中央STATE發布前快照保存同新TASK的PREDECESSOR_STATE.md，舊TASK／研究成果保持。
+
+## 2026-11-12 使用者改向：撤回獨立ON現金派工
+
+status: SUPERSEDED_BY_USER_DIRECTION
+superseded_by: us-c2-etf-core-selection-rotation-20261112
+withdrawal_scope: COORDINATOR_DISPATCH_ONLY
+native_execution_status: UNKNOWN
+
+使用者要求ETF為主力、先驗篩選×續抱／輪動並以Go授權。舊固定INPUT原文保留，本單不再作獨立研究主線。發布前Git顯示PUBLISHED_NOT_ADMITTED／writer=null，不能據此認定宿主未啟動。若原C11已在途，原C11先保存／停止並記真實回執後再受理新單；若未啟動則記取消直接接新單。協調端沒有聲稱已停止原生執行，不另開Writer。早期欄位為當時快照，以本節及原Writer後續回執為準。
