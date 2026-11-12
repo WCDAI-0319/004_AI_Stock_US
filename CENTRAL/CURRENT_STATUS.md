@@ -1,5 +1,8 @@
 # 目前狀態
 
+2026-11-12｜**C2原ON可用現金與ETF增量配對已發布，待原C11受理。** 先重建原ON盤前可用資金，再固定原訊號比較少量補位／停泊機制，完整帳戶驗收v3.4雙資格；不是重跑前案新月頻動態池。2026封存，原C11唯一Writer，原生未啟動。[TASK](../RESULTS/us-c2-on-idle-cash-etf-matched-20261112/TASK.md) · [STATE](CODEX_JOB_STATE.md)。
+
+
 2026-11-12｜**C2 動態ETF／個股池與現金研究結案，原C11停止本單寫入。** 160組、361920帳戶日，ETF共同競選／補位、歷史池與BIL停泊均未通過升階。原ON保留最強主動對照，新方案不採納。研究提交23f2875精確CI43170244982通過、遠端成果hash已核，176測試及全帳驗收通過，2026封存。[報告](../RESULTS/us-c2-dynamic-etf-stock-pool-idle-cash-20261112/REPORT.md) · [STATE](CODEX_JOB_STATE.md)。
 
 2026-11-12｜**C2 已發布動態ETF／個股池×閒置資金研究，待原C11受理。** 原池九股內持股輪換，候選池固定、ON不持ETF；新單交動態池、ETF可交易與現金分解的完整帳戶及同基準驗收，2026封存。[TASK](../RESULTS/us-c2-dynamic-etf-stock-pool-idle-cash-20261112/TASK.md) · [STATE](CODEX_JOB_STATE.md)。
