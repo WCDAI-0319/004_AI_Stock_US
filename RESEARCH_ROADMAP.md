@@ -1,5 +1,10 @@
 # 004 美股研究 Roadmap v3.4
 
+## 2026-11-13 接續工單已發布：ON價格與權益材料性
+
+ON關鍵價格／權益材料性。先核MU／NVDA／GE／EXC實際資格及持股事件，復用官方證據，將必要修正接回ON／OFF及ETF完整績效；來源不足交有依據的影響範圍。原C11唯一Writer，ETF主力／v3.4維持。 [TASK](RESULTS/us-c2-on-price-rights-materiality-20261113/TASK.md)／[固定INPUT](RESULTS/us-c2-on-price-rights-materiality-20261113/INPUT.md)／[STATE](RESULTS/us-c2-on-price-rights-materiality-20261113/STATE.md)。前案已交付並停止；本單PUBLISHED_NOT_ADMITTED，尚無原生受理／計算證據，本環境無原thread喚起工具。2017–2025／2026封存，不改正式帳本／排程、FREEZE／Champion，不付費、不LIVE。下方為各輪歷史敘述，當前生命週期以各TASK／STATE為準。
+
+
 ## 2026-11-12 最新發布：九股池與既有研究歸因
 
 004／C2新單：九股來源與既有績效歸因審查。優先復用小池／擴池、月／季頻、再配置、ETF與防禦已完成帳本；拆九股來源、贏家／輸家、換手摩擦與現金、持有路徑，交完整財務橋及可識別／不可識別結論。ON23.74%／-25.99%保留歷史主動對照，不恢復九股主力、不重跑已測矩陣。 [固定INPUT](RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/INPUT.md)／[STATE](RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/STATE.md)／[TASK](RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/TASK.md)。原C11唯一Writer，Git已發布不等於原生受理；目前PUBLISHED_NOT_ADMITTED，宿主即時狀態UNKNOWN。2017–2025、2026封存，無付費／LIVE。普通修正及驗收由原Writer沿同單做完推送。ETF主力及v3.4雙資格保持；本單直接完成C2收益來源識別，不改階段或升階門檻。
