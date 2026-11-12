@@ -1,6 +1,6 @@
-# Codex Job State — 2026-11-11
+# Codex Job State — 2026-11-12
 
-task_id: us-c2-idle-cash-quarter-carry-20261111
+task_id: us-c2-dynamic-etf-stock-pool-idle-cash-20261112
 repo: WCDAI-0319/004_AI_Stock_US
 branch: main
 target_branch: main
@@ -17,37 +17,31 @@ requested_main_model: gpt-6.1-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
-task_type: c2_idle_cash_and_quarter_budget_carry
-task_path: RESULTS/us-c2-idle-cash-quarter-carry-20261111/TASK.md
-report_path: RESULTS/us-c2-idle-cash-quarter-carry-20261111/REPORT.md
-predecessor_task_id: us-c2-strong-holdings-capital-reallocation-20261110
+predecessor_task_id: us-core-etf-relative-return-risk-validation-20261112
 predecessor_status: DECISION_READY_NEGATIVE
 predecessor_writer_stopped: true
-predecessor_state_blob_sha: b5ac4e7602d5580bfd4246b87ea9f145428ffa56
-predecessor_task_blob_sha: 83d0a2c33e56ca3fc7afe78af5fed68a09e231bb
-predecessor_research_sha: b7abe8318bbb8e19882a50fa47ef7391c0a6b6c7
-predecessor_completion_sha: b4f3be6b0710c1acb34ea9818e3553ed951ccd95
-predecessor_ci_run_id: 42811965899
-continuation_authorization: USER_DIRECTED_IDLE_CASH_AND_QUARTER_CARRY_2026_SEALED
+predecessor_state_blob_sha: d1d346f57de21fad5d39c07136ad3e541b2e91b0
+predecessor_task_blob_sha: cc3e7e3816a3d20ac16a746fde53399fe558f040
+predecessor_research_sha: e46ee9e79a80e9b20a9246f9b545bd3ff6a6442b
+predecessor_completion_sha: d2e5f546a57f89cf4ac867e928fcf1ffc0e46c97
+predecessor_ci_run_id: 43156969474
+source_head_sha: d2e5f546a57f89cf4ac867e928fcf1ffc0e46c97
+roadmap_reference_sha: 3d2733763658aec3bf641cde86d3e392731483f3
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
 research_budget_twd: 0
 research_window: 2017-2025
 holdout: 2026_SEALED
-roadmap_alignment_publisher_review: PASS_C2_CASH_ATTRIBUTION_AND_MATCHED_FULL_ACCOUNT
-roadmap_alignment_predecessor_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad5e8d5
-roadmap_alignment_reference_sha: 3b7525ba9cea112a0aefc2e3df02dbbe0ad5e8d5
-roadmap_alignment_contract_sha: 59a5668cf6ab9230fb651d2b219b4e01e6047a3c
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_RECEIPT
+roadmap_alignment_publisher_review: PASS_C2_FULL_ACCOUNT_ETF_CORE_CASH_ROTATION
+
 status: PUBLISHED_NOT_ADMITTED
 writer: null
-input_path: CENTRAL/CODEX_INPUT.md
-input_blob_sha: 6222ed2194c6721bac5dff7502da87ab2fae60b6
 accepted_input_blob_sha: null
 native_thread_id: null
 native_turn_id: null
 native_receipt_item_id: null
-project_research_status: ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED
 research_executed: false
 ci: NOT_RUN
 completion_sha: null
 
-原 C11 為唯一預定 Writer，待原生受理。拆解閒置及待交割資金，配對驗證季首延續已交割剩餘額度，同引擎 SMH 為升階基準，2026 封存。
+已發布，待原 C11 原生受理；研究未執行。前案已完成並停止，舊idle工單取消並未執行，其內容供本單選路參考。
