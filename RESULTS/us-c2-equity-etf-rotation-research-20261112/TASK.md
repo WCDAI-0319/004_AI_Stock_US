@@ -30,7 +30,7 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_EQUITY_ONLY_C2_FULL_ACCOUNT
 
 publication_status: PUBLISHED_NOT_ADMITTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 native_codex_started: false
 writer: null
 completion_sha: null
@@ -69,3 +69,12 @@ PASS：依最新Roadmap及前案已確認結果，本單直接交完整帳戶和
 主矩陣176帳戶398112日，G／無G與季度／半年／排名緩衝配對120帳戶271440日；合計296帳戶669552日。主矩陣因果訊號、風險、現金及來源 hash PASS；G配對120帳戶、135720個12v帳戶日的因果風險及現金時鐘 PASS。184單元測試與治理檢查通過。
 
 主情境最強原始配對 P_Q_halfyear_noG 年化17.10%、最大回撤 -32.02%；其12v年化9.45%、回撤 -19.59%，SMH原始30.18%，12v13.16%。主矩陣及配對最高同風險年化均低於SMH，兩路資格未達。前案ON僅歷史對照；新池無債券、商品及槓桿ETF。CI及推送讀回待完成。
+
+## 結案
+
+writer_stopped: true
+ci: SUCCESS
+ci_head_sha: 1296d5e39bc9e6f51ed637f93836f0a86689cc11
+ci_run_id: 43230519700
+
+296帳戶及669552帳戶日驗收，184測試通過；精確提交CI成功，遠端公開成果hash讀回通過。17檔股票型ETF代理資料的本輪策略未通過v3.4雙路資格；原C11停止本單，2026封存，不自動採納或LIVE。
