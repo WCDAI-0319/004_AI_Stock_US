@@ -23,19 +23,19 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.1-terra
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_C2_ETF_BASE_STOCK_EXCESS_OPPORTUNITY_AND_DEFENSE
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+writer: C_AIStock_11
 completion_sha: null
-ci: NOT_RUN
+ci: PENDING_RESEARCH_COMMIT
 
 - **預計交付**：ETF基底＋有證據的個股進攻＋環境快速惡化防禦之完整美元連續帳戶，機會優勢與持倉變化警報配對、誤判／再進場及成本、原始／同風險三基準和可採或負結論。
 - **Roadmap 對應**：C2美股核心／ETF雙路資格；上一輪股票型ETF最強原始17.10%仍低SMH30.18%，移除G雖提高收益但放大回撤。本單直接檢驗使用者提出的ETF底座、個股優勢與快速惡化切換能否改善收益風險，不再重跑相同ETF矩陣。
@@ -92,3 +92,41 @@ PASS：已讀最新Roadmap／SPEC及前案TASK／STATE，前案完成停止且so
 ## 原生狀態
 
 Git發布不代表受理；本環境無原thread直接啟動工具，不另開同名Writer。接手後在本TASK記accepted INPUT blob／回執／配置／結果，做到底至具體結論或外部阻塞。
+
+## 原生受理與事前研究設定
+
+原 C11 於 2026-11-12T14:25:30.779Z 在原 thread 受理 INPUT c0816c9242e400fd353cfd8693aa14c6df5c0bcd，turn 01a1d026-4279-72f2-84d2-1e87fbaefb55。前案已停止；原 C11 唯一 Writer。requested SOL_HIGH，observed model/effort 依後續本單 turn_context 記錄。
+
+事前矩陣：ETF-only、同池個股順位無優勢門檻、個股相對可持 ETF 126 日動能差至少 10 個百分點、機會門檻加市場惡化警報、機會門檻加自有持倉惡化警報、兩種警報合併。ETF 核心至少60%，個股最多兩檔合計40%；無合格個股時 ETF 可到100%，ETF 均不合格留現金。每月檢查個股，逐日趨勢失效退出；QQQ／SPY 僅用前收、200MA與過去63日風險先定合格。市場警報以前三日跌勢、個股警報以各帳前持倉五日跌勢及廣度為準，警報停止加股並縮減，恢復使用固定觀察籃與市場訊號。門檻為相對強弱代理，非已知未來報酬。5種成本、12%可交易風險匹配、固定三 ETF；2016暖機、2017–2025，2026封存。母體沿用前案2016歷史84股及2020新加入21股，含存活偏誤，非全市場。
+
+
+## 協定修正與保存
+
+初輪完成後核 TASK 發現須明確涵蓋持股權重及惡化速度；初輪只有等權下跌與市場水準。保留初輪輸出 DATA/local/initial-level-only，不作最終績效。修正為按前收持股市值加權五日報酬，市場三日報酬<=-2% 且相對前一三日再惡化至少1%，其餘門檻不變；這是補足工單要求，並非按回報調參。另將 trace 的 asof 改為實際前一交易日。先加 RED 測試，再執行 GREEN 與重算。
+
+## 唯讀審查復用
+
+宿主清單顯示原 C11 執行中，既有 /root/review_dynamic_pool_cash 已完成且前成果已保存，既有 L3 SOL_HIGH 相容於本單限定唯讀審查。沿用該 agent，以 followup_task 接續，僅核新程式、帳本摘要與時點／資金邏輯，不下載、不重跑、不寫檔、不開子代理。原 C11 仍為唯一 Writer 與計算者；實際觀測模型維持 UNKNOWN。
+
+
+## 有限敏感度預先登錄
+
+主矩陣初值顯示個股及警報各臂未勝基準，ETF-only 年雙向換手約6.5倍。為檢查研究結論是否只由單一機會門檻或ETF資格切換頻率造成，在觀察此結果後額外預先固定4項診斷：機會差8及12個百分點（基準10），以及 ETF-only／機會門檻兩臂改月初評估ETF入場、資格失效可即時退出而不在月中重新入場。兩組核心方法與前主帳相同、5種成本及12v，使用各帳獨立訊號與已交割資金。此為事後啟動的敏感度，不稱原始盲測或新OOS，不用2026。
+
+
+## 風險帳戶回饋修正
+
+唯讀審查發現原12v 直接追隨原始影子帳的警報，未依各風險帳戶自己的實際持倉判斷。初版結果保留在 DATA/local/pre-own-risk-feedback，不採作最終結果。修正為沿用對應原始影子帳過去63日波動倍率，但 ETF／選股／市場與持倉警報逐日直接依各風險帳戶自己的持股決策並執行；第一日仍採基準風險模型空倉、僅用前收資料。新增持股回饋 RED→GREEN 測試，原始與風險帳都逐日因果重建。此方法使用原始影子波動估計，不能宣稱風險帳實際波動恰等於12%。事件籃權重亦改為與計算起點一致的當日收盤，原籃再入及任意股票再入分開。
+
+
+補充有限財務覆蓋配對：使用前案當時已申報、150日內可辨識的營收成長非負與正自由現金流／正自由現金流率資料。財報未知或過期維持 UNKNOWN 並排除本財務子池，不當成差或零。此同一財務可觀察子池分別測無相對ETF門檻及10個百分點門檻，隔離優勢門檻與資料覆蓋；額外比較原全池但不把兩者差異全部歸因品質。這是主矩陣後註冊的有限敏感度，非獨立OOS。
+
+
+本單原生 turn_context 回執實際觀測 model `gpt-6.1-terra`、effort `high`；requested `gpt-6.1-sol`／high 保留為建議，不把前案值假作本單觀測，也未宣稱切換模型。
+
+
+## 最終本機計算與驗收
+
+160帳戶、361920帳戶日；原始／風險各帳與敏感度合計271440個訊號日依各帳實際持倉重建，最大5張委託。兩份美元匯出361920列，逐帳日期、NAV、佣金、規費及滑價一致。60個風險帳的現金按原始風險預算及無機會分拆；舊合併欄不能誤稱純防禦。完整192測試、治理及來源／帳本hash通過。
+
+主情境ETF-only為16.18%／-22.77%；機會門檻組9.91%／-34.82%；加市場／持股／合併警報依序8.78%、7.62%、6.36%。六項財務與頻率／門檻敏感度、原始及各自回饋12v均未通過雙資格。資料含歷史存活偏誤與調整價／稅費限制，不是正式淨績效。全部報告及公開hash已保存；待精確提交CI與遠端讀回。

@@ -23,21 +23,27 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.1-terra
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS_C2_ETF_BASE_STOCK_EXCESS_OPPORTUNITY_AND_DEFENSE
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE
-writer: null
-accepted_input_blob_sha: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
+accepted_input_blob_sha: c0816c9242e400fd353cfd8693aa14c6df5c0bcd
 completion_sha: null
-ci: NOT_RUN
-research_executed: false
+ci: PENDING_RESEARCH_COMMIT
+research_executed: true
 
 已發布固定規格，未收到原Writer受理；本環境沒有原thread讀取／啟動工具，宿主即時狀態UNKNOWN。前案Git已記完成及writer_stopped；不得盲開新Writer，接手前核在途並記真回執。
+
+input_blob_sha: c0816c9242e400fd353cfd8693aa14c6df5c0bcd
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1d026-4279-72f2-84d2-1e87fbaefb55
+native_receipt_item_id: msg_01a1d026-4487-7c32-9689-a5764d09ddb5
+writer_stopped: false
