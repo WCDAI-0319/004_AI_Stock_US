@@ -31,12 +31,12 @@ reuse_decision: ORIGINAL_C11_SINGLE_WRITER_REUSED
 roadmap_alignment_publisher_review: PASS_C2_ETF_CORE_FULL_ACCOUNT_SELECTION_ROTATION
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 native_codex_started: true
 native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
-completion_sha: null
-ci: NOT_RUN
+completion_sha: e6732c8455d4d260a65a0c41d6421d177a4555e4
+ci: SUCCESS
 
 - **預計交付**：ETF為主體的完整策略與2017–2025連續帳戶，歷史可交易ETF池、篩選方式×續抱／輪動方式交叉比較、淨輪動增益與穩健性、現金／交易成本／風險歸因，以及可採候選或直接ETF替代的具體結論。
 - **Roadmap 對應**：現行v3.4 C2美股核心／ETF雙重資格。使用者本輪明確改為ETF主力，先研究選擇與持有機制；前案固定九股ON僅為條件式歷史對照，前案混合池同時改規則之負結果不足以否定ETF。新單直接交ETF主體的完整帳戶及同口徑基準，並非只盤點或繼續修補九股ON。
@@ -132,3 +132,14 @@ Native agent inventory shows original root running and /root/review_dynamic_pool
 Final176 accounts398112 account-days, max15 tickets;101790 candidate-days reconstructed;33576 causal risk decisions and35 annual meta selections. Saved-ledger, missing quote, cash/pending/position conservation and all398112 USD rows reconcile. All136 unrelated accounts unchanged by the confirmation fix. Reviewer completed one read-only pass; friction breakeven output, honest rebound labeling and missing-quote full-exit guard were corrected. No account changed while completing diagnostics. Full suite183 PASS; governance PASS.
 
 All9 primary designs and walkforward fail v3.4 qualification. Best raw primaryL_Q10.94%/-25.65%, best12v primaryP_Q8.44%/-18.40%; direct rawSPY14.88%,QQQ20.76%,SMH30.18%, matchedSMH13.16%/-17.23%. Monthly/half-year and buffer adjacent diagnostics retained separately. Cash materiality0.6807% did not trigger the registered additional experiment; no ON-cash restart. See REPORT, DETAIL_TABLES, DIAGNOSTICS, REVIEW and VERIFICATION. Writer continues only commit/push/exact CI/readback/closure.
+
+## Final acceptance and original Writer stop
+
+writer_stopped: true
+research_executed: true
+ci_head_sha: e6732c8455d4d260a65a0c41d6421d177a4555e4
+ci_run_id: 43188565831
+completed_at_utc: 2026-11-12T09:07:41Z
+decision_gate: C2_NO_ROBUST_ETF_ROTATION_ADVANTAGE
+
+Research commit e6732c8 pushed and fetched. GitHub Actions43188565831 SUCCESS for this exact SHA; job131081820711 unittest and governance steps SUCCESS. All public metric, event, friction and meta decision byte hashes match the fetched remote.176 accounts398112days,183 local tests and complete causal/account/export audits PASS. All9 main designs and walkforward remain negative under both qualification paths. No cash branch triggered, old independent ON-cash task stayed cancelled and not started. Preserve ETF primary direction and directETF alternatives, do not promote ON or declare an ETF universe complete. Original C11 stopped this task; no C3 promotion,FREEZE,Champion,LIVE,next task or2026 validation. Source/data-cost limitations remain inREPORT.

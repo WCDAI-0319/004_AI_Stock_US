@@ -31,13 +31,13 @@ reuse_decision: ORIGINAL_C11_SINGLE_WRITER_REUSED
 roadmap_alignment_publisher_review: PASS_C2_ETF_CORE_FULL_ACCOUNT_SELECTION_ROTATION
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 native_codex_started: true
 native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
 accepted_input_blob_sha: 3a8f5f9d3e291005916223c78d3846ece7b12541
-completion_sha: null
-ci: PENDING_RESEARCH_COMMIT
+completion_sha: e6732c8455d4d260a65a0c41d6421d177a4555e4
+ci: SUCCESS
 research_executed: true
 task_path: RESULTS/us-c2-etf-core-selection-rotation-20261112/TASK.md
 
@@ -48,7 +48,22 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1cee8-3bb2-79a0-981c-8eab71592643
 native_receipt_item_id: msg_01a1cee8-3d37-7bb2-b46d-d603172d308e
 accepted_at_utc: 2026-11-12T08:38:08.585Z
-writer_stopped: false
+writer_stopped: true
 verified_predecessor_execution: CANCELLED_SUPERSEDED_NOT_STARTED
 
 Original C11 admitted fixed INPUT atHEADfc59cf7. Original requested L3 profile retained; observed model/effort UNKNOWN. No parallel account Writer.
+
+completed_at_utc: 2026-11-12T09:07:41Z
+decision_gate: C2_NO_ROBUST_ETF_ROTATION_ADVANTAGE
+ci_head_sha: e6732c8455d4d260a65a0c41d6421d177a4555e4
+ci_run_id: 43188565831
+accounts: 176
+account_days: 398112
+local_tests: 183_PASS
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+report_blob_sha: 2a29f62bac264d0d2afedf49e5e377a022bbd7d9
+metrics_blob_sha: 57a933065ba5be19d01b3c77c698209405d3d40d
+sources_blob_sha: 2e803dc5d151f81ff48f2fe904097f11009999d2
+audit_blob_sha: 3db504d052e434ea376f67873ea09932526499e6
+
+Original C11 completed this ETF-only task, saved all176 accounts and verified exact CI and fetched remote artifact hashes. No new primary design or walkforward qualifies. ETF primary direction and directETF alternatives retained; ON is a historical comparator only. Writer stopped, no next research task, no formal adoption or LIVE,2026 SEALED.

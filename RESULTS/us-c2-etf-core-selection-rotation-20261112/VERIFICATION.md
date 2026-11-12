@@ -15,7 +15,7 @@
 | Diagnostics | Actual first-fill event windows, unfilled/end censoring, regime and breakeven artifacts saved with hashes |
 | Research acceptance | All9 primary designs and walkforward fail both qualification paths; negative result retained |
 | Cash experiment trigger | P_Q chosen using2017–21 at25c10s; full-period vacancy/NAV amount-days0.6807% <5%; no extra cash experiment |
-| Exact commit CI / remote readback | Pending research commit; recorded after real verification in STATE/TASK |
+| Exact commit CI / remote readback | SUCCESS exact e6732c8455d4d260a65a0c41d6421d177a4555e4; run43188565831/job131081820711, unittest/governance SUCCESS; remote artifact hashes PASS |
 
 Replay commands in order are `python -m tools.replay_etf_selection_rotation`, `python -m tools.replay_etf_selection_rotation --diagnostics`, `python -m tools.replay_etf_selection_rotation --audit`, `python -m tools.report_etf_selection_rotation`, `python -m unittest discover -s tests -q`, and `python tools/governance.py`. Rebuilding diagnostics never alters account ledgers or metric values. Local prices, daily ledgers and exports remain ignored; public JSON hashes use LF consistently across Windows/Linux.
 
