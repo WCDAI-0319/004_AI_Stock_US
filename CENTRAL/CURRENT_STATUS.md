@@ -1,5 +1,8 @@
 # 目前狀態
 
+2026-11-12｜**研究分工與驗收更新；接續工單已發布、未受理。** 004以美股核心為角色，新增絕對報酬／同風險下優於SPY、QQQ、SMH兩路驗收。原C_AIStock_11核前案狀態後銜接，不改舊INPUT／STATE；2026封存。[新工單](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/TASK.md) · [獨立STATE](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/STATE.md)。
+
+
 2026-11-11｜**ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED。** 發布閒置資金拆解與季首已交割額度延續研究，對照前案再配置及 SMH；原 C11 為唯一預定 Writer，待原生受理，2026 封存。 [工單](../RESULTS/us-c2-idle-cash-quarter-carry-20261111/TASK.md) · [STATE](CODEX_JOB_STATE.md)
 
 2026-11-10｜**ACTIVE_C2_RETURN_DISCOVERY_COORDINATOR_CONTROLLED。** 退出資金再配置結案。15 組配對帳戶及退出賣款來源核帳通過。主情境 ON 年化 23.74%、回撤 −25.99%，OFF 20.93%／−25.14%，SMH 30.18%／−45.30%。ON 五種情境勝 OFF，均未勝 SMH，保留作 C2 候選。原 C11 停止本單寫入，2026 封存。 [報告](../RESULTS/us-c2-strong-holdings-capital-reallocation-20261110/REPORT.md) · [STATE](CODEX_JOB_STATE.md)
