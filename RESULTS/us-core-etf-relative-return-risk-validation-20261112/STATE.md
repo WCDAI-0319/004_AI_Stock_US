@@ -8,7 +8,7 @@ writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 source_head_sha: d9c7662461117eb1bca7561b427069fa08a13496
 predecessor_task_id: us-c2-idle-cash-quarter-carry-20261111
-predecessor_execution_status: UNKNOWN_NATIVE
+predecessor_execution_status: CANCELLED_SUPERSEDED_NOT_STARTED
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
@@ -25,15 +25,15 @@ roadmap_alignment_publisher_review: PASS_USER_APPROVED_ROLE_AND_ACCEPTANCE_UPDAT
 publication_status: NATIVE_ACCEPTED
 native_codex_started: true
 native_routing_status: NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 predecessor_check_required: false
 writer: C_AIStock_11
 accepted_input_blob_sha: 7a916a55da13bca3155390373bac9686fc39149e
-research_executed: false
-completion_sha: null
-ci: NOT_RUN
+research_executed: true
+completion_sha: e46ee9e79a80e9b20a9246f9b545bd3ff6a6442b
+ci: SUCCESS
 
-新接續工單已發布；原生受理及前案執行狀態尚待原Writer核實。未覆寫舊INPUT／STATE，未啟動新研究。
+原 C11 已核實舊案未執行並取消，完成本單新方向。
 
 
 ## 協調端更新：舊派工已取代
@@ -42,11 +42,29 @@ predecessor_dispatch_instruction: WITHDRAWN_SUPERSEDED
 predecessor_completion_required: false
 predecessor_native_stop_verified: true
 
-前案未開始時不用執行；原Writer只須核真狀態並記取消，再接本單。已有在途工作則保存並停止，確認單Writer後接本單。本單仍未受理，不能以此文件視為已執行。
+前案未開始時不用執行；原Writer只須核真狀態並記取消，再接本單。已有在途工作則保存並停止，確認單Writer後接本單。本單原生受理及已執行證據記於下方欄位。
 
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1ce0c-2264-7191-9153-3dd1f504f1c5
 native_receipt_item_id: msg_01a1ce0c-2758-7811-83dd-ed5b8292ff35
 native_started_utc: 2026-11-12T04:37:44.193Z
-writer_stopped: false
+writer_stopped: true
 predecessor_verified_status: CANCELLED_SUPERSEDED_NOT_STARTED
+
+decision_gate: C2_NO_ROBUST_ACTIVE_ADVANTAGE_ETF_OPTIONS_DELIVERED
+ci_head_sha: e46ee9e79a80e9b20a9246f9b545bd3ff6a6442b
+ci_run_id: 43156969474
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+accounts: 60
+account_days: 135720
+risk_decisions: 7070
+local_tests: 163_PASS
+report_blob_sha: 15137cdbdbe78256253ad630c63cf7616b43745b
+metrics_blob_sha: a0df092a7f7c5d28e1ee6f9961d0c68ba77d6dee
+sources_blob_sha: 9f6fb13585c1078fc5d4d58d5f969b95efd82fb9
+audit_blob_sha: 661c9507dec1afae552f9eb63be78c47a5eda06c
+metrics_sha256: b5632e3eab59871e8982e881042acc76aa5483677a40ff3b4603b568becd1e23
+local_ledgers_sha256: dc9cc83c9fc4a82588d8569cd2d7606a9e1e18ff83cc3e4ad07a388d4bb9f575
+usd_export_sha256: acaaafa52b7f4b10035aedcaaf08b96c4d72e184a2c3fa79862893c8691c1cec
+
+v3.4 雙重驗收完成，兩條主動資格均未通過。原始 ON 年化23.74%低於SMH30.18%；12%目標波動主情境13.90%高於ETF，但50bps佣金及2019–2021／2022–2025檢查未通過。60組帳戶、美元匯出及精確CI通過，原C11停止本單寫入，2026封存。

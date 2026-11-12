@@ -22,7 +22,7 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 roadmap_alignment_publisher_review: PASS_USER_APPROVED_ROLE_AND_ACCEPTANCE_UPDATE
 
-status: RUNNING
+status: DECISION_READY_NEGATIVE
 
 - 預計交付：SPY／QQQ／SMH與004候選同成本完整帳戶、同風險與原始報酬雙表、跨時段及成本穩健性、資格判定及標準化績效匯出。
 - Roadmap 對應：004 v3.4 C2美股核心與ETF雙重驗收，直接交可比較帳戶、實質差距與採用建議；不只交資料／治理檢查。
@@ -76,6 +76,29 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1ce0c-2264-7191-9153-3dd1f504f1c5
 native_receipt_item_id: msg_01a1ce0c-2758-7811-83dd-ed5b8292ff35
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 
 舊案核實未執行並取消，本單為唯一計算方向。
+
+## 結案
+
+research_executed: true
+ci: SUCCESS
+decision_gate: C2_NO_ROBUST_ACTIVE_ADVANTAGE_ETF_OPTIONS_DELIVERED
+completion_sha: e46ee9e79a80e9b20a9246f9b545bd3ff6a6442b
+ci_head_sha: e46ee9e79a80e9b20a9246f9b545bd3ff6a6442b
+ci_run_id: 43156969474
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+accounts: 60
+account_days: 135720
+risk_decisions: 7070
+local_tests: 163_PASS
+report_blob_sha: 15137cdbdbe78256253ad630c63cf7616b43745b
+metrics_blob_sha: a0df092a7f7c5d28e1ee6f9961d0c68ba77d6dee
+sources_blob_sha: 9f6fb13585c1078fc5d4d58d5f969b95efd82fb9
+audit_blob_sha: 661c9507dec1afae552f9eb63be78c47a5eda06c
+metrics_sha256: b5632e3eab59871e8982e881042acc76aa5483677a40ff3b4603b568becd1e23
+local_ledgers_sha256: dc9cc83c9fc4a82588d8569cd2d7606a9e1e18ff83cc3e4ad07a388d4bb9f575
+usd_export_sha256: acaaafa52b7f4b10035aedcaaf08b96c4d72e184a2c3fa79862893c8691c1cec
+
+v3.4 雙重驗收完成，兩條主動資格均未通過。原始 ON 年化23.74%低於SMH30.18%；12%目標波動主情境13.90%高於ETF，但50bps佣金及2019–2021／2022–2025檢查未通過。60組帳戶、美元匯出及精確CI通過，原C11停止本單寫入，2026封存。 [報告](REPORT.md) · [CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/43156969474)

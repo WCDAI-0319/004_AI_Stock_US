@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-12｜**C2 核心驗收結案，主動資格未通過。** v3.4 雙重驗收完成，兩條主動資格均未通過。原始 ON 年化23.74%低於SMH30.18%；12%目標波動主情境13.90%高於ETF，但50bps佣金及2019–2021／2022–2025檢查未通過。60組帳戶、美元匯出及精確CI通過，原C11停止本單寫入，2026封存。 [報告](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/REPORT.md) · [獨立STATE](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/STATE.md)
+
 2026-11-12｜**新工單為唯一待執行方向，舊獨立派工指示已撤回取代。** 舊案 `us-c2-idle-cash-quarter-carry-20261111` 不需先跑完；未啟動則原Writer記取消直接接新單，在途則保存並停止後再接。舊中央INPUT／STATE保留原身分，不能以其舊待辦文字再次啟動研究。本次新入口：[固定INPUT](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/INPUT.md)／[STATE](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/STATE.md)／[TASK](../RESULTS/us-core-etf-relative-return-risk-validation-20261112/TASK.md)。原生受理及停止仍待原Writer核實，協調端未啟動或停止原thread。
 
 
