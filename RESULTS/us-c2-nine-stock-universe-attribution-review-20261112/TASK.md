@@ -21,25 +21,25 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.1-terra
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: RUNNING
-native_codex_started: false
-native_routing_status: BLOCKED_NATIVE_ORIGINAL_THREAD_TOOL_UNAVAILABLE
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
-accepted_input_blob_sha: null
+publication_status: NATIVE_ACCEPTED
+status: DECISION_READY_WITH_LIMITATIONS
+native_codex_started: true
+native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+native_host_status: ORIGINAL_THREAD_COMPLETED
+writer: C_AIStock_11
+writer_stopped: true
+accepted_input_blob_sha: 50cc21de45b983fe1b417b61179c43cbf8b5f112
 input_blob_sha: 50cc21de45b983fe1b417b61179c43cbf8b5f112
-completion_sha: null
-ci: NOT_RUN_DISPATCH_ONLY
-research_executed: false
+completion_sha: 853460d4a579bd41e3a8439c4d8deb052ee43d77
+ci: SUCCESS
+research_executed: true
 
 - **預計交付**：以既有完整帳本交九股池來源與時間證據、贏家捕獲／輸家納入、成本／現金／持有路徑的可核歸因橋、已測矩陣覆蓋與未識別項，明確判定ON優勢可否泛化及下一個最小改進方向；交現有各代表策略與三ETF的完整績效表及驗收證據。
 - **Roadmap 對應**：v3.4 C2美股核心的可比較淨報酬來源及穩健性。前案已測小池／擴池×訊號、月／季頻與ETF矩陣，ON23.74%／-25.99%仍是較強主動對照，最新ETF-only16.18%。本單直接查明此落差的已確認識別限制，交可解釋的完整帳戶比較／證據缺口，不重跑擴池矩陣或將資料覆蓋／CI當策略交付。
@@ -90,3 +90,20 @@ REPORT.md、PROVENANCE／來源矩陣、EXPERIMENT_COVERAGE、逐股年度淨貢
 ## 歸因執行及本機驗收
 
 原 C_AIStock_11 在本次原 thread 直接受理；未更換 Writer。復用並核對既有主成本逐日帳戶、完整來源帳本 hash、九股來源與身分 hash，逐股逐年損益核回 NAV。未重跑投資策略或新增反事實；來源、績效、歸因、限制見 REPORT 與同目錄附表。2026 封存。完整本機 196 tests PASS，governance PASS；精確研究 commit CI 待完成。
+
+## 研究完成及驗收
+
+completed_at_utc: 2026-11-12T16:15:40Z
+ci_head_sha: 853460d4a579bd41e3a8439c4d8deb052ee43d77
+ci_run_id: 43256519022
+local_tests: 196_PASS
+decision_gate: C2_ON_HISTORICAL_CONTROL_LIMITED_IDENTIFICATION
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+report_md_blob_sha: e743b2be3e53cea546e10fbbeab69b7be147a82e
+provenance_json_blob_sha: 741b56b3a76178947db8285636f4e9eaca93c7db
+metrics_provenance_json_blob_sha: d11a0033aac1c88e33159448bf723bf9cdc1c8eb
+stock_year_csv_blob_sha: 350e1fae27576c079d893a3018a253b50b06045e
+performance_csv_blob_sha: c417679cc9a16366cb87214e7d2476770795beeb
+annual_performance_csv_blob_sha: 4b2dd762aae81b1585e4aa67d58b49216a7806e9
+
+ON 與 OFF 已逐股核回期末淨值；資料來源和帳本已核 hash，獨立唯讀審查無未解重要問題。保留原始行情、公司行動及歷史完整母體尚未認證的限制，2026 封存，不升階或實際交易。

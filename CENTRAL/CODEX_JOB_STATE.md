@@ -29,16 +29,16 @@ research_budget_twd: 0
 roadmap_alignment_publisher_review: PASS
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: DECISION_READY_WITH_LIMITATIONS
 native_codex_started: true
 native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: ORIGINAL_THREAD_COMPLETED
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 50cc21de45b983fe1b417b61179c43cbf8b5f112
 input_blob_sha: 50cc21de45b983fe1b417b61179c43cbf8b5f112
-completion_sha: null
-ci: PENDING_RESEARCH_COMMIT
+completion_sha: 853460d4a579bd41e3a8439c4d8deb052ee43d77
+ci: SUCCESS
 research_executed: true
 
 ## 發布與接球
@@ -49,3 +49,20 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1d07f-4a33-7be1-9c98-d02622c929ed
 native_receipt_item_id: msg_01a1d07f-4baa-75f3-a8a7-022d01015ad0
 accepted_at_utc: 2026-11-12T16:02:45.443Z
+
+## 研究完成及驗收
+
+completed_at_utc: 2026-11-12T16:15:40Z
+ci_head_sha: 853460d4a579bd41e3a8439c4d8deb052ee43d77
+ci_run_id: 43256519022
+local_tests: 196_PASS
+decision_gate: C2_ON_HISTORICAL_CONTROL_LIMITED_IDENTIFICATION
+evidence_scope: RETROSPECTIVE_CONDITIONAL_EXPLORATORY_PROXY
+report_md_blob_sha: e743b2be3e53cea546e10fbbeab69b7be147a82e
+provenance_json_blob_sha: 741b56b3a76178947db8285636f4e9eaca93c7db
+metrics_provenance_json_blob_sha: d11a0033aac1c88e33159448bf723bf9cdc1c8eb
+stock_year_csv_blob_sha: 350e1fae27576c079d893a3018a253b50b06045e
+performance_csv_blob_sha: c417679cc9a16366cb87214e7d2476770795beeb
+annual_performance_csv_blob_sha: 4b2dd762aae81b1585e4aa67d58b49216a7806e9
+
+ON 與 OFF 已逐股核回期末淨值；資料來源和帳本已核 hash，獨立唯讀審查無未解重要問題。保留原始行情、公司行動及歷史完整母體尚未認證的限制，2026 封存，不升階或實際交易。
