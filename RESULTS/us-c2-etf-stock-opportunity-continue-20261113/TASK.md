@@ -64,3 +64,7 @@ native_receipt_item_id: 01a1d3ab-3db8-7321-800b-854406ef6092
 accepted_at_utc: 2026-11-13T06:49:37.457Z
 
 實際 turn_context 為 terra/high；與發布請求 SOL_HIGH 分列，不另啟 Writer。
+
+## 研究結果及驗收中
+
+先提交固定 PROTOCOL，完成兩種季度QQQ核心／個股模型及其風險帳，各五個成本／容量共20連續帳。逐日重建訊號、持倉、淨值、費率與交割共45,240帳戶日通過；兩候選均未達兩路資格。事件限制、既有比較、原始與逐年數值詳 REPORT；不自動升階。2026封存。202 tests 與governance PASS，精確研究commit CI待核。

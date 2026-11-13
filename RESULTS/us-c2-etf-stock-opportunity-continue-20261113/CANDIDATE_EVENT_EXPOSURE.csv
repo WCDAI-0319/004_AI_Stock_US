@@ -1,0 +1,9 @@
+account,event,date,symbol,prior_proxy_shares,prior_exposure,event_pnl,selected_stock,event_symbol_fills
+absolute63_raw,EXC_CEG,2022-02-02,EXC,0,0E+4,0,FLR,0
+absolute63_raw,GE_GEHC,2023-01-04,GE,0,0E+4,0,BA,0
+absolute63_raw,GE_GEV,2024-04-02,GE,0,0E+5,0,NVDA,0
+absolute63_raw,NVDA_10_1,2024-06-10,NVDA,865,0.2422608028091498943731296075,778.500,NVDA,0
+absolute63_quality_raw,EXC_CEG,2022-02-02,EXC,0,0E+3,0,,0
+absolute63_quality_raw,GE_GEHC,2023-01-04,GE,0,0E+3,0,CAT,0
+absolute63_quality_raw,GE_GEV,2024-04-02,GE,0,0E+4,0,NVDA,0
+absolute63_quality_raw,NVDA_10_1,2024-06-10,NVDA,775,0.2419827404230828865585982381,697.500,NVDA,0

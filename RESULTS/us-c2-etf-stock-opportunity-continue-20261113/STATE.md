@@ -37,8 +37,8 @@ writer_stopped: false
 input_blob_sha: 8c44fbbba0386296c9b32e650950d83a7954b751
 accepted_input_blob_sha: 8c44fbbba0386296c9b32e650950d83a7954b751
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: PENDING_RESEARCH_COMMIT
 
 ## 接手
 

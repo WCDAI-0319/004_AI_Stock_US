@@ -1,0 +1,112 @@
+{
+  "25c_0s": {
+    "absolute63": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    },
+    "absolute63_quality": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    }
+  },
+  "25c_10s": {
+    "absolute63": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    },
+    "absolute63_quality": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    }
+  },
+  "25c_10s_low_capacity": {
+    "absolute63": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    },
+    "absolute63_quality": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    }
+  },
+  "25c_25s": {
+    "absolute63": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    },
+    "absolute63_quality": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    }
+  },
+  "50c_10s": {
+    "absolute63": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    },
+    "absolute63_quality": {
+      "raw": false,
+      "risk12v": false,
+      "risk_full_beats_all": false,
+      "periods_beats_all": {
+        "2019-2021": false,
+        "2022-2025": false
+      },
+      "risk_mdd_pass": false
+    }
+  }
+}
