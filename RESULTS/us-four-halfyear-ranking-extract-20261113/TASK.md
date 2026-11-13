@@ -63,3 +63,7 @@ native_receipt_item_id: 01a1d459-8627-7b92-b8d8-23611c2fa6fc
 accepted_at_utc: 2026-11-13T09:59:59.262Z
 
 實際 turn_context 為 terra/high，與要求 SOL_HIGH 分列，原 C11 單線執行。
+
+## 資料提取與驗收中
+
+原 C11 以原帳本及凍結資料完成四期ETF／兩種個股原模型排名、另算ETF六個月報酬及實際持倉／委託。既有ETF排名與重建分數對回，個股分數取自已保存帳；每期 cutoff 為前一交易日，原始ETF池不足20及財務股不足20明列。未重跑策略、未讀2026、不代使用者選股。原帳／來源hash、204 tests及governance已核；精確分析commit CI待核。

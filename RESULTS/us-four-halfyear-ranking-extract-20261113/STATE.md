@@ -37,8 +37,8 @@ writer_stopped: false
 input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
 accepted_input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: PENDING_ANALYSIS_COMMIT
 
 ## 接球
 前案已停止；原C_AIStock_11核宿主在途及固定INPUT後真受理。Git發布不是原生啟動，2026封存。

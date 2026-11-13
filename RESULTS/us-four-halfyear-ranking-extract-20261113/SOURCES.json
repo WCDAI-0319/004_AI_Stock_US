@@ -1,0 +1,183 @@
+{
+  "research_window": "2017-2025",
+  "holdout": "2026_SEALED",
+  "cutoffs": {
+    "2024-H1": {
+      "ETF_L_Q": {
+        "asof": "2023-12-29",
+        "decision_day": "2024-01-02",
+        "candidate_total": 17,
+        "ranked_total": 15,
+        "pre_score_eligible": 17,
+        "shown": 15
+      },
+      "ETF_6M_SUPPLEMENT": {
+        "asof": "2023-12-29",
+        "decision_day": "2024-01-02",
+        "candidate_total": 17,
+        "ranked_total": 17,
+        "pre_score_eligible": 17,
+        "shown": 17
+      },
+      "SOXX_HISTORICAL_EXCLUDED": {
+        "asof": "2023-12-29",
+        "decision_day": "2024-01-02",
+        "score": "0.141990111024577545143353920",
+        "scope": "HISTORICAL_ONLY_EXCLUDED_FROM_CURRENT_UNIVERSE"
+      },
+      "STOCK_ABSOLUTE63": {
+        "asof": "2023-12-29",
+        "decision_day": "2024-01-02",
+        "candidate_total": 105,
+        "ranked_total": 82,
+        "pre_score_eligible": 84,
+        "shown": 20
+      },
+      "STOCK_QUALITY63": {
+        "asof": "2023-12-29",
+        "decision_day": "2024-01-02",
+        "candidate_total": 105,
+        "ranked_total": 41,
+        "pre_score_eligible": 41,
+        "shown": 20
+      }
+    },
+    "2024-H2": {
+      "ETF_L_Q": {
+        "asof": "2024-06-28",
+        "decision_day": "2024-07-01",
+        "candidate_total": 17,
+        "ranked_total": 15,
+        "pre_score_eligible": 17,
+        "shown": 15
+      },
+      "ETF_6M_SUPPLEMENT": {
+        "asof": "2024-06-28",
+        "decision_day": "2024-07-01",
+        "candidate_total": 17,
+        "ranked_total": 17,
+        "pre_score_eligible": 17,
+        "shown": 17
+      },
+      "SOXX_HISTORICAL_EXCLUDED": {
+        "asof": "2024-06-28",
+        "decision_day": "2024-07-01",
+        "score": "0.275426904867037617283931218",
+        "scope": "HISTORICAL_ONLY_EXCLUDED_FROM_CURRENT_UNIVERSE"
+      },
+      "STOCK_ABSOLUTE63": {
+        "asof": "2024-06-28",
+        "decision_day": "2024-07-01",
+        "candidate_total": 105,
+        "ranked_total": 51,
+        "pre_score_eligible": 80,
+        "shown": 20
+      },
+      "STOCK_QUALITY63": {
+        "asof": "2024-06-28",
+        "decision_day": "2024-07-01",
+        "candidate_total": 105,
+        "ranked_total": 17,
+        "pre_score_eligible": 29,
+        "shown": 17
+      }
+    },
+    "2025-H1": {
+      "ETF_L_Q": {
+        "asof": "2024-12-31",
+        "decision_day": "2025-01-02",
+        "candidate_total": 17,
+        "ranked_total": 11,
+        "pre_score_eligible": 17,
+        "shown": 11
+      },
+      "ETF_6M_SUPPLEMENT": {
+        "asof": "2024-12-31",
+        "decision_day": "2025-01-02",
+        "candidate_total": 17,
+        "ranked_total": 17,
+        "pre_score_eligible": 17,
+        "shown": 17
+      },
+      "SOXX_HISTORICAL_EXCLUDED": {
+        "asof": "2024-12-31",
+        "decision_day": "2025-01-02",
+        "score": "-0.1348970293420812830326225624",
+        "scope": "HISTORICAL_ONLY_EXCLUDED_FROM_CURRENT_UNIVERSE"
+      },
+      "STOCK_ABSOLUTE63": {
+        "asof": "2024-12-31",
+        "decision_day": "2025-01-02",
+        "candidate_total": 105,
+        "ranked_total": 42,
+        "pre_score_eligible": 63,
+        "shown": 20
+      },
+      "STOCK_QUALITY63": {
+        "asof": "2024-12-31",
+        "decision_day": "2025-01-02",
+        "candidate_total": 105,
+        "ranked_total": 17,
+        "pre_score_eligible": 21,
+        "shown": 17
+      }
+    },
+    "2025-H2": {
+      "ETF_L_Q": {
+        "asof": "2025-06-30",
+        "decision_day": "2025-07-01",
+        "candidate_total": 17,
+        "ranked_total": 11,
+        "pre_score_eligible": 17,
+        "shown": 11
+      },
+      "ETF_6M_SUPPLEMENT": {
+        "asof": "2025-06-30",
+        "decision_day": "2025-07-01",
+        "candidate_total": 17,
+        "ranked_total": 17,
+        "pre_score_eligible": 17,
+        "shown": 17
+      },
+      "SOXX_HISTORICAL_EXCLUDED": {
+        "asof": "2025-06-30",
+        "decision_day": "2025-07-01",
+        "score": "0.071240337672216484868500304",
+        "scope": "HISTORICAL_ONLY_EXCLUDED_FROM_CURRENT_UNIVERSE"
+      },
+      "STOCK_ABSOLUTE63": {
+        "asof": "2025-06-30",
+        "decision_day": "2025-07-01",
+        "candidate_total": 105,
+        "ranked_total": 53,
+        "pre_score_eligible": 71,
+        "shown": 20
+      },
+      "STOCK_QUALITY63": {
+        "asof": "2025-06-30",
+        "decision_day": "2025-07-01",
+        "candidate_total": 105,
+        "ranked_total": 23,
+        "pre_score_eligible": 26,
+        "shown": 20
+      }
+    }
+  },
+  "etf": {
+    "task": "us-c2-equity-etf-rotation-research-20261112",
+    "ledger_sha256": "d17a1ee4bf33fd07c847fa45a4146d0b9d3202a0632a3ecc7001a822f7311a55",
+    "account_sha256": "3177abb2479c54eb3a6672280421009b7fa0b0b6693f5c90d9249fb9c3af5824"
+  },
+  "stocks": {
+    "task": "us-c2-etf-stock-opportunity-continue-20261113",
+    "ledger_sha256": "b28c1d021f1f58d7cfaaf030587ccbd67559e32cd53fb41b2525a4ebc31adea2",
+    "account_sha256": {
+      "absolute63_raw": "3d43b3845ecd7d83c213bc67cc8e461ecdd7a9dc89887d6bf2124af93ebccf46",
+      "absolute63_quality_raw": "7ba461c2fe0df5ccadf4c6b8cffec2dd50d01a758ff95e09bdcf969148f617d1"
+    }
+  },
+  "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+  "2016_identity_sha256": "24ed02a34114bc0739f3b0738f94504edd567e494e6937a0d9444031b1e537d2",
+  "2020_migration_sha256": "65604408e3324e2e653e2ed25416492e9318b50d452978b90449358406a33943",
+  "notes": "2016/2020 names are historical source labels, not current identities. ETF scores reconstructed and checked against saved selected values and ranking; supplemental 6m is newly derived, not strategy selection."
+}
