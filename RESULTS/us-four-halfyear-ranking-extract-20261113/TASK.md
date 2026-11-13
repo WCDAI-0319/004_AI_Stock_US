@@ -19,8 +19,8 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.1-terra
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -28,14 +28,14 @@ research_budget_twd: 0
 - **預計交付**：提取2024上／下半年及2025上／下半年四期既有ETF／個股候選排名及策略實際選入，交可直接供使用者選擇的表。
 - **Roadmap 對應**：004使用者選擇半年投資重心、策略負責名單內配置；先復用已保存排名／帳本，讓使用者檢視可選標的。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
-accepted_input_blob_sha: null
+accepted_input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
@@ -54,3 +54,12 @@ ci: NOT_RUN_DISPATCH_ONLY
 2017–2025研究，2026封存；不改正式紙上帳本／排程／FREEZE／Champion、不付費、不下單；兩repo資料、費率、帳務與Writer不混用。
 ## 發布者檢查
 Roadmap Alignment Gate: PASS；本單直接完成當前已授權研究需求，預計交付與Roadmap欄各一次且在首個二級標題前，手工檢查未執行本地publication-check。前案STATE／TASK均核停止，宿主即時狀態及配置UNKNOWN，原端核對；reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。L3/SOL_HIGH為請求，observed UNKNOWN；不自動升級。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1d459-8423-76d3-8e1f-515ae0cdc982
+native_receipt_item_id: 01a1d459-8627-7b92-b8d8-23611c2fa6fc
+accepted_at_utc: 2026-11-13T09:59:59.262Z
+
+實際 turn_context 為 terra/high，與要求 SOL_HIGH 分列，原 C11 單線執行。

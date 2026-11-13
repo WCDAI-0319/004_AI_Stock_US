@@ -19,8 +19,8 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.1-terra
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -28,17 +28,26 @@ research_budget_twd: 0
 - **預計交付**：提取2024上／下半年及2025上／下半年四期既有ETF／個股候選排名及策略實際選入，交可直接供使用者選擇的表。
 - **Roadmap 對應**：004使用者選擇半年投資重心、策略負責名單內配置；先復用已保存排名／帳本，讓使用者檢視可選標的。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
-accepted_input_blob_sha: null
+accepted_input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
 
 ## 接球
 前案已停止；原C_AIStock_11核宿主在途及固定INPUT後真受理。Git發布不是原生啟動，2026封存。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1d459-8423-76d3-8e1f-515ae0cdc982
+native_receipt_item_id: 01a1d459-8627-7b92-b8d8-23611c2fa6fc
+accepted_at_utc: 2026-11-13T09:59:59.262Z
+
+實際 turn_context 為 terra/high，與要求 SOL_HIGH 分列，原 C11 單線執行。
