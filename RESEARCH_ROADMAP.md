@@ -1,5 +1,10 @@
 # 004 美股研究 Roadmap v3.4
 
+## 2026-11-13 新工單：近四期ETF／個股排名
+
+提取2024上／下半年及2025上／下半年四期既有ETF／個股候選排名及策略實際選入，交可直接供使用者選擇的表。 [TASK](RESULTS/us-four-halfyear-ranking-extract-20261113/TASK.md)／[INPUT](RESULTS/us-four-halfyear-ranking-extract-20261113/INPUT.md)／[STATE](RESULTS/us-four-halfyear-ranking-extract-20261113/STATE.md)。原C_AIStock_11唯一Writer，新單已發布待原生受理，2017–2025，2026封存。
+
+
 ## 2026-11-13 最新工單：ETF主體與個股機會續研
 
 復用合法既有資料與帳本，交ETF主體及個股機會的具體改進／完整連續帳戶、三ETF比較與可核負結論，並只補材料性資料缺口。 [TASK](RESULTS/us-c2-etf-stock-opportunity-continue-20261113/TASK.md)／[INPUT](RESULTS/us-c2-etf-stock-opportunity-continue-20261113/INPUT.md)／[STATE](RESULTS/us-c2-etf-stock-opportunity-continue-20261113/STATE.md)。原C_AIStock_11唯一Writer；前案停止，新單已發布待原生受理，宿主即時狀態UNKNOWN。2017–2025研究，2026封存；不改正式帳本／排程、不LIVE。

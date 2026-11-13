@@ -1,18 +1,18 @@
-# us-c2-etf-stock-opportunity-continue-20261113
+# us-four-halfyear-ranking-extract-20261113
 
-task_id: us-c2-etf-stock-opportunity-continue-20261113
+task_id: us-four-halfyear-ranking-extract-20261113
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: e93e1a37842cdcca9c0e93752ab0f735588a4a9d
-predecessor_task_id: us-c2-on-price-rights-materiality-20261113
-predecessor_state_blob_sha: ac0cf56150bbac4d02fc1db8501854d81b304c81
-predecessor_task_blob_sha: c4620febdb05068b5645d2331523a7ba9fad49b2
+source_head_sha: 947e2361bebb69f36ba55e18721258c4663d8965
+predecessor_task_id: us-c2-etf-stock-opportunity-continue-20261113
+predecessor_state_blob_sha: b1ed87a71d7f4622bf7d41ba0d3c4a0bd47fa315
+predecessor_task_blob_sha: 917cc7cc94db11a5a242997e4f67072bb4519e91
 predecessor_writer_stopped: true
-roadmap_reference_sha: bef7e8d42b62e6869cbd515973fab66050a0494a
-spec_reference_sha: 1bf9fc2567b9e02506c9ec74b594ca36e1bdcdfe
+roadmap_reference_sha: 26f1efcf3f1880bba86dc655e305966df5941188
+spec_reference_sha: cd48e007e48f597cfa79390e1435360a4e065e4d
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
 runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
 work_class: L3
@@ -25,22 +25,20 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 
-- **預計交付**：復用合法既有資料與帳本，交ETF主體及個股機會的具體改進／完整連續帳戶、三ETF比較與可核負結論，並只補材料性資料缺口。
-- **Roadmap 對應**：004 v3.4 C2美股核心ETF主線；既有ETF-only及個股門檻均未達優勢，ON權益及價格門檻已證材料性。本單在合法代理資料上直接推進可比策略，不把完整來源補齊當開研前置。
+- **預計交付**：提取2024上／下半年及2025上／下半年四期既有ETF／個股候選排名及策略實際選入，交可直接供使用者選擇的表。
+- **Roadmap 對應**：004使用者選擇半年投資重心、策略負責名單內配置；先復用已保存排名／帳本，讓使用者檢視可選標的。
 
-## 使用者授權與研究內容
+## 使用者要求與四個截面
+使用者要求「近兩年共四期」並明示「派工003 4」。在2026封存下固定2017–2025研究中最近四期：2024 H1、2024 H2、2025 H1、2025 H2；每期以開始日前最後一個有效美股交易日為資料截止，列精確交易日與決策日。
+原C11唯一Writer，優先直接讀既有本機已保存排名與當日名單／持倉／成交，核來源hash、當時策略與池定義；不重新回測、不修改舊成果。原排名若是每日而不是半年，提取半年首交易日可用的原排名並標示；同日資料可用時間不能越界。
 
-使用者對前述003、004下一步明示「派工吧」。原C_AIStock_11單一Writer，同repo研究與帳本不分拆，與另一repo獨立。
+## 表格與不得混淆的三種名單
+每期分開列ETF與跨產業個股（含半導體）的原候選排名前20，實際可用不足20即列全並報分母／缺口。每列需日期、類型、ticker、名稱如可得、原排名及模型分數／依據，並顯示原模型排名前10與該策略當期實際選入／持有／成交（明確區分選入和成交）；若原策略只選Top3／Top5／一檔，不冒稱實際選了10檔。列產業／主題、候選池、排序頻率和模型身份，不能把XLI工業股或半導體單一子池說成全市場總表；SOXX若存在舊歷史模型保留為歷史紀錄，標現行研究排除，不靜默刪除。
+若原每日排名池僅11ETF＋7個股，精確列出並明言覆蓋不足；必要時以既有資料另產「前6個月歷史報酬」的ETF前20／個股前20供人工挑選，須單獨標記新算、來源、候選範圍／退市與權益限制，僅用每期截至前一交易日資料，不得冒稱原模型排名或原策略實際持股。前3／6／12個月報酬與流動性可列，缺項留空；歷史實際使用者當期並未決定的名單不得冒稱已選。相似排名与实际选入同时呈现，半導體ETF及個股不要因單一產業表被遮蔽。
+完整本機明細缺失時列出可復用文件、具體路徑與哪期缺失，能交幾期先交幾期；不得以歷史資料有代理限制而要求先重找全部資料。產出可讀REPORT含四期表和CSV明細供使用者檢視，明示資料截點、舊／新排名、實際選入與限制。讓使用者之後決定每期重心；本單不代使用者選10檔、不憑後見資訊假裝當時決策，也不自動開始新策略回測。
 
-先復用及核hash：ETF-only 16.18%／-22.77%、ETF＋個股9.91%／-34.82%、ON 23.74%／-25.99%（重大權益／價格限制）、SPY／QQQ／SMH及既有輪動、個股機會、警報矩陣。列已測／未測及淘汰原因，不能把126日相對強弱或原警報換名重跑。以當時可得訊號及已保存帳本，先拆ETF落後與個股拖累中持有、選股、進退場、現金及摩擦的交互，提出有證據的少量新假說，完整連續帳戶驗證；正常失敗自行調整至有用結論，不逐小步等GO。
-以既有合法Stooq與其他已授權代理研究；標示來源、PIT、調整、權益、存活及成交限制。GE／GEHC、EXC／CEG與NVDA價格資格只按已確認材料性做可合法取得的針對補證，任何不足不得堵住不依賴該缺口的ETF與個股研究；已知可能影響的具體比較標受限，不拿代理冒充修正後績效。禁止只交找數據清單或把重找全市場資料當前置。
-保持2016暖機、2017–2025、USD100000、004自身富邦成本及當期交割／買力、股票型ETF及個股、現金可用、原15票與無槓桿；2026封存。交逐年／全期CAGR、MDD／修復、成本、現金／曝險、集中及交易，並列同口徑SPY／QQQ／SMH原始與可行同風險比較。明示2017–2025已曝光，無合格改善即誠實交負結論；不自動升階。
-
-## 交付與執行
-
-交REPORT、PROTOCOL、既有實驗覆蓋、完整帳戶與逐年指標、來源／帳本hash、必要測試及獨立核帳。核PIT、費稅、資金、交割及NAV；保留可精確復用的既有證據，source CI與遠端讀回如實列。資料缺口標影響，不把未知補零。前作已完成且停止，原Writer受理前核當前main、同repo在途、固定INPUT blob及原thread；先記真實受理及RUNNING後計算，普通問題自主完成、驗收與推送，不等一般GO。
-只寫本repo，不交叉引用另一市場的行情、費率、策略及帳務；不改正式紙上帳、排程、FREEZE／Champion，不付費、不實際下單。2026封存。新研究設定只作候選。
-
+## 執行、驗收及邊界
+交REPORT及可核明細／來源和帳本hash；僅驗新增分析與必要測試，未執行CI明記。原C_AIStock_11沿原thread，接手前核本機在途、main、INPUT blob及來源；同步真實受理後工作；普通缺口及負例自主做完、驗收並推送，無需再等一般GO。本環境無法直接喚起原thread；Git發布不代表受理／開算。
+2017–2025研究，2026封存；不改正式紙上帳本／排程／FREEZE／Champion、不付費、不下單；兩repo資料、費率、帳務與Writer不混用。
 ## 發布者檢查
-
-Roadmap Alignment Gate: PASS；兩個必填欄各一次且位於首個二級標題前，手工核對，未執行本機publication-check。前案同TASK與STATE已核停止，宿主即時狀態及完整配置UNKNOWN，原端再核。reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。本環境無原thread啟動工具，發布不等於受理／執行。L3／SOL_HIGH為請求，observed UNKNOWN，不自動升級。時間與tokens UNKNOWN。
+Roadmap Alignment Gate: PASS；本單直接完成當前已授權研究需求，預計交付與Roadmap欄各一次且在首個二級標題前，手工檢查未執行本地publication-check。前案STATE／TASK均核停止，宿主即時狀態及配置UNKNOWN，原端核對；reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。L3/SOL_HIGH為請求，observed UNKNOWN；不自動升級。
