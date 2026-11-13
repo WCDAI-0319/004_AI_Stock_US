@@ -29,16 +29,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：004使用者選擇半年投資重心、策略負責名單內配置；先復用已保存排名／帳本，讓使用者檢視可選標的。
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_HISTORICAL_RANKING_EXTRACT
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: ORIGINAL_THREAD_COMPLETED
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
 accepted_input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
-completion_sha: null
+completion_sha: 864e0fb4cf964ef95c7f3624b88f50e6139200e6
 research_executed: true
-ci: PENDING_ANALYSIS_COMMIT
+ci: SUCCESS
 
 ## 接球
 前案已停止；原C_AIStock_11核宿主在途及固定INPUT後真受理。Git發布不是原生啟動，2026封存。
@@ -51,3 +51,21 @@ native_receipt_item_id: 01a1d459-8627-7b92-b8d8-23611c2fa6fc
 accepted_at_utc: 2026-11-13T09:59:59.262Z
 
 實際 turn_context 為 terra/high，與要求 SOL_HIGH 分列，原 C11 單線執行。
+
+## 完成與驗收
+
+completed_at_utc: 2026-11-13T10:08:44Z
+ci_head_sha: 864e0fb4cf964ef95c7f3624b88f50e6139200e6
+ci_run_id: 43406796917
+local_tests: 204_PASS
+periods: 4
+ranking_rows: 274
+actual_position_order_rows: 35
+strategy_replay: NOT_RUN
+holdout_status: 2026_SEALED
+report_md_blob_sha: d9c3261d0624a35c79c4a56591c7c932bf49b02f
+rankings_csv_blob_sha: 4fe3eef95df1183b10214a842326d502837cf4f8
+actual_positions_orders_csv_blob_sha: 86c74d35706146fa08d691483fa4b3372fa752b1
+sources_json_blob_sha: 6152b3c1b8d169a83f332259226974818d8db564
+
+原C11完成四期候選與當日模擬選入／持有／成交提取，ETF既有排行與重建分數核回原帳；另外算的ETF 126日歷史報酬獨立標記，資料母體限制及不到20檔均列明。未替使用者選股，未重跑策略，不解封2026。
