@@ -1,25 +1,21 @@
-# us-c2-on-price-rights-materiality-20261113
+# us-c2-etf-stock-opportunity-continue-20261113
 
-task_id: us-c2-on-price-rights-materiality-20261113
+task_id: us-c2-etf-stock-opportunity-continue-20261113
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: c4506fbf334203c889af310f3c3291a754b58c36
-predecessor_task_id: us-c2-nine-stock-universe-attribution-review-20261112
-predecessor_status: DECISION_READY_WITH_LIMITATIONS
+source_head_sha: e93e1a37842cdcca9c0e93752ab0f735588a4a9d
+predecessor_task_id: us-c2-on-price-rights-materiality-20261113
+predecessor_state_blob_sha: ac0cf56150bbac4d02fc1db8501854d81b304c81
+predecessor_task_blob_sha: c4620febdb05068b5645d2331523a7ba9fad49b2
 predecessor_writer_stopped: true
-predecessor_input_blob_sha: 50cc21de45b983fe1b417b61179c43cbf8b5f112
-predecessor_state_blob_sha: 55a90c43c30d5e4855a0939cbb4984d6b149ac3d
-predecessor_task_blob_sha: 55082c6bdf1078838d409a19d1092c76807dce13
-predecessor_completion_sha: 853460d4a579bd41e3a8439c4d8deb052ee43d77
-roadmap_reference_sha: 631dc311278ff9736bc8a153e7224631cd15ab71
-spec_reference_sha: e8e30125fa35c117ba93f2765992bcc2e07a3c34
+roadmap_reference_sha: bef7e8d42b62e6869cbd515973fab66050a0494a
+spec_reference_sha: 1bf9fc2567b9e02506c9ec74b594ca36e1bdcdfe
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
 runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
 work_class: L3
-recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
@@ -28,41 +24,23 @@ observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
-roadmap_alignment_publisher_review: PASS
 
-- **預計交付**：以MU／NVDA／GE／EXC對ON實際持股與資格的影響，交價格／權益證據矩陣、修正或有依據情境的完整ON／OFF及ETF績效、財務橋與排序是否翻轉；來源不可得時交可量化材料性與確切受限範圍。
-- **Roadmap 對應**：004 v3.4 C2核心／ETF主力的可信可比收益。前案ON23.74%／-25.99%，MU＋NVDA占淨增值69.3158%，原價資格及GE／EXC子股權益未認證；本單直接核這項已確認限制對完整績效的影響，不以覆蓋率／CI代替投資結論，不恢復九股主力或重跑擴池。
+- **預計交付**：復用合法既有資料與帳本，交ETF主體及個股機會的具體改進／完整連續帳戶、三ETF比較與可核負結論，並只補材料性資料缺口。
+- **Roadmap 對應**：004 v3.4 C2美股核心ETF主線；既有ETF-only及個股門檻均未達優勢，ON權益及價格門檻已證材料性。本單在合法代理資料上直接推進可比策略，不把完整來源補齊當開研前置。
 
-## 授權與精確復用
-使用者要求接續驗「MU／NVDA及GE／EXC價格、拆股及分拆權益是否改變ON結論」，本回合明示「派工003 004」。原C11唯一Writer／計算者。本單新身份，舊INPUT／TASK／代理帳／負結果原位保留。
-核前案歸因、ON／OFF逐股損益、原始／同風險／成本／分段表、九股形成及C3事件原件與授權hash。ON僅作條件式歷史對照，ETF-only、SPY／QQQ／SMH與既有負例保持。先核已有材料，不重做C3已完成±0.5%共同擾動或擴池×月季矩陣，不把C3別版持股曝險套成ON曝險。
+## 使用者授權與研究內容
 
-## 實際材料性與最小補證
-由ON自己與同條件OFF帳，定位MU／NVDA高貢獻持倉、資格／排名日及GE／EXC關鍵分拆；復用NVDA拆股、GE→GEHC／GEV、EXC→CEG及相關SMH拆股官方證據，先核ON事件前後持股／成交／資格、資金及回撤。無持股不代表無訊號／入池影響。
-分列原始未調整OHLCV、供訊號連續價、拆股股數、現金配息、子股資格／交付／可交易日、畸零／扣繳；每項記首次可得時點、來源／合法用途／hash、已驗／代理／缺失。當前牌告與歷史實收不混稱。
-只用既有合法免費來源及發行人／交易所／SEC補材料性缺口，不付費、不申請帳號／金鑰，不繞過來源限制／拒絕。真正不可得保留查詢與原錯誤及影響，不只寫待補。
-原調整價USD5門檻先核當時所需價格語義及拆股回溯尺度；不能用今日拆股後價格回填歷史資格，也不能刪門檻就冒充原價修復。調整價可能已含分派價值，不能再加子股／股息雙算；缺一致原價／調整因子時保留代理身份。
+使用者對前述003、004下一步明示「派工吧」。原C_AIStock_11單一Writer，同repo研究與帳本不分拆，與另一repo獨立。
 
-## 有限完整帳戶重核
-新增結果前登錄PROTOCOL；固定原ON／OFF選股／出場／已交割資金再配置、盤前一批／15實際票、USD100000、原成本／滑價及當期交割，只改已驗資料／權益適配，不趁修資料改池／策略。
-原代理帳核hash復用；最多8個新增完整帳：
-- ON僅權益修正、僅價格／資格修正、合併修正，最多3帳；OFF同一合併修正1帳。
-- 最新ETF-only同口徑修正1帳；SPY／QQQ／SMH只有其資料／權益受影響才各修1帳，無影響直接復用。母股事件不能當ETF自身股數事件。
-零差異不湊帳數，局部修正仍標剩餘代理。每帳從2017連續重算訊號／訂單／持股／資金／交割，不能用新贏家損益回填舊帳。原價、連續訊號價、股數及權益須一致，不把少數事件日原價硬接調整價製造跳價，拆股不得虛增財富。
-來源不足某修正帳時，先完成可做部分，按實際資格／持股／成交及已知權利給有依據情境或上下界；明示非概率界／不保證涵蓋真值，任意±0.5%不能充當真誤差範圍。無法界定留UNKNOWN和確切決策缺口，局部缺口不阻斷無關比較。
+先復用及核hash：ETF-only 16.18%／-22.77%、ETF＋個股9.91%／-34.82%、ON 23.74%／-25.99%（重大權益／價格限制）、SPY／QQQ／SMH及既有輪動、個股機會、警報矩陣。列已測／未測及淘汰原因，不能把126日相對強弱或原警報換名重跑。以當時可得訊號及已保存帳本，先拆ETF落後與個股拖累中持有、選股、進退場、現金及摩擦的交互，提出有證據的少量新假說，完整連續帳戶驗證；正常失敗自行調整至有用結論，不逐小步等GO。
+以既有合法Stooq與其他已授權代理研究；標示來源、PIT、調整、權益、存活及成交限制。GE／GEHC、EXC／CEG與NVDA價格資格只按已確認材料性做可合法取得的針對補證，任何不足不得堵住不依賴該缺口的ETF與個股研究；已知可能影響的具體比較標受限，不拿代理冒充修正後績效。禁止只交找數據清單或把重找全市場資料當前置。
+保持2016暖機、2017–2025、USD100000、004自身富邦成本及當期交割／買力、股票型ETF及個股、現金可用、原15票與無槓桿；2026封存。交逐年／全期CAGR、MDD／修復、成本、現金／曝險、集中及交易，並列同口徑SPY／QQQ／SMH原始與可行同風險比較。明示2017–2025已曝光，無合格改善即誠實交負結論；不自動升階。
 
-## 完整績效與財務橋
-交原代理及修正／情境2017–2025完整／逐年CAGR、終值、MDD／恢復、現金／曝險、集中、換手及分項成本；三ETF及原始／已有同風險結果全部保留適用語義。同風險若重算沿既有僅過去資訊映射並計成本，不以事後全期MDD縮放，不新增風險預算搜尋。
-以NAV守恆或逐日對數橋連資料、權益、持有與成交路徑、費用差，列交互／順序依賴及殘差，不把CAGR差相加或把資料修正當alpha。回答：ON23.74%／-25.99%是否敏感、MU＋NVDA貢獻如何改變、ON對OFF／三ETF的排序及原資格結論是否翻轉、哪些可排除／仍未知。
-四檔修好不代表九股無存活／形成偏誤，也不證明全市場泛化。可核材料性負結論可結案；不得只交覆蓋率／泛泛UNKNOWN，或留待下一單才算績效。
+## 交付與執行
 
-## 邊界、交付及執行
-2016暖機、2017–2025，2026封存；ETF主力、v3.4雙資格維持。無槓桿／無放空，SOXX、債券／國庫券、商品／黃金及非股票停泊排除，現金可保留。原持股法定分派子股在權益帳如實記錄，依事前固定處置，不等於自由擴股池。美元、歷史T+3／T+2／T+1、富邦分項費用／低消／監管費／滑價／股息扣繳沿004來源，不引入003／002資料、費率、模型或0050。
-交REPORT、PROTOCOL、SOURCE_AND_EVENT_MATRIX、MATERIALITY／RECONCILIATION、account／annual_metrics、修正manifest與來源／帳本hash。raw及大量帳本留DATA/local，不轉存許可不明原件。驗權益不雙算、價量股數／拆股一致、交付／交易時鐘、資格PIT、現金／費稅及NAV，必要測試／governance／精確source CI與遠端讀回；未跑受限如實記錄。
-前案STATE／TASK已核DECISION_READY_WITH_LIMITATIONS與writer_stopped:true。原C11受理前再核真宿主在途、完整配置、main、固定INPUT blob及原thread，先同步原生接受／RUNNING再運算。新請求依004 L3/SOL_HIGH，observed UNKNOWN，前案Terra/high不冒充新配置生效，無暗升級。
-本單邊界內普通選路／負例／修正自主做到完整結論、驗收、推送及停止，不逐小步等Go。超出來源合法性、付費／帳號／權限、正式採納或LIVE才帶具體問題回主對話。本環境無原thread喚起工具，不假稱受理，不另建替代Writer。不改003／002、Library、排程、FREEZE／Champion，不下單。
+交REPORT、PROTOCOL、既有實驗覆蓋、完整帳戶與逐年指標、來源／帳本hash、必要測試及獨立核帳。核PIT、費稅、資金、交割及NAV；保留可精確復用的既有證據，source CI與遠端讀回如實列。資料缺口標影響，不把未知補零。前作已完成且停止，原Writer受理前核當前main、同repo在途、固定INPUT blob及原thread；先記真實受理及RUNNING後計算，普通問題自主完成、驗收與推送，不等一般GO。
+只寫本repo，不交叉引用另一市場的行情、費率、策略及帳務；不改正式紙上帳、排程、FREEZE／Champion，不付費、不實際下單。2026封存。新研究設定只作候選。
 
-## 發布者檢查與復用決策
-Roadmap Alignment Gate: PASS；現行C2收益比較與前案已證價格／權益限制直接對應，交完整績效或可核材料性範圍，不改階段／門檻過關。兩必填欄各一次非空且在首個二級標題前，手工檢查未執行dispatch-draft，不稱工具PASS。
-reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。前案Git停止已核，即時宿主狀態／完整配置UNKNOWN待原端核。主L3/SOL_HIGH，無L6。fix_priority: 必修；fix_reason: 已授權材料性與績效重核；governance_impact: boundary。
-工作包：復用／實際持股事件→合法證據／材料性→有限修正帳與歸因→驗收結案，同Writer計算一次。與003原Writer獨立，不共享repo／資料／資金，不另派子代理。時間／tokens UNKNOWN。
+## 發布者檢查
+
+Roadmap Alignment Gate: PASS；兩個必填欄各一次且位於首個二級標題前，手工核對，未執行本機publication-check。前案同TASK與STATE已核停止，宿主即時狀態及完整配置UNKNOWN，原端再核。reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。本環境無原thread啟動工具，發布不等於受理／執行。L3／SOL_HIGH為請求，observed UNKNOWN，不自動升級。時間與tokens UNKNOWN。

@@ -1,5 +1,10 @@
 # 目前狀態
 
+## 2026-11-13 最新工單：ETF主體與個股機會續研
+
+復用合法既有資料與帳本，交ETF主體及個股機會的具體改進／完整連續帳戶、三ETF比較與可核負結論，並只補材料性資料缺口。 [TASK](../RESULTS/us-c2-etf-stock-opportunity-continue-20261113/TASK.md)／[INPUT](../RESULTS/us-c2-etf-stock-opportunity-continue-20261113/INPUT.md)／[STATE](../RESULTS/us-c2-etf-stock-opportunity-continue-20261113/STATE.md)。原C_AIStock_11唯一Writer；前案停止，新單已發布待原生受理，宿主即時狀態UNKNOWN。2017–2025研究，2026封存；不改正式帳本／排程、不LIVE。
+
+
 ## 2026-11-13 接續工單已發布：ON價格與權益材料性
 
 ON關鍵價格／權益材料性。先核MU／NVDA／GE／EXC實際資格及持股事件，復用官方證據，將必要修正接回ON／OFF及ETF完整績效；來源不足交有依據的影響範圍。原C11唯一Writer，ETF主力／v3.4維持。 [TASK](../RESULTS/us-c2-on-price-rights-materiality-20261113/TASK.md)／[固定INPUT](../RESULTS/us-c2-on-price-rights-materiality-20261113/INPUT.md)／[STATE](../RESULTS/us-c2-on-price-rights-materiality-20261113/STATE.md)。前案已交付並停止；本單PUBLISHED_NOT_ADMITTED，尚無原生受理／計算證據，本環境無原thread喚起工具。2017–2025／2026封存，不改正式帳本／排程、FREEZE／Champion，不付費、不LIVE。下方為各輪歷史敘述，當前生命週期以各TASK／STATE為準。

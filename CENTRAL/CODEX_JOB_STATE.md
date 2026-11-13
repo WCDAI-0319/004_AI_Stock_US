@@ -1,79 +1,45 @@
-# us-c2-on-price-rights-materiality-20261113
+# us-c2-etf-stock-opportunity-continue-20261113
 
-task_id: us-c2-on-price-rights-materiality-20261113
+task_id: us-c2-etf-stock-opportunity-continue-20261113
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: c4506fbf334203c889af310f3c3291a754b58c36
-predecessor_task_id: us-c2-nine-stock-universe-attribution-review-20261112
-predecessor_status: DECISION_READY_WITH_LIMITATIONS
+source_head_sha: e93e1a37842cdcca9c0e93752ab0f735588a4a9d
+predecessor_task_id: us-c2-on-price-rights-materiality-20261113
+predecessor_state_blob_sha: ac0cf56150bbac4d02fc1db8501854d81b304c81
+predecessor_task_blob_sha: c4620febdb05068b5645d2331523a7ba9fad49b2
 predecessor_writer_stopped: true
-predecessor_input_blob_sha: 50cc21de45b983fe1b417b61179c43cbf8b5f112
-predecessor_state_blob_sha: 55a90c43c30d5e4855a0939cbb4984d6b149ac3d
-predecessor_task_blob_sha: 55082c6bdf1078838d409a19d1092c76807dce13
-predecessor_completion_sha: 853460d4a579bd41e3a8439c4d8deb052ee43d77
-roadmap_reference_sha: 631dc311278ff9736bc8a153e7224631cd15ab71
-spec_reference_sha: e8e30125fa35c117ba93f2765992bcc2e07a3c34
+roadmap_reference_sha: bef7e8d42b62e6869cbd515973fab66050a0494a
+spec_reference_sha: 1bf9fc2567b9e02506c9ec74b594ca36e1bdcdfe
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
 runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
 work_class: L3
-recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: gpt-6.1-terra
-observed_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
-roadmap_alignment_publisher_review: PASS
 
-publication_status: NATIVE_ACCEPTED
-status: DECISION_READY_WITH_MATERIAL_DATA_LIMITATIONS
-native_codex_started: true
-native_host_status: ORIGINAL_THREAD_COMPLETED
-native_routing_status: ORIGINAL_THREAD_DIRECT_RECEIPT
-writer: C_AIStock_11
-writer_stopped: true
-input_blob_sha: 7a67af24f671860825edc67a4f23258c9efb2126
-accepted_input_blob_sha: 7a67af24f671860825edc67a4f23258c9efb2126
-completion_sha: cb83a2ddf0e2898aef59b9e1d6a89534066684bd
-ci: SUCCESS
-research_executed: true
+- **預計交付**：復用合法既有資料與帳本，交ETF主體及個股機會的具體改進／完整連續帳戶、三ETF比較與可核負結論，並只補材料性資料缺口。
+- **Roadmap 對應**：004 v3.4 C2美股核心ETF主線；既有ETF-only及個股門檻均未達優勢，ON權益及價格門檻已證材料性。本單在合法代理資料上直接推進可比策略，不把完整來源補齊當開研前置。
 
-## 發布與接球
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+writer: null
+writer_stopped: UNKNOWN
+input_blob_sha: 8c44fbbba0386296c9b32e650950d83a7954b751
+accepted_input_blob_sha: null
+completion_sha: null
+research_executed: false
+ci: NOT_RUN_DISPATCH_ONLY
 
-使用者本回合「派工003 004」授權，本單原C_AIStock_11唯一Writer，沿thread 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a。前案Git終態與停止已核；宿主即時狀態／完整配置UNKNOWN，原端先核在途與本INPUT blob、真thread，再同步真受理回執／RUNNING。發布不代表已喚起、已送達或已開始，本環境無原thread啟動工具，不另開替代Writer。2017–2025／2026封存；普通修正及負例自主完成至完整結論、驗收、推送與停止。
+## 接手
 
-[固定INPUT](INPUT.md)／[執行TASK](TASK.md)。舊原INPUT／TASK／結果保留，不回填新範圍為先前授權；正式帳本／排程／FREEZE／Champion／LIVE不變。
-
-## 原生受理
-
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a1d0ce-79d3-77c1-ae82-662cf38cd68b
-native_receipt_item_id: 01a1d0ce-7a02-7a41-b146-fc84a6d01ba5
-accepted_at_utc: 2026-11-12T17:29:15.007Z
-
-原 thread 實際 turn_context 為 terra/high；請求 SOL_HIGH，兩者不混稱。
-
-## 完成與證據
-
-completed_at_utc: 2026-11-12T17:43:12Z
-ci_head_sha: cb83a2ddf0e2898aef59b9e1d6a89534066684bd
-ci_run_id: 43272277362
-local_tests: 199_PASS
-decision_gate: MATERIAL_RIGHTS_AND_PRICE_INPUT_LIMITATIONS
-corrected_continuous_accounts: NOT_RUN_INSUFFICIENT_CONSISTENT_INPUT
-corrected_performance_and_ranking: UNKNOWN
-holdout_status: 2026_SEALED
-report_md_blob_sha: 51880a9b81181062b813450ddabc298b6a06617b
-source_manifest_json_blob_sha: 64ef112371cc8bdf23b07b552bbf76a4f9362e34
-event_windows_csv_blob_sha: 476adf09e989862327a0159941a369ea4663ee87
-gehc_open_materiality_json_blob_sha: 1c5392f7456d5e26eb1d610670cf01e643fcad69
-gev_open_materiality_json_blob_sha: 4033386d41c87b23208511fda31a215490734fd4
-price_gate_diagnostic_csv_blob_sha: c267cce3695d5aa0d9110bc24d11bc29819ed40b
-reconciliation_md_blob_sha: 3359a8368032b5e875721310a73cc08245b81e0f
-
-原C11 完成事件材料性、來源及原帳比較；沒有合格全期原始 OHLCV／分派股數與現金時鐘，不能算修正後績效或宣稱排名。2026未解封，ETF主線與兩個C3候選保留，無LIVE。
+前案已完成停止；原C_AIStock_11核宿主在途及固定INPUT，真受理後同步RUNNING。Git發布不是原生受理；本環境無原thread啟動工具。2017–2025，2026封存。
