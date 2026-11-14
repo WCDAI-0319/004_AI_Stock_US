@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
 publication_status: NATIVE_ACCEPTED
-status: REVIEW_CORRECTION_RUNNING
+status: REVIEW_CORRECTION_DELIVERED_WITH_LIMITATIONS
 native_codex_started: true
 native_host_status: ACTIVE_ORIGINAL_THREAD
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
-completion_sha: 236788eb693a474896952b518f36737e88e5127b
+completion_sha: 753621505e2870aeda6eefc3eff05dd73b8bc9c9
 research_executed: true
 ci: SUCCESS
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
@@ -100,3 +100,5 @@ review_id: coordinator-menu-review-20261114；原 C11 線程 01a1ac22-3621-7291-
 2. 採納：DXYZ 為封閉式投資公司，不作普通營運個股建議；NUTX、AFRM、SEZL 補充歷史發行人文件支持的業務，保留來源主檔與原榜，不偷偷刪除／重排。
 3. 部分採納：核 RGC 起訖調整價、20日代理、2025年 38:1 拆股公告；未能取得可核原始價量及調整因子，不能斷言報酬對錯，保留原排名並明列待核，修正版暫不建議。
 4. 採納：同原先 ETF 優先、上限各5，明列變動與替代順序；這是研究篩選而不是配置權重，未代使用者填選，不足不硬補。完整 CSV、來源與限制見 REVIEWED_REPORT.md。
+
+修正成果：160筆候選、39筆建議、17筆變動；32筆極端樣本均標記待核。212測試、本機治理、原榜重算、修正輸出一致性與SHA核驗通過；研究提交 753621505e2870aeda6eefc3eff05dd73b8bc9c9 的 CI run 43616570530 success。原始未調整價量、調整因子及歷史ETF持股仍未完成獨立驗證；目前宿主原 thread 仍在執行中，停止狀態以宿主後續實況為準。

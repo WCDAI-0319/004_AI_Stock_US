@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
 publication_status: NATIVE_ACCEPTED
-status: REVIEW_CORRECTION_RUNNING
+status: REVIEW_CORRECTION_DELIVERED_WITH_LIMITATIONS
 native_codex_started: true
 native_host_status: ACTIVE_ORIGINAL_THREAD
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
-completion_sha: 236788eb693a474896952b518f36737e88e5127b
+completion_sha: 753621505e2870aeda6eefc3eff05dd73b8bc9c9
 research_executed: true
 ci: SUCCESS
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
@@ -58,3 +58,7 @@ accepted_at_utc: 2026-11-14T07:46:09.824Z
 ## 交付與驗收
 
 四期各 ETF 及個股前20，合共160列、研究建議40列；逐列重算輸入及資格，209測試和治理檢查通過。研究提交 236788eb693a474896952b518f36737e88e5127b 的 GitHub Actions run 43573901568 成功。主檔非每日快照，價量與分類為代理；未驗證基本面或完整退市身分，2026封存，未做新回測或代使用者選股。最終宿主停止狀態由宿主回報，不能以提交代替停止證據。
+
+## 協調審查修正
+
+review_id: coordinator-menu-review-20261114；同一原 C11 線程接續，前一原生 turn 已完成，本 turn 執行中。修正版160筆候選、39筆建議，17筆變動，32筆極端樣本標記；[修正版報告](REVIEWED_REPORT.md)。212測試、原榜逐列價量重算、修正版一致性與SHA核驗通過。研究提交 753621505e2870aeda6eefc3eff05dd73b8bc9c9，CI run 43616570530 success。極端原價及調整因子、歷史ETF持股穿透仍未充分驗證；維持2026封存，未新回測及代選。宿主停止須由宿主回報。
