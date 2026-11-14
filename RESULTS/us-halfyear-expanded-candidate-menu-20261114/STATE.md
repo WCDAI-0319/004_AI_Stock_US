@@ -31,16 +31,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_EXPANDED_MENU_WITH_LIMITATIONS
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: ORIGINAL_THREAD_FINALIZING
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
-completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+completion_sha: 236788eb693a474896952b518f36737e88e5127b
+research_executed: true
+ci: SUCCESS
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 接球
@@ -54,3 +54,7 @@ native_receipt_item_id: 01a1d905-5d26-7b52-9c99-83e9507c3617
 accepted_at_utc: 2026-11-14T07:46:09.824Z
 
 實際 terra/high，與請求 SOL_HIGH 分列；原 C11 單線。
+
+## 交付與驗收
+
+四期各 ETF 及個股前20，合共160列、研究建議40列；逐列重算輸入及資格，209測試和治理檢查通過。研究提交 236788eb693a474896952b518f36737e88e5127b 的 GitHub Actions run 43573901568 成功。主檔非每日快照，價量與分類為代理；未驗證基本面或完整退市身分，2026封存，未做新回測或代使用者選股。最終宿主停止狀態由宿主回報，不能以提交代替停止證據。

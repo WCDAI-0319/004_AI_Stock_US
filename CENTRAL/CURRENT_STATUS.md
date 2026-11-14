@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-14｜四期擴充候選菜單已交付並推送：[報告](../RESULTS/us-halfyear-expanded-candidate-menu-20261114/REPORT.md)。160筆候選、40筆研究建議；逐列價量重算及209測試通過，研究提交 236788eb693a474896952b518f36737e88e5127b 的 GitHub Actions run 43573901568 成功。歷史代理池、基本面未驗，未代使用者選股，2026封存；宿主停止狀態待宿主確認。下方舊發布敘述以最新 STATE 為準。
+
 ## 2026-11-14 已授權新工單：半年擴充候選菜單
 
 復用既有免費資料並只補必要缺口，擴充股票型ETF與跨產業個股四期Top20，另列研究端建議Top10，供使用者決定半年固定候選重心。 [TASK](../RESULTS/us-halfyear-expanded-candidate-menu-20261114/TASK.md)／[INPUT](../RESULTS/us-halfyear-expanded-candidate-menu-20261114/INPUT.md)／[STATE](../RESULTS/us-halfyear-expanded-candidate-menu-20261114/STATE.md)。前案us-four-halfyear-ranking-extract-20261113已核TASK／STATE完成並停止；新單PUBLISHED_NOT_ADMITTED，原C_AIStock_11唯一Writer，原生受理／執行UNKNOWN，本環境無原thread呼叫工具。2026封存；正式帳本／排程／Champion不切換。此為既有階段的具體交付，非升階；下方舊發布敘述以各單最新STATE／TASK為準。

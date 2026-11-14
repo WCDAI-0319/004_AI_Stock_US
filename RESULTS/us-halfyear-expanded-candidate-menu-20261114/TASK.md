@@ -31,16 +31,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_EXPANDED_MENU_WITH_LIMITATIONS
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: ORIGINAL_THREAD_FINALIZING
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
-completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+completion_sha: 236788eb693a474896952b518f36737e88e5127b
+research_executed: true
+ci: SUCCESS
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 使用者要求與交付界線
@@ -87,3 +87,7 @@ accepted_at_utc: 2026-11-14T07:46:09.824Z
 另核出 ETF 名稱中的 Internet 與 Tech 未被歸入科技主題，新增測試並修正名稱映射；不改候選資格、報酬計算或排序。主題仍是名稱代理，並非完整持股穿透。
 
 初版去重誤用了較寬的 sector 欄，已改成事前規則指定的 industry 欄；此修正只影響建議去重，不影響候選資格與排名。
+
+## 交付與驗收
+
+四期共160筆候選、40筆研究建議；逐列重算與209測試通過。研究提交 236788eb693a474896952b518f36737e88e5127b 的 GitHub Actions run 43573901568 成功。歷史主檔／價量代理與未驗證基本面等限制詳見 REPORT；未回測、未代選、2026封存。宿主停止狀態由宿主另行確認。
