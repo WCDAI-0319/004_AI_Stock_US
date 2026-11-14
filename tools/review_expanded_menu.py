@@ -72,11 +72,12 @@ def main():
         r['review_security_class']='封閉式投資公司（股票形式）' if r['ticker']=='DXYZ' else r['security_class']
         r['review_business']='醫療服務（歷史來源可核）' if r['ticker']=='NUTX' else '分期付款與消費信貸（歷史來源可核）' if r['ticker'] in ('AFRM','SEZL') else '未獨立核實；保留主檔產業'
         r['review_limit']='極端報酬；38:1拆股調整與原始價量未獨立核實' if r['ticker']=='RGC' else '封閉式基金；不得當普通營運公司' if r['ticker']=='DXYZ' else '未核ETF歷史穿透' if r['kind']=='ETF' else '未做基本面品質審核'
+        if float(r['return126'])>=3 and r['ticker']!='RGC':r['review_limit']+='；極端漲幅，原價與公司行動待核'
         classified.append(r)
     for p in PERIODS:
         g=[r for r in classified if r['period']==p];decisions={};pick=select(g,decisions)
         for i,r in enumerate(pick,1):
-            revised.append({**r,'recommendation_rank':i,'review_reason':f"{r['kind']} 排名{r['rank']}；主題 {r['review_theme']}；截至日歷史曝險穿透未核"})
+            revised.append({**r,'recommendation_rank':i,'review_reason':f"{r['kind']} 排名{r['rank']}；主題 {r['review_theme']}；{r['review_limit']}"})
         before={x['ticker'] for x in old if x['period']==p};after={x['ticker'] for x in pick}
         for t in sorted(before|after):
             if (t in before)!=(t in after):changes.append({'period':p,'ticker':t,'change':'移出' if t in before else '替入','reason':decisions[t]})
@@ -94,8 +95,8 @@ def main():
             d=r['review_theme'] if r['kind']=='ETF' else r['review_business']; n=r['name'].replace('|','/')
             lines.append(f"| {r['kind']} | {r['rank']} | {r['ticker']} | {n} | {d} | {float(r['return126'])*100:.2f}% | {r['review_limit']} |")
         picks=[x for x in revised if x['period']==p]
-        lines+=['',f'### 修正研究建議（{len(picks)} 檔）','','| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 |','|---:|---|---|---:|---|']
-        for r in picks:lines.append(f"| {r['recommendation_rank']} | {r['kind']} | {r['ticker']} | {r['rank']} | {r['review_theme'] if r['kind']=='ETF' else r['industry']} |")
+        lines+=['',f'### 修正研究建議（{len(picks)} 檔）','','| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 | 限制 |','|---:|---|---|---:|---|---|']
+        for r in picks:lines.append(f"| {r['recommendation_rank']} | {r['kind']} | {r['ticker']} | {r['rank']} | {r['review_theme'] if r['kind']=='ETF' else r['industry']} | {r['review_limit']} |")
         lines+=['','新增／移出與替補次序見 [差異表](REVIEW_CHANGES.csv)；依原榜順位跳過主題重複、未知或證券類別待核的候選。使用者重心：________ 固定候選：________','']
     lines+=['原版：[REPORT.md](REPORT.md)、[CANDIDATES.csv](CANDIDATES.csv)、[SUGGESTIONS.csv](SUGGESTIONS.csv)。修正版：[候選](CANDIDATES_REVIEWED.csv)、[建議](SUGGESTIONS_REVIEWED.csv)、[差異](REVIEW_CHANGES.csv)。未完成原始未調整價格／公司行動和ETF歷史持股穿透驗證。']
     (OUT/'REVIEWED_REPORT.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')

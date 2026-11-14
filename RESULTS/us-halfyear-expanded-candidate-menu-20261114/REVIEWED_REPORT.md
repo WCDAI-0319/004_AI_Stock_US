@@ -59,18 +59,18 @@ RGC：2024-12-24 調整收盤 0.136132、2025-06-30 17.04，126日代理報酬�
 
 ### 修正研究建議（10 檔）
 
-| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 |
-|---:|---|---|---:|---|
-| 1 | ETF | URNM | 1 | URANIUM |
-| 2 | ETF | ARKF | 3 | FINTECH |
-| 3 | ETF | KRE | 4 | FINANCIAL |
-| 4 | ETF | ARKW | 6 | TECH |
-| 5 | ETF | MSOS | 8 | HEALTH |
-| 6 | STOCK | AAOI | 1 | Telecommunications Equipment |
-| 7 | STOCK | EJH | 4 | Consumer Services: Misc. |
-| 8 | STOCK | GCT | 6 | Diversified Retailers |
-| 9 | STOCK | ANF | 13 | Apparel Retailers |
-| 10 | STOCK | TDS | 15 | Telecommunications Services |
+| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 | 限制 |
+|---:|---|---|---:|---|---|
+| 1 | ETF | URNM | 1 | URANIUM | 未核ETF歷史穿透 |
+| 2 | ETF | ARKF | 3 | FINTECH | 未核ETF歷史穿透 |
+| 3 | ETF | KRE | 4 | FINANCIAL | 未核ETF歷史穿透 |
+| 4 | ETF | ARKW | 6 | TECH | 未核ETF歷史穿透 |
+| 5 | ETF | MSOS | 8 | HEALTH | 未核ETF歷史穿透 |
+| 6 | STOCK | AAOI | 1 | Telecommunications Equipment | 未做基本面品質審核 |
+| 7 | STOCK | EJH | 4 | Consumer Services: Misc. | 未做基本面品質審核 |
+| 8 | STOCK | GCT | 6 | Diversified Retailers | 未做基本面品質審核 |
+| 9 | STOCK | ANF | 13 | Apparel Retailers | 未做基本面品質審核 |
+| 10 | STOCK | TDS | 15 | Telecommunications Services | 未做基本面品質審核 |
 
 新增／移出與替補次序見 [差異表](REVIEW_CHANGES.csv)；依原榜順位跳過主題重複、未知或證券類別待核的候選。使用者重心：________ 固定候選：________
 
@@ -100,12 +100,12 @@ RGC：2024-12-24 調整收盤 0.136132、2025-06-30 17.04，126日代理報酬�
 | ETF | 18 | IOO | iShares Global 100 ETF | US_BROAD | 20.60% | 未核ETF歷史穿透 |
 | ETF | 19 | VONG | Vanguard Russell 1000 Growth Index Fund | US_BROAD | 20.19% | 未核ETF歷史穿透 |
 | ETF | 20 | VUG | Vanguard Growth ETF | US_BROAD | 20.17% | 未核ETF歷史穿透 |
-| STOCK | 1 | WGS | GeneDx Holdings Corp | 未獨立核實；保留主檔產業 | 804.50% | 未做基本面品質審核 |
-| STOCK | 2 | CRBP | Corbus Pharmaceuticals Holdings Inc | 未獨立核實；保留主檔產業 | 682.20% | 未做基本面品質審核 |
-| STOCK | 3 | ALAR | Alarum Technologies Ltd | 未獨立核實；保留主檔產業 | 594.01% | 未做基本面品質審核 |
-| STOCK | 4 | ROOT | Root Inc | 未獨立核實；保留主檔產業 | 381.44% | 未做基本面品質審核 |
-| STOCK | 5 | BMR | Beamr Imaging Ltd | 未獨立核實；保留主檔產業 | 335.04% | 未做基本面品質審核 |
-| STOCK | 6 | NXL | Nexalin Technology Inc | 未獨立核實；保留主檔產業 | 333.33% | 未做基本面品質審核 |
+| STOCK | 1 | WGS | GeneDx Holdings Corp | 未獨立核實；保留主檔產業 | 804.50% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 2 | CRBP | Corbus Pharmaceuticals Holdings Inc | 未獨立核實；保留主檔產業 | 682.20% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 3 | ALAR | Alarum Technologies Ltd | 未獨立核實；保留主檔產業 | 594.01% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 4 | ROOT | Root Inc | 未獨立核實；保留主檔產業 | 381.44% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 5 | BMR | Beamr Imaging Ltd | 未獨立核實；保留主檔產業 | 335.04% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 6 | NXL | Nexalin Technology Inc | 未獨立核實；保留主檔產業 | 333.33% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
 | STOCK | 7 | JANX | Janux Therapeutics Inc | 未獨立核實；保留主檔產業 | 285.37% | 未做基本面品質審核 |
 | STOCK | 8 | DAVE | Dave Inc | 未獨立核實；保留主檔產業 | 256.47% | 未做基本面品質審核 |
 | STOCK | 9 | SMR | NuScale Power Corporation | 未獨立核實；保留主檔產業 | 243.82% | 未做基本面品質審核 |
@@ -123,17 +123,17 @@ RGC：2024-12-24 調整收盤 0.136132、2025-06-30 17.04，126日代理報酬�
 
 ### 修正研究建議（9 檔）
 
-| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 |
-|---:|---|---|---:|---|
-| 1 | ETF | SMH | 1 | SEMICONDUCTOR |
-| 2 | ETF | SPMO | 2 | US_BROAD |
-| 3 | ETF | DXJ | 4 | REGIONAL |
-| 4 | ETF | IGM | 6 | TECH |
-| 5 | STOCK | WGS | 1 | Health Care Services |
-| 6 | STOCK | CRBP | 2 | Biotechnology |
-| 7 | STOCK | ROOT | 4 | Property and Casualty Insurance |
-| 8 | STOCK | NXL | 6 | Medical Equipment |
-| 9 | STOCK | DAVE | 8 | Banks |
+| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 | 限制 |
+|---:|---|---|---:|---|---|
+| 1 | ETF | SMH | 1 | SEMICONDUCTOR | 未核ETF歷史穿透 |
+| 2 | ETF | SPMO | 2 | US_BROAD | 未核ETF歷史穿透 |
+| 3 | ETF | DXJ | 4 | REGIONAL | 未核ETF歷史穿透 |
+| 4 | ETF | IGM | 6 | TECH | 未核ETF歷史穿透 |
+| 5 | STOCK | WGS | 1 | Health Care Services | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 6 | STOCK | CRBP | 2 | Biotechnology | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 7 | STOCK | ROOT | 4 | Property and Casualty Insurance | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 8 | STOCK | NXL | 6 | Medical Equipment | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 9 | STOCK | DAVE | 8 | Banks | 未做基本面品質審核 |
 
 新增／移出與替補次序見 [差異表](REVIEW_CHANGES.csv)；依原榜順位跳過主題重複、未知或證券類別待核的候選。使用者重心：________ 固定候選：________
 
@@ -163,41 +163,41 @@ RGC：2024-12-24 調整收盤 0.136132、2025-06-30 17.04，126日代理報酬�
 | ETF | 18 | IYC | iShares U.S. Consumer Discretionary ETF | CONSUMER | 17.36% | 未核ETF歷史穿透 |
 | ETF | 19 | FXI | iShares China Large-Cap ETF | REGIONAL | 16.90% | 未核ETF歷史穿透 |
 | ETF | 20 | IYF | iShares U.S. Financials ETF | FINANCIAL | 16.47% | 未核ETF歷史穿透 |
-| STOCK | 1 | QUBT | Quantum Computing Inc | 未獨立核實；保留主檔產業 | 3467.58% | 未做基本面品質審核 |
-| STOCK | 2 | RGTI | Rigetti Computing Inc | 未獨立核實；保留主檔產業 | 1507.84% | 未做基本面品質審核 |
-| STOCK | 3 | RCAT | Red Cat Holdings Inc | 未獨立核實；保留主檔產業 | 998.29% | 未做基本面品質審核 |
-| STOCK | 4 | LAES | SEALSQ Corp | 未獨立核實；保留主檔產業 | 763.52% | 未做基本面品質審核 |
-| STOCK | 5 | PDYN | Palladyne AI Corp | 未獨立核實；保留主檔產業 | 712.58% | 未做基本面品質審核 |
-| STOCK | 6 | QBTS | D-Wave Quantum Inc. | 未獨立核實；保留主檔產業 | 656.76% | 未做基本面品質審核 |
-| STOCK | 7 | SERV | Serve Robotics Inc | 未獨立核實；保留主檔產業 | 641.76% | 未做基本面品質審核 |
-| STOCK | 8 | QMCO | Quantum Corp | 未獨立核實；保留主檔產業 | 591.28% | 未做基本面品質審核 |
-| STOCK | 9 | IONQ | IonQ, Inc. | 未獨立核實；保留主檔產業 | 485.01% | 未做基本面品質審核 |
-| STOCK | 10 | SRRK | Scholar Rock Holding Corp | 未獨立核實；保留主檔產業 | 466.45% | 未做基本面品質審核 |
-| STOCK | 11 | RKLB | Rocket Lab USA Inc | 未獨立核實；保留主檔產業 | 452.49% | 未做基本面品質審核 |
-| STOCK | 12 | ARQQ | Arqit Quantum Inc | 未獨立核實；保留主檔產業 | 414.44% | 未做基本面品質審核 |
-| STOCK | 13 | SOUN | SoundHound AI Inc | 未獨立核實；保留主檔產業 | 403.55% | 未做基本面品質審核 |
-| STOCK | 14 | LUMN | Lumen Technologies, Inc. | 未獨立核實；保留主檔產業 | 396.26% | 未做基本面品質審核 |
-| STOCK | 15 | AMPG | AmpliTech Group Inc | 未獨立核實；保留主檔產業 | 389.52% | 未做基本面品質審核 |
-| STOCK | 16 | LUNR | Intuitive Machines Inc | 未獨立核實；保留主檔產業 | 370.47% | 未做基本面品質審核 |
-| STOCK | 17 | AAOI | Applied Optoelectronics Inc | 未獨立核實；保留主檔產業 | 366.58% | 未做基本面品質審核 |
-| STOCK | 18 | QURE | UniQure NV | 未獨立核實；保留主檔產業 | 340.40% | 未做基本面品質審核 |
-| STOCK | 19 | KC | Kingsoft Cloud Holdings Limited | 未獨立核實；保留主檔產業 | 328.16% | 未做基本面品質審核 |
-| STOCK | 20 | DXYZ | Destiny Tech100 Inc. | 未獨立核實；保留主檔產業 | 321.03% | 封閉式基金；不得當普通營運公司 |
+| STOCK | 1 | QUBT | Quantum Computing Inc | 未獨立核實；保留主檔產業 | 3467.58% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 2 | RGTI | Rigetti Computing Inc | 未獨立核實；保留主檔產業 | 1507.84% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 3 | RCAT | Red Cat Holdings Inc | 未獨立核實；保留主檔產業 | 998.29% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 4 | LAES | SEALSQ Corp | 未獨立核實；保留主檔產業 | 763.52% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 5 | PDYN | Palladyne AI Corp | 未獨立核實；保留主檔產業 | 712.58% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 6 | QBTS | D-Wave Quantum Inc. | 未獨立核實；保留主檔產業 | 656.76% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 7 | SERV | Serve Robotics Inc | 未獨立核實；保留主檔產業 | 641.76% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 8 | QMCO | Quantum Corp | 未獨立核實；保留主檔產業 | 591.28% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 9 | IONQ | IonQ, Inc. | 未獨立核實；保留主檔產業 | 485.01% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 10 | SRRK | Scholar Rock Holding Corp | 未獨立核實；保留主檔產業 | 466.45% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 11 | RKLB | Rocket Lab USA Inc | 未獨立核實；保留主檔產業 | 452.49% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 12 | ARQQ | Arqit Quantum Inc | 未獨立核實；保留主檔產業 | 414.44% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 13 | SOUN | SoundHound AI Inc | 未獨立核實；保留主檔產業 | 403.55% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 14 | LUMN | Lumen Technologies, Inc. | 未獨立核實；保留主檔產業 | 396.26% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 15 | AMPG | AmpliTech Group Inc | 未獨立核實；保留主檔產業 | 389.52% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 16 | LUNR | Intuitive Machines Inc | 未獨立核實；保留主檔產業 | 370.47% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 17 | AAOI | Applied Optoelectronics Inc | 未獨立核實；保留主檔產業 | 366.58% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 18 | QURE | UniQure NV | 未獨立核實；保留主檔產業 | 340.40% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 19 | KC | Kingsoft Cloud Holdings Limited | 未獨立核實；保留主檔產業 | 328.16% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 20 | DXYZ | Destiny Tech100 Inc. | 未獨立核實；保留主檔產業 | 321.03% | 封閉式基金；不得當普通營運公司；極端漲幅，原價與公司行動待核 |
 
 ### 修正研究建議（10 檔）
 
-| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 |
-|---:|---|---|---:|---|
-| 1 | ETF | ARGT | 1 | REGIONAL |
-| 2 | ETF | ARKW | 2 | TECH |
-| 3 | ETF | ARKF | 3 | FINTECH |
-| 4 | ETF | JETS | 4 | AIRLINES |
-| 5 | ETF | KCE | 6 | FINANCIAL |
-| 6 | STOCK | RCAT | 3 | Recreational Products |
-| 7 | STOCK | PDYN | 5 | Machinery: Specialty |
-| 8 | STOCK | SERV | 7 | Consumer Services: Misc. |
-| 9 | STOCK | SRRK | 10 | Biotechnology |
-| 10 | STOCK | RKLB | 11 | Aerospace |
+| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 | 限制 |
+|---:|---|---|---:|---|---|
+| 1 | ETF | ARGT | 1 | REGIONAL | 未核ETF歷史穿透 |
+| 2 | ETF | ARKW | 2 | TECH | 未核ETF歷史穿透 |
+| 3 | ETF | ARKF | 3 | FINTECH | 未核ETF歷史穿透 |
+| 4 | ETF | JETS | 4 | AIRLINES | 未核ETF歷史穿透 |
+| 5 | ETF | KCE | 6 | FINANCIAL | 未核ETF歷史穿透 |
+| 6 | STOCK | RCAT | 3 | Recreational Products | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 7 | STOCK | PDYN | 5 | Machinery: Specialty | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 8 | STOCK | SERV | 7 | Consumer Services: Misc. | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 9 | STOCK | SRRK | 10 | Biotechnology | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 10 | STOCK | RKLB | 11 | Aerospace | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
 
 新增／移出與替補次序見 [差異表](REVIEW_CHANGES.csv)；依原榜順位跳過主題重複、未知或證券類別待核的候選。使用者重心：________ 固定候選：________
 
@@ -228,11 +228,11 @@ RGC：2024-12-24 調整收盤 0.136132、2025-06-30 17.04，126日代理報酬�
 | ETF | 19 | EZU | iShares MSCI Eurozone ETF | REGIONAL | 27.61% | 未核ETF歷史穿透 |
 | ETF | 20 | EWW | iShares MSCI Mexico ETF | REGIONAL | 27.36% | 未核ETF歷史穿透 |
 | STOCK | 1 | RGC | Regencell Bioscience Holding Ltd | 未獨立核實；保留主檔產業 | 12417.26% | 極端報酬；38:1拆股調整與原始價量未獨立核實 |
-| STOCK | 2 | AEVA | Aeva Technologies, Inc. | 未獨立核實；保留主檔產業 | 741.65% | 未做基本面品質審核 |
-| STOCK | 3 | ASST | Asset Entities Inc | 未獨立核實；保留主檔產業 | 741.37% | 未做基本面品質審核 |
-| STOCK | 4 | TMC | TMC the metals company Inc | 未獨立核實；保留主檔產業 | 650.77% | 未做基本面品質審核 |
-| STOCK | 5 | TDUP | ThredUp Inc | 未獨立核實；保留主檔產業 | 438.85% | 未做基本面品質審核 |
-| STOCK | 6 | SEZL | Sezzle Inc | 分期付款與消費信貸（歷史來源可核） | 320.54% | 未做基本面品質審核 |
+| STOCK | 2 | AEVA | Aeva Technologies, Inc. | 未獨立核實；保留主檔產業 | 741.65% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 3 | ASST | Asset Entities Inc | 未獨立核實；保留主檔產業 | 741.37% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 4 | TMC | TMC the metals company Inc | 未獨立核實；保留主檔產業 | 650.77% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 5 | TDUP | ThredUp Inc | 未獨立核實；保留主檔產業 | 438.85% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| STOCK | 6 | SEZL | Sezzle Inc | 分期付款與消費信貸（歷史來源可核） | 320.54% | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
 | STOCK | 7 | NUTX | Nutex Health Inc | 醫療服務（歷史來源可核） | 290.62% | 未做基本面品質審核 |
 | STOCK | 8 | APPS | Digital Turbine Inc | 未獨立核實；保留主檔產業 | 231.46% | 未做基本面品質審核 |
 | STOCK | 9 | NEON | Neonode Inc | 未獨立核實；保留主檔產業 | 207.23% | 未做基本面品質審核 |
@@ -250,18 +250,18 @@ RGC：2024-12-24 調整收盤 0.136132、2025-06-30 17.04，126日代理報酬�
 
 ### 修正研究建議（10 檔）
 
-| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 |
-|---:|---|---|---:|---|
-| 1 | ETF | SHLD | 1 | DEFENSE |
-| 2 | ETF | GDXJ | 2 | GOLD_MINERS |
-| 3 | ETF | EPOL | 4 | REGIONAL |
-| 4 | ETF | SIL | 6 | SILVER_MINERS |
-| 5 | ETF | URA | 9 | URANIUM |
-| 6 | STOCK | AEVA | 2 | Semiconductors |
-| 7 | STOCK | ASST | 3 | Consumer Digital Services |
-| 8 | STOCK | TMC | 4 | General Mining |
-| 9 | STOCK | TDUP | 5 | Apparel Retailers |
-| 10 | STOCK | SEZL | 6 | Transaction Processing Services |
+| 順位 | 類別 | 代號 | 原排名 | 主題／原產業 | 限制 |
+|---:|---|---|---:|---|---|
+| 1 | ETF | SHLD | 1 | DEFENSE | 未核ETF歷史穿透 |
+| 2 | ETF | GDXJ | 2 | GOLD_MINERS | 未核ETF歷史穿透 |
+| 3 | ETF | EPOL | 4 | REGIONAL | 未核ETF歷史穿透 |
+| 4 | ETF | SIL | 6 | SILVER_MINERS | 未核ETF歷史穿透 |
+| 5 | ETF | URA | 9 | URANIUM | 未核ETF歷史穿透 |
+| 6 | STOCK | AEVA | 2 | Semiconductors | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 7 | STOCK | ASST | 3 | Consumer Digital Services | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 8 | STOCK | TMC | 4 | General Mining | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 9 | STOCK | TDUP | 5 | Apparel Retailers | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
+| 10 | STOCK | SEZL | 6 | Transaction Processing Services | 未做基本面品質審核；極端漲幅，原價與公司行動待核 |
 
 新增／移出與替補次序見 [差異表](REVIEW_CHANGES.csv)；依原榜順位跳過主題重複、未知或證券類別待核的候選。使用者重心：________ 固定候選：________
 
