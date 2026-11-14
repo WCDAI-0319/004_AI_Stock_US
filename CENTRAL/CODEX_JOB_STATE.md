@@ -21,8 +21,8 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.1-terra
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -30,18 +30,27 @@ research_budget_twd: 0
 - **預計交付**：交2024–2025四期跨產業股票／股票型ETF擴充Top20及研究端建議Top10，供使用者決定半年固定候選重心。
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
-accepted_input_blob_sha: null
+accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 接球
 前案已完成並停止；待原C_AIStock_11核宿主在途、固定INPUT後真受理。工單發布不代表原生啟動。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1d905-5a9d-7283-88a3-6060d44be4ad
+native_receipt_item_id: 01a1d905-5d26-7b52-9c99-83e9507c3617
+accepted_at_utc: 2026-11-14T07:46:09.824Z
+
+實際 terra/high，與請求 SOL_HIGH 分列；原 C11 單線。

@@ -21,8 +21,8 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.1-terra
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：交2024–2025四期跨產業股票／股票型ETF擴充Top20及研究端建議Top10，供使用者決定半年固定候選重心。
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: UNKNOWN
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
-accepted_input_blob_sha: null
+accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 使用者要求與交付界線
 使用者2026-11-14明示「派工零零三跟零零四」。004接續已交四期歷史表，解決原ETF池17檔、個股約105檔且限半導體／工業／公用事業所造成的候選不足；交能讓使用者選每半年重心的擴充菜單。固定2024 H1／H2、2025 H1／H2四期，2026封存；每期決策前最後有效交易日為截止，列精確日期。
@@ -61,7 +61,7 @@ ETF限股票型，延續不槓桿／不反向、SOXX現行排除；涵蓋廣泛�
 核截止前視窗、產業／ETF分類、掛牌日期、同分／缺值、排名與建議名單對應、前20不足分母及封存邊界；相關測試和原CI如適用，未跑明記。原C11單線做到交付、驗收、推送，普通缺口自主處理。
 ## 接手與發布者檢查
 原C_AIStock_11沿原thread接手，先核宿主在途及固定INPUT、本機與最新main；真受理前同步接受blob與RUNNING。前案STATE及TASK均已讀且writer_stopped=true；當前宿主即時狀態／原配置UNKNOWN，原端再核。reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE；不另開Writer或共享計算者。請求配置L3/SOL_HIGH，未觀測不填effective；無自動升級。兩repo完全分開，無跨市場原始資料／費率／帳戶／回執混用。
-本環境無直接喚起原thread的工具，native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER；發布不代表原生受理或開始研究。原Writer完成時同TASK／STATE記成果SHA、真正停止、必要檢查與CI；普通checkpoint留同單，無需反覆等GO。
+本環境無直接喚起原thread的工具，native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT；發布不代表原生受理或開始研究。原Writer完成時同TASK／STATE記成果SHA、真正停止、必要檢查與CI；普通checkpoint留同單，無需反覆等GO。
 Roadmap Alignment Gate: PASS。依上方原有階段與已確認限制核語意；本單直接交階段成果，無升階或新治理。手工核兩必填欄各一次、非空且位於首個二級標題前；未跑本機publication-check／governance工具，不冒稱工具PASS。純派工文件驗內容／連結／範圍及發布讀回，不重跑研究或測試；ci: NOT_RUN_DISPATCH_ONLY。維持正式紙上帳本／排程／FREEZE／Champion／LIVE邊界。
 
 ## 同單工作包
@@ -70,3 +70,12 @@ Roadmap Alignment Gate: PASS。依上方原有階段與已確認限制核語意�
 | 原生受理／前案停止後 | 原C_AIStock_11；本repo同單 | 核INPUT及宿主在途，同步受理 | L3/SOL_HIGH請求；未啟動，observed UNKNOWN |
 | 復用與必要差異／受理後 | 同一Writer與帳戶計算者 | 歷史母體與截止資格、四期排名及建議 | 單線共享來源，避免重讀／衝突；工時與tokens UNKNOWN |
 | 整合／上步完成 | 原Writer同單RESULTS | REPORT、明細、hash、相關檢查與CI／終態 | 完成全部交付再統一回報；不虛構外派 |
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1d905-5a9d-7283-88a3-6060d44be4ad
+native_receipt_item_id: 01a1d905-5d26-7b52-9c99-83e9507c3617
+accepted_at_utc: 2026-11-14T07:46:09.824Z
+
+實際 terra/high，與請求 SOL_HIGH 分列；原 C11 單線。
