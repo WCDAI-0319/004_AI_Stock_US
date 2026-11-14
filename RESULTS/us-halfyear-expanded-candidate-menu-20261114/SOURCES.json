@@ -1,0 +1,203 @@
+{
+  "asof_rules": {
+    "2024-H1": [
+      "2023-12-29",
+      "2024-01-02",
+      "20220927"
+    ],
+    "2024-H2": [
+      "2024-06-28",
+      "2024-07-01",
+      "20240328"
+    ],
+    "2025-H1": [
+      "2024-12-31",
+      "2025-01-02",
+      "20241203"
+    ],
+    "2025-H2": [
+      "2025-06-30",
+      "2025-07-01",
+      "20241203"
+    ]
+  },
+  "summary": {
+    "2024-H1": {
+      "cutoff": "2023-12-29",
+      "decision_day": "2024-01-02",
+      "snapshot": "20220927",
+      "source_candidates": 7359,
+      "qualified_etf": 300,
+      "qualified_stock": 1790,
+      "recommendations": 10,
+      "filters": {
+        "STOCK/QUALIFIED": 1790,
+        "STOCK/MISSING_OR_INVALID_127_SESSIONS": 272,
+        "STOCK/ADJUSTED_PRICE_BELOW_5": 513,
+        "STOCK/ARCHIVE_MISSING_OR_AMBIGUOUS": 2156,
+        "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1206,
+        "ETF/QUALIFIED": 300,
+        "ETF/ADJUSTED_TURNOVER_BELOW_10M": 769,
+        "ETF/ARCHIVE_MISSING_OR_AMBIGUOUS": 336,
+        "ETF/MISSING_OR_INVALID_127_SESSIONS": 16,
+        "ETF/ADJUSTED_PRICE_BELOW_5": 1
+      },
+      "TSM": {
+        "status": "QUALIFIED",
+        "snapshot": "20220927",
+        "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+        "venue": "NYSE",
+        "security_class": "ADR/ADS",
+        "rank": 1074
+      }
+    },
+    "2024-H2": {
+      "cutoff": "2024-06-28",
+      "decision_day": "2024-07-01",
+      "snapshot": "20240328",
+      "source_candidates": 6859,
+      "qualified_etf": 303,
+      "qualified_stock": 1880,
+      "recommendations": 10,
+      "filters": {
+        "STOCK/QUALIFIED": 1880,
+        "STOCK/MISSING_OR_INVALID_127_SESSIONS": 329,
+        "STOCK/ARCHIVE_MISSING_OR_AMBIGUOUS": 1244,
+        "ETF/MISSING_OR_INVALID_127_SESSIONS": 64,
+        "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1243,
+        "ETF/QUALIFIED": 303,
+        "STOCK/ADJUSTED_PRICE_BELOW_5": 619,
+        "ETF/ADJUSTED_TURNOVER_BELOW_10M": 972,
+        "ETF/ARCHIVE_MISSING_OR_AMBIGUOUS": 204,
+        "ETF/ADJUSTED_PRICE_BELOW_5": 1
+      },
+      "TSM": {
+        "status": "QUALIFIED",
+        "snapshot": "20240328",
+        "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+        "venue": "NYSE",
+        "security_class": "ADR/ADS",
+        "rank": 71
+      }
+    },
+    "2025-H1": {
+      "cutoff": "2024-12-31",
+      "decision_day": "2025-01-02",
+      "snapshot": "20241203",
+      "source_candidates": 6847,
+      "qualified_etf": 334,
+      "qualified_stock": 1983,
+      "recommendations": 10,
+      "filters": {
+        "STOCK/QUALIFIED": 1983,
+        "STOCK/ADJUSTED_PRICE_BELOW_5": 653,
+        "STOCK/ARCHIVE_MISSING_OR_AMBIGUOUS": 926,
+        "ETF/MISSING_OR_INVALID_127_SESSIONS": 423,
+        "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1298,
+        "ETF/QUALIFIED": 334,
+        "ETF/ADJUSTED_TURNOVER_BELOW_10M": 739,
+        "STOCK/MISSING_OR_INVALID_127_SESSIONS": 334,
+        "ETF/ARCHIVE_MISSING_OR_AMBIGUOUS": 155,
+        "ETF/ADJUSTED_PRICE_BELOW_5": 2
+      },
+      "TSM": {
+        "status": "QUALIFIED",
+        "snapshot": "20241203",
+        "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+        "venue": "NYSE",
+        "security_class": "ADR/ADS",
+        "rank": 870
+      }
+    },
+    "2025-H2": {
+      "cutoff": "2025-06-30",
+      "decision_day": "2025-07-01",
+      "snapshot": "20241203",
+      "source_candidates": 6847,
+      "qualified_etf": 317,
+      "qualified_stock": 2070,
+      "recommendations": 10,
+      "filters": {
+        "STOCK/QUALIFIED": 2070,
+        "STOCK/ADJUSTED_PRICE_BELOW_5": 790,
+        "STOCK/ARCHIVE_MISSING_OR_AMBIGUOUS": 926,
+        "STOCK/MISSING_OR_INVALID_127_SESSIONS": 210,
+        "ETF/MISSING_OR_INVALID_127_SESSIONS": 570,
+        "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1198,
+        "ETF/QUALIFIED": 317,
+        "ETF/ADJUSTED_TURNOVER_BELOW_10M": 610,
+        "ETF/ARCHIVE_MISSING_OR_AMBIGUOUS": 155,
+        "ETF/ADJUSTED_PRICE_BELOW_5": 1
+      },
+      "TSM": {
+        "status": "QUALIFIED",
+        "snapshot": "20241203",
+        "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+        "venue": "NYSE",
+        "security_class": "ADR/ADS",
+        "rank": 687
+      }
+    }
+  },
+  "snapshot_counts": {
+    "20220927": {
+      "source_rows": 12220,
+      "etf_scope_or_ambiguous_excluded": 1416,
+      "symbol_format_excluded": 513,
+      "instrument_or_venue_excluded": 2817,
+      "stock_instrument_excluded": 61,
+      "test_or_unknown": 54,
+      "candidate_symbols": 7359
+    },
+    "20240328": {
+      "source_rows": 11098,
+      "etf_scope_or_ambiguous_excluded": 1702,
+      "instrument_or_venue_excluded": 2260,
+      "symbol_format_excluded": 177,
+      "stock_instrument_excluded": 48,
+      "test_or_unknown": 52,
+      "candidate_symbols": 6859
+    },
+    "20241203": {
+      "source_rows": 11158,
+      "etf_scope_or_ambiguous_excluded": 1987,
+      "symbol_format_excluded": 123,
+      "instrument_or_venue_excluded": 2107,
+      "stock_instrument_excluded": 42,
+      "test_or_unknown": 52,
+      "candidate_symbols": 6847
+    }
+  },
+  "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+  "source_receipts": {
+    "nyse-security-master-20220927.txt": {
+      "url": "https://ftp.nyse.com/Reference%20Data%20Samples/NYSE%20GROUP%20SECURITY%20MASTER/NYSEGROUP_US_REF_SECURITYMASTERPREMIUM_EQUITY_4.0_20220927.txt",
+      "utc": "2026-11-07T05:43:57.319595+00:00",
+      "status": 200,
+      "size": 10868941,
+      "sha256": "baa8dd2b0d10fcc146b1b9ce3fbafc61635dff82734d5988b59dfa338c754e44"
+    },
+    "nyse-security-master-20240328.txt": {
+      "url": "https://ftp.nyse.com/Reference%20Data%20Samples/NYSE%20GROUP%20SECURITY%20MASTER/NYSEGROUP_US_REF_SECURITYMASTERPREMIUM_EQUITY_4.0_20240328.txt",
+      "utc": "2026-11-07T05:44:15.690980+00:00",
+      "status": 200,
+      "size": 10026227,
+      "sha256": "e5cd9721556a52805966739db718d1d6274c43d14ef326b3ccb8f9c8d47df784"
+    },
+    "nyse-security-master-20241203.txt": {
+      "url": "https://ftp.nyse.com/Reference%20Data%20Samples/NYSE%20GROUP%20SECURITY%20MASTER/NYSEGROUP_US_REF_SECURITYMASTER_EQUITY_4.0_20241203.txt",
+      "utc": "2026-11-07T05:51:24.578017+00:00",
+      "status": 200,
+      "size": 9997328,
+      "sha256": "458598295f6d5341ffac103237fb8f066f0c7f37b339a70294787474b2ddb567"
+    }
+  },
+  "only_prices_through": "2025-06-30",
+  "universe": "DATED_SNAPSHOT_AND_ADJUSTED_PRICE_SURVIVOR_BIASED_PROXY",
+  "no_future_prices": true,
+  "no_real_user_selections": true,
+  "comparison_inputs": {
+    "RESULTS/us-four-halfyear-ranking-extract-20261113/RANKINGS.csv": "92857348d8f2f834ecab469b76849dcefe3c30de3ec1a59f6acae34d024f7ae5",
+    "RESULTS/us-c2-etf-stock-opportunity-continue-20261113/SOURCES.json": "8a028f5f7725636ab9ef3760075af9c6d9dfea090f53a084c39d372a9f8b4552"
+  }
+}
