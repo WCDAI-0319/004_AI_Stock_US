@@ -1,0 +1,47 @@
+# us-halfyear-expanded-candidate-menu-20261114
+
+task_id: us-halfyear-expanded-candidate-menu-20261114
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 5ede18f2cc62e39cb3b5cbd27dd37acfb39267eb
+predecessor_task_id: us-four-halfyear-ranking-extract-20261113
+predecessor_state_blob_sha: f3440c66782e0bd9a433115b1105747f2d2b2062
+predecessor_task_blob_sha: 8e8d6466d68d2d9b2ef6fc5869f7e2c1d48c4fdc
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
+publication_guard_central_state_blob_sha: f3440c66782e0bd9a433115b1105747f2d2b2062
+roadmap_reference_sha: c79f3b0dc13972eb887864055d8631314e15c11a
+spec_reference_sha: 3d6a5991262e8cf603540be1c6642b8ba0920956
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：交2024–2025四期跨產業股票／股票型ETF擴充Top20及研究端建議Top10，供使用者決定半年固定候選重心。
+- **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+writer: null
+writer_stopped: UNKNOWN
+input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
+accepted_input_blob_sha: null
+completion_sha: null
+research_executed: false
+ci: NOT_RUN_DISPATCH_ONLY
+native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+
+## 接球
+前案已完成並停止；待原C_AIStock_11核宿主在途、固定INPUT後真受理。工單發布不代表原生啟動。

@@ -1,5 +1,10 @@
 # 004 美股研究 Roadmap v3.4
 
+## 2026-11-14 已授權新工單：半年擴充候選菜單
+
+復用既有免費資料並只補必要缺口，擴充股票型ETF與跨產業個股四期Top20，另列研究端建議Top10，供使用者決定半年固定候選重心。 [TASK](RESULTS/us-halfyear-expanded-candidate-menu-20261114/TASK.md)／[INPUT](RESULTS/us-halfyear-expanded-candidate-menu-20261114/INPUT.md)／[STATE](RESULTS/us-halfyear-expanded-candidate-menu-20261114/STATE.md)。前案us-four-halfyear-ranking-extract-20261113已核TASK／STATE完成並停止；新單PUBLISHED_NOT_ADMITTED，原C_AIStock_11唯一Writer，原生受理／執行UNKNOWN，本環境無原thread呼叫工具。2026封存；正式帳本／排程／Champion不切換。此為既有階段的具體交付，非升階；下方舊發布敘述以各單最新STATE／TASK為準。
+
+
 ## 2026-11-13 新工單：近四期ETF／個股排名
 
 提取2024上／下半年及2025上／下半年四期既有ETF／個股候選排名及策略實際選入，交可直接供使用者選擇的表。 [TASK](RESULTS/us-four-halfyear-ranking-extract-20261113/TASK.md)／[INPUT](RESULTS/us-four-halfyear-ranking-extract-20261113/INPUT.md)／[STATE](RESULTS/us-four-halfyear-ranking-extract-20261113/STATE.md)。原C_AIStock_11唯一Writer，新單已發布待原生受理，2017–2025，2026封存。

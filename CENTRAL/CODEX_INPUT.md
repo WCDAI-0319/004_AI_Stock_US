@@ -1,18 +1,20 @@
-# us-four-halfyear-ranking-extract-20261113
+# us-halfyear-expanded-candidate-menu-20261114
 
-task_id: us-four-halfyear-ranking-extract-20261113
+task_id: us-halfyear-expanded-candidate-menu-20261114
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 947e2361bebb69f36ba55e18721258c4663d8965
-predecessor_task_id: us-c2-etf-stock-opportunity-continue-20261113
-predecessor_state_blob_sha: b1ed87a71d7f4622bf7d41ba0d3c4a0bd47fa315
-predecessor_task_blob_sha: 917cc7cc94db11a5a242997e4f67072bb4519e91
+source_head_sha: 5ede18f2cc62e39cb3b5cbd27dd37acfb39267eb
+predecessor_task_id: us-four-halfyear-ranking-extract-20261113
+predecessor_state_blob_sha: f3440c66782e0bd9a433115b1105747f2d2b2062
+predecessor_task_blob_sha: 8e8d6466d68d2d9b2ef6fc5869f7e2c1d48c4fdc
 predecessor_writer_stopped: true
-roadmap_reference_sha: 26f1efcf3f1880bba86dc655e305966df5941188
-spec_reference_sha: cd48e007e48f597cfa79390e1435360a4e065e4d
+publication_guard_central_input_blob_sha: f6e4cc316bb72bb4d03bcc27bfb7c6ca1ed568cc
+publication_guard_central_state_blob_sha: f3440c66782e0bd9a433115b1105747f2d2b2062
+roadmap_reference_sha: c79f3b0dc13972eb887864055d8631314e15c11a
+spec_reference_sha: 3d6a5991262e8cf603540be1c6642b8ba0920956
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
 runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
 work_class: L3
@@ -25,20 +27,26 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 
-- **預計交付**：提取2024上／下半年及2025上／下半年四期既有ETF／個股候選排名及策略實際選入，交可直接供使用者選擇的表。
-- **Roadmap 對應**：004使用者選擇半年投資重心、策略負責名單內配置；先復用已保存排名／帳本，讓使用者檢視可選標的。
+- **預計交付**：交2024–2025四期跨產業股票／股票型ETF擴充Top20及研究端建議Top10，供使用者決定半年固定候選重心。
+- **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
-## 使用者要求與四個截面
-使用者要求「近兩年共四期」並明示「派工003 4」。在2026封存下固定2017–2025研究中最近四期：2024 H1、2024 H2、2025 H1、2025 H2；每期以開始日前最後一個有效美股交易日為資料截止，列精確交易日與決策日。
-原C11唯一Writer，優先直接讀既有本機已保存排名與當日名單／持倉／成交，核來源hash、當時策略與池定義；不重新回測、不修改舊成果。原排名若是每日而不是半年，提取半年首交易日可用的原排名並標示；同日資料可用時間不能越界。
+## 使用者要求與交付界線
+使用者2026-11-14明示「派工零零三跟零零四」。004接續已交四期歷史表，解決原ETF池17檔、個股約105檔且限半導體／工業／公用事業所造成的候選不足；交能讓使用者選每半年重心的擴充菜單。固定2024 H1／H2、2025 H1／H2四期，2026封存；每期決策前最後有效交易日為截止，列精確日期。
+本單是候選名單與人工選擇介面研究，不是新主動策略績效單。使用者將選定當期重心與名單並在半年內固定，後續配置可在所選範圍內調整；不能把使用者說固定候選名單擅改成每檔股數／權重整半年不變。
 
-## 表格與不得混淆的三種名單
-每期分開列ETF與跨產業個股（含半導體）的原候選排名前20，實際可用不足20即列全並報分母／缺口。每列需日期、類型、ticker、名稱如可得、原排名及模型分數／依據，並顯示原模型排名前10與該策略當期實際選入／持有／成交（明確區分選入和成交）；若原策略只選Top3／Top5／一檔，不冒稱實際選了10檔。列產業／主題、候選池、排序頻率和模型身份，不能把XLI工業股或半導體單一子池說成全市場總表；SOXX若存在舊歷史模型保留為歷史紀錄，標現行研究排除，不靜默刪除。
-若原每日排名池僅11ETF＋7個股，精確列出並明言覆蓋不足；必要時以既有資料另產「前6個月歷史報酬」的ETF前20／個股前20供人工挑選，須單獨標記新算、來源、候選範圍／退市與權益限制，僅用每期截至前一交易日資料，不得冒稱原模型排名或原策略實際持股。前3／6／12個月報酬與流動性可列，缺項留空；歷史實際使用者當期並未決定的名單不得冒稱已選。相似排名与实际选入同时呈现，半導體ETF及個股不要因單一產業表被遮蔽。
-完整本機明細缺失時列出可復用文件、具體路徑與哪期缺失，能交幾期先交幾期；不得以歷史資料有代理限制而要求先重找全部資料。產出可讀REPORT含四期表和CSV明細供使用者檢視，明示資料截點、舊／新排名、實際選入與限制。讓使用者之後決定每期重心；本單不代使用者選10檔、不憑後見資訊假裝當時決策，也不自動開始新策略回測。
+## 資料復用與擴充
+原C11唯一Writer。先沿前案SOURCES.json與DATA_CATALOG的既有Stooq原件／代理面板、合法歷史名錄及已驗免費來源查可用覆蓋，復用已取得約13,368檔的本機原件與2016–2025來源證據，不回到重找全部資料。僅補四期排名必要的標的、時窗與身分缺口；不讀2026、不付費、不申請帳號／新權限、不繞驗證碼或取得限制。
+ETF限股票型，延續不槓桿／不反向、SOXX現行排除；涵蓋廣泛市場、產業與合格主題／區域股票ETF，包含AI／半導體。個股擴至各可證歷史產業，含有足夠當時歷史的ADR時明示ADR、掛牌與交易場地；TSM等若未納入，交具體來源／資格原因而非默默省略。不能用今天成分或現今贏家回填當時母體；如僅可建有存活偏差的代理池，須醒目標示、列分母／退市及身分缺口，不能稱全市場完整池。合法代理可繼續探索，未知不填零，不把全市場正式驗收當四期菜單前置。
+看新排名前在同TASK固定母體形成規則、可交易／掛牌與價格可得資格、126日有效視窗、流動性篩選及同分規則；流動性依截止前資料，門檻由C11記理由，不以事後報酬調門檻。ETF與個股分開排名，以前126交易日來源一致的調整價報酬作本單主排序；明列價格／股息／拆股口徑，不能把代理價漲幅叫已認證含息淨報酬。前63／252日報酬、20日流動性及回撤可作描述欄，缺項UNKNOWN且不偷換主排序。
 
-## 執行、驗收及邊界
-交REPORT及可核明細／來源和帳本hash；僅驗新增分析與必要測試，未執行CI明記。原C_AIStock_11沿原thread，接手前核本機在途、main、INPUT blob及來源；同步真實受理後工作；普通缺口及負例自主做完、驗收並推送，無需再等一般GO。本環境無法直接喚起原thread；Git發布不代表受理／開算。
-2017–2025研究，2026封存；不改正式紙上帳本／排程／FREEZE／Champion、不付費、不下單；兩repo資料、費率、帳務與Writer不混用。
-## 發布者檢查
-Roadmap Alignment Gate: PASS；本單直接完成當前已授權研究需求，預計交付與Roadmap欄各一次且在首個二級標題前，手工檢查未執行本地publication-check。前案STATE／TASK均核停止，宿主即時狀態及配置UNKNOWN，原端核對；reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE。L3/SOL_HIGH為請求，observed UNKNOWN；不自動升級。
+## 四期可讀表與研究端建議
+每期分開交ETF Top20、個股Top20：rank／ticker／中文名稱如可核／產業或主題／126日報酬／流動性／資料與資格限制；前10可突出。每期另交「研究端建議Top10」與簡短理由，可從該期兩張Top20共40候選形成合計最多10檔，先在看新結果前固定ETF優先及產業／ETF持股重疊處理原則，不以後來該半年績效挑選。這是新建議而非原模型實選或使用者已選；與單純排名前10、舊策略實際選入／成交分列。對同主題ETF、ETF與個股重疊曝險說清楚，不能假設10檔就分散；有替代名額則列原則和原因。
+原四期表保留為舊模型對照，列新增標的、被排除原因及原池限制如何影響半導體／AI呈現。資料不足20照實交可核清單及缺口，不塞湊、不因個別來源受阻停掉其他可做期別。REPORT四期表一列一名，中文易讀，不把10個ticker擠一格；交同schema CSV及來源／截止／hash，必要明細放同單以避免零碎檔案。
+
+## 完成、人工選擇與防後見偏誤
+本單交四期擴充Top20、研究端建議Top10、母體與限制、使用者可填的每期重心／固定候選名單欄；使用者尚未選定時保持空白。不能把今天回選2024／2025名單當歷史事前選股能力；未來如用這些人工回選清單重播，必須標事後情境。不得自動啟動依使用者名單的新回測、季度替換或正式採納。等權／每週補位與SPY／QQQ／SMH比較留待具體名單與規則確定，舊結果精確復用。
+核截止前視窗、產業／ETF分類、掛牌日期、同分／缺值、排名與建議名單對應、前20不足分母及封存邊界；相關測試和原CI如適用，未跑明記。原C11單線做到交付、驗收、推送，普通缺口自主處理。
+## 接手與發布者檢查
+原C_AIStock_11沿原thread接手，先核宿主在途及固定INPUT、本機與最新main；真受理前同步接受blob與RUNNING。前案STATE及TASK均已讀且writer_stopped=true；當前宿主即時狀態／原配置UNKNOWN，原端再核。reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK；spawn_reason: NONE；不另開Writer或共享計算者。請求配置L3/SOL_HIGH，未觀測不填effective；無自動升級。兩repo完全分開，無跨市場原始資料／費率／帳戶／回執混用。
+本環境無直接喚起原thread的工具，native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER；發布不代表原生受理或開始研究。原Writer完成時同TASK／STATE記成果SHA、真正停止、必要檢查與CI；普通checkpoint留同單，無需反覆等GO。
+Roadmap Alignment Gate: PASS。依上方原有階段與已確認限制核語意；本單直接交階段成果，無升階或新治理。手工核兩必填欄各一次、非空且位於首個二級標題前；未跑本機publication-check／governance工具，不冒稱工具PASS。純派工文件驗內容／連結／範圍及發布讀回，不重跑研究或測試；ci: NOT_RUN_DISPATCH_ONLY。維持正式紙上帳本／排程／FREEZE／Champion／LIVE邊界。
