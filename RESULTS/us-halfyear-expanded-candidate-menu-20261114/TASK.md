@@ -31,9 +31,9 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
 publication_status: NATIVE_ACCEPTED
-status: COMPLETE_EXPANDED_MENU_WITH_LIMITATIONS
+status: REVIEW_CORRECTION_RUNNING
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_FINALIZING
+native_host_status: ACTIVE_ORIGINAL_THREAD
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
@@ -91,3 +91,12 @@ accepted_at_utc: 2026-11-14T07:46:09.824Z
 ## 交付與驗收
 
 四期共160筆候選、40筆研究建議；逐列重算與209測試通過。研究提交 236788eb693a474896952b518f36737e88e5127b 的 GitHub Actions run 43573901568 成功。歷史主檔／價量代理與未驗證基本面等限制詳見 REPORT；未回測、未代選、2026封存。宿主停止狀態由宿主另行確認。
+
+## 協調審查受理及處置
+
+review_id: coordinator-menu-review-20261114；原 C11 線程 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a。宿主 read_thread 觀測前一 turn 01a1d905-5a9d-7283-88a3-6060d44be4ad 已 completed；本次同一 thread 的 01a1dae5-9782-71e0-ae8b-cd69bd11bc27 為 inProgress，繼承原 INPUT 和單線 Writer。原表及固定規則未被覆蓋，修正後的主題對照是事後修正而非事前盲測。
+
+1. 採納：同一經濟主題合併、未知 ETF 不計分散；SHLD、JETS、金礦、鈾礦明確分類。名稱／當時文件只支持主題，ETF當時持股穿透及重疊程度仍 UNKNOWN。
+2. 採納：DXYZ 為封閉式投資公司，不作普通營運個股建議；NUTX、AFRM、SEZL 補充歷史發行人文件支持的業務，保留來源主檔與原榜，不偷偷刪除／重排。
+3. 部分採納：核 RGC 起訖調整價、20日代理、2025年 38:1 拆股公告；未能取得可核原始價量及調整因子，不能斷言報酬對錯，保留原排名並明列待核，修正版暫不建議。
+4. 採納：同原先 ETF 優先、上限各5，明列變動與替代順序；這是研究篩選而不是配置權重，未代使用者填選，不足不硬補。完整 CSV、來源與限制見 REVIEWED_REPORT.md。

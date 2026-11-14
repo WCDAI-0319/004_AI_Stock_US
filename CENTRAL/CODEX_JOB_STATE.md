@@ -31,9 +31,9 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
 publication_status: NATIVE_ACCEPTED
-status: COMPLETE_EXPANDED_MENU_WITH_LIMITATIONS
+status: REVIEW_CORRECTION_RUNNING
 native_codex_started: true
-native_host_status: ORIGINAL_THREAD_FINALIZING
+native_host_status: ACTIVE_ORIGINAL_THREAD
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
