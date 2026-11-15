@@ -113,7 +113,7 @@ review_id: coordinator-menu-review-20261114；原 C11 線程 01a1ac22-3621-7291-
 ## 材料性批次驗收
 
 request_id: next-menu-materiality-20261115
-status: DELIVERED_WITH_UNRESOLVED_RAW_EVIDENCE
+batch_outcome: DELIVERED_WITH_UNRESOLVED_RAW_EVIDENCE
 source_sha: 0c7f11b4dbc2d289c4375aeec66ec649d4f8f614
 ci_run_id: 43682802309
 ci_conclusion: success

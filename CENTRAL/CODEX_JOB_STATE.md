@@ -65,7 +65,7 @@ accepted_at_utc: 2026-11-14T07:46:09.824Z
 ## 材料性批次驗收
 
 request_id: next-menu-materiality-20261115
-status: DELIVERED_WITH_UNRESOLVED_RAW_EVIDENCE
+batch_outcome: DELIVERED_WITH_UNRESOLVED_RAW_EVIDENCE
 source_sha: 0c7f11b4dbc2d289c4375aeec66ec649d4f8f614
 ci_run_id: 43682802309
 ci_conclusion: success
