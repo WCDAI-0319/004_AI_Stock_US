@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
 publication_status: NATIVE_ACCEPTED
-status: REVIEW_CORRECTION_DELIVERED_WITH_LIMITATIONS
+status: MATERIALITY_DELIVERED_WITH_UNRESOLVED_RAW_EVIDENCE
 native_codex_started: true
 native_host_status: ACTIVE_ORIGINAL_THREAD
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
-completion_sha: 753621505e2870aeda6eefc3eff05dd73b8bc9c9
+completion_sha: 0c7f11b4dbc2d289c4375aeec66ec649d4f8f614
 research_executed: true
 ci: SUCCESS
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
@@ -108,3 +108,15 @@ review_id: coordinator-menu-review-20261114；原 C11 線程 01a1ac22-3621-7291-
 4. 採納：同原先 ETF 優先、上限各5，明列變動與替代順序；這是研究篩選而不是配置權重，未代使用者填選，不足不硬補。完整 CSV、來源與限制見 REVIEWED_REPORT.md。
 
 修正成果：160筆候選、39筆建議、17筆變動；32筆極端樣本均標記待核。212測試、本機治理、原榜重算、修正輸出一致性與SHA核驗通過；研究提交 753621505e2870aeda6eefc3eff05dd73b8bc9c9 的 CI run 43616570530 success。原始未調整價量、調整因子及歷史ETF持股仍未完成獨立驗證；目前宿主原 thread 仍在執行中，停止狀態以宿主後續實況為準。
+
+
+## 材料性批次驗收
+
+request_id: next-menu-materiality-20261115
+status: DELIVERED_WITH_UNRESOLVED_RAW_EVIDENCE
+source_sha: 0c7f11b4dbc2d289c4375aeec66ec649d4f8f614
+ci_run_id: 43682802309
+ci_conclusion: success
+local_tests: 214_PASS
+
+51列矩陣、39筆有條件建議、8筆名單變動；214測試及來源／輸出SHA檢查通過。原始11份SEC檔下載403，原件SHA為null；另保存網頁查閱摘要SHA，兩者不等同。原始起訖行情、完整公司行動調整因子與截止日完整ETF穿透仍未充分核實。2026封存，未新回測或代填選擇。本輪研究計算已結束；宿主當前turn在途，不能宣稱已觀測原生停止。
