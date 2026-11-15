@@ -94,6 +94,12 @@ accepted_at_utc: 2026-11-14T07:46:09.824Z
 
 ## 協調審查受理及處置
 
+### next-menu-materiality-20261115 同單接續
+
+本次需求在原 INPUT 允許的分類、來源與建議驗收範圍，留同單，不新設研究目標。宿主 read_thread 核原 turn 01a1dae5-9782-71e0-ae8b-cd69bd11bc27 已 completed，本 turn 01a1ddbc-8fe3-7e31-8b34-ea6fee0b654b 為同 C_AIStock_11 thread 執行中；原接受 INPUT blob 保持 e786a5342cc67e0bccd7f091b22e7e69de20c0c7。
+
+最小材料性集合：修正建議中>=300%個股14筆及RGC一筆，四期建議ETF36個配對，共51列證據矩陣。新核歷史ARKW／ARKF持有非股票加密基金，不把不同主題當無重疊；僅將相關ETF資格隔離並依原排名遞補，8筆名單變動、仍39筆有條件建議。原榜與前版建議均保留，不更動基本面或主排序。11份官方原件直取受403阻擋；網頁查閱摘要另存快取且保存hash，原件hash保持null。所有候選原始起訖行情與全調整鏈仍未獨立核實，ETF共同名稱有部分證據但精確權重與截止日持股保持UNKNOWN。完整表與來源限制見 MATERIALITY_REPORT.md。
+
 review_id: coordinator-menu-review-20261114；原 C11 線程 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a。宿主 read_thread 觀測前一 turn 01a1d905-5a9d-7283-88a3-6060d44be4ad 已 completed；本次同一 thread 的 01a1dae5-9782-71e0-ae8b-cd69bd11bc27 為 inProgress，繼承原 INPUT 和單線 Writer。原表及固定規則未被覆蓋，修正後的主題對照是事後修正而非事前盲測。
 
 1. 採納：同一經濟主題合併、未知 ETF 不計分散；SHLD、JETS、金礦、鈾礦明確分類。名稱／當時文件只支持主題，ETF當時持股穿透及重疊程度仍 UNKNOWN。

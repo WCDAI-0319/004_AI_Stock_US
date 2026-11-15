@@ -1,0 +1,139 @@
+{
+  "CLSK": {
+    "url": "https://www.sec.gov/Archives/edgar/data/827876/000095017023067339/clsk-20230930.htm",
+    "observation_or_event_reference": "2023-12-01",
+    "finding": "替補CLSK為比特幣礦業普通股，非低加密風險標的",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:50:13.103892+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "ARKW23": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1579982/000175272423294343/538549_ARK__10.31.23.htm",
+    "observation_or_event_reference": "2023-10-31",
+    "finding": "ARKW歷史持有GBTC；非純股票曝險",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:17.853912+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "ARKW24": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1579982/000175272424296183/538549_ARK10.31.2024.htm",
+    "observation_or_event_reference": "2024-10-31",
+    "finding": "ARKW持有Bitcoin/Ether基金及Coinbase/Robinhood",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:18.700884+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "ARKF24": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1579982/000175272424296184/478390_ARK10.31.2024.htm",
+    "observation_or_event_reference": "2024-10-31",
+    "finding": "ARKF持有Bitcoin/Ether基金及Coinbase/Robinhood",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:18.940582+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "NXL": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1527352/000182912624004393/nexalintech_s1a2.htm",
+    "observation_or_event_reference": "2024-06-21",
+    "finding": "只有反向拆股授權不能認定已實施",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:19.148159+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "AEVA": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1789029/000119312524070371/d797793dex991.htm",
+    "observation_or_event_reference": "2024-03-18",
+    "finding": "1:5反向拆股，2024-03-19拆後交易",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:19.359677+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "PDYN": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1826681/000095017024042643/pdyn-20240408.htm",
+    "observation_or_event_reference": "2024-04-08",
+    "finding": "STRC改PDYN，CUSIP不變",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:19.708125+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "ASST": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1920406/000121390024056845/ea0208555-8k_asset.htm",
+    "observation_or_event_reference": "2024-06-28",
+    "finding": "2024-07-01開始1:5反向拆股",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:20.074467+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "SEZL": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1662991/000166299125000085/szl-20250331.htm",
+    "observation_or_event_reference": "2025-05-08",
+    "finding": "2025-03-28 6:1拆股",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:20.395876+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "RGC": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1829667/000121390025049674/ea024418601ex99-1_regencell.htm",
+    "observation_or_event_reference": "2025-06-02",
+    "finding": "公告38:1拆股，預計2025-06-16拆後交易",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:20.714999+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "SIL": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1432353/000093041325000029/c110655_ncsr-ixbrl.htm",
+    "observation_or_event_reference": "2024-10-31",
+    "finding": "歷史銀礦ETF持股有跨金銀礦業曝險；非純銀價格",
+    "publication_availability": "UNKNOWN unless explicitly dated filing; holdings date is not release date",
+    "retrieved_utc": "2026-11-15T05:48:21.322131+00:00",
+    "web_primary_source_reviewed": true,
+    "download": "UNAVAILABLE",
+    "error": "HTTP Error 403: Forbidden",
+    "raw_sha256": null
+  },
+  "_inputs": {
+    "CANDIDATES_REVIEWED.csv": "3a09df220c6c6f90c179e9b12573234763365516053db5e30cd22193d7105e91",
+    "SUGGESTIONS_REVIEWED.csv": "206136806ad6e22d80f26bb2d61160c93c7445eaac437f5886b1b0abc221ba73",
+    "EXTREME_PRICE_REVIEW.csv": "5121ce35987743021adf79e4043ec755c49e7a9671456626d950942940682e8a"
+  },
+  "_web_snapshot": {
+    "sha256": "486621c902804befb080926d5a5b30ef9a1ff5e7ba7d2a8739355accf701cb2b",
+    "kind": "WEB_RENDERED_EXCERPTS_NOT_RAW_ORIGINALS",
+    "local_path": "us-halfyear-expanded-candidate-menu-20261114\\materiality\\WEB_SOURCE_REVIEW.json"
+  },
+  "_outputs": {
+    "FINAL_SUGGESTIONS.csv": "e6173d2a41d083e70ba9ab2ccb64bb693836a675f41eef052a1fd3d887af4a25",
+    "MATERIALITY_MATRIX.csv": "05cd29556bc2edcff21f32124f7cac71aac5d408ae81b86139ee5bcb07983a0f",
+    "MATERIALITY_CHANGES.csv": "027d68827b87da3c6fb29cdad02b1a9c8ecfe4d44aef2eafebcd0c6acda74a39",
+    "MATERIALITY_REPORT.md": "dcd015b396424e46354db423ddb66685d9315aefa190661f18eac918bb6adf5a"
+  }
+}
