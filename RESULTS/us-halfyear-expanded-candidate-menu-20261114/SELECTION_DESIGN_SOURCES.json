@@ -1,0 +1,24 @@
+{
+  "request_id": "selection-focus-20261116",
+  "work_kind": "DESIGN_AND_SAVED_EVIDENCE_RECONCILIATION",
+  "new_method_executed": false,
+  "new_forward_labels_calculated": false,
+  "source_scope": "Saved reports and code; hashes verify saved bytes only, not original data or prior calculations",
+  "source_sha256": {
+    "CENTRAL/DISPATCH_CONTRACT.md": "fb4f1a6e3a89828b2d7cdc5ef3eb1241247cca5523ea15a2556e9e4cd07dbfb5",
+    "CENTRAL/ROADMAP.md": "40ec2e2e1c9a4d0e9540eaad1c9295aaa7d30203cb4e34a1c22801ba88ba615d",
+    "CENTRAL/SPEC.md": "a13eb480b3acc12a777639d6777e4bf638c7a70d8aab1fa43301f4758026c04f",
+    "RESULTS/us-c1-pool-forward-return-ranking-20261110/REPORT.md": "95eb30390344896c1a0ed59536f5258595dd06965f30d99b118118cbe3b83d63",
+    "RESULTS/us-c2-equity-etf-rotation-research-20261112/REPORT.md": "46894ddc8ca5ab3f2b4e0b6def8b7a2147b3b72bb59f7a334cf416ee0df11f27",
+    "RESULTS/us-c2-etf-stock-opportunity-continue-20261113/REPORT.md": "8ae4eb04ef81314b03713b704e0abbcd70598b6b637e951f2d42c7f289b4a084",
+    "RESULTS/us-c2-nine-stock-universe-attribution-review-20261112/REPORT.md": "0d018defb5f997240757c74b2d27e882297ce53504a5db89826f5b63afe69bc3",
+    "RESULTS/us-c2-pit-stock-universe-return-discovery-20261110/REPORT.md": "fb1fe22cbf89aa11ebf2f7886aef116fcb3be9d5ab0b13a98756648011cacacc",
+    "RESULTS/us-halfyear-expanded-candidate-menu-20261114/MATERIALITY_REPORT.md": "dcd015b396424e46354db423ddb66685d9315aefa190661f18eac918bb6adf5a",
+    "tools/replay_etf_opportunity_defense.py": "e2102b7e000598ee830d3d7f522ee3fa673bd7229e52ba6bd779ab21fe215feb",
+    "tools/replay_pit_return_discovery.py": "138db5f563697de281047038ba0a475a6e244ec8e17a5e6eccdf49db4b07b544"
+  },
+  "output_sha256": {
+    "SELECTION_DESIGN.md": "b3a573eabcbe567c9659ed7159ab325ac1a1cd91941c0781571f5144608a6ee1",
+    "SELECTION_COVERAGE.csv": "c4875c2295ce085f6596635963eb23aecd470603fb05643b42c463867a4ace1f"
+  }
+}
