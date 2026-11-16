@@ -1,63 +1,47 @@
-# us-quarterly-top20-top10-selection-20261116
+# us-quarterly-quality-first-longrun-20261117
 
-task_id: us-quarterly-top20-top10-selection-20261116
+task_id: us-quarterly-quality-first-longrun-20261117
 repo: WCDAI-0319/004_AI_Stock_US
-writer_intended: C_AIStock_11
+target_branch: main
 executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: fa2c444592169aebae459cc2c7fa9a7296642c1b
+predecessor_task_id: us-quarterly-top20-top10-selection-20261116
+predecessor_state_blob_sha: df70904c8a0c5f0b86300488464672be3824998e
+predecessor_task_blob_sha: 6cb74ae2874dd633e35744651ff72ab79273a440
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 9861d1fc31aab18c02235feaece9c08e16d2a557
+publication_guard_central_state_blob_sha: df70904c8a0c5f0b86300488464672be3824998e
+roadmap_reference_sha: 4982f835a443c83ef4b4c282ce3436d863cfd65d
+spec_reference_sha: ef6b97f07e3b11562506f76b02d7201697e4779b
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
 work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
-predecessor_task_id: us-halfyear-expanded-candidate-menu-20261114
-predecessor_writer_stopped: true
 
-- **預計交付**：2024–2025八自然季ETF加股票合計Top20與Top10、逐檔資格／理由、同母體固定季持有的配對效果及材料性限制；一包驗收推送。
-- **Roadmap 對應**：現行季度Top20到10選股階段，直接交八季主表及選股增量，不以Top3設計或資料盤點代替。
+- **預計交付**：連續完成品質資格在前的季度選股流程、必要財務覆蓋擴充、母體×排序×去重交叉、八季Top20→Top10及時間／成本穩健性；交可重算名單和選股效果，無合格品質股票時明列ETF-only替代，不用UNKNOWN股票補成績優。
+- **Roadmap 對應**：004現行先選股、每自然季由使用者定重心；前案c5f3819已交八季表且主研究Top10八季落後QQQ，股票財務僅84–88檔／約1800–2100檔，品質放動能Top20之後無法建立績優入口。本單直接修入口並實算，而非再設計Top3或啟動配置掃參。
 
-## 授權與固定範圍
-
-來源：已授權quarterly-top20-top10-20261116及本次Do。原C11唯一Writer、既有004本機資料、無付費／新帳號／增權／LIVE／排程；不重送403，不讀2026，不改正式策略。不替使用者填名單。先固定PROTOCOL再看新排名。同名repo main一般commit/push及讀回已授權。
-
-## 交付主軸與期別publication_status: NATIVE_ACCEPTED
-status: COMPLETE_QUARTERLY_SELECTION_PROXY_WITH_LIMITATIONS
-native_codex_started: true
-writer: C_AIStock_11
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+writer: null
 writer_stopped: true
-input_blob_sha: 9861d1fc31aab18c02235feaece9c08e16d2a557
-accepted_input_blob_sha: 9861d1fc31aab18c02235feaece9c08e16d2a557
-completion_sha: c5f381902b10c2138f277ce0b3a5892b4938aa64
-research_executed: true
-ci: SUCCESS
+input_blob_sha: d654b0fce5e00d351f120c4460946638b041e0c3
+accepted_input_blob_sha: null
+completion_sha: null
+research_executed: false
+ci: NOT_RUN_DISPATCH_ONLY
+native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
 
-## 發布驗收
-
-roadmap_alignment_review: PASS。直接交目前八季Top20到10階段成果；原始來源與原策略定版分開。reuse_decision: ORIGINAL_C11_SAME_THREAD；spawn_reason: NONE_SHARED_PANEL。前turn已completed，不把舊active欄當持續運算。本工單請求SOL_HIGH，observed模型／effort未由發布推測。
-
-## 原生受理與方法固定
-
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a1e2f0-fdf3-7c00-bcfc-20941ac9dc01
-原C11當前turn直接接球，前turn completed已核。請求SOL_HIGH；當前模型依宿主開發者訊息為gpt-6.1-sol，effort未核不改原快照。規則PROTOCOL在新排名前固定，跨類百分位與ETF優先不使用使用者未指定的5/5配額。
-
-
-## 完成與Writer釋放
-
-native_host_status: FINAL_RESPONSE_PENDING
-writer_stop_basis: 本單計算、結果、測試、CI核驗完成；此收尾提交後不再寫本單，宿主最後回覆仍待完成，兩者不混稱。
-source_sha: c5f381902b10c2138f277ce0b3a5892b4938aa64
-ci_run_id: 43815547595
-local_tests: 220_PASS
-selected_price_rows_recomputed: 160
-label_rows: 2528
-effect_rows: 320
-top20_rows: 160
-top10_rows: 79
-holdout_status: 2026_SEALED
-
-八自然季各20主表、2024Q2研究建議9檔、其餘10檔；附分榜、每項入未入理由、方法名單、320組效果、兩標籤、25/50bps成本、三基準、舊表差異及空白使用者欄。核160筆原件選中價量及2528標籤成本，220測試與治理通過；精確source CI success。主成本季末研究去重相對單純前10平均+0.96百分點，但僅3/8季正值；同財務子池混合−動能季末-0.62、下一季開盤+0.70百分點，方向翻轉，不支持穩定優勢或定版。
-
-原始價格權益、完整PIT與ETF穿透仍未認證；本成果為固定季持有選股代理，不是連續全帳戶淨績效。2025Q4跨年開盤退出全部UNKNOWN，未讀2026；未付費、未重送403、未填使用者名單或更動正式策略／排程／LIVE。
+## 接球
+本單已授權兩輪連續研究，原C_AIStock_11核宿主與最新main後接手；目前無新原生受理／開算證據。不是前案重跑，也沒有背景常駐執行已啟動的宣稱。研究過程在同TASK／STATE接續，整包驗收再結案。

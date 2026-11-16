@@ -1,5 +1,11 @@
 # 研究目標與共同限制
 
+## 2026-11-17 連續研究工作包：品質先入池的季度Top20→Top10
+使用者要求「不要一直停，直接跑長期研究」。新[INPUT](../RESULTS/us-quarterly-quality-first-longrun-20261117/INPUT.md)／[TASK](../RESULTS/us-quarterly-quality-first-longrun-20261117/TASK.md)／[STATE](../RESULTS/us-quarterly-quality-first-longrun-20261117/STATE.md)由原C_AIStock_11沿原thread接手；受理後在同一包連續做兩輪有限研究及必要修錯、交互／時間與成本穩健性，最多12個不同策略假說，負結果轉預定分支，無需每個小checkpoint另等GO。到整包實算與採納／拒絕結論才結案，真正外部權限／合法來源阻塞只停受影響分支；不以無限掃參取代研究。
+先財務／品質資格，再形成每季ETF＋個股合計Top20與研究Top10；擴充只補材料性當時來源，缺品質資料股票留副表、不冒稱績優。交2024–2025八季、最長可證時窗、母體×排序×去重與三ETF對照，AI／半導體缺席原因明列；使用者最終名單留白，暫不做配置掃參。
+前案TASK／STATE已交付且writer_stopped:true；原端再核宿主在途。新單PUBLISHED_NOT_ADMITTED，原生受理／開算UNKNOWN；本環境無原C2／C11 thread喚起工具，不把發布當已開跑。2026封存、正式帳本／排程／FREEZE／Champion／LIVE不切換。此節是當前工作入口，下方舊待受理／停止為歷史；真實進度以新TASK／STATE為準。
+
+
 ## 2026-11-16 最新澄清與接續：每自然季Top20→Top10
 使用者已明示目前討論「每一季Top20到10」，本輪授權派工。後續先交2024–2025八季ETF＋個股合計Top20、研究建議Top10、逐檔理由與同母體固定季持有選股效果，供使用者定當期重心／最終名單；期內候選固定，權重／股數不是本輪範圍。舊半年度表保留歷史；Top3／63交易日設計只作內部診斷，不能代替季度主表。不得把單純漲幅叫已驗績優，先專注選股，暫不做配置／輪動／風控掃參。
 [原C11完整接續需求](../RESULTS/us-halfyear-expanded-candidate-menu-20261114/QUARTERLY_TOP20_TOP10_REQUEST_20261116.md)已登記。原TASK／STATE仍writer_stopped:false，故新實驗未正式發布／受理／開算；原C11安全決策點保存收尾與真正停止後，既有發布者沿契約正式另單，再由原C11受理。保留原固定INPUT／回執，不雙跑。此需求已獲使用者授權，普通接續無需另等GO；本環境無原thread喚起工具。復用既有擴充來源，只補材料性缺口，2026封存、正式帳本／排程／Champion不切換。本節優先於下方半年及舊待受理敘述。

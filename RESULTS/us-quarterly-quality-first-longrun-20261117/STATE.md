@@ -1,0 +1,47 @@
+# us-quarterly-quality-first-longrun-20261117
+
+task_id: us-quarterly-quality-first-longrun-20261117
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: fa2c444592169aebae459cc2c7fa9a7296642c1b
+predecessor_task_id: us-quarterly-top20-top10-selection-20261116
+predecessor_state_blob_sha: df70904c8a0c5f0b86300488464672be3824998e
+predecessor_task_blob_sha: 6cb74ae2874dd633e35744651ff72ab79273a440
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 9861d1fc31aab18c02235feaece9c08e16d2a557
+publication_guard_central_state_blob_sha: df70904c8a0c5f0b86300488464672be3824998e
+roadmap_reference_sha: 4982f835a443c83ef4b4c282ce3436d863cfd65d
+spec_reference_sha: ef6b97f07e3b11562506f76b02d7201697e4779b
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
+work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：連續完成品質資格在前的季度選股流程、必要財務覆蓋擴充、母體×排序×去重交叉、八季Top20→Top10及時間／成本穩健性；交可重算名單和選股效果，無合格品質股票時明列ETF-only替代，不用UNKNOWN股票補成績優。
+- **Roadmap 對應**：004現行先選股、每自然季由使用者定重心；前案c5f3819已交八季表且主研究Top10八季落後QQQ，股票財務僅84–88檔／約1800–2100檔，品質放動能Top20之後無法建立績優入口。本單直接修入口並實算，而非再設計Top3或啟動配置掃參。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+writer: null
+writer_stopped: true
+input_blob_sha: d654b0fce5e00d351f120c4460946638b041e0c3
+accepted_input_blob_sha: null
+completion_sha: null
+research_executed: false
+ci: NOT_RUN_DISPATCH_ONLY
+native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+
+## 接球
+本單已授權兩輪連續研究，原C_AIStock_11核宿主與最新main後接手；目前無新原生受理／開算證據。不是前案重跑，也沒有背景常駐執行已啟動的宣稱。研究過程在同TASK／STATE接續，整包驗收再結案。

@@ -1,5 +1,11 @@
 # 目前狀態
 
+## 2026-11-17 連續研究工作包：品質先入池的季度Top20→Top10
+使用者要求「不要一直停，直接跑長期研究」。新[INPUT](../RESULTS/us-quarterly-quality-first-longrun-20261117/INPUT.md)／[TASK](../RESULTS/us-quarterly-quality-first-longrun-20261117/TASK.md)／[STATE](../RESULTS/us-quarterly-quality-first-longrun-20261117/STATE.md)由原C_AIStock_11沿原thread接手；受理後在同一包連續做兩輪有限研究及必要修錯、交互／時間與成本穩健性，最多12個不同策略假說，負結果轉預定分支，無需每個小checkpoint另等GO。到整包實算與採納／拒絕結論才結案，真正外部權限／合法來源阻塞只停受影響分支；不以無限掃參取代研究。
+先財務／品質資格，再形成每季ETF＋個股合計Top20與研究Top10；擴充只補材料性當時來源，缺品質資料股票留副表、不冒稱績優。交2024–2025八季、最長可證時窗、母體×排序×去重與三ETF對照，AI／半導體缺席原因明列；使用者最終名單留白，暫不做配置掃參。
+前案TASK／STATE已交付且writer_stopped:true；原端再核宿主在途。新單PUBLISHED_NOT_ADMITTED，原生受理／開算UNKNOWN；本環境無原C2／C11 thread喚起工具，不把發布當已開跑。2026封存、正式帳本／排程／FREEZE／Champion／LIVE不切換。此節是當前工作入口，下方舊待受理／停止為歷史；真實進度以新TASK／STATE為準。
+
+
 2026-11-16｜八自然季Top20→Top10已完成實算及推送：[季度報告](../RESULTS/us-quarterly-top20-top10-selection-20261116/REPORT.md)。160筆主表、79筆研究建議、2528標籤、320效果；220測試、選中價量重算及研究提交c5f3819的CI43815547595成功。財務混合排序季末均值差-0.62pp、下一季開盤+0.70pp，未證穩定優勢。資料為受限歷史代理、2025Q4跨年退出UNKNOWN、2026封存，使用者名單空白；本單Writer完成後釋放，宿主最後回覆待完成。下方舊待受理描述以最新TASK/STATE為準。
 
 ## 2026-11-16 最新澄清與接續：每自然季Top20→Top10
