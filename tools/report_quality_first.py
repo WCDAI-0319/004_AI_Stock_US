@@ -68,7 +68,7 @@ def main():
         lines+=['','研究Top10：','', '|序|代號|類型|理由|','|---:|---|---|---|']
         for r in [r for r in rec if r['period']==p]:lines.append(f"|{r['rank']}|{r['ticker']}|{r['kind']}|{r['quality_reason']}；{r['recommendation_reason']}|")
         lines+=['','不足10不以未知股票補滿。未入Top10：依Top20及固定ETF優先、主題／產業去重順序；不是使用者權重。主題不同仍不等於歷史持股不重疊。使用者重心：________　最終名單：________','']
-    lines+=['## 資料限制與驗收','','[ELIGIBILITY](ELIGIBILITY.csv)列每季價量合格者的可觀察／品質／UNKNOWN；價量前的主檔及排除分母在SOURCES。AI/半導體含TSM與SOXX逐季理由見AI_SEMICONDUCTOR_REASONS；無資料不強迫納入已知贏家。ARKW、2025 ARKF、RGC及其他極端拆股原限制承接；不因漲幅高而普遍剔除。申報／名錄／調整價仍不能代替完整當日證券生命週期或原始權益。','','本包已完成預定兩輪、十方法、八季主表及36季受限診斷；拒絕穩定績效或績優認證，保留可核研究結果與所有負值。不自動下一輪掃參。2026未輸入，2025Q4跨年退出UNKNOWN；正式策略／排程／LIVE未變。']
+    lines+=['## 資料限制與驗收','','[ELIGIBILITY](ELIGIBILITY.csv)列每季價量合格者的可觀察／品質／UNKNOWN；價量前的主檔及排除分母在SOURCES。AI/半導體含TSM與SOXX逐季理由見AI_SEMICONDUCTOR_REASONS；無資料不強迫納入已知贏家。ARKW、2025 ARKF、RGC及其他極端拆股原限制承接；不因漲幅高而普遍剔除。申報／名錄／調整價仍不能代替完整當日證券生命週期或原始權益。','','主方法各季固定初始等權、不季中重平衡的每日收盤價格路徑回撤見HOLDING_DRAWDOWN；此為未含完整權益與實收成本的調整價路徑，不是全帳回撤。\n\n本包已完成預定兩輪、十方法、八季主表及36季受限診斷；拒絕穩定績效或績優認證，保留可核研究結果與所有負值。不自動下一輪掃參。2026未輸入，2025Q4跨年退出UNKNOWN；正式策略／排程／LIVE未變。']
     (OUT/'REPORT.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in OUT.iterdir() if p.suffix in ('.csv','.json','.md') and p.name not in ('HASHES.json','TASK.md','STATE.md','AUDIT.json')}
     for n in ('tools/quality_first.py','tools/quality_first_long.py','tools/report_quality_first.py','tests/test_quality_first.py','tools/audit_quality_first.py'):hashes[n]=hashlib.sha256((ROOT/n).read_bytes()).hexdigest()

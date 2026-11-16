@@ -44,6 +44,15 @@ def main():
         assert len(values)==int(e['calculated'])
         if e['net_proxy']:assert sum(values,D(0))/len(values)==D(e['net_proxy'])
         if e['period']=='2025Q4' and e['label']=='NEXT_OPEN_EXIT':assert not e['net_proxy'] and not values
+    drawdowns=[]
+    for p,w in windows.items():
+        names=selected[p,'Q1_M1_DEDUP'];days=sorted(d for d in bars['SPY'] if w['entry']<=d<=w['mark']);peak=D(1);mdd=D(0);valid=True
+        for d in days:
+            if not names or any(d not in bars[s] or w['entry'] not in bars[s] for s in names):valid=False;break
+            value=sum((bars[s][d][1]/bars[s][w['entry']][0] for s in names),D(0))/len(names);peak=max(peak,value);mdd=min(mdd,value/peak-1)
+        drawdowns.append({'period':p,'method':'Q1_M1_DEDUP','daily_close_price_proxy_mdd':str(mdd) if valid else '', 'status':'GROSS_ADJUSTED_PRICE_PATH_ONLY_NOT_FULL_ACCOUNT' if valid else 'UNKNOWN_MISSING_BARS'})
+    with (OUT/'HOLDING_DRAWDOWN.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        w=csv.DictWriter(f,fieldnames=list(drawdowns[0]));w.writeheader();w.writerows(drawdowns)
     assert all(not r['focus'] and not r['final_list'] for r in load('USER_CHOICES.csv'))
     for r in load('LONGRUN_EFFECTS.csv'):
         if r['period']=='2025Q4' and r['label']=='NEXT_OPEN_EXIT':assert not r['net_proxy']
