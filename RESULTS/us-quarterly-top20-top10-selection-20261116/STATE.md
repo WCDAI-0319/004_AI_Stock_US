@@ -22,13 +22,13 @@ predecessor_writer_stopped: true
 
 來源：已授權quarterly-top20-top10-20261116及本次Do。原C11唯一Writer、既有004本機資料、無付費／新帳號／增權／LIVE／排程；不重送403，不讀2026，不改正式策略。不替使用者填名單。先固定PROTOCOL再看新排名。同名repo main一般commit/push及讀回已授權。
 
-## 交付主軸與期別publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
+## 交付主軸與期別publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: 9861d1fc31aab18c02235feaece9c08e16d2a557
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 9861d1fc31aab18c02235feaece9c08e16d2a557
 completion_sha: null
 research_executed: false
 ci: NOT_RUN
@@ -36,3 +36,9 @@ ci: NOT_RUN
 ## 發布驗收
 
 roadmap_alignment_review: PASS。直接交目前八季Top20到10階段成果；原始來源與原策略定版分開。reuse_decision: ORIGINAL_C11_SAME_THREAD；spawn_reason: NONE_SHARED_PANEL。前turn已completed，不把舊active欄當持續運算。本工單請求SOL_HIGH，observed模型／effort未由發布推測。
+
+## 原生受理與方法固定
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1e2f0-fdf3-7c00-bcfc-20941ac9dc01
+原C11當前turn直接接球，前turn completed已核。請求SOL_HIGH；當前模型依宿主開發者訊息為gpt-6.1-sol，effort未核不改原快照。規則PROTOCOL在新排名前固定，跨類百分位與ETF優先不使用使用者未指定的5/5配額。
