@@ -10,7 +10,7 @@ source_head_sha: fa2c444592169aebae459cc2c7fa9a7296642c1b
 predecessor_task_id: us-quarterly-top20-top10-selection-20261116
 predecessor_state_blob_sha: df70904c8a0c5f0b86300488464672be3824998e
 predecessor_task_blob_sha: 6cb74ae2874dd633e35744651ff72ab79273a440
-predecessor_writer_stopped: true
+predecessor_writer_stopped: false
 publication_guard_central_input_blob_sha: 9861d1fc31aab18c02235feaece9c08e16d2a557
 publication_guard_central_state_blob_sha: df70904c8a0c5f0b86300488464672be3824998e
 roadmap_reference_sha: 4982f835a443c83ef4b4c282ce3436d863cfd65d
@@ -21,7 +21,7 @@ work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-terra
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -30,18 +30,18 @@ research_budget_twd: 0
 - **預計交付**：連續完成品質資格在前的季度選股流程、必要財務覆蓋擴充、母體×排序×去重交叉、八季Top20→Top10及時間／成本穩健性；交可重算名單和選股效果，無合格品質股票時明列ETF-only替代，不用UNKNOWN股票補成績優。
 - **Roadmap 對應**：004現行先選股、每自然季由使用者定重心；前案c5f3819已交八季表且主研究Top10八季落後QQQ，股票財務僅84–88檔／約1800–2100檔，品質放動能Top20之後無法建立績優入口。本單直接修入口並實算，而非再設計Top3或啟動配置掃參。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-writer: null
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: d654b0fce5e00d351f120c4460946638b041e0c3
-accepted_input_blob_sha: null
+accepted_input_blob_sha: d654b0fce5e00d351f120c4460946638b041e0c3
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 結論與取捨：品質先入池，再排Top20→Top10
 固定ETF主體＋可驗品質個股範圍；先作事前品質資格，再用當時價量／品質資料排序與主題去重。保留舊全池126日漲幅榜作精確負對照，不再把它稱績優。只把有財務的舊98檔池改名品質池會保留覆蓋偏誤；重建所有市場又會停在資料，因此本單復用本機約13,368檔與歷史主檔，按對候選／AI半導體缺席的材料性補最低必要財務來源，使用共同可觀察子池辨識方法效應，缺口留限制，ETF分支持續做。
@@ -80,7 +80,7 @@ REPORT先交「新版入口如何改／Top20與Top10差在哪／相對QQQ與SMH�
 沿原thread唯一Writer、共享面板及完整帳務由一位計算者；先核宿主在途／本機／最新main及固定INPUT，再按DISPATCH_CONTRACT於實質修改／長計算前同步接受blob、RUNNING和真實時間。前案TASK／STATE均已完成且writer_stopped:true；其中native_host_status只表示前輪最後宿主回覆尚待完成／舊觀測，不能偽造宿主已idle，原端接手仍須核。不得並開相同scope Writer。
 reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK
 spawn_reason: NONE_SHARED_INPUTS_AND_SEQUENTIAL_CALCULATION
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+publisher_original_native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
 本環境可發布及讀回，沒有原C2/C11 thread喚起工具；不以Git文件或本包授權冒稱原生已開始。請求L3/SOL_HIGH用於已界定的研究整合，不冒稱effective或自動升級；若真需不同配置，先按原映射具名記原因／範圍與實際宿主證據，不改舊快照。工時／tokens／實付費率UNKNOWN。
 
 ## 保存與驗收
@@ -97,3 +97,10 @@ Roadmap Alignment Gate: PASS_MANUAL。直接完成本repo已定研究階段及�
 | 整包裁決與推送／依前項 | 同Writer；本單RESULTS | REPORT、hash、必要CI／停止讀回 | 工時及tokens UNKNOWN，不宣稱已啟動 |
 
 首次受理時以原生回執填實際時間、模型觀測與目前可恢復命令。普通進度留此TASK，不另造registry／watcher／逐小單。fix_priority: 必修；fix_reason: 使用者明確要求主線長包連續研究；governance_impact: 既有流程內擴充本研究範圍，舊INPUT與正式運行邊界保持。
+
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1e559-e500-78e0-8bfd-2f19fb1609e8
+前一turn 01a1e2f0-fdf3-7c00-bcfc-20941ac9dc01經宿主讀回completed；本turn inProgress，同原Writer。固定INPUT blob已核。requested SOL_HIGH，實際模型 gpt-6.1-terra，effort UNKNOWN；不推測模型更配。
