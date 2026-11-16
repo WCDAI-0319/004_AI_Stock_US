@@ -1,5 +1,12 @@
 # 004 美股研究 Roadmap v3.4
 
+## 2026-11-16 最新優先順序：先專注選股
+
+使用者明示「美股現階段先專注選股」。沿004個股／股票型ETF及每半年由使用者定重心的範圍，優先研究候選母體、可用資料與排序對未來持有報酬／交易品質的增量；半年漲幅榜僅作基線，不稱績優認證。先復用已測方法、固定同母體／持有／成本比較，再設少量有新增資訊的方法，必要資料按材料性補；暫不擴大配置／輪動／風控掃參，也不把003的Plan A/B數字目標移植到004。2026封存及原SPY／QQQ／SMH比較、正式採納邊界保留。
+
+[原C11接續需求](RESULTS/us-halfyear-expanded-candidate-menu-20261114/SELECTION_FOCUS_20261116.md)已登記，尚無本批受理／開算證據。原TASK／STATE仍active，沿原Writer在安全決策點收尾接續；不改固定INPUT／受理快照，不重置原單、不開第二Writer，超出原INPUT的新方法須真停止後按原程序另單發布。此為使用者新優先序，舊研究成果保留。本節優先於下方舊待受理敘述；實際生命週期以各TASK／STATE為準。
+
+
 ## 2026-11-14 已授權新工單：半年擴充候選菜單
 
 復用既有免費資料並只補必要缺口，擴充股票型ETF與跨產業個股四期Top20，另列研究端建議Top10，供使用者決定半年固定候選重心。 [TASK](RESULTS/us-halfyear-expanded-candidate-menu-20261114/TASK.md)／[INPUT](RESULTS/us-halfyear-expanded-candidate-menu-20261114/INPUT.md)／[STATE](RESULTS/us-halfyear-expanded-candidate-menu-20261114/STATE.md)。前案us-four-halfyear-ranking-extract-20261113已核TASK／STATE完成並停止；新單PUBLISHED_NOT_ADMITTED，原C_AIStock_11唯一Writer，原生受理／執行UNKNOWN，本環境無原thread呼叫工具。2026封存；正式帳本／排程／Champion不切換。此為既有階段的具體交付，非升階；下方舊發布敘述以各單最新STATE／TASK為準。
