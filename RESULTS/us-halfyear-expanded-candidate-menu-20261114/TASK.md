@@ -33,9 +33,9 @@ research_budget_twd: 0
 publication_status: NATIVE_ACCEPTED
 status: SELECTION_DESIGN_DELIVERED_EXPERIMENT_NOT_RUN
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: PRIOR_TURN_COMPLETED
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 completion_sha: 619b85559ad1d83a8db76383d02c561c0b404a24
@@ -131,3 +131,8 @@ selection_checks: 8_COVERAGE_ROWS_AND_LOCAL_LINKS_AND_SHA_PASS
 selection_ci: NOT_RUN_DOCUMENTATION_ONLY
 
 原C11同thread接續；宿主觀測前turn 01a1ddbc-8fe3-7e31-8b34-ea6fee0b654b completed，本turn 01a1e27c-d8df-7681-9f30-165c665d4429 inProgress。原INPUT接受blob不變。交SELECTION_DESIGN.md、SELECTION_COVERAGE.csv及來源hash；本批僅復用已存研究與程式，沒有新增排序、標籤或回測計算。新方法／固定持有實驗超出原菜單INPUT，須由既有流程正式發布新工單後受理；設計檔不取代INPUT，不以空白CI當研究通過。原宿主停止仍須原生完成事件。
+
+
+## 原單停止確認
+
+2026-11-16宿主read_thread：01a1e27c-d8df-7681-9f30-165c665d4429 completed；成果144c27bf2a166c6ca813c4a3c82e3cdc555bb9d5已保存，原單不再運算／寫入。下一單使用獨立身份與INPUT，原接受blob不變。
