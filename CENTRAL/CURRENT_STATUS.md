@@ -1,5 +1,7 @@
 # 目前狀態
 
+2026-11-17｜品質先行連續研究整包完成：[REPORT](../RESULTS/us-quarterly-quality-first-longrun-20261117/REPORT.md)。兩輪10方法；八季160筆Top20、75筆研究建議及舊母體36季對照。財務來源98→105；224測試、第一輪480筆方法／成本／標籤重算及source647316a的CI43919616181成功。主方法八季僅3季勝QQQ、2季勝SMH，未證穩定優勢、不定版。長期身分／分類／權益及真實整股帳限制詳列，2026封存。原C11於本單收尾提交後釋放Writer，宿主最後回覆待完成；下方舊在途敘述以最新STATE為準。
+
 ## 2026-11-17 連續研究工作包：品質先入池的季度Top20→Top10
 使用者要求「不要一直停，直接跑長期研究」。新[INPUT](../RESULTS/us-quarterly-quality-first-longrun-20261117/INPUT.md)／[TASK](../RESULTS/us-quarterly-quality-first-longrun-20261117/TASK.md)／[STATE](../RESULTS/us-quarterly-quality-first-longrun-20261117/STATE.md)由原C_AIStock_11沿原thread接手；受理後在同一包連續做兩輪有限研究及必要修錯、交互／時間與成本穩健性，最多12個不同策略假說，負結果轉預定分支，無需每個小checkpoint另等GO。到整包實算與採納／拒絕結論才結案，真正外部權限／合法來源阻塞只停受影響分支；不以無限掃參取代研究。
 先財務／品質資格，再形成每季ETF＋個股合計Top20與研究Top10；擴充只補材料性當時來源，缺品質資料股票留副表、不冒稱績優。交2024–2025八季、最長可證時窗、母體×排序×去重與三ETF對照，AI／半導體缺席原因明列；使用者最終名單留白，暫不做配置掃參。
