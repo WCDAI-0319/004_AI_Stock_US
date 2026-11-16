@@ -39,6 +39,8 @@ roadmap_alignment_review: PASS。直接交目前八季Top20到10階段成果；�
 
 ## 原生受理與方法固定
 
+Ruling: 檢查首輪輸出前已固定的方法後，核出舊主檔業務疑點須承接前案修正；AFRM／SEZL付款信貸與NUTX醫療業務只在已核前案文件的參考日期早於截止時映射，保留source_sector/source_industry原欄。這是已授權分類修正，非改候選價格／主排序；重新產生建議與效果，不以結果挑修正。
+
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1e2f0-fdf3-7c00-bcfc-20941ac9dc01
 原C11當前turn直接接球，前turn completed已核。請求SOL_HIGH；當前模型依宿主開發者訊息為gpt-6.1-sol，effort未核不改原快照。規則PROTOCOL在新排名前固定，跨類百分位與ETF優先不使用使用者未指定的5/5配額。

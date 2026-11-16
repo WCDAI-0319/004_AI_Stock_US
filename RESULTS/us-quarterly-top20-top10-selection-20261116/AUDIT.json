@@ -1,0 +1,11 @@
+{
+  "status": "PASS_EXPLORATORY_PROXY_CHECKS",
+  "top20_rows": 160,
+  "top10_rows": 79,
+  "labels": 2528,
+  "effect_rows": 320,
+  "source_prices_recomputed": 160,
+  "financial_and_date_checks": true,
+  "2026_price_reads": 0,
+  "limitations": "Checks do not validate raw price methodology, rights, PIT completeness or real broker costs"
+}
