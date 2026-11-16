@@ -52,3 +52,11 @@ native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1e559-e500-78e0-8bfd-2f19fb1609e8
 前一turn 01a1e2f0-fdf3-7c00-bcfc-20941ac9dc01經宿主讀回completed；本turn inProgress，同原Writer。固定INPUT blob已核。requested SOL_HIGH，實際模型 gpt-6.1-terra，effort UNKNOWN；不推測模型更配。
+
+
+## 同單可恢復進度
+
+checkpoint_commit: 5985efe
+research_round_status: NOT_YET_COMPUTED
+
+已確認固定INPUT並原生受理；PROTOCOL已於本單新結果前保存。已盤點155份CIK檔、153個不同檔名，其中55個不同檔名不在舊98檔映射；這只是候選清單，不代表已驗身份、來源權利、當期可得或新增合格財務。下一步比對快取來源回執／SHA與歷史主檔CIK，建立可追溯的擴充映射；接著依PROTOCOL在同一共享面板實算第一輪品質入口及交互，完成第二輪與八季表後才結案。尚未執行新策略、產生八季新版名單或宣稱效益。2026封存。
