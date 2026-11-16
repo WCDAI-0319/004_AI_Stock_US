@@ -31,16 +31,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：現行Roadmap 2026-11-13「使用者選擇半年重心」交付；前案REPORT已確認17ETF／約105三產業股覆蓋不足，本單直接交擴充可選名單，非只作資料盤點。
 
 publication_status: NATIVE_ACCEPTED
-status: MATERIALITY_DELIVERED_WITH_UNRESOLVED_RAW_EVIDENCE
+status: SELECTION_DESIGN_DELIVERED_EXPERIMENT_NOT_RUN
 native_codex_started: true
 native_host_status: ACTIVE_ORIGINAL_THREAD
 writer: C_AIStock_11
 writer_stopped: false
 input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
 accepted_input_blob_sha: e786a5342cc67e0bccd7f091b22e7e69de20c0c7
-completion_sha: 0c7f11b4dbc2d289c4375aeec66ec649d4f8f614
+completion_sha: 619b85559ad1d83a8db76383d02c561c0b404a24
 research_executed: true
-ci: SUCCESS
+ci: NOT_RUN_DOCUMENTATION_ONLY
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 接球
@@ -72,3 +72,14 @@ ci_conclusion: success
 local_tests: 214_PASS
 
 51列矩陣、39筆有條件建議、8筆名單變動；214測試及來源／輸出SHA檢查通過。原始11份SEC檔下載403，原件SHA為null；另保存網頁查閱摘要SHA，兩者不等同。原始起訖行情、完整公司行動調整因子與截止日完整ETF穿透仍未充分核實。2026封存，未新回測或代填選擇。本輪研究計算已結束；宿主當前turn在途，不能宣稱已觀測原生停止。
+
+
+## 選股方向設計交付 2026-11-16
+
+selection_request_id: selection-focus-20261116
+selection_disposition: DESIGN_DELIVERED_NEW_EXPERIMENT_NOT_RUN
+selection_source_sha: 619b85559ad1d83a8db76383d02c561c0b404a24
+selection_checks: 8_COVERAGE_ROWS_AND_LOCAL_LINKS_AND_SHA_PASS
+selection_ci: NOT_RUN_DOCUMENTATION_ONLY
+
+原C11同thread接續；宿主觀測前turn 01a1ddbc-8fe3-7e31-8b34-ea6fee0b654b completed，本turn 01a1e27c-d8df-7681-9f30-165c665d4429 inProgress。原INPUT接受blob不變。交SELECTION_DESIGN.md、SELECTION_COVERAGE.csv及來源hash；本批僅復用已存研究與程式，沒有新增排序、標籤或回測計算。新方法／固定持有實驗超出原菜單INPUT，須由既有流程正式發布新工單後受理；設計檔不取代INPUT，不以空白CI當研究通過。原宿主停止仍須原生完成事件。
