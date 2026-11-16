@@ -1,0 +1,10 @@
+{
+  "status": "PASS_PROXY_RECONCILIATION",
+  "quarters": 8,
+  "top20": 160,
+  "top10": 75,
+  "effects_repriced": 480,
+  "longrun_quarters": 36,
+  "hypotheses": 10,
+  "limitations": "Does not admit raw rights, original financial filing versions, full PIT or broker fees"
+}

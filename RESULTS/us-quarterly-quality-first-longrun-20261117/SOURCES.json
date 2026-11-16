@@ -1,0 +1,617 @@
+{
+  "snapshots": {
+    "20220927": {
+      "source_rows": 12220,
+      "etf_scope_or_ambiguous_excluded": 1416,
+      "symbol_format_excluded": 513,
+      "instrument_or_venue_excluded": 2817,
+      "stock_instrument_excluded": 61,
+      "test_or_unknown": 54,
+      "candidate_symbols": 7359
+    },
+    "20240328": {
+      "source_rows": 11098,
+      "etf_scope_or_ambiguous_excluded": 1702,
+      "instrument_or_venue_excluded": 2260,
+      "symbol_format_excluded": 177,
+      "stock_instrument_excluded": 48,
+      "test_or_unknown": 52,
+      "candidate_symbols": 6859
+    },
+    "20241203": {
+      "source_rows": 11158,
+      "etf_scope_or_ambiguous_excluded": 1987,
+      "symbol_format_excluded": 123,
+      "instrument_or_venue_excluded": 2107,
+      "stock_instrument_excluded": 42,
+      "test_or_unknown": 52,
+      "candidate_symbols": 6847
+    }
+  },
+  "filters": {
+    "2024Q1": {
+      "STOCK/MISSING_127_VALID_SESSIONS": 269,
+      "STOCK/ADJUSTED_PRICE_BELOW_5": 508,
+      "STOCK/MISSING_OR_AMBIGUOUS_ARCHIVE": 2145,
+      "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1176,
+      "ETF/ADJUSTED_TURNOVER_BELOW_10M": 769,
+      "ETF/MISSING_OR_AMBIGUOUS_ARCHIVE": 336,
+      "STOCK/CLOSED_END_INVESTMENT_COMPANY": 56,
+      "ETF/MIXED_ASSET_QUALIFICATION_UNRESOLVED": 1,
+      "ETF/MISSING_127_VALID_SESSIONS": 16,
+      "ETF/ADJUSTED_PRICE_BELOW_5": 1
+    },
+    "2024Q2": {
+      "STOCK/MISSING_127_VALID_SESSIONS": 354,
+      "STOCK/MISSING_OR_AMBIGUOUS_ARCHIVE": 1237,
+      "ETF/MISSING_127_VALID_SESSIONS": 121,
+      "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1239,
+      "STOCK/ADJUSTED_PRICE_BELOW_5": 549,
+      "ETF/ADJUSTED_TURNOVER_BELOW_10M": 918,
+      "ETF/MISSING_OR_AMBIGUOUS_ARCHIVE": 204,
+      "STOCK/CLOSED_END_INVESTMENT_COMPANY": 58,
+      "ETF/MIXED_ASSET_QUALIFICATION_UNRESOLVED": 1,
+      "ETF/IPO_AFTER_CUTOFF": 1,
+      "ETF/ADJUSTED_PRICE_BELOW_5": 1
+    },
+    "2024Q3": {
+      "STOCK/MISSING_127_VALID_SESSIONS": 324,
+      "STOCK/MISSING_OR_AMBIGUOUS_ARCHIVE": 1237,
+      "ETF/MISSING_127_VALID_SESSIONS": 64,
+      "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1209,
+      "STOCK/ADJUSTED_PRICE_BELOW_5": 614,
+      "ETF/ADJUSTED_TURNOVER_BELOW_10M": 972,
+      "ETF/MISSING_OR_AMBIGUOUS_ARCHIVE": 204,
+      "STOCK/CLOSED_END_INVESTMENT_COMPANY": 58,
+      "ETF/MIXED_ASSET_QUALIFICATION_UNRESOLVED": 1,
+      "ETF/ADJUSTED_PRICE_BELOW_5": 1
+    },
+    "2024Q4": {
+      "STOCK/ADJUSTED_PRICE_BELOW_5": 621,
+      "STOCK/MISSING_127_VALID_SESSIONS": 261,
+      "STOCK/MISSING_OR_AMBIGUOUS_ARCHIVE": 1237,
+      "ETF/MISSING_127_VALID_SESSIONS": 95,
+      "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1242,
+      "ETF/ADJUSTED_TURNOVER_BELOW_10M": 935,
+      "ETF/MISSING_OR_AMBIGUOUS_ARCHIVE": 204,
+      "STOCK/CLOSED_END_INVESTMENT_COMPANY": 58,
+      "ETF/MIXED_ASSET_QUALIFICATION_UNRESOLVED": 1,
+      "ETF/ADJUSTED_PRICE_BELOW_5": 1
+    },
+    "2025Q1": {
+      "STOCK/ADJUSTED_PRICE_BELOW_5": 649,
+      "STOCK/MISSING_OR_AMBIGUOUS_ARCHIVE": 920,
+      "ETF/MISSING_127_VALID_SESSIONS": 423,
+      "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1263,
+      "ETF/ADJUSTED_TURNOVER_BELOW_10M": 739,
+      "STOCK/MISSING_127_VALID_SESSIONS": 329,
+      "ETF/MISSING_OR_AMBIGUOUS_ARCHIVE": 155,
+      "STOCK/CLOSED_END_INVESTMENT_COMPANY": 60,
+      "ETF/MIXED_ASSET_QUALIFICATION_UNRESOLVED": 2,
+      "ETF/ADJUSTED_PRICE_BELOW_5": 2
+    },
+    "2025Q2": {
+      "STOCK/ADJUSTED_PRICE_BELOW_5": 796,
+      "STOCK/MISSING_OR_AMBIGUOUS_ARCHIVE": 920,
+      "STOCK/MISSING_127_VALID_SESSIONS": 257,
+      "ETF/MISSING_127_VALID_SESSIONS": 449,
+      "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1179,
+      "ETF/ADJUSTED_TURNOVER_BELOW_10M": 681,
+      "ETF/MISSING_OR_AMBIGUOUS_ARCHIVE": 155,
+      "STOCK/CLOSED_END_INVESTMENT_COMPANY": 60,
+      "ETF/MIXED_ASSET_QUALIFICATION_UNRESOLVED": 2,
+      "ETF/ADJUSTED_PRICE_BELOW_5": 2
+    },
+    "2025Q3": {
+      "STOCK/ADJUSTED_PRICE_BELOW_5": 786,
+      "STOCK/MISSING_OR_AMBIGUOUS_ARCHIVE": 920,
+      "STOCK/MISSING_127_VALID_SESSIONS": 205,
+      "ETF/MISSING_127_VALID_SESSIONS": 570,
+      "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1162,
+      "ETF/ADJUSTED_TURNOVER_BELOW_10M": 610,
+      "ETF/MISSING_OR_AMBIGUOUS_ARCHIVE": 155,
+      "STOCK/CLOSED_END_INVESTMENT_COMPANY": 60,
+      "ETF/MIXED_ASSET_QUALIFICATION_UNRESOLVED": 2,
+      "ETF/ADJUSTED_PRICE_BELOW_5": 1
+    },
+    "2025Q4": {
+      "STOCK/ADJUSTED_PRICE_BELOW_5": 716,
+      "STOCK/MISSING_OR_AMBIGUOUS_ARCHIVE": 920,
+      "ETF/MISSING_127_VALID_SESSIONS": 557,
+      "STOCK/ADJUSTED_TURNOVER_BELOW_10M": 1166,
+      "ETF/ADJUSTED_TURNOVER_BELOW_10M": 609,
+      "STOCK/MISSING_127_VALID_SESSIONS": 202,
+      "ETF/MISSING_OR_AMBIGUOUS_ARCHIVE": 155,
+      "STOCK/CLOSED_END_INVESTMENT_COMPANY": 60,
+      "ETF/MIXED_ASSET_QUALIFICATION_UNRESOLVED": 2,
+      "ETF/ADJUSTED_PRICE_BELOW_5": 1
+    }
+  },
+  "archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+  "financial_files": {
+    "AAL": {
+      "cik": "0000006201",
+      "sha256": "e52fd46e001defd75a677ff82000f1d199fd9e4ac6203b01d17a61c58cb7fd25"
+    },
+    "AES": {
+      "cik": "0000874761",
+      "sha256": "280653d183191fe7fb45ba9532d093c0a8fd1867d6d8753df33ea826e19e282d"
+    },
+    "ALK": {
+      "cik": "0000766421",
+      "sha256": "4725cb9c131016a1be085ba8c0212f9b9ef32531bee38fa2195987ca06844dd5"
+    },
+    "ALLE": {
+      "cik": "0001579241",
+      "sha256": "047ee2230b579f59e786974d85be65c010ac40a1c4f71ab52709882723ae7b25"
+    },
+    "AMAT": {
+      "cik": "0000006951",
+      "sha256": "3f1e35d161fc8d0080eb22199039ee39ce3ce7c268c8bd09775427e18df0b488"
+    },
+    "AMD": {
+      "cik": "0000002488",
+      "sha256": "f525fe030867758dcc264f07a789c4fd849566f4eb5f26c6418df90dc0779763"
+    },
+    "AME": {
+      "cik": "0001037868",
+      "sha256": "9c47031c047ac01666c31aceede598df1713cb082162745037ee98e2353eb53d"
+    },
+    "AOS": {
+      "cik": "0000091142",
+      "sha256": "0a2752896382c5255d5d1aed7cf614183fc2fc61c1be62f314a19bb135202e1e"
+    },
+    "ATO": {
+      "cik": "0000731802",
+      "sha256": "1849ff8bf0fb9d975f20caae749334f1a7f9d75cefcc40849c579d26c46c7904"
+    },
+    "AWK": {
+      "cik": "0001410636",
+      "sha256": "208f94cad476f776e58f467bc52c60c736ff3b0a973c4f8f3ec643d79ef7a9fa"
+    },
+    "BA": {
+      "cik": "0000012927",
+      "sha256": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d"
+    },
+    "CAT": {
+      "cik": "0000018230",
+      "sha256": "67cf67baf08a4f6da18c7da9763e4001daa6350fe96664f2089ffd5bad92f4b5"
+    },
+    "CHRW": {
+      "cik": "0001043277",
+      "sha256": "3ad5fdfc54f44e648a7a1c17591bd41ea6635e3be53baef10bff69ce1cbcf7d9"
+    },
+    "CMI": {
+      "cik": "0000026172",
+      "sha256": "dfc697a4318ebda5a88eb1705ef4b2c5a0423cb71cca4752812bbfc9002ac865"
+    },
+    "CMS": {
+      "cik": "0000811156",
+      "sha256": "c6d0732641e20cec63c01eff94e6d7f774bac8c79270f87ae9a2269ba0c5bdb7"
+    },
+    "CNP": {
+      "cik": "0001130310",
+      "sha256": "9a99f0a99c20e011e0787e935dea4350f8fcf686c8aa2e877fa15170876feba7"
+    },
+    "CPRT": {
+      "cik": "0000900075",
+      "sha256": "74d116a2c2c83ed15715651c23293f659f79a41a28d9880bb0134735f05eb5a2"
+    },
+    "CSX": {
+      "cik": "0000277948",
+      "sha256": "f7e639aeba6a2f553b434e6f53c7a84a38a6f2a02e0b9bf65d20e680496889c7"
+    },
+    "CTAS": {
+      "cik": "0000723254",
+      "sha256": "45623c31a4af88277313ad9951277283f8f3a07ac6528924c6858d6485307843"
+    },
+    "D": {
+      "cik": "0000715957",
+      "sha256": "0ed34cbbef8aa1fbe9bc8e5210e9fc17443842bf61abfee61db4fbfae55b9c69"
+    },
+    "DAL": {
+      "cik": "0000027904",
+      "sha256": "cbba19d2c1eeed30a3be6c5dcd029e441d5b02c52c82ca992136b5ab088012a7"
+    },
+    "DE": {
+      "cik": "0000315189",
+      "sha256": "4300b21637de24e23b20c9ce4957e8d5b34b002bee2424db325423dae261bbf7"
+    },
+    "DOV": {
+      "cik": "0000029905",
+      "sha256": "02bdfb38d52d29cda52a4fa9b858f1e57c7d2a2664ef8d177b65c7790463d35c"
+    },
+    "DTE": {
+      "cik": "0000936340",
+      "sha256": "66acb261f57feef33f666debc709479eea9b9bf76c1e7e9a049f1cca84f0ed8f"
+    },
+    "DUK": {
+      "cik": "0001326160",
+      "sha256": "1e94bb53863e9fef2f5554a229aa7e0ebc197e06c759b5879db6137d8f1b1b3d"
+    },
+    "ED": {
+      "cik": "0001047862",
+      "sha256": "19782fdaa387e76b8f0fa4ca1c9f71621e6f02421ebef752859ba4ce9a760900"
+    },
+    "EFX": {
+      "cik": "0000033185",
+      "sha256": "9e9792a852d753cd86f0831475a3858df66028b74370cedd06dda1d546d974f6"
+    },
+    "EIX": {
+      "cik": "0000827052",
+      "sha256": "3f00a57ae8ad915429b890cd42b0d7228725dc5ed14920d1a4148c0db9ab3ca8"
+    },
+    "EMR": {
+      "cik": "0000032604",
+      "sha256": "f66d291f28ecbb3f046c8330b98c4315261724c5a1d343a97c2526ff11fad261"
+    },
+    "ES": {
+      "cik": "0000072741",
+      "sha256": "4176df5c5b5fa7a6906fca7c90863482290d49dea042f521697801f1b0719a5e"
+    },
+    "ETN": {
+      "cik": "0001551182",
+      "sha256": "7d1c3b36db5afca2b10ed4e053ab101c295c7d490f5acc3ff937ac04289961fe"
+    },
+    "ETR": {
+      "cik": "0000065984",
+      "sha256": "01f5e9c31f1ad646fe958a94939bd05cb8f4e9a3ac2bd1aec8500a97826cd9cb"
+    },
+    "EVRG": {
+      "cik": "0001711269",
+      "sha256": "432b69764f9f134d45fa4cff9bf2fdf0083840b20f2f713d7a0a98d08cda8023"
+    },
+    "EXC": {
+      "cik": "0001109357",
+      "sha256": "ef3c1307410a62e1ab5b578fd3fece7a0a2fb431b8e0af8227be6d23df3328c2"
+    },
+    "EXPD": {
+      "cik": "0000746515",
+      "sha256": "d584100ed502763c7b9da250339726cc456b442d60df330aaff6961cf15b2934"
+    },
+    "FAST": {
+      "cik": "0000815556",
+      "sha256": "c0bc4258ac883b3af9820026f7602bd935a75573036d058d1a58d626562d7d16"
+    },
+    "FDX": {
+      "cik": "0001048911",
+      "sha256": "f719478c9575391807f422557db0a0d6218aadffe35f8f5db5c33d2c5fa28161"
+    },
+    "FE": {
+      "cik": "0001031296",
+      "sha256": "52e8bfeb545e9c99e79af795f832c0bc90f115080dc0f11771e1385d031f2408"
+    },
+    "FLS": {
+      "cik": "0000030625",
+      "sha256": "97876b21150daf870ac5ed044ad5fc9c12715a067d78fd38df5bbb188dce0373"
+    },
+    "FSLR": {
+      "cik": "0001274494",
+      "sha256": "4c11b6e9fb1e1b7f330211adf3523477ee72823da057849b231144ae5895e1c9"
+    },
+    "GD": {
+      "cik": "0000040533",
+      "sha256": "39d923020263dfffd55d1e0ac0aa30314c87dc32eaa9a4844dc3eb8bb04b8a4a"
+    },
+    "GE": {
+      "cik": "0000040545",
+      "sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216"
+    },
+    "GWW": {
+      "cik": "0000277135",
+      "sha256": "9d7b8d1fbcdc167725fb4026cf27fad2f51f1a823df08361f3b8ec647ecf1507"
+    },
+    "HII": {
+      "cik": "0001501585",
+      "sha256": "20899bbbf8cd195f3c3e743ee76a47b09ca578280d6099ff5904a80bf654cc91"
+    },
+    "HON": {
+      "cik": "0000773840",
+      "sha256": "054f756cbdd5a675ce3031f29f7a7849103edfbdc4f5cb9875d4d02492a59547"
+    },
+    "IEX": {
+      "cik": "0000832101",
+      "sha256": "822b4532901adbc54b251336c12403690729d5853feb9fb6d899bf66a4ebecbf"
+    },
+    "INTC": {
+      "cik": "0000050863",
+      "sha256": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d"
+    },
+    "IPGP": {
+      "cik": "0001111928",
+      "sha256": "aacdc0a9152658f4745fce52056d6844b80fbd1c55ca8ea832d76df606300eea"
+    },
+    "ITW": {
+      "cik": "0000049826",
+      "sha256": "acc8834515bc34464706ea98124ac281f9933546b8e4ed0999b6886c4eb5d696"
+    },
+    "J": {
+      "cik": "0000052988",
+      "sha256": "f4d6183a3c6bfbb1d47ce5ee74c8ea91057fb3bf4e7ca8c5525ce2365509cf89"
+    },
+    "JBHT": {
+      "cik": "0000728535",
+      "sha256": "6f8deb44001d94dbd82ce9ea75a415b04416348fb063802ed43a70087bd46ba1"
+    },
+    "JCI": {
+      "cik": "0000833444",
+      "sha256": "e7ae2752774a974d59140429de03f417ab338ac2eb6e4aa4cb0b703927d70f6a"
+    },
+    "LHX": {
+      "cik": "0000202058",
+      "sha256": "723c8667eb549241a7a1066dec73c8e39beaa195e6de498cf6cd919d9d2b09c7"
+    },
+    "LMT": {
+      "cik": "0000936468",
+      "sha256": "4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5"
+    },
+    "LNT": {
+      "cik": "0000352541",
+      "sha256": "25138339b499b8dbb3cbbb747c1f0b0a26fd9c7bd12afcc59917c23282015d18"
+    },
+    "LUV": {
+      "cik": "0000092380",
+      "sha256": "712f567bca2446bc686f6390c95c965e6a12c62d2bb4272949b4ff5c5ba20a89"
+    },
+    "MAS": {
+      "cik": "0000062996",
+      "sha256": "df56f9f4f4d77f8d991a81606fb9768004e5fc07890ed4a05647c09cbf360090"
+    },
+    "MCHP": {
+      "cik": "0000827054",
+      "sha256": "9534a778cfa346bfbb1431462d2cf2f9e2c9b1b0d7ed253e1ad67270e28c7ecb"
+    },
+    "MMM": {
+      "cik": "0000066740",
+      "sha256": "d8a121882d226823eef69c19388d951536ac2b1f6895ffd1d721a83f362d0215"
+    },
+    "MU": {
+      "cik": "0000723125",
+      "sha256": "162439f31208eaf4cd1a33939d80fd40479a559735b9488d32ac43d5516ff7bf"
+    },
+    "NEE": {
+      "cik": "0000753308",
+      "sha256": "99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954"
+    },
+    "NI": {
+      "cik": "0001111711",
+      "sha256": "61eea16ff0207e52762b50e4e59ecd35822933fb255bfad47d0090928971ae8d"
+    },
+    "NOC": {
+      "cik": "0001133421",
+      "sha256": "cc853d282448f16e0419be9f9f6c4aa8a6bf152ae862c2c152d76e6eb611c6c0"
+    },
+    "NRG": {
+      "cik": "0001013871",
+      "sha256": "f199fe9b2c2b0d4bc8f2872c91e8e93cb531b68483a860d534de587ec17b28da"
+    },
+    "NSC": {
+      "cik": "0000702165",
+      "sha256": "a0cf9121e7e69aba8cdc35d323feb0126b5ac9dd98f017fabe8a74c90f16a3dd"
+    },
+    "NVDA": {
+      "cik": "0001045810",
+      "sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff"
+    },
+    "PCAR": {
+      "cik": "0000075362",
+      "sha256": "dca013407bd8e8eb82abb4b4276e3dc4c8589baecd9caa86fce2452523e1ae3d"
+    },
+    "PCG": {
+      "cik": "0001004980",
+      "sha256": "05f8b9ee92f9a14d154ba013e489f820ae06140afeba1475dde7e4235d5bd893"
+    },
+    "PEG": {
+      "cik": "0000788784",
+      "sha256": "5b5f497df07b1496cc1074a69f15aff28d5320ca6af90249b793e75be1fc4b55"
+    },
+    "PH": {
+      "cik": "0000076334",
+      "sha256": "110ba565b1633e5f1a79e24f66143ee2ebeb4ff3ffcdf638e5ffe5f08027ef85"
+    },
+    "PNR": {
+      "cik": "0000077360",
+      "sha256": "57d000f5d6317629ccdc93dd9de6be0bd89749acdd31599036ceac73ee6c641c"
+    },
+    "PNW": {
+      "cik": "0000764622",
+      "sha256": "8981badb7f8b3ea27d5af2aed71f1c06b772c68029b5813d567768577363f0d5"
+    },
+    "PPL": {
+      "cik": "0000922224",
+      "sha256": "cf3942359ffc044c619fd8e515742af1970bf45046fc44098d9e7dffdac3d794"
+    },
+    "PWR": {
+      "cik": "0001050915",
+      "sha256": "ef0b8a704329a3134aed12b33235de963cacb54dda8ee1eda376f92a94a3189c"
+    },
+    "QRVO": {
+      "cik": "0001604778",
+      "sha256": "13486ec93a99376a65fbf7c85b3c898c61a5f972640c5a08864c6e085f1e7456"
+    },
+    "RHI": {
+      "cik": "0000315213",
+      "sha256": "dc5fd060b18ab83a6b9a140ba60918592baff15865a1342401cb71a124336666"
+    },
+    "ROK": {
+      "cik": "0001024478",
+      "sha256": "1869ba14d5d0ed6f6721d12879b5e546efcd55f9db8a35f6c6bc7f8c89e60959"
+    },
+    "ROL": {
+      "cik": "0000084839",
+      "sha256": "be8df963ca8373127663a2ea587b244324bb8a70a8bfd9e3a49602f358e2fc6b"
+    },
+    "ROP": {
+      "cik": "0000882835",
+      "sha256": "a686ed36c824b77b47f95e06e872021bb89482d3eb18872515306e7613bf0a26"
+    },
+    "RSG": {
+      "cik": "0001060391",
+      "sha256": "f30f2ec38ff881b70948e065904795597777c58067a6b064465517f8d4e82d8a"
+    },
+    "SNA": {
+      "cik": "0000091440",
+      "sha256": "f7478736b7c7ccba8eb1fdec041c06ed927f2429f5282af80230e5bba61a09d0"
+    },
+    "SO": {
+      "cik": "0000092122",
+      "sha256": "43ad0a2a8d17666013eca0857222bba34c69cf35ac66660b5331d54ecdeb413f"
+    },
+    "SRE": {
+      "cik": "0001032208",
+      "sha256": "e75881b5cdf2a03f0f634b5d276f448159b1da89a7a8922425d814a6899ac9b3"
+    },
+    "SWK": {
+      "cik": "0000093556",
+      "sha256": "2c6b8f8decff423c0212ac6a9efbda65a2989ad22e4e57f2167d3c5891c5ef6a"
+    },
+    "SWKS": {
+      "cik": "0000004127",
+      "sha256": "a05f1f84fb7b7c2050b3f9a74a695f5d4230053f6ec098ddcfcfea089a10c760"
+    },
+    "TDG": {
+      "cik": "0001260221",
+      "sha256": "f485d629a0028f7bc7615a41d529fc163ecfedb9fc3f4c98d77399573a36c884"
+    },
+    "TXN": {
+      "cik": "0000097476",
+      "sha256": "52c8e162b2e8d97924963067f36391205ac46ffcb2274249e4819aff83c86266"
+    },
+    "TXT": {
+      "cik": "0000217346",
+      "sha256": "1cc286b1ca30f8acde793a3a33db65e66bc2f6aaee1f90fa6d4c3322b983ab22"
+    },
+    "UAL": {
+      "cik": "0000100517",
+      "sha256": "b49f439b0c3d33c5de0b00ee28c71de986ccff8bb7aed39afc4e345c2fe4157e"
+    },
+    "UNP": {
+      "cik": "0000100885",
+      "sha256": "daf30ce2425eee40d77d43cf6edb4800536269e05ef598283d9d30df54f63994"
+    },
+    "UPS": {
+      "cik": "0001090727",
+      "sha256": "2e1f44e43084d02e26717de6411918d631a1ca64198f268adf118cf37b330663"
+    },
+    "URI": {
+      "cik": "0001067701",
+      "sha256": "1651ad93bbfd57b6a7ae3bb0d4ba8f42c459507b28ff940a9d1dd64176b5627b"
+    },
+    "VRSK": {
+      "cik": "0001442145",
+      "sha256": "19d90f0cd2f7235165709450312968216f6b7dccaacb2b1afbd038c78a581042"
+    },
+    "WAB": {
+      "cik": "0000943452",
+      "sha256": "7b686557532fde6acfa6fe745f8b6b0434ec52bfba29ede57dd62228571d5539"
+    },
+    "WEC": {
+      "cik": "0000783325",
+      "sha256": "0fd1408e42a6f006d3a8b80711b986fdc42a72dc0c1a84a83652a858621056d9"
+    },
+    "WM": {
+      "cik": "0000823768",
+      "sha256": "20c866502b1bb643bb62d26031af9a622d15c90bc73123c76037600607cb3c9e"
+    },
+    "XEL": {
+      "cik": "0000072903",
+      "sha256": "b1c53772fda41acca94541bc7ab5207a19890e078d0d0c91e945a6540a7792cf"
+    },
+    "XYL": {
+      "cik": "0001524472",
+      "sha256": "d6ab83fb37486b215090ec33b1f5c9098273cd69fe61b20f08cdcd2341901ae4"
+    },
+    "FTV": {
+      "cik": "0001659166",
+      "sha256": "e9373543c42b4f7e6e4029c89b4fd99c7cb8932f55c860697ce866781088cb27",
+      "mapping": "2020-01-30 historical issuer identity; no future continuous-price filter"
+    },
+    "ADP": {
+      "cik": "0000008670",
+      "sha256": "0d183ac64410bcd09cff3cb81eb57231e8d9e44f491fe5d66751acbbe2a2a87b",
+      "mapping": "2020-01-30 historical issuer identity; no future continuous-price filter"
+    },
+    "BR": {
+      "cik": "0001383312",
+      "sha256": "7d9e7018afb3f5dda547aeac7632e0e1f07b7edd03a8150912a09bdb3a661c2a",
+      "mapping": "2020-01-30 historical issuer identity; no future continuous-price filter"
+    },
+    "LDOS": {
+      "cik": "0001336920",
+      "sha256": "35a418fd3ee5437fee04f244e35c96bf806dfa62cd950be2633a710082e0c43b",
+      "mapping": "2020-01-30 historical issuer identity; no future continuous-price filter"
+    },
+    "PAYX": {
+      "cik": "0000723531",
+      "sha256": "b58b8c762e32508ae9cfcf2bb04620231980084dfbba1312d08c7ea02e3e11b4",
+      "mapping": "2020-01-30 historical issuer identity; no future continuous-price filter"
+    },
+    "AVGO": {
+      "cik": "0001730168",
+      "sha256": "0d55e255f52717f24fdf243c75925b4215c64b0b475de3cf2ee829d02c34aa9c",
+      "mapping": "2020-01-30 historical issuer identity; no future continuous-price filter"
+    },
+    "XRX": {
+      "cik": "0001770450",
+      "sha256": "779e7f5196cd2507e12ad2c0e63fd1e131bbe58a858936f94be8deb1dbcb5c7c",
+      "mapping": "2020-01-30 historical issuer identity; no future continuous-price filter"
+    }
+  },
+  "methods": {
+    "OBS_M1_PLAIN": [
+      "OBS",
+      "M1",
+      false
+    ],
+    "OBS_M1_DEDUP": [
+      "OBS",
+      "M1",
+      true
+    ],
+    "OBS_M2_PLAIN": [
+      "OBS",
+      "M2",
+      false
+    ],
+    "OBS_M2_DEDUP": [
+      "OBS",
+      "M2",
+      true
+    ],
+    "Q1_M1_PLAIN": [
+      "Q1",
+      "M1",
+      false
+    ],
+    "Q1_M1_DEDUP": [
+      "Q1",
+      "M1",
+      true
+    ],
+    "Q1_M2_PLAIN": [
+      "Q1",
+      "M2",
+      false
+    ],
+    "Q1_M2_DEDUP": [
+      "Q1",
+      "M2",
+      true
+    ],
+    "Q2_M1_DEDUP": [
+      "Q2",
+      "M1",
+      true
+    ],
+    "ETF_M1_DEDUP": [
+      "ETF",
+      "M1",
+      true
+    ]
+  },
+  "round": 1,
+  "history_window": "2024Q1-2025Q4; earlier historical universe not backfilled",
+  "prices_read_through": "2025-12-31",
+  "hypotheses_count": 10,
+  "protocol_sha256": "90ec52d7128b450f2171622f2274a2cc8eeda452f4a11283bf7a808e28e6b1b9"
+}
