@@ -1,0 +1,15 @@
+{
+  "task": "us-quarterly-quality-first-longrun-20261117",
+  "file_count": 155,
+  "unique_filename_count": 153,
+  "old_verified_mapping_count": 98,
+  "candidate_additional_unique_names": 55,
+  "scope": "Filename inventory only; no admission, no point-in-time or CIK identity match claimed",
+  "by_directory": {
+    "DATA/local/us-c1-m-materiality-resolve-matched-batch-20261109": 4,
+    "DATA/local/us-gim-cross-sector-blind-audit-20261108": 3,
+    "DATA/local/us-gim-satellite-defense-matched-20261108": 9,
+    "DATA/local/us-m-historical-universe-quality-migration-20261108": 127,
+    "DATA/local/us-m-satellite-pool-bias-scale-audit-20261108": 12
+  }
+}
