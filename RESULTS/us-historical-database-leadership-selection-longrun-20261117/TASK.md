@@ -22,7 +22,7 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -31,18 +31,18 @@ research_budget_twd: 0
 - **預計交付**：實際可增量更新的歷史證券／價量權益／申報時鐘／主題資料庫與覆蓋漏斗，修復已證缺口後重算季度Top20→研究Top10；交2024–2025八季及最長可證歷史主線捕捉、同母體選股效果與SPY/QQQ/SMH比較。
 - **Roadmap 對應**：004目前C2先選股、每自然季Top20→使用者最終Top10。前案財務映射105、季度可觀察89–94／價格母體約1800–2100，QQQ候選缺席、TSM/ASML財務UNKNOWN及礦業聚集是既有材料性阻塞。本單遵使用者最新database優先與歷史主線驗證要求，直接修資料並交重算選股與績效，非僅加覆蓋數或先調配置。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN_NOT_OBSERVED
-writer: null
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: d492d4ce2db47634c58aefe6678a8004e70c9447
-accepted_input_blob_sha: null
+accepted_input_blob_sha: d492d4ce2db47634c58aefe6678a8004e70c9447
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 目標與最新優先序
 使用者2026-11-17明示「派工003 4 長線研究」。004先建立可反覆使用、可增量維護且歷史語義清楚的database，再用已知歷史檢查選股是否漏掉當期主力；仍是每自然季ETF＋個股合計Top20→研究建議Top10→使用者最終選擇，期內候選身份固定。權重／股數可另研究，本單不擴配置、輪動或防禦掃參。研究Top10不冒稱使用者當期選過，也不用未來補填其選擇。
@@ -87,9 +87,17 @@ ETF優先、同主題排掉所有個股、粗群集中上限都是研究變數�
 reuse_decision: ORIGINAL_C11_ONLY_PENDING_NATIVE_CHECK
 spawn_reason: NONE_SHARED_DATABASE_AND_SINGLE_WRITER
 work_class_reason: 已具名歷史身份／申報時鐘／資料修復與選股完整帳整合，L3/SOL_HIGH；不暗升原主配置，實際觀測無證據UNKNOWN。
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+publisher_original_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
 本發布環境沒有原C11 thread喚起／狀態工具，發布不是已受理或開跑；不另開相同Writer。原端do job讀中央固定INPUT按原契約受理。
 fix_priority: 必修
 fix_reason: 修復已證資料覆蓋偏差並完成季度選股實證
 governance_impact: boundary
 Roadmap Alignment Gate: PASS_MANUAL。前案已證財務覆蓋、候選與分類限制；本單直接修復並交當前C2季度選股重算／完整帳或可核受限結論，不僅加覆蓋數。必填兩欄各一次位於首個二級標題前；手工核格式／語意，未冒稱本機工具PASS。ci: NOT_RUN_DISPATCH_ONLY。
+
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1e8a1-a74a-7b92-97b5-a01844f18a57
+accepted_at_utc: 2026-11-17T08:34:16.668623+00:00
+前turn 01a1e55f-2644-7cd3-834d-74bf806c17c0 completed已由宿主核對，原C11單線接續。requested SOL_HIGH；當前模型依宿主訊息gpt-6.1-sol，effort UNKNOWN。

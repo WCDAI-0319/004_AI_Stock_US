@@ -22,7 +22,7 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.1-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -31,18 +31,18 @@ research_budget_twd: 0
 - **預計交付**：實際可增量更新的歷史證券／價量權益／申報時鐘／主題資料庫與覆蓋漏斗，修復已證缺口後重算季度Top20→研究Top10；交2024–2025八季及最長可證歷史主線捕捉、同母體選股效果與SPY/QQQ/SMH比較。
 - **Roadmap 對應**：004目前C2先選股、每自然季Top20→使用者最終Top10。前案財務映射105、季度可觀察89–94／價格母體約1800–2100，QQQ候選缺席、TSM/ASML財務UNKNOWN及礦業聚集是既有材料性阻塞。本單遵使用者最新database優先與歷史主線驗證要求，直接修資料並交重算選股與績效，非僅加覆蓋數或先調配置。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN_NOT_OBSERVED
-writer: null
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: d492d4ce2db47634c58aefe6678a8004e70c9447
-accepted_input_blob_sha: null
+accepted_input_blob_sha: d492d4ce2db47634c58aefe6678a8004e70c9447
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 
 ## 接手與真實狀態
@@ -50,3 +50,11 @@ native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
 input_path: RESULTS/us-historical-database-leadership-selection-longrun-20261117/INPUT.md
 task_path: RESULTS/us-historical-database-leadership-selection-longrun-20261117/TASK.md
 report_path: RESULTS/us-historical-database-leadership-selection-longrun-20261117/REPORT.md
+
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1e8a1-a74a-7b92-97b5-a01844f18a57
+accepted_at_utc: 2026-11-17T08:34:16.668623+00:00
+前turn 01a1e55f-2644-7cd3-834d-74bf806c17c0 completed已由宿主核對，原C11單線接續。requested SOL_HIGH；當前模型依宿主訊息gpt-6.1-sol，effort UNKNOWN。
