@@ -1,5 +1,11 @@
 # 目前狀態
 
+## 2026-11-17 長線研究接續：歷史資料庫→主線驗證→季度選股
+使用者明示「派工003 4 長線研究」。新[INPUT](../RESULTS/us-historical-database-leadership-selection-longrun-20261117/INPUT.md)／[TASK](../RESULTS/us-historical-database-leadership-selection-longrun-20261117/TASK.md)／[STATE](../RESULTS/us-historical-database-leadership-selection-longrun-20261117/STATE.md)由原C_AIStock_11同thread接手。實際可增量更新的歷史證券／價量權益／申報時鐘／主題資料庫與覆蓋漏斗，修復已證缺口後重算季度Top20→研究Top10；交2024–2025八季及最長可證歷史主線捕捉、同母體選股效果與SPY/QQQ/SMH比較。
+先修可反覆更新的database及QQQ／ADR財務／SLVP分類等已證缺口，再驗當期主線→覆蓋→Top20→Top10→漏失收益；不只補現今贏家。2024–2025八季主表、最長可證歷史與同母體績效一包交；每自然季候選固定、使用者最終選擇留白。
+前案已實際交付並停止寫入。新單PUBLISHED_NOT_ADMITTED，native_codex_started:false；原thread宿主即時狀態與新受理／開算UNKNOWN，本環境沒有喚起工具。研究受理後普通checkpoint在同TASK持續，不因首個負值／單輪完成等GO，不繼承兩輪／12假說停止配額。2026封存、不付費／增權、不自動切正式帳本／排程／Champion／LIVE。此節為最新入口，下方舊待受理敘事以各TASK最新STATE為準。
+
+
 2026-11-17｜品質先行連續研究整包完成：[REPORT](../RESULTS/us-quarterly-quality-first-longrun-20261117/REPORT.md)。兩輪10方法；八季160筆Top20、75筆研究建議及舊母體36季對照。財務來源98→105；224測試、第一輪480筆方法／成本／標籤重算及source647316a的CI43919616181成功。主方法八季僅3季勝QQQ、2季勝SMH，未證穩定優勢、不定版。長期身分／分類／權益及真實整股帳限制詳列，2026封存。原C11於本單收尾提交後釋放Writer，宿主最後回覆待完成；下方舊在途敘述以最新STATE為準。
 
 ## 2026-11-17 連續研究工作包：品質先入池的季度Top20→Top10
