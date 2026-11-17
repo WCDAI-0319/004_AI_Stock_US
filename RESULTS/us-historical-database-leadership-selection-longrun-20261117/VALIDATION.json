@@ -6,5 +6,9 @@
   "financial_original_vs_database_context_checks": 1365,
   "source_versions_sha256_verified": 231,
   "scope": "Exploratory D1-D4 package; data completeness and full-account adoption remain limited",
-  "ci": "PENDING_SOURCE_COMMIT"
+  "ci": "SUCCESS",
+  "source_sha": "c98ff39587081e2ee10e5b0f63b0bfbeff2f8afe",
+  "ci_run_id": "44054880143",
+  "ci_receipt": "CI_RECEIPT.json",
+  "ci_verified_at_utc": "2026-11-17T09:23:49.365499+00:00"
 }

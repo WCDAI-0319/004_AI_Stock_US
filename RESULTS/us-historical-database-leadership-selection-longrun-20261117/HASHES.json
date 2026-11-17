@@ -18,7 +18,7 @@
   "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\PAIRED_EFFECTS.csv": "62b403881a0b8ffb4b2a960e727ed615013a3c6d3af242999f1c91081df4941c",
   "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\PRICE_GAPS.csv": "20fe4a1824f34633dac9628f4a6cf04b0ae0bfe4fd7a6f12bded4629af265f3a",
   "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\PROTOCOL.md": "5e443d119a1971418c5dc9f0e2d22981c855ed8e082ba3547003a6097a7acf0d",
-  "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\REPORT.md": "efd829d985204e9d645a6d082c1bbb57ffcb1e9ae8e4de51533ecb50b0d652b0",
+  "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\REPORT.md": "5ef35338e95dc7b3b0763e5e939010280a49e5f742bf1d5ab7a051ae5984c314",
   "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\SELECTION_FUNNEL.csv": "cbe1347e46ef43135cfd83cc8b6f5469a1c448506c23d0f1605045a7d7eb1a1c",
   "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\SOURCES.json": "7bd52be65e5061701a5d17c67f7ef09607958152b9f1099d59891b499e610f21",
   "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\TIME_ROBUSTNESS.csv": "b5c0322dc47b23ede2428dbc3e45f4329b805c475c98a975dcfc8ba099eedf85",
@@ -32,5 +32,6 @@
   "tools\\database_financial.py": "7ba94ac55327c560d6ff8dded1e7be8401e0c381ff2483b6f724e86232647521",
   "tools\\database_selection.py": "79b5973c98e71e738238a42d1e49f2808641fd1dd843b5e635e46053656d324c",
   "tools\\historical_research_db.py": "14c2d1d87084fdd24e8f04e81a4f065c81871ba097b7f39f29b3e3a87ee91a08",
-  "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\VALIDATION.json": "38fdad8c49f8d385d2d2b600af53ce5005187f59e6cc67481183c29abca06372"
+  "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\VALIDATION.json": "d7e5465950fd87ca718f39b35d2a8684cb46a55c89b1d2c9ce8915853285fdc9",
+  "RESULTS\\us-historical-database-leadership-selection-longrun-20261117\\CI_RECEIPT.json": "c0315a156a526501fcf4a0ec0b3126878e2813d8b88c3333b2aa64d3eb061f33"
 }
