@@ -40,8 +40,8 @@ writer_stopped: false
 input_blob_sha: d492d4ce2db47634c58aefe6678a8004e70c9447
 accepted_input_blob_sha: d492d4ce2db47634c58aefe6678a8004e70c9447
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 
@@ -58,3 +58,8 @@ native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1e8a1-a74a-7b92-97b5-a01844f18a57
 accepted_at_utc: 2026-11-17T08:34:16.668623+00:00
 前turn 01a1e55f-2644-7cd3-834d-74bf806c17c0 completed已由宿主核對，原C11單線接續。requested SOL_HIGH；當前模型依宿主訊息gpt-6.1-sol，effort UNKNOWN。
+
+
+## D1–D4整包已算待source CI
+
+保存實際SQLite與更新入口，13季擴充母體、八季160列Top20／75列研究Top10、36季覆蓋分層、9方法及2×2／品質／分類／成本配對。700筆完整效益獨立重算，28筆UNKNOWN保留；1,365筆財報查詢與凍結原解析器一致，來源231版本hash核對。230測試及governance PASS；尚未把本機測試冒稱source CI。主方法對三基準各3/8，NOT_ESTABLISHED；原價／完整權益不足僅交可核代理，不宣稱完整帳CAGR。原Writer繼續source提交／CI／讀回收尾，不另發布新工單。

@@ -1,0 +1,713 @@
+{
+  "database": "DATA\\local\\us-historical-database-leadership-selection-longrun-20261117\\historical.sqlite",
+  "schema_version": 1,
+  "counts": {
+    "calendar": 2514,
+    "corporate_action": 1,
+    "financial": 40365,
+    "financial_context_v2": 80788,
+    "historical_cohort": 668,
+    "issuer_mapping": 110,
+    "lifecycle": 10,
+    "price": 7806207,
+    "security_master": 34476,
+    "theme": 34476
+  },
+  "source_versions": 231,
+  "updates": [
+    {
+      "status": "NOOP",
+      "kind": "security_master",
+      "sha256": "baa8dd2b0d10fcc146b1b9ce3fbafc61635dff82734d5988b59dfa338c754e44",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "security_master",
+      "sha256": "e5cd9721556a52805966739db718d1d6274c43d14ef326b3ccb8f9c8d47df784",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "security_master",
+      "sha256": "458598295f6d5341ffac103237fb8f066f0c7f37b339a70294787474b2ddb567",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "price",
+      "sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "e52fd46e001defd75a677ff82000f1d199fd9e4ac6203b01d17a61c58cb7fd25",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "280653d183191fe7fb45ba9532d093c0a8fd1867d6d8753df33ea826e19e282d",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "4725cb9c131016a1be085ba8c0212f9b9ef32531bee38fa2195987ca06844dd5",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "047ee2230b579f59e786974d85be65c010ac40a1c4f71ab52709882723ae7b25",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "3f1e35d161fc8d0080eb22199039ee39ce3ce7c268c8bd09775427e18df0b488",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f525fe030867758dcc264f07a789c4fd849566f4eb5f26c6418df90dc0779763",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "9c47031c047ac01666c31aceede598df1713cb082162745037ee98e2353eb53d",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "0a2752896382c5255d5d1aed7cf614183fc2fc61c1be62f314a19bb135202e1e",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "1849ff8bf0fb9d975f20caae749334f1a7f9d75cefcc40849c579d26c46c7904",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "208f94cad476f776e58f467bc52c60c736ff3b0a973c4f8f3ec643d79ef7a9fa",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "794d5fb4c83e163b258afbc6828a6d9ce6657f3dae28d5fce0c29623619a957d",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "67cf67baf08a4f6da18c7da9763e4001daa6350fe96664f2089ffd5bad92f4b5",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "3ad5fdfc54f44e648a7a1c17591bd41ea6635e3be53baef10bff69ce1cbcf7d9",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "dfc697a4318ebda5a88eb1705ef4b2c5a0423cb71cca4752812bbfc9002ac865",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "c6d0732641e20cec63c01eff94e6d7f774bac8c79270f87ae9a2269ba0c5bdb7",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "9a99f0a99c20e011e0787e935dea4350f8fcf686c8aa2e877fa15170876feba7",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "74d116a2c2c83ed15715651c23293f659f79a41a28d9880bb0134735f05eb5a2",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f7e639aeba6a2f553b434e6f53c7a84a38a6f2a02e0b9bf65d20e680496889c7",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "45623c31a4af88277313ad9951277283f8f3a07ac6528924c6858d6485307843",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "0ed34cbbef8aa1fbe9bc8e5210e9fc17443842bf61abfee61db4fbfae55b9c69",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "cbba19d2c1eeed30a3be6c5dcd029e441d5b02c52c82ca992136b5ab088012a7",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "4300b21637de24e23b20c9ce4957e8d5b34b002bee2424db325423dae261bbf7",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "02bdfb38d52d29cda52a4fa9b858f1e57c7d2a2664ef8d177b65c7790463d35c",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "66acb261f57feef33f666debc709479eea9b9bf76c1e7e9a049f1cca84f0ed8f",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "1e94bb53863e9fef2f5554a229aa7e0ebc197e06c759b5879db6137d8f1b1b3d",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "19782fdaa387e76b8f0fa4ca1c9f71621e6f02421ebef752859ba4ce9a760900",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "9e9792a852d753cd86f0831475a3858df66028b74370cedd06dda1d546d974f6",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "3f00a57ae8ad915429b890cd42b0d7228725dc5ed14920d1a4148c0db9ab3ca8",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f66d291f28ecbb3f046c8330b98c4315261724c5a1d343a97c2526ff11fad261",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "4176df5c5b5fa7a6906fca7c90863482290d49dea042f521697801f1b0719a5e",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "7d1c3b36db5afca2b10ed4e053ab101c295c7d490f5acc3ff937ac04289961fe",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "01f5e9c31f1ad646fe958a94939bd05cb8f4e9a3ac2bd1aec8500a97826cd9cb",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "432b69764f9f134d45fa4cff9bf2fdf0083840b20f2f713d7a0a98d08cda8023",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "ef3c1307410a62e1ab5b578fd3fece7a0a2fb431b8e0af8227be6d23df3328c2",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "d584100ed502763c7b9da250339726cc456b442d60df330aaff6961cf15b2934",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "c0bc4258ac883b3af9820026f7602bd935a75573036d058d1a58d626562d7d16",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f719478c9575391807f422557db0a0d6218aadffe35f8f5db5c33d2c5fa28161",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "52e8bfeb545e9c99e79af795f832c0bc90f115080dc0f11771e1385d031f2408",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "97876b21150daf870ac5ed044ad5fc9c12715a067d78fd38df5bbb188dce0373",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "4c11b6e9fb1e1b7f330211adf3523477ee72823da057849b231144ae5895e1c9",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "39d923020263dfffd55d1e0ac0aa30314c87dc32eaa9a4844dc3eb8bb04b8a4a",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "95ed2ee4383e17c8c50ea84b475a90b8172dc9d1728a330787ec0b7fada60216",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "9d7b8d1fbcdc167725fb4026cf27fad2f51f1a823df08361f3b8ec647ecf1507",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "20899bbbf8cd195f3c3e743ee76a47b09ca578280d6099ff5904a80bf654cc91",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "054f756cbdd5a675ce3031f29f7a7849103edfbdc4f5cb9875d4d02492a59547",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "822b4532901adbc54b251336c12403690729d5853feb9fb6d899bf66a4ebecbf",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "9c568557a91cfbc234c999183d6434f8bbf7b8ebf2f29577f28d761a9becb59d",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "aacdc0a9152658f4745fce52056d6844b80fbd1c55ca8ea832d76df606300eea",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "acc8834515bc34464706ea98124ac281f9933546b8e4ed0999b6886c4eb5d696",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f4d6183a3c6bfbb1d47ce5ee74c8ea91057fb3bf4e7ca8c5525ce2365509cf89",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "6f8deb44001d94dbd82ce9ea75a415b04416348fb063802ed43a70087bd46ba1",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "e7ae2752774a974d59140429de03f417ab338ac2eb6e4aa4cb0b703927d70f6a",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "723c8667eb549241a7a1066dec73c8e39beaa195e6de498cf6cd919d9d2b09c7",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "4cb5d1418e5c1b20be5d26085998d96bf1eef45015395fa49df6bac2ac0ffad5",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "25138339b499b8dbb3cbbb747c1f0b0a26fd9c7bd12afcc59917c23282015d18",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "712f567bca2446bc686f6390c95c965e6a12c62d2bb4272949b4ff5c5ba20a89",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "df56f9f4f4d77f8d991a81606fb9768004e5fc07890ed4a05647c09cbf360090",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "9534a778cfa346bfbb1431462d2cf2f9e2c9b1b0d7ed253e1ad67270e28c7ecb",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "d8a121882d226823eef69c19388d951536ac2b1f6895ffd1d721a83f362d0215",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "162439f31208eaf4cd1a33939d80fd40479a559735b9488d32ac43d5516ff7bf",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "99e84510f602363147dc6c83321aa76859e185d0807019d1efc9e0da60491954",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "61eea16ff0207e52762b50e4e59ecd35822933fb255bfad47d0090928971ae8d",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "cc853d282448f16e0419be9f9f6c4aa8a6bf152ae862c2c152d76e6eb611c6c0",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f199fe9b2c2b0d4bc8f2872c91e8e93cb531b68483a860d534de587ec17b28da",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "a0cf9121e7e69aba8cdc35d323feb0126b5ac9dd98f017fabe8a74c90f16a3dd",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "dca013407bd8e8eb82abb4b4276e3dc4c8589baecd9caa86fce2452523e1ae3d",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "05f8b9ee92f9a14d154ba013e489f820ae06140afeba1475dde7e4235d5bd893",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "5b5f497df07b1496cc1074a69f15aff28d5320ca6af90249b793e75be1fc4b55",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "110ba565b1633e5f1a79e24f66143ee2ebeb4ff3ffcdf638e5ffe5f08027ef85",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "57d000f5d6317629ccdc93dd9de6be0bd89749acdd31599036ceac73ee6c641c",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "8981badb7f8b3ea27d5af2aed71f1c06b772c68029b5813d567768577363f0d5",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "cf3942359ffc044c619fd8e515742af1970bf45046fc44098d9e7dffdac3d794",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "ef0b8a704329a3134aed12b33235de963cacb54dda8ee1eda376f92a94a3189c",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "13486ec93a99376a65fbf7c85b3c898c61a5f972640c5a08864c6e085f1e7456",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "dc5fd060b18ab83a6b9a140ba60918592baff15865a1342401cb71a124336666",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "1869ba14d5d0ed6f6721d12879b5e546efcd55f9db8a35f6c6bc7f8c89e60959",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "be8df963ca8373127663a2ea587b244324bb8a70a8bfd9e3a49602f358e2fc6b",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "a686ed36c824b77b47f95e06e872021bb89482d3eb18872515306e7613bf0a26",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f30f2ec38ff881b70948e065904795597777c58067a6b064465517f8d4e82d8a",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f7478736b7c7ccba8eb1fdec041c06ed927f2429f5282af80230e5bba61a09d0",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "43ad0a2a8d17666013eca0857222bba34c69cf35ac66660b5331d54ecdeb413f",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "e75881b5cdf2a03f0f634b5d276f448159b1da89a7a8922425d814a6899ac9b3",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "2c6b8f8decff423c0212ac6a9efbda65a2989ad22e4e57f2167d3c5891c5ef6a",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "a05f1f84fb7b7c2050b3f9a74a695f5d4230053f6ec098ddcfcfea089a10c760",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "f485d629a0028f7bc7615a41d529fc163ecfedb9fc3f4c98d77399573a36c884",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "52c8e162b2e8d97924963067f36391205ac46ffcb2274249e4819aff83c86266",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "1cc286b1ca30f8acde793a3a33db65e66bc2f6aaee1f90fa6d4c3322b983ab22",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "b49f439b0c3d33c5de0b00ee28c71de986ccff8bb7aed39afc4e345c2fe4157e",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "daf30ce2425eee40d77d43cf6edb4800536269e05ef598283d9d30df54f63994",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "2e1f44e43084d02e26717de6411918d631a1ca64198f268adf118cf37b330663",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "1651ad93bbfd57b6a7ae3bb0d4ba8f42c459507b28ff940a9d1dd64176b5627b",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "19d90f0cd2f7235165709450312968216f6b7dccaacb2b1afbd038c78a581042",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "7b686557532fde6acfa6fe745f8b6b0434ec52bfba29ede57dd62228571d5539",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "0fd1408e42a6f006d3a8b80711b986fdc42a72dc0c1a84a83652a858621056d9",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "20c866502b1bb643bb62d26031af9a622d15c90bc73123c76037600607cb3c9e",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "b1c53772fda41acca94541bc7ab5207a19890e078d0d0c91e945a6540a7792cf",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "d6ab83fb37486b215090ec33b1f5c9098273cd69fe61b20f08cdcd2341901ae4",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "e9373543c42b4f7e6e4029c89b4fd99c7cb8932f55c860697ce866781088cb27",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "0d183ac64410bcd09cff3cb81eb57231e8d9e44f491fe5d66751acbbe2a2a87b",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "7d9e7018afb3f5dda547aeac7632e0e1f07b7edd03a8150912a09bdb3a661c2a",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "35a418fd3ee5437fee04f244e35c96bf806dfa62cd950be2633a710082e0c43b",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "b58b8c762e32508ae9cfcf2bb04620231980084dfbba1312d08c7ea02e3e11b4",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "0d55e255f52717f24fdf243c75925b4215c64b0b475de3cf2ee829d02c34aa9c",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "779e7f5196cd2507e12ad2c0e63fd1e131bbe58a858936f94be8deb1dbcb5c7c",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "d3ebb91e3ad78c9482e238c4db36df60b295a3b49ca137774706f4f5e526044a",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "28be6fd0f5608350ec396ae5d5097e45da95f4f29ad3fbd19aac328a15cce3d4",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "72ec001637e16887021c76251eaf05056bdaaf9a4e68ef62316b9be99861dbdc",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "8f379293683cf844f7305fbf11e15716090a9cfe2a2af9cc0ef35bb4d77c6bce",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "a572be781d554ea39f47c7b478d31b137f91b87d769f044ce2cb922ac7d36189",
+      "rows": 0
+    }
+  ],
+  "prices_max_day": "2025-12-31",
+  "price_coverage": "2022\u20132025 dated-master universe plus historical105/benchmarks2016\u20132025; earlier full market NOT_LOADED",
+  "unknowns": [
+    "actual lifecycle",
+    "original unadjusted prices",
+    "complete corporate actions",
+    "accepted timestamp",
+    "true first availability",
+    "historical ETF lookthrough"
+  ]
+}

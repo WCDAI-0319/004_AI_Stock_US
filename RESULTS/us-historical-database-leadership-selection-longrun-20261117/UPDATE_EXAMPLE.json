@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "path": "DATA\\local\\us-historical-database-leadership-selection-longrun-20261117\\CIK0001046179.json",
+      "kind": "financial_context_v2",
+      "sha256": "d3ebb91e3ad78c9482e238c4db36df60b295a3b49ca137774706f4f5e526044a",
+      "rights_reference": "Existing SEC companyfacts personal research authorization; SOURCES.json/new_financial_originals/TSM",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046179.json"
+    }
+  ]
+}

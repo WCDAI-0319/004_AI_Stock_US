@@ -1,0 +1,11 @@
+{
+  "manifest_sha256": "e71cfd39c48baad7a110d0bea34f7496f2c1abed5b2803b9b07929d7ee9ba65b",
+  "updates": [
+    {
+      "status": "NOOP",
+      "kind": "financial_context_v2",
+      "sha256": "d3ebb91e3ad78c9482e238c4db36df60b295a3b49ca137774706f4f5e526044a",
+      "rows": 0
+    }
+  ]
+}

@@ -26,3 +26,6 @@
 [歷史股票池與 827 筆差集稽核](../RESULTS/us-pit-universe-gap-reconciliation-20261107/REPORT.md) 補入 CTA 日終成交、Nasdaq 名錄歷史截面及六檔 Kibot 免費樣本，原件與回執僅存 `DATA/local/`。逐日上市身分及正式未調整價量仍未准入。
 
 [全市場資料建置證據](../RESULTS/us-complete-market-data-20261107/REPORT.md) 保存 CTA 索引和原始摘要、NYSE Group Security Master、UTP 管理訊息與 Nasdaq 目錄快照。DoltHub 正量日線僅作來源評估。已保存 SQLite 與覆蓋 JSON 在 `DATA/local/`，完整逐日資料仍未准入。
+
+
+[歷史觀察資料庫與季度選股驗證](../RESULTS/us-historical-database-leadership-selection-longrun-20261117/REPORT.md)已實載本機SQLite：34,476主檔觀察、7,806,207價量／錯誤標記、80,788財報context、歷史失敗／退出cohort及分類。使用原免費探索來源與五份SEC companyfacts原件，版本／更新／NOOP／失敗恢復已實測；來源原件和database僅在DATA/local。擴充主檔2022Q4–2025Q4共13季，2017–2025舊105母體36季仍是受限控制；原價、逐日生命週期、完整權益、accepted／first-seen及ETF穿透UNKNOWN，未升全市場正式DATA_READY或含息帳認證。

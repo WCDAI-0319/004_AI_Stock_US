@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-11-17T09:21:43.745822+00:00",
+  "unittest": "230_PASS",
+  "governance": "PASS",
+  "effect_reconciliation": "700_PASS_28_UNKNOWN",
+  "financial_original_vs_database_context_checks": 1365,
+  "source_versions_sha256_verified": 231,
+  "scope": "Exploratory D1-D4 package; data completeness and full-account adoption remain limited",
+  "ci": "PENDING_SOURCE_COMMIT"
+}

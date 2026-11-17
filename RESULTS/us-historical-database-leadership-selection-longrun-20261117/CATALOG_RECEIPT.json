@@ -1,0 +1,49 @@
+{
+  "updates": [
+    {
+      "status": "NOOP",
+      "kind": "theme",
+      "sha256": "6d76092ed2d782d027769a2e1e6989ea64e3f420837c4c86708c321dbbeae49f",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "issuer_mapping",
+      "sha256": "a7739a246d51919f1fad9de9081c9b2acef8fdb148b64310f1e6d4db692c40d1",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "corporate_action",
+      "sha256": "55c33f89e8cf973e9def87f4b9d8790d5a653ce3756b09130e263338dc3a7ca3",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "historical_cohort",
+      "sha256": "24ed02a34114bc0739f3b0738f94504edd567e494e6937a0d9444031b1e537d2",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "historical_cohort",
+      "sha256": "65604408e3324e2e653e2ed25416492e9318b50d452978b90449358406a33943",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "lifecycle",
+      "sha256": "c17aa091a659988bebaaeb1604aa5834488b8197c605f9430ce9b4a649948546",
+      "rows": 0
+    },
+    {
+      "status": "NOOP",
+      "kind": "calendar",
+      "sha256": "9e80653400d7478a2bc3c265311b9f85a09b96888e4ef882a8c74f4bf2991ef1",
+      "rows": 0
+    }
+  ],
+  "identity_mapping_count": 110,
+  "theme_rows": 34476,
+  "limits": "Stable source stock IDs and CUSIP retained; true ticker intervals/delistings unknown; no complete actions or lookthrough claim"
+}

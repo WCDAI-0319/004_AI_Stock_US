@@ -1,0 +1,5 @@
+﻿period,ticker,day,issue,stored_source_row,halt_status,carry,effect
+2025Q2,MLPX,20250522,SOURCE_DAY_ABSENT,False,UNKNOWN,False,No artificial fill; quarter path MDD UNKNOWN when required day missing
+2025Q2,MLPX,20250523,SOURCE_DAY_ABSENT,False,UNKNOWN,False,No artificial fill; quarter path MDD UNKNOWN when required day missing
+2025Q2,MLPX,20250529,SOURCE_DAY_ABSENT,False,UNKNOWN,False,No artificial fill; quarter path MDD UNKNOWN when required day missing
+2022Q4,EIDO,20221111,SOURCE_DAY_ABSENT,False,UNKNOWN,False,No artificial fill; quarter path MDD UNKNOWN when required day missing
