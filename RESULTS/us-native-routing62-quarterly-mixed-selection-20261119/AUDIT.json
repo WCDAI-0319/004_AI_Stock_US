@@ -1,0 +1,81 @@
+{
+  "cost_repair": {
+    "financial_receipts_sha256": "4148939af19e7aa8732f5418ab9cf4ac01f5fd36194c9b4bad8bd4c85441e326",
+    "new_both_gate_rows": 69,
+    "original_raw_sources_read": 336,
+    "statuses": {
+      "DERIVED_GROSS": 334,
+      "UNRESOLVED": 1543
+    },
+    "tested_rows": 1877
+  },
+  "independently_reconciled_effects": 330,
+  "ipo_check": {
+    "admitted_historical_case_quarters": 0,
+    "admitted_main_case_quarters": 0,
+    "identity_examples": 11,
+    "raw_listing_date_matched": 11,
+    "scope": "Disclosed historical convenience sample verified by issuer, exchange, and archive; not an exhaustive historical IPO universe.",
+    "selected_main_ipo_rows": 0,
+    "status_counts": {
+      "MARKET_GATE": 6,
+      "OPERATING_NOT_OBSERVABLE_OR_GATE_FAILED": 4,
+      "USE_REGULAR_PATH": 10,
+      "WARMUP_OR_PRICE_GAP": 11
+    }
+  },
+  "max_price_day": "20251231",
+  "native_research_after": {
+    "host_log": "rollout-2026-11-05T23-47-08-01a1ac22-3621-7291-ac3e-3f6bf34c5f8a_01a1ac64-79a9-7d91-933d-b2366ceba92a.jsonl",
+    "input_blob": "88625142a91d52326e97e774515cab4aa026f189",
+    "mapping_blob": "001d2ed27df21d8e2ca403ed06fce54818d01dd8",
+    "observed": {
+      "effort": "high",
+      "event": "turn_context",
+      "model": "gpt-6.2-sol",
+      "observed_at": "2026-11-18T16:19:25.813Z",
+      "provider": "Codex Desktop local rollout",
+      "started_at": "2026-11-18T16:19:25.304Z",
+      "thread_id": "01a1ac22-3621-7291-ac3e-3f6bf34c5f8a",
+      "turn_id": "01a1ef74-b3b4-76b2-b20b-b958b1cf1f38"
+    },
+    "requested": {
+      "effort": "high",
+      "model": "gpt-6.2-sol",
+      "profile": "SOL_62_HIGH"
+    },
+    "resolver_commit": "754017db742183a83f3f0155f368158c99346d8b",
+    "task_id": "us-native-routing62-quarterly-mixed-selection-20261119",
+    "verified_at": "2026-11-18T16:36:13.270589+00:00"
+  },
+  "native_research_before": {
+    "host_log": "rollout-2026-11-05T23-47-08-01a1ac22-3621-7291-ac3e-3f6bf34c5f8a_01a1ac64-79a9-7d91-933d-b2366ceba92a.jsonl",
+    "input_blob": "88625142a91d52326e97e774515cab4aa026f189",
+    "mapping_blob": "001d2ed27df21d8e2ca403ed06fce54818d01dd8",
+    "observed": {
+      "effort": "high",
+      "event": "turn_context",
+      "model": "gpt-6.2-sol",
+      "observed_at": "2026-11-18T16:19:25.813Z",
+      "provider": "Codex Desktop local rollout",
+      "started_at": "2026-11-18T16:19:25.304Z",
+      "thread_id": "01a1ac22-3621-7291-ac3e-3f6bf34c5f8a",
+      "turn_id": "01a1ef74-b3b4-76b2-b20b-b958b1cf1f38"
+    },
+    "requested": {
+      "effort": "high",
+      "model": "gpt-6.2-sol",
+      "profile": "SOL_62_HIGH"
+    },
+    "resolver_commit": "754017db742183a83f3f0155f368158c99346d8b",
+    "task_id": "us-native-routing62-quarterly-mixed-selection-20261119",
+    "verified_at": "2026-11-18T16:35:50.352467+00:00"
+  },
+  "periods": 8,
+  "research_agents": [],
+  "research_top10": 80,
+  "research_writer": "C_AIStock_11",
+  "stock_original_and_benchmark_parity": 128,
+  "top20": 160,
+  "unknown_effects": 22
+}

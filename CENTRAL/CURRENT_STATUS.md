@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-19 原生路由及混合研究實算
+
+原 C11 同回合 6.2 Sol high 已按正式入口確認，完成八季 Top20／Top10、ETF 級別尺度、毛利修補、新股查核與連續帳限制。主方法對三基準各勝 3/7，未具定版證據。2026 未讀行情。239 項本機測試通過，待研究提交 CI。 [報告](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/REPORT.md)
+
 ## 2026-11-19 6.2 路由先行｜季度 ETF／個股選股
 
 已發布 [固定 INPUT](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/INPUT.md)／[TASK](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/TASK.md)／[STATE](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/STATE.md)，由原 C_AIStock_11 接球。先實裝並以同 run 宿主證據驗 6.2 Sol high，再跑研究。現為 PUBLISHED_NOT_ADMITTED；路由、研究及本次實際模型待原生驗收。

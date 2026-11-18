@@ -1,0 +1,87 @@
+{
+  "COVERAGE.csv": "6c30f5699130ede8013623a84b337b05da04497631df16f74566742948d39707",
+  "SEGMENT_EVIDENCE.csv": "cc801906548ee86d8812a9da8fd53ba10f1937b58965c76ed391b3ed33768013",
+  "TOP10.csv": "868c5eaed6552e2f5ab6ddcb5121dbf213fa6d19ffdd028027ac5e197b9f66f5",
+  "database_version": 231,
+  "full_funnel_sha256": "7422d1eb7d94e3ad3b3f07481c9291a93ee32e344d8cca8f8099e0a88768f2b0",
+  "historical_etf_funnel_sha256": "cbe1347e46ef43135cfd83cc8b6f5469a1c448506c23d0f1605045a7d7eb1a1c",
+  "ipo_archive_sha256": "cebc2bab22fdda0149cbaa83b019eb1e0c4adb4bdf46694b92f8372ce14930b8",
+  "ipo_financial_receipts": {
+    "0001543151": {
+      "bytes": 1897124,
+      "sha256": "9084039183ef56691887ec1282260f0703c025eb51c6edfc0b50398d7a49fbbf",
+      "status": "REUSED_LOCAL",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json"
+    },
+    "0001559720": {
+      "bytes": 1316924,
+      "sha256": "84c3ff1f4d1c2a59b9ec83e7712f507ba202df8dab48dabd673a7856a5795b28",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json",
+      "utc": "2026-11-18T11:45:06.011485+00:00"
+    },
+    "0001564408": {
+      "bytes": 1818562,
+      "sha256": "f0296e21bf8bb52aab52d011dcbed952027f07c7bb4735171708ac416d1c52b8",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001564408.json",
+      "utc": "2026-11-18T11:45:11.963647+00:00"
+    },
+    "0001579878": {
+      "sha256": "2c9dbd77fcc985ff79d7a26f3a2270c1bbfafc0c1e66d37c357b536c0e47b4d0",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001579878.json"
+    },
+    "0001639438": {
+      "bytes": 726326,
+      "sha256": "e366b2915ae762760da9e69f6cef68a7574e9a50b15070c880e135e8160a7949",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639438.json",
+      "utc": "2026-11-18T11:46:35.747706+00:00"
+    },
+    "0001713445": {
+      "bytes": 606050,
+      "sha256": "ee03b63c72e5f834c49f9e82e19347b1f0cbcdab40f4cd4ab7e28520ff058ea0",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001713445.json",
+      "utc": "2026-11-18T11:47:47.908895+00:00"
+    },
+    "0001736297": {
+      "bytes": 568923,
+      "sha256": "27da7d93e8aa340559d9a5908ccad4741d297e5c6123bea14f4ce809f92be18c",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001736297.json",
+      "utc": "2026-11-18T11:48:02.309120+00:00"
+    },
+    "0001769628": {
+      "sha256": "db107413ed110bc97796948be9bc14f8ac78ba9601e2c628feef97850e05380f",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001769628.json"
+    },
+    "0001792789": {
+      "bytes": 1449125,
+      "sha256": "7d0e4e8f4132bbe2a2546386b03cd778b93274953f56271152e616f55da42aab",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001792789.json",
+      "utc": "2026-11-18T11:48:38.785408+00:00"
+    },
+    "0001866581": {
+      "bytes": 1159683,
+      "sha256": "620e0005f9639d8e12bfbfeaf9df151ca406ecdeceee8bab55f085958a2ac5c9",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001866581.json",
+      "utc": "2026-11-18T11:49:33.742031+00:00"
+    },
+    "0001977102": {
+      "bytes": 395320,
+      "sha256": "8842125d0dbbb3c4675abfd820adac7d5662e706258e6a948f3bde9e79d91fc1",
+      "status": "HTTP_200",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001977102.json",
+      "utc": "2026-11-18T11:49:54.776908+00:00"
+    }
+  },
+  "ipo_identity_manifest_sha256": "3ae21c4c700dd3a7a16d649ece20012bb55e1932d00664ef02b82436b5398af6",
+  "latest_observed_price_day": "20251231",
+  "local_panel_sha256": "09e668f9b1e17a6473953fa0e835d8577389633c97a92d70b8161a04da797609",
+  "protocol_sha256": "72efb028f3f416ddffc3ecdefb6367f9fd6ccdff22a1c69e5797175447c3de6f"
+}

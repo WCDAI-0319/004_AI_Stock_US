@@ -39,8 +39,7 @@ def raw_days(content):
     return dates
 
 
-def raw_evaluation(tickers):
-    directory = WORK / 'kibot-evaluation'
+def raw_evaluation(tickers, directory=WORK / 'kibot-evaluation'):
     directory.mkdir(exist_ok=True)
     receipt = directory / 'receipts.json'
     outcomes = json.loads(receipt.read_bytes()) if receipt.exists() else {}

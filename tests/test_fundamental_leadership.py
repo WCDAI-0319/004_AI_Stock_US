@@ -14,6 +14,18 @@ def filing(accession, filed, revenue, income):
 
 
 class OperatingEvidenceTest(unittest.TestCase):
+    def test_optional_gross_margin_bridge_does_not_change_the_original_screen(self):
+        data = filing('accepted', '2024-05-06', 120, 42)
+        data['CostOfRevenue'] = data.pop('GrossProfit')
+        data['CostOfRevenue']['units']['USD'][0]['val'] = 78
+        data['CostOfRevenue']['units']['USD'][1]['val'] = 70
+        source = {'facts': {'us-gaap': data}}
+        self.assertEqual(operating_snapshot(source, '20240628', {})['status'], 'NO_COMPARABLE_REVENUE_AND_MARGIN')
+        bridged = operating_snapshot(source, '20240628', {}, derive_gross=True)
+        self.assertAlmostEqual(bridged['margin_change'], .05)
+        self.assertEqual(bridged['margin_derivation'], 'REVENUE_MINUS_CostOfRevenue')
+        self.assertTrue(bridged['improves'])
+
     def test_name_mapping_has_no_filing_day_lookahead_or_collision(self):
         index = {'ALPHA': {'001': {'filed': '20240930'}}}
         self.assertIsNone(identity('Alpha Inc.', '20240930', index)[0])

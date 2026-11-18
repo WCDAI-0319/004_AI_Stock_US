@@ -1,0 +1,23 @@
+{
+  "host_log": "rollout-2026-11-05T23-47-08-01a1ac22-3621-7291-ac3e-3f6bf34c5f8a_01a1ac64-79a9-7d91-933d-b2366ceba92a.jsonl",
+  "input_blob": "88625142a91d52326e97e774515cab4aa026f189",
+  "mapping_blob": "001d2ed27df21d8e2ca403ed06fce54818d01dd8",
+  "observed": {
+    "effort": "high",
+    "event": "turn_context",
+    "model": "gpt-6.2-sol",
+    "observed_at": "2026-11-18T16:19:25.813Z",
+    "provider": "Codex Desktop local rollout",
+    "started_at": "2026-11-18T16:19:25.304Z",
+    "thread_id": "01a1ac22-3621-7291-ac3e-3f6bf34c5f8a",
+    "turn_id": "01a1ef74-b3b4-76b2-b20b-b958b1cf1f38"
+  },
+  "requested": {
+    "effort": "high",
+    "model": "gpt-6.2-sol",
+    "profile": "SOL_62_HIGH"
+  },
+  "resolver_commit": "754017db742183a83f3f0155f368158c99346d8b",
+  "task_id": "us-native-routing62-quarterly-mixed-selection-20261119",
+  "verified_at": "2026-11-18T16:40:07.952076+00:00"
+}

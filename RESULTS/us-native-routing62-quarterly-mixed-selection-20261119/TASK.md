@@ -45,8 +45,8 @@ completion_sha: null
 routing_deployment: L3_ORIGINAL_TURN_VERIFIED
 observed_research_model: gpt-6.2-sol
 observed_research_effort: high
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/INPUT.md
 task_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/TASK.md
 report_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/REPORT.md
@@ -74,3 +74,8 @@ accepted_at_utc: 2026-11-18T16:21:14.160381+00:00
 ## 第一階段驗收
 
 原生模型及 effort 由同一 Desktop 回合的 task_started 與 turn_context 核實。正式固定工單解析入口已部署於 b63dba4，重用發布時鎖定的 SOL_62_HIGH；同入口短測 728 筆、三基準各 3 勝、跨 2026 退出為 UNKNOWN。[路由回執](ROUTING_RECEIPT.json)。本單 L3 在原 C11 回合生效。L4 xhigh／L5 max 已核映射，缺實際生效證據而待驗；既有快照、L6 封印及全域自動派工保持。研究尚未開算，下一步需由同入口重新核身份。
+
+
+## 歷史研究實算與本機驗收
+
+原 C11 依同回合 6.2 Sol high 正式入口實算八季 Top20／Top10 與八個研究臂及三基準，另有新股獨立配對。330 筆主比較效果重核，22 筆主比較跨年 UNKNOWN，128 筆原股與三基準完全重現。主方法對原股排序勝 5/7，對 SPY／QQQ／SMH 各勝 3/7，未識別定版優勢。主表無 ETF；類內尺度臂 8 個 ETF 席次且對三基準各勝 2/7，不設配額。334 筆毛利修補、69 筆新通過。11 個 IPO 首日核對成功但無新股增量。76 個代號有原價評估樣本，缺完整權益和執行／買力證據，連續帳 CAGR UNKNOWN。239 項本機測試通過，待 GitHub 研究提交的 CI。2026 僅驗收計畫，未讀行情。

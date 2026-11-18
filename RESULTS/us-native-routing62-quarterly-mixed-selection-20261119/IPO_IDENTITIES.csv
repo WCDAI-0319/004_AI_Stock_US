@@ -1,0 +1,12 @@
+ticker,cik,issuer,first_trade,venue,identity_source
+SNAP,0001564408,Snap Inc.,20170302,NYSE,https://www.sec.gov/Archives/edgar/data/1053092/000095010317010944/dp82659_424b2-f477.htm
+UBER,0001543151,Uber Technologies Inc.,20190510,NYSE,https://www.sec.gov/Archives/edgar/data/1543151/000154315120000010/fy2019q410kfinancialst.htm
+DASH,0001792789,DoorDash Inc.,20201209,NYSE,https://www.sec.gov/Archives/edgar/data/1792789/000162828024018686/doordash-annualreporttosha.pdf
+ABNB,0001559720,Airbnb Inc.,20201210,NASDAQ,https://www.sec.gov/Archives/edgar/data/1559720/000155972023000003/abnb-20221231.htm
+BROS,0001866581,Dutch Bros Inc.,20210915,NYSE,https://www.sec.gov/Archives/edgar/data/1866581/000186658122000020/bros-20211231.htm
+CAVA,0001639438,CAVA Group Inc.,20230615,NYSE,https://www.sec.gov/Archives/edgar/data/1639438/000162828023029592/cava-20230709.htm
+BIRK,0001977102,Birkenstock Holding plc,20231011,NYSE,https://www.sec.gov/Archives/edgar/data/1977102/000095017024005395/birk-20230930.htm
+ALAB,0001736297,Astera Labs Inc.,20240320,NASDAQ,https://www.nasdaq.com/press-release/astera-labs-announces-financial-results-for-the-first-quarter-of-fiscal-year-2024
+RDDT,0001713445,Reddit Inc.,20240321,NYSE,https://www.sec.gov/Archives/edgar/data/1713445/000171344524000006/R9.htm
+CRWV,0001769628,CoreWeave Inc.,20250328,NASDAQ,https://www.sec.gov/Archives/edgar/data/1682472/000191870425015021/form424b2.htm
+FIG,0001579878,Figma Inc.,20250731,NYSE,https://investor.figma.com/news-events/news/news-details/2025/Figma-Announces-Pricing-of-Initial-Public-Offering/default.aspx

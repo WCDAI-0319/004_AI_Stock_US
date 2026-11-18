@@ -1,0 +1,14 @@
+{
+  "admitted_historical_case_quarters": 0,
+  "admitted_main_case_quarters": 0,
+  "identity_examples": 11,
+  "raw_listing_date_matched": 11,
+  "scope": "Disclosed historical convenience sample verified by issuer, exchange, and archive; not an exhaustive historical IPO universe.",
+  "selected_main_ipo_rows": 0,
+  "status_counts": {
+    "MARKET_GATE": 6,
+    "OPERATING_NOT_OBSERVABLE_OR_GATE_FAILED": 4,
+    "USE_REGULAR_PATH": 10,
+    "WARMUP_OR_PRICE_GAP": 11
+  }
+}

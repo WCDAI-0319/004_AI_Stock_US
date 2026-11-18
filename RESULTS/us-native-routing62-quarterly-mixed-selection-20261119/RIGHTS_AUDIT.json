@@ -1,0 +1,14 @@
+{
+  "account_cagr": "UNKNOWN",
+  "checked_security_quarters": 264,
+  "combined_distinct_names": 76,
+  "full_raw_date_paths": 264,
+  "main_and_benchmark_distinct_names": 63,
+  "main_and_benchmark_raw_available": 63,
+  "new_valid_raw": 27,
+  "raw_available": 76,
+  "raw_provider": "Kibot documented guest evaluation only; raw samples retained locally",
+  "raw_receipt_sha256": "20b4134789c9834fc48a59a0cc393144ccf731ebd3c8c27828f11fa1ae589371",
+  "reused_predecessor_raw": 49,
+  "verified_complete_account_inputs": 0
+}

@@ -8,6 +8,7 @@ from tools.fundamental_sources import FORMS
 REV = ('RevenueFromContractWithCustomerExcludingAssessedTax', 'Revenues', 'SalesRevenueNet', 'Revenue',
        'RevenueFromContractWithCustomerIncludingAssessedTax', 'RegulatedAndUnregulatedOperatingRevenue')
 MARGIN = ('GrossProfit', 'OperatingIncomeLoss', 'ProfitLossFromOperatingActivities')
+COST_OF_REVENUE = ('CostOfRevenue', 'CostOfGoodsAndServicesSold')
 BACKLOG = 'RevenueRemainingPerformanceObligation'
 
 
@@ -18,19 +19,19 @@ def available(filed, clock, cutoff):
     return filed < cutoff, 'FILED_DAY_STRICTLY_BEFORE_CUTOFF'
 
 
-def normalize_filings(payload, clocks):
+def normalize_filings(payload, clocks, filed_start='20220101', derive_gross=False):
     filings = defaultdict(lambda: defaultdict(set))
     info = {}
     for taxonomy in ('us-gaap', 'ifrs-full'):
         tags = payload.get('facts', {}).get(taxonomy, {})
-        for tag in REV + MARGIN + (BACKLOG,):
+        for tag in REV + MARGIN + (BACKLOG,) + (COST_OF_REVENUE if derive_gross else ()):
             for unit, values in tags.get(tag, {}).get('units', {}).items():
                 if len(unit) != 3 or not unit.isupper():
                     continue
                 for row in values:
                     filed = row.get('filed', '').replace('-', '')
                     form = row.get('form')
-                    if not '20220101' <= filed <= '20251231' or form not in FORMS:
+                    if not filed_start <= filed <= '20251231' or form not in FORMS:
                         continue
                     accession = row['accn']
                     start, end = row.get('start'), row.get('end')
@@ -54,7 +55,7 @@ def same_period(current, prior):
     return 350 <= (end - old_end).days <= 380 and abs((end - start).days - (old_end - old_start).days) <= 8
 
 
-def comparable_operating(facts, filed, clock):
+def comparable_operating(facts, filed, clock, derive_gross=False):
     end_cap = clock.get('period', filed)
     end_cap = min(end_cap, filed) if end_cap else filed
     pairs = defaultdict(set)
@@ -77,8 +78,14 @@ def comparable_operating(facts, filed, clock):
             revenue = pair(facts, taxonomy, rev_tag, unit, current, matches[0])
             if revenue is None or min(revenue) <= 0:
                 continue
-            for margin_tag in MARGIN:
-                earnings = pair(facts, taxonomy, margin_tag, unit, current, matches[0])
+            margins = [(tag, pair(facts, taxonomy, tag, unit, current, matches[0]), None) for tag in MARGIN]
+            if derive_gross and not any(values is not None for _, values, _ in margins):
+                for cost_tag in COST_OF_REVENUE:
+                    costs = pair(facts, taxonomy, cost_tag, unit, current, matches[0])
+                    if costs is not None and min(costs) >= 0:
+                        margins.append(('GrossProfit', tuple(r - c for r, c in zip(revenue, costs)), f'REVENUE_MINUS_{cost_tag}'))
+                        break
+            for margin_tag, earnings, derivation in margins:
                 if earnings is None:
                     continue
                 growth = revenue[0] / revenue[1] - 1
@@ -89,6 +96,8 @@ def comparable_operating(facts, filed, clock):
                           'period_start': start, 'period_end': end, 'prior_period_end': matches[0][1],
                           'period_kind': kind, 'unit': unit, 'revenue_tag': rev_tag, 'margin_tag': margin_tag,
                           'improves': growth > 0 and delta > 0, 'evidence': 'ISSUER_CONSOLIDATED'}
+                if derivation:
+                    result['margin_derivation'] = derivation
                 backlog = pair(facts, taxonomy, BACKLOG, unit, (None, end), (None, matches[0][1]))
                 if backlog and backlog[1] > 0 and backlog[0] >= 0:
                     result['rpo_yoy_diagnostic_only'] = backlog[0] / backlog[1] - 1
@@ -100,9 +109,9 @@ def comparable_operating(facts, filed, clock):
     return result, 'OBSERVED'
 
 
-def operating_snapshot(source, cutoff, clocks=None):
+def operating_snapshot(source, cutoff, clocks=None, derive_gross=False):
     """Use the newest visible filing with revenue contexts; do not backfill an incomplete margin."""
-    filings = normalize_filings(source, clocks or {}) if isinstance(source, dict) else source
+    filings = normalize_filings(source, clocks or {}, derive_gross=derive_gross) if isinstance(source, dict) else source
     observable = []
     for accession, filed, form, clock, facts in filings:
         visible, basis = available(filed, clock, cutoff)
@@ -116,7 +125,7 @@ def operating_snapshot(source, cutoff, clocks=None):
     filed_date = date(int(filed[:4]), int(filed[4:6]), int(filed[6:]))
     if (cut_date - filed_date).days > 150:
         return {**base, 'status': 'STALE_150D'}
-    result, status = comparable_operating(facts, filed, clock)
+    result, status = comparable_operating(facts, filed, clock, derive_gross)
     return {**base, 'status': status, **(result or {})}
 
 
