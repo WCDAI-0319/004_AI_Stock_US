@@ -1,12 +1,12 @@
 # 目前狀態
 
-## 2026-11-19 原生路由及混合研究實算
+## 2026-11-19 原生路由及八季混合研究結案
 
-原 C11 同回合 6.2 Sol high 已按正式入口確認，完成八季 Top20／Top10、ETF 級別尺度、毛利修補、新股查核與連續帳限制。主方法對三基準各勝 3/7，未具定版證據。2026 未讀行情。239 項本機測試通過，待研究提交 CI。 [報告](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/REPORT.md)
+原 C11 同回合 6.2 Sol high 已按正式入口確認，完成八季 Top20／Top10、ETF 級別尺度、毛利修補、新股查核與連續帳限制。主方法對三基準各勝 3/7，未具定版證據。2026 未讀行情。239 項本機測試通過，研究提交 `0cebc7a` 的 CI 44349945169 通過。連續整股帳 CAGR 維持 UNKNOWN，收尾後釋放 Writer。 [報告](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/REPORT.md)
 
 ## 2026-11-19 6.2 路由先行｜季度 ETF／個股選股
 
-已發布 [固定 INPUT](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/INPUT.md)／[TASK](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/TASK.md)／[STATE](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/STATE.md)，由原 C_AIStock_11 接球。先實裝並以同 run 宿主證據驗 6.2 Sol high，再跑研究。現為 PUBLISHED_NOT_ADMITTED；路由、研究及本次實際模型待原生驗收。
+已發布 [固定 INPUT](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/INPUT.md)／[TASK](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/TASK.md)／[STATE](../RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/STATE.md)，由原 C_AIStock_11 接球。先實裝並以同 run 宿主證據驗 6.2 Sol high，再跑研究。本節保存發布紀錄，最終驗收見上方結案與同工單 STATE。
 
 ## 2026-11-18 AI Routing、全市場營運改善與季度主線
 新 [INPUT](../RESULTS/us-routing-fundamental-leadership-screen-20261118/INPUT.md)／[TASK](../RESULTS/us-routing-fundamental-leadership-screen-20261118/TASK.md)／[STATE](../RESULTS/us-routing-fundamental-leadership-screen-20261118/STATE.md)。第一項先驗證並修正 6.2 AI Routing，舊受理快照保持；第二項從全市場營運改善及同業聚集找主線，交季度名單、對照與連續帳。原 C_AIStock_11 單線接續，前案已結案且停止寫入。原 C11 已完成八季 Top20／研究 Top10，2,106 份財報原件，360 筆可算效果重核，234 項測試與研究提交 `ee01d5c` 的 GitHub CI 44298961254 成功。次季開盤口徑對三基準各勝 2/7，尚無定版證據；完整帳 CAGR 與跨公司產品市場主線 UNKNOWN，6.2 路由保留待驗。收尾後釋放 Writer。[報告](../RESULTS/us-routing-fundamental-leadership-screen-20261118/REPORT.md)。

@@ -33,20 +33,20 @@ research_budget_twd: 0
 - **Roadmap 對應**：承接 11/18 年度選股目標及 C2 季度選股；以 2017–2025 資料讓股票型 ETF、新股及業務／產品證據都能進入當季選股，保留原 benchmark 與使用者最終選擇。
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_HISTORICAL_MIXED_RESEARCH_WITH_LIMITATIONS
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 88625142a91d52326e97e774515cab4aa026f189
 accepted_input_blob_sha: 88625142a91d52326e97e774515cab4aa026f189
-completion_sha: null
+completion_sha: 0cebc7a428cda4069cda818c9a2c9d523fe7127c
 routing_deployment: L3_ORIGINAL_TURN_VERIFIED
 observed_research_model: gpt-6.2-sol
 observed_research_effort: high
 research_executed: true
-ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
+ci: SUCCESS
 input_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/INPUT.md
 task_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/TASK.md
 report_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/REPORT.md
@@ -72,4 +72,24 @@ accepted_at_utc: 2026-11-18T16:21:14.160381+00:00
 
 ## 歷史研究實算與本機驗收
 
-原 C11 依同回合 6.2 Sol high 正式入口實算八季 Top20／Top10 與八個研究臂及三基準，另有新股獨立配對。330 筆主比較效果重核，22 筆主比較跨年 UNKNOWN，128 筆原股與三基準完全重現。主方法對原股排序勝 5/7，對 SPY／QQQ／SMH 各勝 3/7，未識別定版優勢。主表無 ETF；類內尺度臂 8 個 ETF 席次且對三基準各勝 2/7，不設配額。334 筆毛利修補、69 筆新通過。11 個 IPO 首日核對成功但無新股增量。76 個代號有原價評估樣本，缺完整權益和執行／買力證據，連續帳 CAGR UNKNOWN。239 項本機測試通過，待 GitHub 研究提交的 CI。2026 僅驗收計畫，未讀行情。
+原 C11 依同回合 6.2 Sol high 正式入口實算八季 Top20／Top10 與八個研究臂及三基準，另有新股獨立配對。330 筆主比較效果重核，22 筆主比較跨年 UNKNOWN，128 筆原股與三基準完全重現。主方法對原股排序勝 5/7，對 SPY／QQQ／SMH 各勝 3/7，未識別定版優勢。主表無 ETF；類內尺度臂 8 個 ETF 席次且對三基準各勝 2/7，不設配額。334 筆毛利修補、69 筆新通過。11 個 IPO 首日核對成功但無新股增量。76 個代號有原價評估樣本，缺完整權益和執行／買力證據，連續帳 CAGR UNKNOWN。239 項本機測試通過。2026 僅驗收計畫，未讀行情。
+
+## 最終驗收與 Writer 釋放
+
+completion_source_sha: 0cebc7a428cda4069cda818c9a2c9d523fe7127c
+ci_run_id: 44349945169
+ci_conclusion: success
+local_tests: 239_PASS
+research_quarters_delivered: 8
+full_effects_reconciled: 330
+unknown_effects_preserved: 22
+raw_price_eval_symbols: 76
+complete_account_cagr: UNKNOWN
+adoption_status: NOT_ESTABLISHED
+completed_at_utc: 2026-11-18T16:43:05.703972+00:00
+
+原 C11 以同一 Desktop 回合執行，研究結束後再次核對宿主 gpt-6.2-sol／high。L3 本單生效，L4／L5 僅驗映射。研究來源提交的 GitHub CI 已通過合成測試及治理檢查。主方法對三基準各勝 3/7，未具策略定版證據；2026 未讀行情。
+
+本收尾提交後釋放本任務 Writer。宿主最後回覆待完成，尚未讀到本回合終止事件。
+
+[GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44349945169) · [CI 回執](CI_RECEIPT.json) · [宿主讀回](NATIVE_READBACK.json)
