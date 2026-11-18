@@ -1,0 +1,53 @@
+# us-routing-fundamental-leadership-screen-20261118｜AI Routing、全市場營運改善與季度主線
+
+task_id: us-routing-fundamental-leadership-screen-20261118
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 966f026903fd0802d6b1464568cd24666acbf1ef
+predecessor_task_id: us-historical-database-leadership-selection-longrun-20261117
+predecessor_state_blob_sha: b5b63abefd7f7d9ab69eb6bff9cb274846de3cce
+predecessor_task_blob_sha: d45f07a246ee13f06f5889077de5355ae3a0f6c4
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: d492d4ce2db47634c58aefe6678a8004e70c9447
+publication_guard_central_state_blob_sha: b5b63abefd7f7d9ab69eb6bff9cb274846de3cce
+roadmap_reference_sha: 68248ec6349391b9cc7a161151b362b537d424aa
+research_roadmap_reference_sha: c076fdfa41d5c037dd7e56de0d582120a47c59d1
+spec_reference_sha: 7060e494191f76ca6f55e71a640c37a8c5f35d91
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_HIGH
+requested_main_model: gpt-6.1-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：驗收 6.2 routing 映射，交全市場營運改善及同業聚集漏斗、八季 Top20→研究 Top10、同母體費後比較與連續帳或可核缺口。
+- **Roadmap 對應**：承接 C2 先選股與自然季 Top20→使用者選擇。前案資料庫已可增量更新，但財務覆蓋偏窄且純動能無穩定優勢。本單直接實算由營運證據到季度選股、相對基準效益與帳務。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN_NOT_OBSERVED
+writer: null
+writer_stopped: true
+input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
+accepted_input_blob_sha: null
+completion_sha: null
+research_executed: false
+ci: NOT_RUN_DISPATCH_ONLY
+native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+
+## 接球
+原 C_AIStock_11 核最新 main、宿主與本機在途後，沿固定 INPUT 受理。先同步 RUNNING、接受 blob 與真實原生回執，再依 INPUT 第 1 項處理 AI Routing。發布尚無原生受理／執行證據；本發布環境無原 thread 喚起工具。
+
+input_path: RESULTS/us-routing-fundamental-leadership-screen-20261118/INPUT.md
+task_path: RESULTS/us-routing-fundamental-leadership-screen-20261118/TASK.md
+report_path: RESULTS/us-routing-fundamental-leadership-screen-20261118/REPORT.md

@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-18 AI Routing、全市場營運改善與季度主線
+新 [INPUT](../RESULTS/us-routing-fundamental-leadership-screen-20261118/INPUT.md)／[TASK](../RESULTS/us-routing-fundamental-leadership-screen-20261118/TASK.md)／[STATE](../RESULTS/us-routing-fundamental-leadership-screen-20261118/STATE.md)。第一項先驗證並修正 6.2 AI Routing，舊受理快照保持；第二項從全市場營運改善及同業聚集找主線，交季度名單、對照與連續帳。原 C_AIStock_11 單線接續，前案已結案且停止寫入。已發布待原生受理，以本單最新 STATE 為準。
+
+
 ## 2026-11-17 長線研究接續：歷史資料庫→主線驗證→季度選股
 使用者明示「派工003 4 長線研究」。新[INPUT](../RESULTS/us-historical-database-leadership-selection-longrun-20261117/INPUT.md)／[TASK](../RESULTS/us-historical-database-leadership-selection-longrun-20261117/TASK.md)／[STATE](../RESULTS/us-historical-database-leadership-selection-longrun-20261117/STATE.md)由原C_AIStock_11同thread接手。實際可增量更新的歷史證券／價量權益／申報時鐘／主題資料庫與覆蓋漏斗，修復已證缺口後重算季度Top20→研究Top10；交2024–2025八季及最長可證歷史主線捕捉、同母體選股效果與SPY/QQQ/SMH比較。
 先修可反覆更新的database及QQQ／ADR財務／SLVP分類等已證缺口，再驗當期主線→覆蓋→Top20→Top10→漏失收益；不只補現今贏家。2024–2025八季主表、最長可證歷史與同母體績效一包交；每自然季候選固定、使用者最終選擇留白。
