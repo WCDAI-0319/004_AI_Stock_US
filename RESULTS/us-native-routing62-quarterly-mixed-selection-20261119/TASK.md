@@ -1,0 +1,61 @@
+# us-native-routing62-quarterly-mixed-selection-20261119｜6.2 原生路由先行與季度 ETF／個股選股
+
+task_id: us-native-routing62-quarterly-mixed-selection-20261119
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 9317f24f0a45b7709ddb3f8035dff814dd885554
+predecessor_task_id: us-routing-fundamental-leadership-screen-20261118
+predecessor_state_blob_sha: 8934ed02149c2f416a09024c3f42616c0af2c453
+predecessor_task_blob_sha: 31505b12975c9bd04868cd7bb079fd767778c4c9
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
+publication_guard_central_state_blob_sha: 8934ed02149c2f416a09024c3f42616c0af2c453
+roadmap_reference_sha: 00b959c873464b96b386782c355e023d7a5d9f47
+research_roadmap_reference_sha: c076fdfa41d5c037dd7e56de0d582120a47c59d1
+spec_reference_sha: 7060e494191f76ca6f55e71a640c37a8c5f35d91
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 001d2ed27df21d8e2ca403ed06fce54818d01dd8
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：先實裝並驗證 6.2 路由，再實算八季 ETF＋個股 Top20→研究 Top10、各新增路徑的費後貢獻與三基準對照；交完整帳或逐欄可核缺口及 2026 驗收前置。
+- **Roadmap 對應**：承接 11/18 年度選股目標及 C2 季度選股；以 2017–2025 資料讓股票型 ETF、新股及業務／產品證據都能進入當季選股，保留原 benchmark 與使用者最終選擇。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer: C_AIStock_11
+writer_stopped: UNKNOWN
+accepted_input_blob_sha: null
+completion_sha: null
+routing_deployment: PENDING
+observed_research_model: UNKNOWN
+observed_research_effort: UNKNOWN
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/INPUT.md
+task_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/TASK.md
+report_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/REPORT.md
+
+## 第一階段｜路由及開跑驗收
+
+以[固定 INPUT](INPUT.md)第一階段為執行規格。保存路由 commit、實際入口與同 run 宿主證據，達成後再開始研究。
+
+## 第二階段｜研究與結案
+
+以[固定 INPUT](INPUT.md)第二階段為研究規格。保存帳戶／可重播報表、差距、負結果與真實來源 CI。結案再讀同 run 實際模型與 effort。
+
+發布核對已確認[前案終態](../us-routing-fundamental-leadership-screen-20261118/STATE.md)及 Writer 停止，並以本批可重跑的研究驗收對應當前 [Roadmap](../../CENTRAL/ROADMAP.md) 與 [Spec](../../CENTRAL/SPEC.md)。兩個必填欄位各一次且位於第一個二級標題前。原生宿主即時狀態未觀測，原 Writer 接球時須完成查核。

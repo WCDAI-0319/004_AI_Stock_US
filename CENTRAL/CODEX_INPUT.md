@@ -1,27 +1,27 @@
-# us-routing-fundamental-leadership-screen-20261118｜AI Routing、全市場營運改善與季度主線
+# us-native-routing62-quarterly-mixed-selection-20261119｜6.2 原生路由先行與季度 ETF／個股選股
 
-task_id: us-routing-fundamental-leadership-screen-20261118
+task_id: us-native-routing62-quarterly-mixed-selection-20261119
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 966f026903fd0802d6b1464568cd24666acbf1ef
-predecessor_task_id: us-historical-database-leadership-selection-longrun-20261117
-predecessor_state_blob_sha: b5b63abefd7f7d9ab69eb6bff9cb274846de3cce
-predecessor_task_blob_sha: d45f07a246ee13f06f5889077de5355ae3a0f6c4
+source_head_sha: 9317f24f0a45b7709ddb3f8035dff814dd885554
+predecessor_task_id: us-routing-fundamental-leadership-screen-20261118
+predecessor_state_blob_sha: 8934ed02149c2f416a09024c3f42616c0af2c453
+predecessor_task_blob_sha: 31505b12975c9bd04868cd7bb079fd767778c4c9
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: d492d4ce2db47634c58aefe6678a8004e70c9447
-publication_guard_central_state_blob_sha: b5b63abefd7f7d9ab69eb6bff9cb274846de3cce
-roadmap_reference_sha: 68248ec6349391b9cc7a161151b362b537d424aa
+publication_guard_central_input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
+publication_guard_central_state_blob_sha: 8934ed02149c2f416a09024c3f42616c0af2c453
+roadmap_reference_sha: 00b959c873464b96b386782c355e023d7a5d9f47
 research_roadmap_reference_sha: c076fdfa41d5c037dd7e56de0d582120a47c59d1
 spec_reference_sha: 7060e494191f76ca6f55e71a640c37a8c5f35d91
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
-runtime_mapping_blob_sha: df56e7a803aab99cc4eb3154452b438bf6537434
+runtime_mapping_blob_sha: 001d2ed27df21d8e2ca403ed06fce54818d01dd8
 work_class: L3
 recommended_main_work_class: L3
-requested_main_profile: SOL_HIGH
-requested_main_model: gpt-6.1-sol
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
 observed_main_effort: UNKNOWN
@@ -29,31 +29,22 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 
-- **預計交付**：驗收 6.2 routing 映射，交全市場營運改善及同業聚集漏斗、八季 Top20→研究 Top10、同母體費後比較與連續帳或可核缺口。
-- **Roadmap 對應**：承接 C2 先選股與自然季 Top20→使用者選擇。前案資料庫已可增量更新，但財務覆蓋偏窄且純動能無穩定優勢。本單直接實算由營運證據到季度選股、相對基準效益與帳務。
+- **預計交付**：先實裝並驗證 6.2 路由，再實算八季 ETF＋個股 Top20→研究 Top10、各新增路徑的費後貢獻與三基準對照；交完整帳或逐欄可核缺口及 2026 驗收前置。
+- **Roadmap 對應**：承接 11/18 年度選股目標及 C2 季度選股；以 2017–2025 資料讓股票型 ETF、新股及業務／產品證據都能進入當季選股，保留原 benchmark 與使用者最終選擇。
 
-## 第 1 項｜AI Routing 修正（接單後優先）
+## 第一階段｜實裝 6.2 並做同入口原生驗收
 
-1. 先驗現有入口是否真的能把指定的 model／effort 傳到宿主，並從原生回執確認實際啟動配置。優先用已知正解的同一份唯讀 L3 案例，在相同輸入與 high 下比較 6.1、6.2 Sol 的驗收結果、耗時與可觀測用量。先核有無既有相容 Agent，再沿原契約實作驗證。缺宿主證據的欄位記 UNKNOWN；無法喚起的分支記 BLOCKED_NATIVE 與原因，勿把離線解析／已請求寫成已啟動。
-2. 驗證後以本 repo `CENTRAL/AI_RUNTIME_LEVELS.json` 為單一映射來源，保留 L1＝`gpt-6-luna` medium、L2＝`gpt-6.1-terra` medium，將 L3／L4／L5 各改用 `gpt-6.2-sol` high／xhigh／max；L6 設 `gpt-6.2-astra` xhigh 且維持封印，配置修正本身不授權呼叫 L6。以新 profile 身分或等效相容機制留存舊 profile 語義，核對 L1–L6 解析、舊快照接續、L6 禁自動啟用及現有工具入口；只改有必要的映射、工具與文件。若某型號／effort 暫不可驗，受影響路由沿已知可用配置，留實際差異與接續方式；不得開未受驗的自動派工旗標。
-3. 本工單的受理配置以發布時現行映射為準，原執行緒接手後先推送固定 INPUT blob、RUNNING 與接受回執。修正後新版只適用後續新工單，已受理工單依原快照；不靜默換模型、不付費或增權。Routing 成果保存前後映射版本、相容性檢查與原生驗證狀態。若宿主驗證卡住，完成可做的本地檢查後，直接以既有受理配置續做本單研究；不另等 GO。
+1. 原執行緒接球，核既有回合已停止寫入、固定 INPUT 及最新 main，先保存受理回執。主回合明確請求 `gpt-6.2-sol`／`high`。本階段可以做路由修補與唯讀小測，研究等下列開跑條件。
+2. 從 11/18 的 routing 回執找出缺失的宿主生效證據，沿正式發布／接單／路由入口修實作。重用已登記的 6.2 profile，讓本單會用到的 L3 透過正式解析入口取得 6.2 Sol high；同驗 L4 xhigh／L5 max 的 6.2 對應及舊快照相容，只有逐級有生效證據才把該級啟用。本單 L3 生效是研究前置；未使用的 L4／L5 分項交現況。L1／L2 原用途與 L6 封印依原授權。全域自動派工旗標依既有宿主驗收。
+3. 先用同一正式入口做短測，保存路由 commit、profile、實際原生 call、thread／turn 或 run ID、宿主來源、requested model／effort、observed model／effort 及時點。主執行器和實際承接研究的子 Agent 各自核對；原生 requested 參數、設定、角色自述、測試 PASS 或上一輪回執不能代替本輪實際生效證據。先有正式入口的路由修補及本單實際使用 6.2 Sol high 的同回合宿主證據，再開跑研究。只顯示模型而未顯示 effort 時逐欄記錄並續查；如不能滿足、宿主拒絕或不可用，保留確切失敗／UNKNOWN，研究階段停在待啟動。
+4. 研究完成時用真實完成事件及最終回執再核研究 run 生效的模型／effort；逐一列本單主執行器及參與研究的子 Agent，交是否實際用了 6.2，並將 routing 測試、研究本身、來源 CI 與策略裁決各自標明。
 
-## 第 2 項｜用全市場的營運證據找主線，回測選股效果
+## 第二階段｜研究工作包
 
-沿前案 [REPORT](../us-historical-database-leadership-selection-longrun-20261117/REPORT.md) 的資料庫、當期候選與原 126 日動能。以歷史時點可投資的廣泛股票母體為目標，逐季披露實際覆蓋；前案八季約 1,783～2,130 檔價量合格，但僅 91～97 檔財務可觀察。先補對比較有影響的免費可追溯來源，產出在現有證據能支持的結果，區分沒資料和被規則淘汰。
+復用 11/18 財報覆蓋、歷史母體及原純個股排序。先做「原股票母體／可競選股票型 ETF＋個股 × 原排序／用當時可得的同類比較與產品、分部證據排序」，固定持有時鐘與成本，只有已證實有材料性的情況才加交互。ETF 走同類曝險、流動性、相對強弱與重疊診斷，QQQ、SMH 可競選並保留獨立基準比較。新股路徑以 2017–2025 同類上市事件驗證一般暖機／流動性／當時文件規則；SPCX 只作 2026 未來驗收案例，同名代號須核發行人與上市日。LLY／ETN 及同業以當時公司／產品／業務證據取樣，列 AI、半導體、電力、減重藥、抗癌藥候選及覆蓋，區分營收、獲利、訂單、臨床及尚未商業化；以一致規則計分和列漏選關卡。
 
-1. **先找全市場營運改善。**每季固定前一季最後交易日資料截止，依申報／公開時鐘建立公司當期波動、流動性、估值、營運改善與相對強弱特徵。從已公開的分部／產品營收、毛利、訂單或積壓訂單轉營收取證，比較趨勢與相對同業，先訂標準再看八季結果。財務口徑、公司可比範圍、新上市暖機與臨床階段分開；資料未知不填零，另列候選觀察。只有公司資料而無業務拆分時，限制為公司層診斷。
-2. **再看改善有沒有聚集。**按當時公開業務／產品證據歸到可重現的業務群，同一公司可多標籤、入選組合只算一次。用各群通過營運與市場確認的比例、全市場通過率、公司數與資料覆蓋判斷是否形成主線；小樣本、單一龍頭或單次事件另列個股機會，不把它判作全產業主線。沒有用戶指定主題白名單、主題加分、預留名額或必選股；AI／半導體、減重藥、抗癌藥、電力／資料中心與太空，以及 QQQ／SMH／SPCX／LLY／ETN，只在結果凍結後作解釋與覆蓋檢查。SPCX 2026 上市，不塞回 2024–2025；證券身分按有效日期及發行人核對。QQQ／SMH 可作基準；若列入 ETF 競選池，與其他 ETF 同規則並保留與個股的重疊診斷。
-3. **同母體比較再交季度表。**用 2024–2025 八季先凍結假說及計分，再做「營運改善有／無 × 市場確認有／無」，另列既有純動能及估值過濾的增量；主線判斷與群內選股的影響各有對照。主表仍是每季 Top20 → 研究 Top10 → 使用者最終名單留白，公布候選、業務證據及時點、得分、排名／排除原因、群體分母與覆蓋，並列下一季度費後收益、回撤、集中與換手及 SPY／QQQ／SMH。結果同樣可能選出其他產業；命中今天看好的股票不當成功指標。
-4. **把名單接回連續帳。**優先核補八季固定名單及三基準共 54 個不同代號的原價／拆股／現金股息，分列調整價與正式權益。可核資料以同一 10 萬美元起始帳、歷史交割及既有成本規則驗完整連續帳，與固定名單結果對照。並以當期廣泛母體規則補財報，避免只補榜上股票。仍缺原價／權益時，完成可重播的同口徑代理比較與逐欄缺口，未能重建的完整帳 CAGR 保留 UNKNOWN。2025Q4 跨入 2026 的退出不解封。兩部分同單連續實作、核對與既有 CI，局部缺料不截停不相依的研究。
+實交 2024–2025 八季 ETF＋個股合計 Top20、研究 Top10、入選理由和使用者選擇留白；必要時以 2017–2025 可追溯資料延伸驗證。比較原排序、加入 ETF、新股、營運證據增量與 SPY／QQQ／SMH，費後報酬、回撤、換手、權益及可交易性同口徑。沿原 $100,000 連續帳與歷史交割，從已入選部位和三基準優先補可核的價格及權益；資料限制只影響整股帳可證部分，其餘選股研究繼續。完整帳若仍缺，交可重播代理和確切逐欄缺口，CAGR 留 UNKNOWN。交 2026 五檔及五主題的年度驗收方案與可達性；等既有封存政策前置達成才做一次具名 2026 驗收，本工單歷史研究不得為追求五檔而讀 2026 或白名單加分。紙上帳、排程、正式 FREEZE／Champion、LIVE、券商不在本單授權。
 
-## 接球與驗收
+## 接球與結案
 
-由原 C_AIStock_11 在原執行緒單線承接，此批計算及共用面板／原始資料由同一 Writer 持有。接手前核是否已有同範圍工作、宿主回執與固定版本。一般階段檢查留同 TASK，依工作包持續至完整驗收。範圍為本 repo 的 routing 及新研究程式／報告；策略正式採納、Champion、FREEZE、LIVE、紙上帳本／排程與跨 repo 寫入不在本單範圍。原始數據與私有回執留既有本地路徑。中央 INPUT／STATE 指向本研究工單；保留前案 RESULTS 回執。
-
-reuse_decision: ORIGINAL_WRITER_ONLY_PENDING_NATIVE_CHECK
-fix_priority: 必修
-fix_reason: 使用者明示先修 routing，再接續已討論的長線研究
-governance_impact: boundary
-work_class_reason: 模型路由相容性與簿帳／研究整合屬 L3；後續子工作按實際需要分級，不隱性升級
-Roadmap Alignment Gate: PASS_MANUAL。已核對前案結案、現行研究階段與待驗缺口，交付可直接驗證本階段問題；固定 INPUT 與 TASK 一致。僅發布文件，未跑素材計算或研究 CI。
+原 Writer 單線承接本 repo；既有快照與前案維持原身分。階段檢查留在同一 TASK。本次發布僅固定工單。
