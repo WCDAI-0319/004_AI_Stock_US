@@ -33,16 +33,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：承接 C2 先選股與自然季 Top20→使用者選擇。前案資料庫已可增量更新，但財務覆蓋偏窄且純動能無穩定優勢。本單直接實算由營運證據到季度選股、相對基準效益與帳務。
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_RESEARCH_WITH_NATIVE_AND_ACCOUNT_LIMITATIONS
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
 accepted_input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
-completion_sha: null
+completion_sha: ee01d5c7477715e6b7e780f0d8a644f79da4b224
 research_executed: true
-ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
+ci: SUCCESS
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 第 1 項｜AI Routing 修正（接單後優先）
@@ -84,3 +84,26 @@ accepted_at_utc: 2026-11-18T11:23:23.986546+00:00
 ## 研究及本機驗收
 
 2,106 份財報原件，八季可比率 59.7%–66.3%，160 列 Top20、80 列 Top10。360 筆可算效益獨立重核，24 筆 2025Q4 跨年未知，128 筆前案及基準配對一致。主要次季開盤口徑勝同母體動能 5/7，勝三基準各 2/7；市場確認未改八季名單。原固定 54 代號未調整日線皆有測試樣本；加新選股共 119 代號，完整帳股數／價格口徑／權益未齊，CAGR UNKNOWN。L3–L6 的 6.2 映射先保存待驗，實際推理及完整試驗未通過，既有可用路徑照前案。234 項本機測試及治理檢查通過。GitHub source CI 待驗。
+
+
+## 最終驗收與 Writer 釋放
+
+completion_source_sha: ee01d5c7477715e6b7e780f0d8a644f79da4b224
+ci_run_id: 44298961254
+ci_conclusion: success
+local_tests: 234_PASS
+financial_originals_verified: 2106
+research_quarters_delivered: 8
+full_effects_reconciled: 360
+unknown_effects_preserved: 24
+raw_price_eval_symbols: 119
+routing_upgrade_status: BLOCKED_NATIVE_ACTUAL_CONFIGURATION_UNOBSERVED
+verified_broad_business_clusters: UNKNOWN
+valuation_increment: UNKNOWN
+complete_account_cagr: UNKNOWN
+adoption_status: NOT_ESTABLISHED
+completed_at_utc: 2026-11-18T11:56:04.678054+00:00
+
+原 C11 同線完成固定 INPUT 的可驗研究與驗收。6.1／6.2 原生比較有請求與終態，兩分支題目皆漏跨方法基準計數，未證實實際高推理配置；舊映射承接，6.2 登記待驗，L6 維持封印。歷史營運資料、八季名單、分類與權益缺欄、384 筆費後效果／未知全部保留。次季開盤口徑主方法比同母體動能勝 5/7、比 SPY／QQQ／SMH 各勝 2/7，無定版依據。2026 持續封存。
+
+此收尾提交後釋放本任務 Writer。宿主最後回覆待完成；未觀測 idle。

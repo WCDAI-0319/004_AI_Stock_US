@@ -87,3 +87,5 @@ python -m tools.fundamental_rights
 python -m tools.fundamental_audit DATA/local/us-routing-fundamental-leadership-screen-20261118/frozen-companyfacts-receipts.json
 python -m tools.fundamental_report
 ```
+
+本機 234 項測試與 GitHub 測試／治理檢查已通過，研究提交 `ee01d5c7477715e6b7e780f0d8a644f79da4b224` 已推送並讀回。結案提交保存受理工單的終態與 CI 回執。 [GitHub CI 44298961254](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44298961254) · [CI 回執](CI_RECEIPT.json)
