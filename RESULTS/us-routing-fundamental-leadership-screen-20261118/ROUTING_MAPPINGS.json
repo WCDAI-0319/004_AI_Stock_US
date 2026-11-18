@@ -1,0 +1,86 @@
+{
+  "active": {
+    "L1": {
+      "profile": "LUNA_MEDIUM",
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "automatic_eligible": true
+    },
+    "L2": {
+      "profile": "TERRA_MEDIUM",
+      "model": "gpt-6.1-terra",
+      "reasoning": "medium",
+      "automatic_eligible": true
+    },
+    "L3": {
+      "profile": "SOL_HIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "high",
+      "automatic_eligible": true
+    },
+    "L4": {
+      "profile": "SOL_XHIGH",
+      "model": "gpt-6.1-sol",
+      "reasoning": "xhigh",
+      "automatic_eligible": true
+    },
+    "L5": {
+      "profile": "SOL_MAX",
+      "model": "gpt-6.1-sol",
+      "reasoning": "max",
+      "automatic_eligible": true
+    },
+    "L6": {
+      "profile": "ASTRA_XHIGH",
+      "model": "gpt-6-astra",
+      "reasoning": "xhigh",
+      "automatic_eligible": false,
+      "sealed": true
+    }
+  },
+  "proposed": {
+    "L1": {
+      "profile": "LUNA_MEDIUM",
+      "model": "gpt-6-luna",
+      "reasoning": "medium",
+      "automatic_eligible": true
+    },
+    "L2": {
+      "profile": "TERRA_MEDIUM",
+      "model": "gpt-6.1-terra",
+      "reasoning": "medium",
+      "automatic_eligible": true
+    },
+    "L3": {
+      "profile": "SOL_62_HIGH",
+      "model": "gpt-6.2-sol",
+      "reasoning": "high",
+      "automatic_eligible": false,
+      "host_unverified": true
+    },
+    "L4": {
+      "profile": "SOL_62_XHIGH",
+      "model": "gpt-6.2-sol",
+      "reasoning": "xhigh",
+      "automatic_eligible": false,
+      "host_unverified": true
+    },
+    "L5": {
+      "profile": "SOL_62_MAX",
+      "model": "gpt-6.2-sol",
+      "reasoning": "max",
+      "automatic_eligible": false,
+      "host_unverified": true
+    },
+    "L6": {
+      "profile": "ASTRA_62_XHIGH",
+      "model": "gpt-6.2-astra",
+      "reasoning": "xhigh",
+      "automatic_eligible": false,
+      "host_unverified": true,
+      "sealed": true
+    }
+  },
+  "proposed_status": "BLOCKED_NATIVE_ACTUAL_CONFIGURATION_UNOBSERVED",
+  "automatic_routing_enabled": false
+}

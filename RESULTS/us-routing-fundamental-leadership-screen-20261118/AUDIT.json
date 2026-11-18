@@ -1,0 +1,30 @@
+{
+  "actual_source_receipts": 2106,
+  "adoption": "FORMAL_STRATEGY_ADOPTION_NOT_EVALUATED",
+  "complete_account_status": "UNKNOWN",
+  "coverage_quarters": 8,
+  "duplicate_issuer_policy": "One issuer via CIK, stable historical security ID if CIK unknown",
+  "frozen_user_fields_blank": true,
+  "historic_segment_periods": [
+    "2025Q2",
+    "2025Q3"
+  ],
+  "historic_segment_rows": 9284,
+  "historical_price_max": "20251231",
+  "mapped_historical_issuers": 2106,
+  "marketwide_business_clusters": "UNKNOWN",
+  "original_price_qualified_rows": 15576,
+  "prior_fixed_and_benchmark_label_parity": 128,
+  "receipt_file": "frozen-companyfacts-receipts.json",
+  "receipt_sha256": "4148939af19e7aa8732f5418ab9cf4ac01f5fd36194c9b4bad8bd4c85441e326",
+  "reconciled_effects": 360,
+  "source_states": {
+    "HTTP_200": 1973,
+    "REUSED_LOCAL": 133
+  },
+  "status": "PASS_BOUNDED_RESEARCH_RECONCILIATION",
+  "top10_rows": 80,
+  "top20_rows": 160,
+  "unknown_effects": 24,
+  "verified_financial_originals": 2106
+}

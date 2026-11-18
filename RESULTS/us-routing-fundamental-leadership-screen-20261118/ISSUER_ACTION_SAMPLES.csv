@@ -1,0 +1,7 @@
+ticker,event,ex_or_effective_date,issuer_payment_date,gross_per_share_usd_or_ratio,source_url,scope
+SMH,CASH_DISTRIBUTION,2024-12-23,2024-12-24,1.0713,https://www.vaneck.com/us/en/vaneck-etfs-yearend-distributions-2024.pdf,ISSUER_GROSS_NOT_BROKER_CREDIT
+SMH,CASH_DISTRIBUTION,2025-12-22,2025-12-26,1.1047,https://www.vaneck.com/us/en/vaneck-etfs-yearend-dividend-distributions-2025.pdf,ISSUER_GROSS_NOT_BROKER_CREDIT
+SMH,SPLIT,2023-05-05,2023-05-04,2:1,https://www.vaneck.com/us/en/press-releases/smh-vaneck-semiconductor-etf-share-split-press-release.pdf,BEFORE_REPLAY_WINDOW
+NVDA,SPLIT,2024-06-10,2024-06-07,10:1,https://investor.nvidia.com/files/doc_downloads/2024/06/nvidia-2024-stock-split_faq_investors.pdf,ANNOUNCED_ISSUER_EVENT
+GE,SPINOFF,2024-04-02,,1:4,https://www.geaerospace.com/sites/default/files/ge-form-8937-attachment.pdf,GEV_ENTITLEMENT_AND_FRACTIONAL_CASH_REQUIRE_SEPARATE_LEDGER
+ANET,SPLIT,2024-12-04,2024-12-03,4:1,https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2024/Arista-Networks-Completes-Four-for-One-Stock-Split-2024-UzV4VbnUJu/default.aspx,MASTER_IPO_FIELD_DATE_SPLIT_CONFIRMED

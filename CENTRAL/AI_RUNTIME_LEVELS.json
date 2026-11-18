@@ -12,8 +12,21 @@
     "SOL_HIGH": {"model":"gpt-6.1-sol","reasoning":"high","automatic_eligible":true},
     "SOL_XHIGH": {"model":"gpt-6.1-sol","reasoning":"xhigh","automatic_eligible":true},
     "SOL_MAX": {"model":"gpt-6.1-sol","reasoning":"max","automatic_eligible":true},
-    "ASTRA_XHIGH": {"model":"gpt-6-astra","reasoning":"xhigh","automatic_eligible":false,"sealed":true}
+    "ASTRA_XHIGH": {"model":"gpt-6-astra","reasoning":"xhigh","automatic_eligible":false,"sealed":true},
+    "SOL_62_HIGH": {"model":"gpt-6.2-sol","reasoning":"high","automatic_eligible":false,"host_unverified":true},
+    "SOL_62_XHIGH": {"model":"gpt-6.2-sol","reasoning":"xhigh","automatic_eligible":false,"host_unverified":true},
+    "SOL_62_MAX": {"model":"gpt-6.2-sol","reasoning":"max","automatic_eligible":false,"host_unverified":true},
+    "ASTRA_62_XHIGH": {"model":"gpt-6.2-astra","reasoning":"xhigh","automatic_eligible":false,"host_unverified":true,"sealed":true}
   },
+  "proposed_work_classes": {
+    "L1": "LUNA_MEDIUM",
+    "L2": "TERRA_MEDIUM",
+    "L3": "SOL_62_HIGH",
+    "L4": "SOL_62_XHIGH",
+    "L5": "SOL_62_MAX",
+    "L6": "ASTRA_62_XHIGH"
+  },
+  "proposed_mapping_status": "BLOCKED_NATIVE_ACTUAL_CONFIGURATION_UNOBSERVED",
   "work_classes": {
     "L1": {"profile":"LUNA_MEDIUM","description":"fixed extraction, literal comparison and formatting"},
     "L2": {"profile":"TERRA_MEDIUM","description":"bounded approved implementation, tests and fixed-method analysis"},

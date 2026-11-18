@@ -41,8 +41,8 @@ writer_stopped: false
 input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
 accepted_input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
 completion_sha: null
-research_executed: false
-ci: NOT_RUN_DISPATCH_ONLY
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 接球
@@ -60,3 +60,8 @@ native_turn_id: 01a1ee64-7be1-7fc2-9c44-83f70070b830
 accepted_at_utc: 2026-11-18T11:23:23.986546+00:00
 
 宿主讀回本回合 inProgress、前一回合 01a1e8a1-a74a-7b92-97b5-a01844f18a57 completed。本回合開啟時的正式宿主指示報明 gpt-6.2-sol，effort UNKNOWN。發布請求仍保存 SOL_HIGH／6.1／high，兩者差異明列，未由本工單發起模型切換。
+
+
+## 研究及本機驗收
+
+2,106 份財報原件，八季可比率 59.7%–66.3%，160 列 Top20、80 列 Top10。360 筆可算效益獨立重核，24 筆 2025Q4 跨年未知，128 筆前案及基準配對一致。主要次季開盤口徑勝同母體動能 5/7，勝三基準各 2/7；市場確認未改八季名單。原固定 54 代號未調整日線皆有測試樣本；加新選股共 119 代號，完整帳股數／價格口徑／權益未齊，CAGR UNKNOWN。L3–L6 的 6.2 映射先保存待驗，實際推理及完整試驗未通過，既有可用路徑照前案。234 項本機測試及治理檢查通過。GitHub source CI 待驗。

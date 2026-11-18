@@ -1,9 +1,22 @@
 import unittest
+import json
 
-from tools.routing_guard import route
+from tools.routing_guard import LEVELS, inspect_mappings, route
 
 
 class RoutingReuseTests(unittest.TestCase):
+    def test_proposed_mapping_preserves_active_and_never_enables_l6(self):
+        data = inspect_mappings(json.loads(LEVELS.read_bytes()))
+        self.assertEqual(set(data['proposed']), set(data['active']))
+        self.assertEqual(data['active']['L3']['model'], 'gpt-6.1-sol')
+        self.assertEqual(data['proposed']['L1'], data['active']['L1'])
+        self.assertEqual(data['proposed']['L2'], data['active']['L2'])
+        self.assertEqual([(data['proposed'][f'L{i}']['model'], data['proposed'][f'L{i}']['reasoning']) for i in (3, 4, 5)],
+                         [('gpt-6.2-sol', effort) for effort in ('high', 'xhigh', 'max')])
+        self.assertEqual(data['proposed']['L6']['model'], 'gpt-6.2-astra')
+        self.assertTrue(data['proposed']['L6']['sealed'])
+        self.assertFalse(data['proposed']['L6']['automatic_eligible'])
+        self.assertFalse(data['automatic_routing_enabled'])
     def test_existing_compatible_agent_must_be_reused(self):
         agents = [{"agent_id": "old", "project": "004_AI_Stock_US", "status": "completed",
                    "previous_result_saved": True, "context_compatible": True, "scope_compatible": True,

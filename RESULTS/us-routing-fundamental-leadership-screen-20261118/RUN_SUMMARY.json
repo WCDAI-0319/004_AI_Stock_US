@@ -1,0 +1,14 @@
+{
+  "coverage_quarters": 8,
+  "historic_segment_periods": [
+    "2025Q2",
+    "2025Q3"
+  ],
+  "historic_segment_rows": 9284,
+  "marketwide_business_clusters": "UNKNOWN",
+  "receipt_file": "frozen-companyfacts-receipts.json",
+  "receipt_sha256": "4148939af19e7aa8732f5418ab9cf4ac01f5fd36194c9b4bad8bd4c85441e326",
+  "reconciled_effects": 360,
+  "unknown_effects": 24,
+  "verified_financial_originals": 2106
+}

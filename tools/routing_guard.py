@@ -6,6 +6,18 @@ ROOT = Path(__file__).resolve().parents[1]
 LEVELS = ROOT / "CENTRAL" / "AI_RUNTIME_LEVELS.json"
 
 
+def inspect_mappings(levels):
+    """Expose both requested configurations without scheduling or remapping accepted work."""
+    return {
+        "active": {level: {"profile": row["profile"], **levels["profiles"][row["profile"]]}
+                   for level, row in levels["work_classes"].items()},
+        "proposed": {level: {"profile": profile, **levels["profiles"][profile]}
+                     for level, profile in levels.get("proposed_work_classes", {}).items()},
+        "proposed_status": levels.get("proposed_mapping_status"),
+        "automatic_routing_enabled": levels["automatic_routing_enabled"],
+    }
+
+
 def route(work_class, agents, inventory_verified, spawn_reason=None, l6_user_approved=False):
     """Return decision and evidence, failing closed if identity or host status is unknown."""
     levels = json.loads(LEVELS.read_text(encoding="utf-8"))
@@ -46,8 +58,14 @@ def route(work_class, agents, inventory_verified, spawn_reason=None, l6_user_app
 if __name__ == "__main__":
     import argparse
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("evidence_json", type=Path, help="Existing agent inventory and scope evidence, not private credentials")
+    p.add_argument("evidence_json", type=Path, nargs="?", help="Existing agent inventory and scope evidence")
+    p.add_argument("--inspect-mappings", action="store_true", help="Show active and proposed configurations without invoking anything")
     args = p.parse_args()
+    if args.inspect_mappings:
+        print(json.dumps(inspect_mappings(json.loads(LEVELS.read_bytes())), indent=2))
+        raise SystemExit(0)
+    if args.evidence_json is None:
+        p.error("provide evidence_json or --inspect-mappings")
     a = json.loads(args.evidence_json.read_text(encoding="utf-8"))
     result = route(a.get("work_class"), a.get("existing_agents"), a.get("inventory_verified", False),
                    a.get("spawn_reason"), a.get("l6_user_approved", False))
