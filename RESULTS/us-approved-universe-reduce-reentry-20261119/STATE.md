@@ -23,8 +23,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2022-2025
 holdout: 2026_HISTORICAL_RESEARCH_SEALED
 research_budget_twd: 0
@@ -32,14 +32,14 @@ research_budget_twd: 0
 - **預計交付**：重現首輪基準，交核准名單下部分減碼與分段回補的費後連續組合比較、逐年績效、平均曝險、交易與現金核對，判定較低回撤是否足以抵銷錯過反彈與交易成本。
 - **Roadmap 對應**：承接 CENTRAL/ROADMAP.md「2026-11-19 使用者核准名單與部位管理」與 RESEARCH_ROADMAP.md 的費後完整組合驗收。首輪逆波動配置較等權少約 7.4 個百分點回撤、年化少 1.61 個百分點，本單直接驗減碼與回補的收益／風險增量。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
-writer_stopped: UNKNOWN
-accepted_input_blob_sha: UNKNOWN
+writer_stopped: false
+accepted_input_blob_sha: ab290701518a7e154e84c368cd14bfc1b46818c3
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/us-approved-universe-reduce-reentry-20261119/INPUT.md
@@ -49,3 +49,13 @@ report_path: RESULTS/us-approved-universe-reduce-reentry-20261119/REPORT.md
 ## 接球
 
 原 C_AIStock_11 待確認受理。前案已完成並釋放，原生回執與本案實際模型尚待確認。
+
+## 原生受理
+
+input_blob_sha: ab290701518a7e154e84c368cd14bfc1b46818c3
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1efe7-c56c-7c82-88fb-14038f8c3802
+accepted_at_utc: 2026-11-18T18:26:34.028677+00:00
+completion_sha: null
+
+Codex Desktop 宿主讀回本回合 inProgress、前回合 01a1ef74-b3b4-76b2-b20b-b958b1cf1f38 completed。原回合 task_started 在 2026-11-18T18:25:06.450Z，turn_context 在 2026-11-18T18:25:06.492Z 觀測 gpt-6.2-sol／high。原 C11 單線執行；沒有子 Agent。發布資料與已停寫前案已核對。
