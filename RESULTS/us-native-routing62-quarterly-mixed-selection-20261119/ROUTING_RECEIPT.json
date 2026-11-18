@@ -1,0 +1,34 @@
+{
+  "task_id": "us-native-routing62-quarterly-mixed-selection-20261119",
+  "input_blob": "88625142a91d52326e97e774515cab4aa026f189",
+  "mapping_blob": "001d2ed27df21d8e2ca403ed06fce54818d01dd8",
+  "requested": {
+    "profile": "SOL_62_HIGH",
+    "model": "gpt-6.2-sol",
+    "effort": "high"
+  },
+  "observed": {
+    "thread_id": "01a1ac22-3621-7291-ac3e-3f6bf34c5f8a",
+    "turn_id": "01a1ef74-b3b4-76b2-b20b-b958b1cf1f38",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "provider": "Codex Desktop local rollout",
+    "event": "turn_context",
+    "started_at": "2026-11-18T16:19:25.304Z",
+    "observed_at": "2026-11-18T16:19:25.813Z"
+  },
+  "verified_at": "2026-11-18T16:22:54.264770+00:00",
+  "host_log": "rollout-2026-11-05T23-47-08-01a1ac22-3621-7291-ac3e-3f6bf34c5f8a_01a1ac64-79a9-7d91-933d-b2366ceba92a.jsonl",
+  "resolver_commit": "b63dba42f89eeb84d92d509274f33ba6dd7decac",
+  "short_check": {
+    "rows": 728,
+    "quarters": 8,
+    "wins": {
+      "SPY": 3,
+      "QQQ": 3,
+      "SMH": 3
+    },
+    "sealed_exit_rows": 2,
+    "published_input_sha256": "62b403881a0b8ffb4b2a960e727ed615013a3c6d3af242999f1c91081df4941c"
+  }
+}

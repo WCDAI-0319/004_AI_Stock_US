@@ -42,9 +42,9 @@ writer_stopped: false
 input_blob_sha: 88625142a91d52326e97e774515cab4aa026f189
 accepted_input_blob_sha: 88625142a91d52326e97e774515cab4aa026f189
 completion_sha: null
-routing_deployment: PENDING
-observed_research_model: UNKNOWN
-observed_research_effort: UNKNOWN
+routing_deployment: L3_ORIGINAL_TURN_VERIFIED
+observed_research_model: gpt-6.2-sol
+observed_research_effort: high
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/us-native-routing62-quarterly-mixed-selection-20261119/INPUT.md
@@ -63,3 +63,8 @@ native_turn_id: 01a1ef74-b3b4-76b2-b20b-b958b1cf1f38
 accepted_at_utc: 2026-11-18T16:21:14.160381+00:00
 
 既有原 C11 Desktop 回合由使用者直接啟動。宿主已讀回同一 thread 本回合 inProgress，前回合 01a1ee64-7be1-7fc2-9c44-83f70070b830 completed。原生本地 rollout 同回合 turn_context（2026-11-18T16:19:25.813Z）回報 gpt-6.2-sol／high。正式解析入口與小測驗收在受理後進行。
+
+
+## 第一階段驗收
+
+原生模型及 effort 由同一 Desktop 回合的 task_started 與 turn_context 核實。正式固定工單解析入口已部署於 b63dba4，重用發布時鎖定的 SOL_62_HIGH；同入口短測 728 筆、三基準各 3 勝、跨 2026 退出為 UNKNOWN。[路由回執](ROUTING_RECEIPT.json)。本單 L3 在原 C11 回合生效。L4 xhigh／L5 max 已核映射，缺實際生效證據而待驗；既有快照、L6 封印及全域自動派工保持。研究尚未開算，下一步需由同入口重新核身份。
