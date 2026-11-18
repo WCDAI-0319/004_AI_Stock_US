@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-19 核准名單減碼與回補
+
+004 已先在 `5c041a8` 將 L3 預設切為 6.2 Sol／high，普通路由與相容測試共 12 項通過。新研究只做核准名單的部位、減碼與回補，沿同池基準交完整對照。 [固定 INPUT](../RESULTS/us-approved-universe-reduce-reentry-20261119/INPUT.md)／[TASK](../RESULTS/us-approved-universe-reduce-reentry-20261119/TASK.md)／[STATE](../RESULTS/us-approved-universe-reduce-reentry-20261119/STATE.md)。原 C_AIStock_11 接球，已發布待受理。
+
 ## 2026-11-19 核准名單與首輪部位回測
 
 使用者核准八檔策略名單，主線轉為調整部位與進出場。相關產業可提案，加入名單須使用者確認。首輪 2022–2025 七檔、四種管理方式及三基準在兩種成本下實算。主成本每月等權年化 23.14%／回撤 −30.19%，依波動調部位 21.53%／−22.74%，SMH 23.98%／−45.13%。前案 6.2／季度研究工單已結案；本輪為可重現的決策研究，2026 未進回測。 [首輪結果](../RESULTS/us-fixed-approved-position-sizing-20261119/REPORT.md)
