@@ -1,4 +1,4 @@
-# us-routing-fundamental-leadership-screen-20261118｜AI Routing、全市場營運改善與季度主線
+# us-routing-fundamental-leadership-screen-20261118
 
 task_id: us-routing-fundamental-leadership-screen-20261118
 repo: WCDAI-0319/004_AI_Stock_US
@@ -23,7 +23,7 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_HIGH
 requested_main_model: gpt-6.1-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.2-sol
 observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
@@ -32,18 +32,18 @@ research_budget_twd: 0
 - **預計交付**：驗收 6.2 routing 映射，交全市場營運改善及同業聚集漏斗、八季 Top20→研究 Top10、同母體費後比較與連續帳或可核缺口。
 - **Roadmap 對應**：承接 C2 先選股與自然季 Top20→使用者選擇。前案資料庫已可增量更新，但財務覆蓋偏窄且純動能無穩定優勢。本單直接實算由營運證據到季度選股、相對基準效益與帳務。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN_NOT_OBSERVED
-writer: null
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: false
 input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 35f089f7ec32e80a22a53f7145b9eb0d39216091
 completion_sha: null
 research_executed: false
 ci: NOT_RUN_DISPATCH_ONLY
-native_handoff_status: BLOCKED_NATIVE_NO_THREAD_INVOKER
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 
 ## 第 1 項｜AI Routing 修正（接單後優先）
 
@@ -70,3 +70,12 @@ fix_reason: 使用者明示先修 routing，再接續已討論的長線研究
 governance_impact: boundary
 work_class_reason: 模型路由相容性與簿帳／研究整合屬 L3；後續子工作按實際需要分級，不隱性升級
 Roadmap Alignment Gate: PASS_MANUAL。已核對前案結案、現行研究階段與待驗缺口，交付可直接驗證本階段問題；固定 INPUT 與 TASK 一致。僅發布文件，未跑素材計算或研究 CI。
+
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1ee64-7be1-7fc2-9c44-83f70070b830
+accepted_at_utc: 2026-11-18T11:23:23.986546+00:00
+
+宿主讀回本回合 inProgress、前一回合 01a1e8a1-a74a-7b92-97b5-a01844f18a57 completed。本回合開啟時的正式宿主指示報明 gpt-6.2-sol，effort UNKNOWN。發布請求仍保存 SOL_HIGH／6.1／high，兩者差異明列，未由本工單發起模型切換。
