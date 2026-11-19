@@ -1,0 +1,13 @@
+{
+  "retrieved_at_utc": "2026-11-19T06:16:25.120574+00:00",
+  "api_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=auction_date,issue_date,maturity_date,cusip,security_type,security_term,high_investment_rate,high_discnt_rate,high_price,closing_time_comp,pdf_filenm_comp_results,xml_filenm_comp_results&filter=auction_date:gte:2021-12-20,auction_date:lte:2025-12-31,security_type:eq:Bill,security_term:eq:13-Week&sort=auction_date&page%5Bsize%5D=500",
+  "api_raw_sha256": "2183cfd81e594a512c5e68b6b2285e14898c5a234017bd754db911bb358adf1e",
+  "primary_results": "All source XML results verified against Fiscal Data for auction, CUSIP, issue/maturity, rate, and price.",
+  "releases": 211,
+  "first_auction": "2021-12-20",
+  "last_auction": "2025-12-29",
+  "normalized_csv": "TREASURY_13_WEEK_RELEASES.csv",
+  "normalized_csv_sha256_lf": "c17d3f23da06416d9514e5ea0637bb27c9372f9ac0e0136f0d6ab71d1f3d525a",
+  "availability": "Treasury release time is ET; use only from the next ET calendar day.",
+  "calendar_boundary": "Treasury release/audit dates through 2025-12-31 only; issue/maturity can be later by published terms."
+}
