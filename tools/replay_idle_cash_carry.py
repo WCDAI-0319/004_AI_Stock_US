@@ -73,7 +73,7 @@ def obligations(pending):
     return -sum((amount for _, amount in pending if amount < ZERO), ZERO)
 
 
-def expected_cash_rows(raw, expected):
+def expected_cash_rows(raw, expected, *, start=START, market_days=1003, symbols=HISTORICAL):
     balance, prior_nav = CAPITAL, CAPITAL
     pending, positions = [], {}
     summary = Counter()
@@ -82,7 +82,7 @@ def expected_cash_rows(raw, expected):
     result = []
     for record in raw:
         day = date.fromisoformat(record["day"])
-        if not (START <= day <= END and record["asof"] < record["day"]
+        if not (start <= day <= END and record["asof"] < record["day"]
                 and D(record["prior_nav"]) == prior_nav):
             raise ValueError(f"market date or prior NAV differs: {day}")
         by_day = defaultdict(lambda: ZERO)
@@ -106,7 +106,7 @@ def expected_cash_rows(raw, expected):
                 continue
             due = date.fromisoformat(fill["bank_due"])
             amount = -size * D(fill["price"]) - D(fill["fee"])
-            if (amount != D(fill["bank_amount"]) or due <= day or fill["matched"] or symbol not in HISTORICAL
+            if (amount != D(fill["bank_amount"]) or due <= day or fill["matched"] or symbol not in symbols
                     or (size > 0 and (amount >= ZERO or -amount > holds[fill["id"]]))
                     or (size < 0 and amount <= ZERO)):
                 raise ValueError(f"invalid original stock movement: {day}")
@@ -137,7 +137,7 @@ def expected_cash_rows(raw, expected):
                            stock_order_reserve=reserve, opening_buying_power=opened, closing_buying_power=gross,
                            unposted_sales=original_sales, gross_base=gross, conservative_base=net))
         prior_nav = nav
-    if (len(result) != 1003 or pending or summary["tickets"] != expected["orders"]
+    if (len(result) != market_days or pending or summary["tickets"] != expected["orders"]
             or summary["filled"] != expected["filled_orders"]
             or any(fees[key] != D(expected[key]) for key in fees)):
         raise ValueError("original stock path or fees do not match the predecessor account")

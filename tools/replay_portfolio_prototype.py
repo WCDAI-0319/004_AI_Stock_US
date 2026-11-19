@@ -150,11 +150,12 @@ def replay(name, scenario, sessions, panel, bank, pool, quarter_facts, candidate
             excluded = [dict(symbol=s, shares=q, reason="SETTLEMENT_CUTOFF") for s,q in demands.items()]
         if sum(t.reserve for t in tickets) > buying_power:
             raise ValueError("tickets reserve more than preopen buying power")
-        openings = {s: panel[s][i].opening for s in panel}
+        ticket_symbols = {ticket.symbol for ticket in tickets}
+        openings = {s: panel[s][i].opening for s in sorted(ticket_symbols)}
         capacity = {s: int(q*fraction) for s,q in info["adv"].items()}
         fills = execute_batch(book, tickets, openings, capacity, commission, slip)
         after_positions = old_positions.copy()
-        close = {s: panel[s][i].close for s in panel}
+        close = {s: panel[s][i].close for s in sorted(old_positions.keys() | ticket_symbols)}
         realized = {}
         for fill in fills:
             q, s = fill["shares"], fill["symbol"]

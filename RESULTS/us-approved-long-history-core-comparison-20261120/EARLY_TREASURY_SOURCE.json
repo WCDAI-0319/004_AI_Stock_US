@@ -1,0 +1,14 @@
+{
+  "official_endpoint": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=auction_date,issue_date,maturity_date,cusip,security_term,high_investment_rate,high_discnt_rate,high_price,xml_filenm_comp_results&filter=auction_date:gte:2016-12-19,auction_date:lte:2021-12-13,security_type:eq:Bill,security_term:eq:13-Week&sort=auction_date&page%5Bsize%5D=500",
+  "raw_api_sha256": "1ec29d53703f636017e6ec1b184e10c9242ef27dbc7b2d90591892f0f284f515",
+  "normalized_csv_sha256_lf": "c13c25ceeb73a6b90679106fc13fa9445c938b2547e3fc35aa9ae5593f002f5a",
+  "releases": 261,
+  "first": "2016-12-19",
+  "last": "2021-12-13",
+  "clock_evidence": {
+    "SAME_DAY_OFFICIAL_PDF_CREATION": 16,
+    "XML_RELEASE_TIME": 245
+  },
+  "observed_at_utc": "2026-11-19T22:00:28.049612+00:00",
+  "availability": "Next calendar day ET; PDF creation is contemporaneous corroboration, not a delivery log."
+}

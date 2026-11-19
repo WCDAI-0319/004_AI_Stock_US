@@ -45,8 +45,8 @@ def bounded_projection(values):
     return weights
 
 
-def minimum_variance(matrix):
-    n = len(HISTORICAL)
+def minimum_variance(matrix, *, symbols=HISTORICAL):
+    n = len(symbols)
     curvature = max(sum(abs(x) for x in row) for row in matrix)
     if curvature <= 0:
         raise ValueError("covariance needs positive sample variation")
@@ -69,7 +69,7 @@ def minimum_variance(matrix):
             break
     if sum(result, ZERO) != ONE:
         raise ValueError("rounded long-only weights did not sum to one")
-    return dict(zip(HISTORICAL, result, strict=True))
+    return dict(zip(symbols, result, strict=True))
 
 
 def forecast_weights(panel, context, monthly, sessions):
