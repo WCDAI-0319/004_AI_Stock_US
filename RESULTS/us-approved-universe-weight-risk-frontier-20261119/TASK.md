@@ -40,8 +40,8 @@ native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: 36bf2c0b13e801bf08af2c14bea0f572d6fd313c
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-universe-weight-risk-frontier-20261119/INPUT.md
 task_path: RESULTS/us-approved-universe-weight-risk-frontier-20261119/TASK.md
 report_path: RESULTS/us-approved-universe-weight-risk-frontier-20261119/REPORT.md
@@ -65,3 +65,7 @@ accepted_at_utc: 2026-11-19T12:12:00.036664+00:00
 completion_sha: null
 
 Codex Desktop 讀回本回合 inProgress、前回合 01a1f2da-a31b-77b0-a393-1f0811c8f256 completed。宿主 task_started 2026-11-19T12:10:37.051Z，turn_context 2026-11-19T12:10:37.408Z 觀測 gpt-6.2-sol／high。固定發布與前案停止寫入證據已核，原 C11 單線執行。
+
+## 歷史研究實算
+
+兩成本共 24 個獨立帳戶、24,072 筆日帳與 6,339 筆模擬成交核對，12 組既有基準精確重現。逆波動加 3 pp 無交易帶的主成本年化 21.83%，MDD −23.42%，換手下降 23.25 pp，可列降換手候選。相關性加帶年化 20.82%，MDD −19.09%，風險配對增量前後段反轉，僅留降波動候選。原逆波動按月留作研究基準，ETF 穿透重疊 UNKNOWN。251 項本機測試通過，來源 CI 待驗。2026 行情未讀。
