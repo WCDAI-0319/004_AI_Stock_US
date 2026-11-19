@@ -1,0 +1,51 @@
+# us-approved-long-history-core-comparison-20261120｜固定八檔的長期驗證與 ETF 對照
+
+task_id: us-approved-long-history-core-comparison-20261120
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: c4be0e44aa5ffa42b86e83e808b7bfeada91cdc7
+predecessor_task_id: us-approved-universe-weight-risk-frontier-20261119
+predecessor_state_blob_sha: 36edbf01b66fce82ed5203be92998ccfca08d896
+predecessor_task_blob_sha: 181eed22150d6f9d122d4cc42c844a8d818705dd
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 36bf2c0b13e801bf08af2c14bea0f572d6fd313c
+publication_guard_central_state_blob_sha: fba8e5e4a497a9850902fdc0f4fbd0e5ebe0b736
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+research_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：以可追溯的核准股票歷史與同一美元帳戶，交固定配置和簡單 ETF 在較早年份、既查年份及完整連續期的比較，並用事前可執行的同風險對照及逐檔歸因判定配置的淨價值。
+- **Roadmap 對應**：承接 C2 核准名單部位管理及 v3.4 費後／同風險比較。前案相關性配置和逆波動在兩半期間結果反轉，同波動對照使用全期實現波動；本單用原參數、較早歷史與盤前可知的風險對照直接驗證。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-approved-long-history-core-comparison-20261120/INPUT.md
+task_path: RESULTS/us-approved-long-history-core-comparison-20261120/TASK.md
+report_path: RESULTS/us-approved-long-history-core-comparison-20261120/REPORT.md
+
+## 接手
+
+已發布，等待原指派執行緒的實際受理回執。

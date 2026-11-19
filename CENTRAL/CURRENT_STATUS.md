@@ -1,5 +1,10 @@
 # 目前狀態
 
+## 2026-11-20 固定八檔的長期驗證與 ETF 對照
+
+C_AIStock_11 的單一長工單已發布。以可追溯的核准股票歷史與同一美元帳戶，交固定配置和簡單 ETF 在較早年份、既查年份及完整連續期的比較，並用事前可執行的同風險對照及逐檔歸因判定配置的淨價值。 [固定 INPUT](../RESULTS/us-approved-long-history-core-comparison-20261120/INPUT.md) · [TASK](../RESULTS/us-approved-long-history-core-comparison-20261120/TASK.md) · [STATE](../RESULTS/us-approved-long-history-core-comparison-20261120/STATE.md)
+
+
 ## 2026-11-19 固定名單的組合權重與換手結案
 
 原 C11 同回合完成。逆波動無交易帶留作降換手候選，相關性加帶留作降波動候選，原逆波動按月維持研究基準。251 項本機測試及來源 b34e734 的 CI 44522495202 通過。2026 行情未讀。 [報告](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/REPORT.md) · [固定 INPUT](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/INPUT.md) · [TASK](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/TASK.md) · [STATE](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/STATE.md)
