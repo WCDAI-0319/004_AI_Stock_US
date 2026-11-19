@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-19 核准名單的閒置美元現金收益
+
+固定前案交易路徑，重現零收益後，交三臂可計息現金與短端收益前後的完整 NAV、年化、回撤、費用及退場差距回補。 原 C_AIStock_11 接球，已發布待受理。[固定 INPUT](../RESULTS/us-approved-universe-idle-cash-carry-20261119/INPUT.md) · [TASK](../RESULTS/us-approved-universe-idle-cash-carry-20261119/TASK.md) · [STATE](../RESULTS/us-approved-universe-idle-cash-carry-20261119/STATE.md)
+
 ## 2026-11-19 核准名單減碼與回補結案
 
 004 已先在 `5c041a8` 將 L3 預設切為 6.2 Sol／high，普通路由與相容測試共 12 項通過。新研究只做核准名單的部位、減碼與回補，沿同池基準交完整對照。 [固定 INPUT](../RESULTS/us-approved-universe-reduce-reentry-20261119/INPUT.md)／[TASK](../RESULTS/us-approved-universe-reduce-reentry-20261119/TASK.md)／[STATE](../RESULTS/us-approved-universe-reduce-reentry-20261119/STATE.md)。原 C11 同回合完成研究，14 組基準重現、32,096 筆逐日核帳、243 項本機測試通過，來源提交 8e63011 的 CI 44370983314 通過。減半即回保留為風控研究候選，分段回補淘汰，主線研究仍以無濾網逆波動為基準。2026 未進回測。 [報告](../RESULTS/us-approved-universe-reduce-reentry-20261119/REPORT.md)

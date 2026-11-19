@@ -1,0 +1,52 @@
+# us-approved-universe-idle-cash-carry-20261119｜核准名單的閒置美元現金收益
+
+task_id: us-approved-universe-idle-cash-carry-20261119
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 97e77543d89733aa17d8a597c2f5bb4fcd9f8ca8
+predecessor_task_id: us-approved-universe-reduce-reentry-20261119
+predecessor_state_blob_sha: bf21ec973ad712db50188f6e215c08243f8d06cf
+predecessor_task_blob_sha: f1e84ac1f60b7347774ae337063e347b4eca21ed
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: ab290701518a7e154e84c368cd14bfc1b46818c3
+publication_guard_central_state_blob_sha: 208697b832595a8f6109024d6266687095ac6b56
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+research_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+research_reference_blob_sha: cf769163591753285ce517680ed960f6b57e2d6c
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2022-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：固定前案交易路徑，重現零收益後，交三臂可計息現金與短端收益前後的完整 NAV、年化、回撤、費用及退場差距回補。
+- **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 核准名單與部位管理，以及 RESEARCH_ROADMAP.md 的完整費後組合驗收。前案平均留現金約 1.1%、15.9%、30.5%，本單直接區分可計息現金收益與退場的機會成本。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD
+writer: C_AIStock_11
+writer_stopped: UNKNOWN
+accepted_input_blob_sha: UNKNOWN
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-approved-universe-idle-cash-carry-20261119/INPUT.md
+task_path: RESULTS/us-approved-universe-idle-cash-carry-20261119/TASK.md
+report_path: RESULTS/us-approved-universe-idle-cash-carry-20261119/REPORT.md
+
+## 接球
+
+已發布，待原 C_AIStock_11 回執。前案已結案，本輪受理與實際模型尚待原宿主確認。
