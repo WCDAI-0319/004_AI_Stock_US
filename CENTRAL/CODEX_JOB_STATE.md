@@ -23,8 +23,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -32,14 +32,14 @@ research_budget_twd: 0
 - **預計交付**：以可追溯的核准股票歷史與同一美元帳戶，交固定配置和簡單 ETF 在較早年份、既查年份及完整連續期的比較，並用事前可執行的同風險對照及逐檔歸因判定配置的淨價值。
 - **Roadmap 對應**：承接 C2 核准名單部位管理及 v3.4 費後／同風險比較。前案相關性配置和逆波動在兩半期間結果反轉，同波動對照使用全期實現波動；本單用原參數、較早歷史與盤前可知的風險對照直接驗證。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: f6bb026f76aecc498d48d78814647151b6037f5b
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/us-approved-long-history-core-comparison-20261120/INPUT.md
@@ -49,3 +49,13 @@ report_path: RESULTS/us-approved-long-history-core-comparison-20261120/REPORT.md
 ## 接手
 
 已發布，等待原指派執行緒的實際受理回執。
+
+## 原生受理
+
+input_blob_sha: f6bb026f76aecc498d48d78814647151b6037f5b
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f5ce-5399-77d3-b216-aa6a29106130
+accepted_at_utc: 2026-11-19T21:56:09.457773+00:00
+completion_sha: null
+
+Codex Desktop 讀回本回合 inProgress、前回合 01a1f3b7-4666-7bf1-afcf-0c37a83c6630 completed。宿主 task_started 2026-11-19T21:55:02.205Z，turn_context 2026-11-19T21:55:02.492Z 觀測 gpt-6.2-sol／high。固定發布與前案停止寫入證據已核，原 C11 單線寫入。
