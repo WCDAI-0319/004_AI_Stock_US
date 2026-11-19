@@ -1,8 +1,8 @@
 # 目前狀態
 
-## 2026-11-19 核准名單的閒置美元現金收益
+## 2026-11-19 核准名單的閒置美元現金收益結案
 
-固定前案交易路徑，重現零收益後，交三臂可計息現金與短端收益前後的完整 NAV、年化、回撤、費用及退場差距回補。 原 C_AIStock_11 接球，已發布待受理。[固定 INPUT](../RESULTS/us-approved-universe-idle-cash-carry-20261119/INPUT.md) · [TASK](../RESULTS/us-approved-universe-idle-cash-carry-20261119/TASK.md) · [STATE](../RESULTS/us-approved-universe-idle-cash-carry-20261119/STATE.md)
+固定前案交易路徑，重現零收益後，交三臂可計息現金與短端收益前後的完整 NAV、年化、回撤、費用及退場差距回補。 原 C11 同回合完成。保守淨息填回約一成年化落差，無濾網逆波動仍為報酬研究基準。246 項測試、研究提交 1f90e8c 的 CI 44471668457 通過。實際可部署額 UNKNOWN，2026 行情未讀。[報告](../RESULTS/us-approved-universe-idle-cash-carry-20261119/REPORT.md) · [固定 INPUT](../RESULTS/us-approved-universe-idle-cash-carry-20261119/INPUT.md) · [TASK](../RESULTS/us-approved-universe-idle-cash-carry-20261119/TASK.md) · [STATE](../RESULTS/us-approved-universe-idle-cash-carry-20261119/STATE.md)
 
 ## 2026-11-19 核准名單減碼與回補結案
 
