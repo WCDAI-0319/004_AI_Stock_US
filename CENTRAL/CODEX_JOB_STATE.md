@@ -41,8 +41,8 @@ native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: 84370e923039b9cc6321ddad1ca062ccd86b023b
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-universe-idle-cash-carry-20261119/INPUT.md
 task_path: RESULTS/us-approved-universe-idle-cash-carry-20261119/TASK.md
 report_path: RESULTS/us-approved-universe-idle-cash-carry-20261119/REPORT.md
@@ -60,3 +60,7 @@ accepted_at_utc: 2026-11-19T06:13:49.281072+00:00
 completion_sha: null
 
 Codex Desktop 讀回本回合 inProgress、前回合 01a1efe7-c56c-7c82-88fb-14038f8c3802 completed。原回合 task_started 2026-11-19T06:12:07.555Z，turn_context 2026-11-19T06:12:08.043Z 觀測 gpt-6.2-sol／high。固定發布及前案已停寫證據已查驗，由原 C11 單線執行。
+
+## 歷史研究實算
+
+同一批 6,018 個市場日核帳、1,957 筆原股成交保持原樣，各臂零息及原股費用逐項重現。兩成本保守淨息只填回減半與全出原年化落差的 8.4%–9.1%。主成本無濾網、減半、全出費後年化 21.54%／19.03%／16.07%，裁決維持無濾網為報酬主線基準、減半留風控候選。211 筆競標資料逐筆原 XML 核對，兩成本共 14,766 筆逐日紀錄，246 項測試通過。來源 CI 待驗。2026 未進研究，已證實可部署產品與實收保留 UNKNOWN。
