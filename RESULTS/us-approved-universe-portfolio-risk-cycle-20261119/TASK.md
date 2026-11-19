@@ -1,0 +1,57 @@
+# us-approved-universe-portfolio-risk-cycle-20261119｜固定名單的組合減碼與回補
+
+task_id: us-approved-universe-portfolio-risk-cycle-20261119
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: c842091be9359a1171643fab02f47a02e5346aac
+predecessor_task_id: us-approved-universe-idle-cash-carry-20261119
+predecessor_state_blob_sha: 7add2c71776c0b094cc18c565a26f1a3ff05fcf7
+predecessor_task_blob_sha: f99b7a1745d45f8a6fa58526914f168945a3bd3f
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 84370e923039b9cc6321ddad1ca062ccd86b023b
+publication_guard_central_state_blob_sha: e1ff4458b5ce713c3a469bd35165f6ddcb8701d0
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+research_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2022-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：同名單費後全帳對照、平均曝險相近的基準、主要跌勢與反彈窗口歸因，判定組合級減碼／回補是否提供足以保留的增量。
+- **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 核准名單部位管理及 RESEARCH_ROADMAP.md 完整帳戶驗收。前案個股減碼及閒置收益已實算，直接檢驗替代的組合級減碼／回補。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/INPUT.md
+task_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/TASK.md
+report_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/REPORT.md
+
+## 發布與接手
+
+Roadmap Alignment PASS。已驗前案 [TASK](../us-approved-universe-idle-cash-carry-20261119/TASK.md)／[STATE](../us-approved-universe-idle-cash-carry-20261119/STATE.md) 終態並停止寫入。原 C_AIStock_11 核遠端 main 和同案固定 INPUT、TASK、STATE，記真實回合、受理、模型證據及固定 INPUT blob，再執行。前案 [報告](../us-approved-universe-idle-cash-carry-20261119/REPORT.md) 作已驗對照。沿本 repo 的現行派工契約，一位 Writer。可讀本 repo 既有成果及合法來源；研究寫入限本工單成果、可重現程式及其必要測試，按本案生命週期同步相關狀態。
+
+## 研究與驗收
+
+1. 名單固定 QQQ、SMH、SPCX、LLY、ETN、VRT、BNTX、AMGN。依可交易證據及上市時鐘研究 2022–2025，SPCX 在無歷史可交易證據時保持不合格，無替代股。沿無濾網逆波動與同成本月等權原帳核對，沿用已驗閒置現金保守口徑並列零息敏感度，不重做短端收益子研究。
+2. 先固定一組盤前可知的市場廣度或寬基趨勢／波動狀態規則；以少量預定設定檢驗「組合級縮曝險」及「確認回補」的獨立效果與交互。共用成本、股數、成交時鐘及各檔基準。加一條靜態降曝險對照，設目標權重時用訓練期資料；若用事後等平均曝險，只作歸因並揭露。計入減碼及回補交易、交割、買力、費用、閒置與錯過反彈。
+3. 交組合與 SPY／QQQ／SMH 的費後 CAGR、MDD、期末值、各年 P&L、平均曝險、換手、現金占比、最差時段與回補延遲，列有無改善暴跌保護與反彈捕捉，和同風險對照決定保留、淘汰或待核。資料不足時只限受影響欄位。2026 依原封存；無自動選股、加名單、產品部署或交易。
