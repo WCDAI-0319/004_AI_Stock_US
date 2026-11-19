@@ -1,18 +1,18 @@
-# us-approved-universe-portfolio-risk-cycle-20261119｜固定名單的組合減碼與回補
+# us-approved-universe-weight-risk-frontier-20261119｜固定八檔名單的組合權重與換手研究
 
-task_id: us-approved-universe-portfolio-risk-cycle-20261119
+task_id: us-approved-universe-weight-risk-frontier-20261119
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: c842091be9359a1171643fab02f47a02e5346aac
-predecessor_task_id: us-approved-universe-idle-cash-carry-20261119
-predecessor_state_blob_sha: 7add2c71776c0b094cc18c565a26f1a3ff05fcf7
-predecessor_task_blob_sha: f99b7a1745d45f8a6fa58526914f168945a3bd3f
+source_head_sha: 851996f0064864f3bb9f720e3e812a4a27bb8633
+predecessor_task_id: us-approved-universe-portfolio-risk-cycle-20261119
+predecessor_state_blob_sha: e4c57c38fd7fb5c63bd6675eae6fa47747eb533e
+predecessor_task_blob_sha: 8158075409bb0bea387f8622b3cb77b2549fd0d7
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: 84370e923039b9cc6321ddad1ca062ccd86b023b
-publication_guard_central_state_blob_sha: e1ff4458b5ce713c3a469bd35165f6ddcb8701d0
+publication_guard_central_input_blob_sha: 1be969b0a750fb24efa4a54225be11a7366d60fd
+publication_guard_central_state_blob_sha: 1952e1ae6fe0805c08edbdeed4ff525292ad9fb1
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 research_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
@@ -29,8 +29,8 @@ research_window: 2022-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 
-- **預計交付**：同名單費後全帳對照、平均曝險相近的基準、主要跌勢與反彈窗口歸因，判定組合級減碼／回補是否提供足以保留的增量。
-- **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 核准名單部位管理及 RESEARCH_ROADMAP.md 完整帳戶驗收。前案個股減碼及閒置收益已實算，直接檢驗替代的組合級減碼／回補。
+- **預計交付**：交付固定核准名單的完整費後配對帳、權重×再平衡交互、同風險對照與基準比較，判定調權重能否改善逆波動的年化／最大回撤折衷。
+- **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 核准名單部位管理與 RESEARCH_ROADMAP.md 完整帳戶驗收。前案全組合降曝險的收益增量很小，這一輪檢驗同總目標曝險下的相關性與換手控制。
 
 publication_status: PUBLISHED_NOT_ADMITTED
 status: PUBLISHED_NOT_ADMITTED
@@ -42,16 +42,16 @@ writer_stopped: false
 accepted_input_blob_sha: null
 research_executed: false
 ci: NOT_RUN
-input_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/INPUT.md
-task_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/TASK.md
-report_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/REPORT.md
+input_path: RESULTS/us-approved-universe-weight-risk-frontier-20261119/INPUT.md
+task_path: RESULTS/us-approved-universe-weight-risk-frontier-20261119/TASK.md
+report_path: RESULTS/us-approved-universe-weight-risk-frontier-20261119/REPORT.md
 
 ## 發布與接手
 
-Roadmap Alignment PASS。已驗前案 [TASK](../us-approved-universe-idle-cash-carry-20261119/TASK.md)／[STATE](../us-approved-universe-idle-cash-carry-20261119/STATE.md) 終態並停止寫入。原 C_AIStock_11 核遠端 main 和同案固定 INPUT、TASK、STATE，記真實回合、受理、模型證據及固定 INPUT blob，再執行。前案 [報告](../us-approved-universe-idle-cash-carry-20261119/REPORT.md) 作已驗對照。沿本 repo 的現行派工契約，一位 Writer。可讀本 repo 既有成果及合法來源；研究寫入限本工單成果、可重現程式及其必要測試，按本案生命週期同步相關狀態。
+Roadmap Alignment PASS。由使用者在 2026-11-19 明示派工 all next。已核[前案 TASK](../us-approved-universe-portfolio-risk-cycle-20261119/TASK.md)及[STATE](../us-approved-universe-portfolio-risk-cycle-20261119/STATE.md)已結案停寫，本單直接提供上列可驗收研究。由原 C_AIStock_11 依現行派工規範核固定 INPUT、原生回執與同一工作範圍。允許讀本 repo 既有成果和合法必要來源，寫入限本工單成果、必要研究程式及其測試和生命週期回執。受理前不計為研究已啟動。
 
 ## 研究與驗收
 
-1. 名單固定 QQQ、SMH、SPCX、LLY、ETN、VRT、BNTX、AMGN。依可交易證據及上市時鐘研究 2022–2025，SPCX 在無歷史可交易證據時保持不合格，無替代股。沿無濾網逆波動與同成本月等權原帳核對，沿用已驗閒置現金保守口徑並列零息敏感度，不重做短端收益子研究。
-2. 先固定一組盤前可知的市場廣度或寬基趨勢／波動狀態規則；以少量預定設定檢驗「組合級縮曝險」及「確認回補」的獨立效果與交互。共用成本、股數、成交時鐘及各檔基準。加一條靜態降曝險對照，設目標權重時用訓練期資料；若用事後等平均曝險，只作歸因並揭露。計入減碼及回補交易、交割、買力、費用、閒置與錯過反彈。
-3. 交組合與 SPY／QQQ／SMH 的費後 CAGR、MDD、期末值、各年 P&L、平均曝險、換手、現金占比、最差時段與回補延遲，列有無改善暴跌保護與反彈捕捉，和同風險對照決定保留、淘汰或待核。資料不足時只限受影響欄位。2026 依原封存；無自動選股、加名單、產品部署或交易。
+1. 固定 QQQ、SMH、SPCX、LLY、ETN、VRT、BNTX、AMGN。用既有 2022–2025 同名單資料；SPCX 在無可核交易日維持無部位。重用逆波動 21.54%／−22.73%、月等權、75% 確認回補及 SPY／QQQ／SMH 歷史對照；新組一律沿同原始 100% 目標曝險、月度決策時鐘、盤前確認買力、整股、同兩種成本和淨息口徑。報實現曝險差，現今名單回播的事後選擇限制一併揭露；2026 依既有政策封存。
+2. 做固定的 2×2：原逆波動／考慮持股或報酬相關性的風險配置 × 每月按原規則調整／少量固定無交易帶。先確認和前案不等價；優先選一個穩定、能以當時已知價格或成分資料重建的相關性版本（例如以歷史報酬估相似風險、採收縮相關矩陣），訓練窗、權重上下限、無交易帶與省下的現金或餘額處理在看比較結果前固定，須有訓練時鐘或合理外部機制，避免按贏家產品逆推權重。日後證據不足的持股重疊不能回填，可將其列為量化不足。
+3. 交同步費後 NAV、CAGR、MDD、逐年、共同跌勢及反彈、換手/費用、最大單名與 ETF 重疊風險、資金使用及容量代理。報與同曝險及風險相近基準的差異，分辨降低換手和分散是否各自有效，配對驗證高成本和歷史前後段。結果不足以改善時保留既有研究基準。無新名單、重新做減碼時鐘掃參或正式部署，不改排程或下單。

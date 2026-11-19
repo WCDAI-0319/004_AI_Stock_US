@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-19 固定八檔名單的組合權重與換手研究
+
+交付固定核准名單的完整費後配對帳、權重×再平衡交互、同風險對照與基準比較，判定調權重能否改善逆波動的年化／最大回撤折衷。 原 C_AIStock_11 接球，原生受理與開算以 [STATE](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/STATE.md) 為準。[固定 INPUT](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/INPUT.md) · [TASK](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/TASK.md)
+
 ## 2026-11-19 固定名單的組合減碼與回補結案
 
 固定八檔名單，由策略研究組合級減碼與回補。驗收要區分風控增量、少持股票和反彈錯失。原 C11 同回合完成，75% 確認回補留作風控候選；無濾網逆波動維持報酬研究基準。249 項本機測試及來源 b3b0a35 的 CI 44486232583 通過。2026 行情未讀。 [報告](../RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/REPORT.md) · [STATE](../RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/STATE.md) · [固定 INPUT](../RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/INPUT.md) · [TASK](../RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/TASK.md)
