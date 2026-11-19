@@ -23,8 +23,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2022-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -32,14 +32,14 @@ research_budget_twd: 0
 - **預計交付**：交付固定核准名單的完整費後配對帳、權重×再平衡交互、同風險對照與基準比較，判定調權重能否改善逆波動的年化／最大回撤折衷。
 - **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 核准名單部位管理與 RESEARCH_ROADMAP.md 完整帳戶驗收。前案全組合降曝險的收益增量很小，這一輪檢驗同總目標曝險下的相關性與換手控制。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 36bf2c0b13e801bf08af2c14bea0f572d6fd313c
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/us-approved-universe-weight-risk-frontier-20261119/INPUT.md
@@ -49,3 +49,13 @@ report_path: RESULTS/us-approved-universe-weight-risk-frontier-20261119/REPORT.m
 ## 接球
 
 待原 C_AIStock_11 受理，發布時沒有本回合回執。
+
+## 原生受理
+
+input_blob_sha: 36bf2c0b13e801bf08af2c14bea0f572d6fd313c
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f3b7-4666-7bf1-afcf-0c37a83c6630
+accepted_at_utc: 2026-11-19T12:12:00.036664+00:00
+completion_sha: null
+
+Codex Desktop 讀回本回合 inProgress、前回合 01a1f2da-a31b-77b0-a393-1f0811c8f256 completed。宿主 task_started 2026-11-19T12:10:37.051Z，turn_context 2026-11-19T12:10:37.408Z 觀測 gpt-6.2-sol／high。固定發布與前案停止寫入證據已核，原 C11 單線執行。
