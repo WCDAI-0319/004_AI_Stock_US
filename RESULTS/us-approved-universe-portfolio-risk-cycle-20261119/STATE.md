@@ -40,8 +40,8 @@ native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: 1be969b0a750fb24efa4a54225be11a7366d60fd
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/INPUT.md
 task_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/TASK.md
 report_path: RESULTS/us-approved-universe-portfolio-risk-cycle-20261119/REPORT.md
@@ -59,3 +59,7 @@ accepted_at_utc: 2026-11-19T08:11:08.433413+00:00
 completion_sha: null
 
 Codex Desktop 讀回本回合 inProgress、前回合 01a1f26f-10d8-7910-bdd2-9c3887dc3d4f completed。宿主 task_started 2026-11-19T08:09:37.329Z，turn_context 2026-11-19T08:09:37.620Z 觀測 gpt-6.2-sol／high。固定發布與前案停止寫入證據已核，原 C11 單線執行。
+
+## 歷史研究實算
+
+兩種成本共 34 個獨立帳戶，34,102 筆日帳、11,067 筆模擬成交核對。五項基準零息與無濾網保守淨息重現。75% 確認回補主成本年化 20.34%、MDD −20.02%，同曝險事後靜態年化增量 +0.32／+0.11 pp，殘留曝險差，僅列風控候選。50% 確認僅作壓力對照，立即回補兩臂淘汰。無濾網逆波動維持報酬研究基準。249 項本機測試通過，待來源 CI。2026 行情未讀。
