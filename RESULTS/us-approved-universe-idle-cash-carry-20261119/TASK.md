@@ -1,4 +1,4 @@
-# us-approved-universe-idle-cash-carry-20261119｜核准名單的閒置美元現金收益
+# us-approved-universe-idle-cash-carry-20261119
 
 task_id: us-approved-universe-idle-cash-carry-20261119
 repo: WCDAI-0319/004_AI_Stock_US
@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2022-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：固定前案交易路徑，重現零收益後，交三臂可計息現金與短端收益前後的完整 NAV、年化、回撤、費用及退場差距回補。
 - **Roadmap 對應**：承接 CENTRAL/ROADMAP.md 核准名單與部位管理，以及 RESEARCH_ROADMAP.md 的完整費後組合驗收。前案平均留現金約 1.1%、15.9%、30.5%，本單直接區分可計息現金收益與退場的機會成本。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
-writer_stopped: UNKNOWN
-accepted_input_blob_sha: UNKNOWN
+writer_stopped: false
+accepted_input_blob_sha: 84370e923039b9cc6321ddad1ca062ccd86b023b
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/us-approved-universe-idle-cash-carry-20261119/INPUT.md
@@ -66,3 +66,13 @@ Roadmap Alignment PASS。已核 [前案 TASK](../us-approved-universe-reduce-ree
 ## 成果及判定
 
 交 `REPORT.md`、結構化三臂配對績效、來源時間與假設、逐日可計息現金和 NAV 核對及重現入口。零利息結果須重現前案。逐筆比對原股成交／策略股數、現金與交割的證據，讓本單能判定「留現金沒收益」解釋了多少差距，以及有多少仍來自退場與錯過反彈。風控目的與報酬目的分報，不調策略參數、不採用新標的、不付費取數。原 C11 做完同一批再推送。
+
+## 原生受理
+
+input_blob_sha: 84370e923039b9cc6321ddad1ca062ccd86b023b
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f26f-10d8-7910-bdd2-9c3887dc3d4f
+accepted_at_utc: 2026-11-19T06:13:49.281072+00:00
+completion_sha: null
+
+Codex Desktop 讀回本回合 inProgress、前回合 01a1efe7-c56c-7c82-88fb-14038f8c3802 completed。原回合 task_started 2026-11-19T06:12:07.555Z，turn_context 2026-11-19T06:12:08.043Z 觀測 gpt-6.2-sol／high。固定發布及前案已停寫證據已查驗，由原 C11 單線執行。
