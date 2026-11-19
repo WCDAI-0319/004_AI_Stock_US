@@ -1,8 +1,8 @@
 # 目前狀態
 
-## 2026-11-19 固定八檔名單的組合權重與換手研究
+## 2026-11-19 固定名單的組合權重與換手結案
 
-交付固定核准名單的完整費後配對帳、權重×再平衡交互、同風險對照與基準比較，判定調權重能否改善逆波動的年化／最大回撤折衷。 原 C_AIStock_11 接球，原生受理與開算以 [STATE](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/STATE.md) 為準。[固定 INPUT](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/INPUT.md) · [TASK](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/TASK.md)
+原 C11 同回合完成。逆波動無交易帶留作降換手候選，相關性加帶留作降波動候選，原逆波動按月維持研究基準。251 項本機測試及來源 b34e734 的 CI 44522495202 通過。2026 行情未讀。 [報告](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/REPORT.md) · [固定 INPUT](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/INPUT.md) · [TASK](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/TASK.md) · [STATE](../RESULTS/us-approved-universe-weight-risk-frontier-20261119/STATE.md)
 
 ## 2026-11-19 固定名單的組合減碼與回補結案
 
