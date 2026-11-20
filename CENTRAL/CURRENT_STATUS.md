@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-20 LLY 產業對照與核准 ETF 核心的部位比較
+
+已發布給原 C_AIStock_11，受理與執行看同單紀錄。交 LLY 的產業匹配、同窗口成本後差額與情境判斷，以及未達標或效益過小時的核准 QQQ／SMH 核心部位實驗。用絕對及同風險三基準交配置取捨。 [固定 INPUT](../RESULTS/us-approved-sector-benchmark-position-longrun-20261120/INPUT.md) · [STATE](../RESULTS/us-approved-sector-benchmark-position-longrun-20261120/STATE.md) · [TASK](../RESULTS/us-approved-sector-benchmark-position-longrun-20261120/TASK.md)
+
 ## 2026-11-20 個股逐檔換回 ETF 結案
 
 原 C11 完成 180 組帳。LLY 的留股差各條件為正，QQQ／SMH 無法在 108 個合資格決策月配到其曝險。其餘四檔期間或口徑反轉。各檔證據不足，維持 ETF 研究基準及固定個股對照。研究提交 55d26e1 通過 261 項測試及 [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44725812726)，2026 未讀。 [報告](../RESULTS/us-approved-stock-etf-replacement-20261120/REPORT.md) · [STATE](../RESULTS/us-approved-stock-etf-replacement-20261120/STATE.md)

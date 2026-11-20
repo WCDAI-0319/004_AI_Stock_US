@@ -1,0 +1,53 @@
+# us-approved-sector-benchmark-position-longrun-20261120
+
+LLY 產業對照與核准 ETF 核心的部位比較
+
+task_id: us-approved-sector-benchmark-position-longrun-20261120
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 2857b070825cb4f5229a5d12f39c65d80d70a176
+predecessor_task_id: us-approved-stock-etf-replacement-20261120
+predecessor_state_blob_sha: 4a4d21a47a23147e69b666a3b2b7757f41a0b0ae
+predecessor_task_blob_sha: cc7c53185aed7ece9ba9e27567371dd342a72c34
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
+publication_guard_central_state_blob_sha: 4a4d21a47a23147e69b666a3b2b7757f41a0b0ae
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：交 LLY 的產業匹配、同窗口成本後差額與情境判斷，以及未達標或效益過小時的核准 QQQ／SMH 核心部位實驗。用絕對及同風險三基準交配置取捨。
+- **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 雙路驗收。前案 LLY 淨差一致但 108 個月皆無合格匹配，固定組年化較 ETF 各半高 0.89 點仍未過門檻。先處理歸因，再檢驗對核心配置有實質影響的方法。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/INPUT.md
+task_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/TASK.md
+report_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/REPORT.md
+
+## 發布與接手
+
+原 C_AIStock_11 接至本案研究檢查點。Roadmap Alignment PASS，依據見[前案](../us-approved-stock-etf-replacement-20261120/TASK.md)。核對固定 INPUT、STATE、TASK 及原生回合，按既有程序受理。
