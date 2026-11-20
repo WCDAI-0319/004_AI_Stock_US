@@ -39,8 +39,8 @@ native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: ee5ef8c269ba8a7896e88ee2323e8cf0c7c5daaa
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/INPUT.md
 task_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/TASK.md
 report_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/REPORT.md
@@ -66,3 +66,7 @@ accepted_at_utc: 2026-11-20T08:05:24.786313+00:00
 completion_sha: null
 
 Codex Desktop 同名原執行緒本回合 inProgress，前回合 01a1f7aa-f471-76e2-8398-17abb30a9b9a completed。宿主 2026-11-20T08:04:06.245Z 啟動，08:04:06.635Z 讀回 gpt-6.2-sol／high。原 C11 單線接手本工單。
+
+## 研究與本機驗收
+
+三窗口兩成本完成 96 組比較帳。24 組原始 ETF 帳雜湊復用，72 組新帳。147,360 筆逐日 NAV、110,520 筆新增帳務、20,122 筆模擬成交及 41,072 筆滾動觀察完成核對。固定個股主成本全期費後年化 26.49%，排除 LLY 為 26.05%，ETF 各半對照為 25.60%。原始長帳 2024–2025 分期反轉，四臂兩條 v3.4 路徑均未通過。固定留作研究對照，條件式停止推進。2026 未讀。258 項本機測試已通過，等待本次研究提交的 GitHub CI。
