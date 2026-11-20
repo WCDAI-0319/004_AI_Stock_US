@@ -40,8 +40,8 @@ native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: 5f465a2222fb9c4021295391f07d46612f36a991
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-core-etf-risk-parity-20261120/INPUT.md
 task_path: RESULTS/us-approved-core-etf-risk-parity-20261120/TASK.md
 report_path: RESULTS/us-approved-core-etf-risk-parity-20261120/REPORT.md
@@ -59,3 +59,7 @@ accepted_at_utc: 2026-11-20T06:37:04.902122+00:00
 completion_sha: null
 
 Codex Desktop 當前原回合 inProgress，上一回合 01a1f5ce-5399-77d3-b216-aa6a29106130 completed。宿主 2026-11-20T06:35:38.509Z 啟動，06:35:39.233Z 的 turn_context 讀回 gpt-6.2-sol／high。原宿主查詢阻塞已由同一原執行緒的本回合證據解除，原 C11 單線寫入。
+
+## 歷史研究實算
+
+三起算窗口、兩成本完整交 132 組帳，54 組原帳雜湊復用，78 組新帳。202,620 筆逐日 NAV、115,368 筆新增帳務列、23,800 筆新增模擬成交及 60,400 筆滾動觀察已驗。絕對報酬未通過。保留 LLY 的相關性加交易帶在全期、兩成本通過三個實現波動配對與報酬差；2024–2025 與排除 LLY 的 2022 重啟結果反轉，未達穩健核心採用門檻。配置比較收尾，保留簡單 ETF 與原有研究對照。2026 未讀。256 項本機測試通過，來源 CI 待驗。
