@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：以美元連續帳裁定：逆波動交易帶與已核准個股的回撤改善，能否由更簡單的 QQQ、SMH 和現金組合複製。交兩種成本、分期、風險匹配與策略取捨。
 - **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 絕對與同風險三美股基準。前案美元逆波動加帶相對 ETF 各半年化僅多 0.42 點，但最大回撤少 13.09 點。最後一案下行配重落後固定比，尚待核對低回撤能否由簡單 ETF 配現金解釋。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: b82c1e245da1f043f44bd4523e796414ad8c4afe
 input_blob_sha: b82c1e245da1f043f44bd4523e796414ad8c4afe
 research_executed: false
 ci: NOT_RUN
@@ -61,3 +61,12 @@ Roadmap Alignment PASS。前案[結案紀錄](../us-approved-sector-benchmark-po
 裁定基於兩種成本的 2017–2025 長帳、2022–2025 承接與 2022 重啟、已見分段及 v3.4 的 SPY／QQQ／SMH 原始與同風險三基準。以原同風險允差與預先寫明的實質差檢驗，列實際風險誤差；若風險無重疊，給可比較範圍。簡單組合可複製時，交最簡美股研究基準並建議停止該複雜分支；只有複雜策略在匹配風險、提高成本及分期後仍有優勢，才列保留原因。交美元費後 CAGR、最大回撤、終值、必要時波動與尾部，以及一個下一步。
 
 研究期 2017–2025，2026 封存，僅用已有或免費合法資料。原執行緒單一 Writer 依同工單處理可回復錯誤、可行替代與負結果至上述檢查點。寫入限本 repo 本單研究程式、必要測試、研究產物與依原程序的狀態。禁止正式帳戶、排程、下單、付費或自動升階。交來源 SHA、實際測試、對應 CI、原生受理／實際模型／停止回執。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f92d-6a76-7eb1-b201-dfad4c0adab1
+accepted_at_utc: 2026-11-20T13:39:10.573701+00:00
+completion_sha: null
+
+原 C11 本回合於 2026-11-20T13:37:45.612Z 啟動，13:37:46.017Z 讀回 gpt-6.2-sol／high。原執行緒前回合已完成且 Writer 已停，本單沿同一 Writer 接手。

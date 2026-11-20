@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：以美元連續帳裁定：逆波動交易帶與已核准個股的回撤改善，能否由更簡單的 QQQ、SMH 和現金組合複製。交兩種成本、分期、風險匹配與策略取捨。
 - **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 絕對與同風險三美股基準。前案美元逆波動加帶相對 ETF 各半年化僅多 0.42 點，但最大回撤少 13.09 點。最後一案下行配重落後固定比，尚待核對低回撤能否由簡單 ETF 配現金解釋。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: b82c1e245da1f043f44bd4523e796414ad8c4afe
 input_blob_sha: b82c1e245da1f043f44bd4523e796414ad8c4afe
 research_executed: false
 ci: NOT_RUN
@@ -51,3 +51,12 @@ report_path: RESULTS/us-approved-etf-frontier-value-20261120/REPORT.md
 ## 發布與接手
 
 Roadmap Alignment PASS。前案[結案紀錄](../us-approved-sector-benchmark-position-longrun-20261120/TASK.md)及原執行緒均已結束。由原 C_AIStock_11 核對固定 INPUT、STATE 與本 TASK 後受理。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f92d-6a76-7eb1-b201-dfad4c0adab1
+accepted_at_utc: 2026-11-20T13:39:10.573701+00:00
+completion_sha: null
+
+原 C11 本回合於 2026-11-20T13:37:45.612Z 啟動，13:37:46.017Z 讀回 gpt-6.2-sol／high。原執行緒前回合已完成且 Writer 已停，本單沿同一 Writer 接手。
