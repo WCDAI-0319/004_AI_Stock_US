@@ -42,8 +42,8 @@ writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: b82c1e245da1f043f44bd4523e796414ad8c4afe
 input_blob_sha: b82c1e245da1f043f44bd4523e796414ad8c4afe
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-etf-frontier-value-20261120/INPUT.md
 task_path: RESULTS/us-approved-etf-frontier-value-20261120/TASK.md
 report_path: RESULTS/us-approved-etf-frontier-value-20261120/REPORT.md
@@ -70,3 +70,7 @@ accepted_at_utc: 2026-11-20T13:39:10.573701+00:00
 completion_sha: null
 
 原 C11 本回合於 2026-11-20T13:37:45.612Z 啟動，13:37:46.017Z 讀回 gpt-6.2-sol／high。原執行緒前回合已完成且 Writer 已停，本單沿同一 Writer 接手。
+
+## 研究與本機驗收
+
+112 組帳，76 復用、36 新帳。已核 182,840 筆 NAV、58,770 筆帳務與 6,293 筆模擬成交。簡單 ETF 現金只能複製部分回撤改善。保留 LLY 的兩組交易帶在六個同預算窗口均勝本批可比簡單配置，排除 LLY 及 2024–2025 的比較不足以支持採納。264 項既有加 3 項新測試，共 267 項本機測試通過。2026 未讀。
