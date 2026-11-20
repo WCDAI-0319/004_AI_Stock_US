@@ -22,8 +22,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -31,14 +31,14 @@ research_budget_twd: 0
 - **預計交付**：交 ETF 核心、固定／有條件小額個股部位的連續費後帳，含等曝險、雙成本、LLY 在場／排除、三基準及分期，裁定是否保留個股部位。
 - **Roadmap 對應**：C2 核准名單的部位管理，以及 v3.4 絕對報酬／同風險雙路。前次全名單配置在分期及排除 LLY 後反轉，本單直接測個股對固定 ETF 核心的淨貢獻。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: ee5ef8c269ba8a7896e88ee2323e8cf0c7c5daaa
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/INPUT.md
@@ -48,3 +48,13 @@ report_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/REPORT.md
 ## 發布與接手
 
 使用者於 2026-11-20 台北時間授權派工。Roadmap Alignment PASS，依上列驗收與[前案工單](../us-approved-core-etf-risk-parity-20261120/TASK.md)。復用唯一原 C_AIStock_11。遠端已證前案停止；原生查詢未回傳，等待本單實際接手。原執行緒先核 main、固定 INPUT blob、同名 TASK 與 STATE，再同步真實受理、記回合和實際模型。研究單發布與接手回執分開。
+
+## 原生受理
+
+input_blob_sha: ee5ef8c269ba8a7896e88ee2323e8cf0c7c5daaa
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f7fb-f1d0-7ea0-b8d1-b33f8b9a8011
+accepted_at_utc: 2026-11-20T08:05:24.786313+00:00
+completion_sha: null
+
+Codex Desktop 同名原執行緒本回合 inProgress，前回合 01a1f7aa-f471-76e2-8398-17abb30a9b9a completed。宿主 2026-11-20T08:04:06.245Z 啟動，08:04:06.635Z 讀回 gpt-6.2-sol／high。原 C11 單線接手本工單。
