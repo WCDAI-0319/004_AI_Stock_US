@@ -34,11 +34,12 @@ research_budget_twd: 0
 publication_status: PUBLISHED_NOT_ADMITTED
 status: PUBLISHED_NOT_ADMITTED
 native_codex_started: false
-native_host_status: UNKNOWN
+native_host_status: BLOCKED_NATIVE_CONFIG_MISMATCH
 native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
 writer: null
 writer_stopped: false
 accepted_input_blob_sha: null
+input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
 research_executed: false
 ci: NOT_RUN
 input_path: RESULTS/us-approved-stock-etf-replacement-20261120/INPUT.md
@@ -48,3 +49,13 @@ report_path: RESULTS/us-approved-stock-etf-replacement-20261120/REPORT.md
 ## 發布與接手
 
 依 2026-11-20 使用者授權派原 C_AIStock_11 至明確 checkpoint。Roadmap Alignment PASS，前案範圍與終態見[原工單](../us-approved-etf-core-stock-sleeve-20261120/TASK.md)。先核本單固定 INPUT、STATE、TASK 和原執行緒受理回執，按 repo 程序接手。
+
+## 原生受理檢查
+
+admission_check_turn_id: 01a1f836-55d1-7b82-9a6f-846f041c25c1
+admission_check_observed_at_utc: 2026-11-20T09:07:53.299Z
+admission_check_observed_model: gpt-6.2-sol
+admission_check_observed_effort: xhigh
+admission_check_result: BLOCKED_NATIVE_CONFIG_MISMATCH
+
+原 C_AIStock_11 的原生回合已核對。宿主實測模型相符，effort 為 xhigh，與本工單固定 INPUT 所要求的 high 不一致。此回合停在受理前檢查。固定 INPUT 與前案停止狀態已核對，前案本機 18 個帳務、淨值與滾動產物的 SHA256 皆相符。同一原執行緒有符合固定配置的新回合後可接續本工單。
