@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：交 LLY 的產業匹配、同窗口成本後差額與情境判斷，以及未達標或效益過小時的核准 QQQ／SMH 核心部位實驗。用絕對及同風險三基準交配置取捨。
 - **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 雙路驗收。前案 LLY 淨差一致但 108 個月皆無合格匹配，固定組年化較 ETF 各半高 0.89 點仍未過門檻。先處理歸因，再檢驗對核心配置有實質影響的方法。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
 input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
 research_executed: false
 ci: NOT_RUN
@@ -59,3 +59,12 @@ report_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/REPO
 來源／配對仍不足、僅是產業效果、或即使留 LLY 整帳仍未過 v3.4 任一路，直接轉核准 QQQ／SMH 的核心部位。同一批已授權個股配置固定，流程先核與既有 63 日進出、波動縮放、固定比例與 ETF 輪動的實際不同。用原始帳定位最大回撤及落後 SMH 的歷史區段；在 2017–2021 凍結一條依當時下行共變及風險貢獻調整 QQQ／SMH 相對權重的無槓桿規則。目的是市場共同下跌且 SMH 風險占比升高才降低 SMH 權重，風險恢復依事前條件回補，保持股票總額或以同曝險方式對照，避免把多持現金當成擇時功勞。對照固定各半及同平均 SMH 曝險的靜態配置，控制額外換手，報雙成本、留出分期／已見後段、閒置資金、錯過上漲、回撤與回復日數；若初擬規則已等價，改用跨月固定 QQQ／SMH 比例的可達前緣做有限檢驗，報是否純權重已足以達標。沿 v3.4 比 SPY／QQQ／SMH 的絕對與同風險兩路；交可採為研究候選或排除的依據。SPCX 僅用合格同發行人歷史，維持核准名單；無需開放 2026 或新增可投資股票。
 
 只用合法免費資料及既有研究權限。2017–2025 回測，2026 封存。僅原執行緒為本案主要 Writer，沿同單處理可回復錯誤及預定分支；正式策略、帳戶、排程、交易與付費均不在範圍。可寫本單研究程式、必要測試、報告與原程序的研究狀態。成果列可核來源 SHA、對應 CI、原生模型與停止證據。到達有數字可決定去留的檢查點，交與現行 spec 的差距及一個建議。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f8c1-9fad-7751-97cd-b37b83e4f57b
+accepted_at_utc: 2026-11-20T11:41:44.637544+00:00
+completion_sha: null
+
+原 Desktop 本回合 2026-11-20T11:40:01.491Z 開始，同回合讀回 gpt-6.2-sol／high。前案宿主回合已完成、Writer 已停。原 C11 接手本單。

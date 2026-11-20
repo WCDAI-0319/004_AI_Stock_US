@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：交 LLY 的產業匹配、同窗口成本後差額與情境判斷，以及未達標或效益過小時的核准 QQQ／SMH 核心部位實驗。用絕對及同風險三基準交配置取捨。
 - **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 雙路驗收。前案 LLY 淨差一致但 108 個月皆無合格匹配，固定組年化較 ETF 各半高 0.89 點仍未過門檻。先處理歸因，再檢驗對核心配置有實質影響的方法。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
 input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
 research_executed: false
 ci: NOT_RUN
@@ -51,3 +51,12 @@ report_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/REPO
 ## 發布與接手
 
 原 C_AIStock_11 接至本案研究檢查點。Roadmap Alignment PASS，依據見[前案](../us-approved-stock-etf-replacement-20261120/TASK.md)。核對固定 INPUT、STATE、TASK 及原生回合，按既有程序受理。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f8c1-9fad-7751-97cd-b37b83e4f57b
+accepted_at_utc: 2026-11-20T11:41:44.637544+00:00
+completion_sha: null
+
+原 Desktop 本回合 2026-11-20T11:40:01.491Z 開始，同回合讀回 gpt-6.2-sol／high。前案宿主回合已完成、Writer 已停。原 C11 接手本單。
