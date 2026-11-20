@@ -42,8 +42,8 @@ writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
 input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/INPUT.md
 task_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/TASK.md
 report_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/REPORT.md
@@ -68,3 +68,7 @@ accepted_at_utc: 2026-11-20T11:41:44.637544+00:00
 completion_sha: null
 
 原 Desktop 本回合 2026-11-20T11:40:01.491Z 開始，同回合讀回 gpt-6.2-sol／high。前案宿主回合已完成、Writer 已停。原 C11 接手本單。
+
+## 研究與本機驗收
+
+144 組帳完成，84 組原帳復用、60 組新帳。221,040 筆 NAV、92,100 筆帳務和 27,533 筆模擬成交均核對。XLV 改善 LLY 匹配至 32/108 月，未達 80% 門檻。下行核心規則主成本長帳費後 25.85%，落後固定 26.49% 和同目標靜態 26.35%，兩基準路徑均未通過。2026 未讀，264 項本機測試通過。
