@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：交既有固定小額個股帳及逐檔換回 QQQ／SMH 的連續費後帳、匹配誤差、跨窗口與雙成本結果，按檔提出保留、可替代或證據不足的建議。
 - **Roadmap 對應**：004 C2 核准名單的部位管理以及 v3.4 三基準雙路。前單固定個股年化改善 0.89 個百分點，63 日進出未改善；本單直接判斷個股在相近核心曝險下有無獨立貢獻。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: BLOCKED_NATIVE_CONFIG_MISMATCH
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
 input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
 research_executed: false
 ci: NOT_RUN
@@ -69,3 +69,12 @@ admission_check_observed_effort: xhigh
 admission_check_result: BLOCKED_NATIVE_CONFIG_MISMATCH
 
 原 C_AIStock_11 的原生回合已核對。宿主實測模型相符，effort 為 xhigh，與本工單固定 INPUT 所要求的 high 不一致。此回合停在受理前檢查。固定 INPUT 與前案停止狀態已核對，前案本機 18 個帳務、淨值與滾動產物的 SHA256 皆相符。同一原執行緒有符合固定配置的新回合後可接續本工單。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1f8a3-7687-76a2-87ca-652ba81da0b7
+accepted_at_utc: 2026-11-20T11:08:14.399315+00:00
+completion_sha: null
+
+原 Desktop 執行緒本回合開始 2026-11-20T11:07:04.750Z，同回合配置讀回 gpt-6.2-sol／high，符合鎖定配置。沿正式已發布工單由原 C11 接手。
