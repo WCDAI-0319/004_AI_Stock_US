@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-20 美股核准配置是否比簡單 ETF 組合更值得持有
+
+已發布給原 C_AIStock_11。以美元連續帳裁定：逆波動交易帶與已核准個股的回撤改善，能否由更簡單的 QQQ、SMH 和現金組合複製。交兩種成本、分期、風險匹配與策略取捨。 [固定 INPUT](../RESULTS/us-approved-etf-frontier-value-20261120/INPUT.md) · [STATE](../RESULTS/us-approved-etf-frontier-value-20261120/STATE.md) · [TASK](../RESULTS/us-approved-etf-frontier-value-20261120/TASK.md)
+
 ## 2026-11-20 LLY 產業與核心部位研究結案
 
 原 C11 完成 144 組帳。XLV 改善 LLY 風險配對至 32/108 月，仍未達門檻。核心下行配重主成本長帳費後年化 25.85%，低於固定 26.49% 及同目標靜態 26.35%，排除。研究提交 a4d08b5 通過 264 項本機測試與 [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44730466265)，2026 行情未讀。 [報告](../RESULTS/us-approved-sector-benchmark-position-longrun-20261120/REPORT.md) · [STATE](../RESULTS/us-approved-sector-benchmark-position-longrun-20261120/STATE.md)

@@ -1,0 +1,53 @@
+# us-approved-etf-frontier-value-20261120
+
+美股核准配置是否比簡單 ETF 組合更值得持有
+
+task_id: us-approved-etf-frontier-value-20261120
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 4a2903db3e884a02f160d49cdb260a60675d2832
+predecessor_task_id: us-approved-sector-benchmark-position-longrun-20261120
+predecessor_state_blob_sha: e9da6185dccaaca286fafcbaa783a736de40402e
+predecessor_task_blob_sha: 12af9ccd3af7408d0867991a9a762db087e240ef
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
+publication_guard_central_state_blob_sha: e9da6185dccaaca286fafcbaa783a736de40402e
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：以美元連續帳裁定：逆波動交易帶與已核准個股的回撤改善，能否由更簡單的 QQQ、SMH 和現金組合複製。交兩種成本、分期、風險匹配與策略取捨。
+- **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 絕對與同風險三美股基準。前案美元逆波動加帶相對 ETF 各半年化僅多 0.42 點，但最大回撤少 13.09 點。最後一案下行配重落後固定比，尚待核對低回撤能否由簡單 ETF 配現金解釋。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+input_blob_sha: b82c1e245da1f043f44bd4523e796414ad8c4afe
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-approved-etf-frontier-value-20261120/INPUT.md
+task_path: RESULTS/us-approved-etf-frontier-value-20261120/TASK.md
+report_path: RESULTS/us-approved-etf-frontier-value-20261120/REPORT.md
+
+## 發布與接手
+
+Roadmap Alignment PASS。前案[結案紀錄](../us-approved-sector-benchmark-position-longrun-20261120/TASK.md)及原執行緒均已結束。由原 C_AIStock_11 核對固定 INPUT、STATE 與本 TASK 後受理。

@@ -1,20 +1,20 @@
-# us-approved-sector-benchmark-position-longrun-20261120
+# us-approved-etf-frontier-value-20261120
 
-LLY 產業對照與核准 ETF 核心的部位比較
+美股核准配置是否比簡單 ETF 組合更值得持有
 
-task_id: us-approved-sector-benchmark-position-longrun-20261120
+task_id: us-approved-etf-frontier-value-20261120
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 2857b070825cb4f5229a5d12f39c65d80d70a176
-predecessor_task_id: us-approved-stock-etf-replacement-20261120
-predecessor_state_blob_sha: 4a4d21a47a23147e69b666a3b2b7757f41a0b0ae
-predecessor_task_blob_sha: cc7c53185aed7ece9ba9e27567371dd342a72c34
+source_head_sha: 4a2903db3e884a02f160d49cdb260a60675d2832
+predecessor_task_id: us-approved-sector-benchmark-position-longrun-20261120
+predecessor_state_blob_sha: e9da6185dccaaca286fafcbaa783a736de40402e
+predecessor_task_blob_sha: 12af9ccd3af7408d0867991a9a762db087e240ef
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
-publication_guard_central_state_blob_sha: 4a4d21a47a23147e69b666a3b2b7757f41a0b0ae
+publication_guard_central_input_blob_sha: bfb3d4ff8208b64fc3d314c6a59c695d72cb0466
+publication_guard_central_state_blob_sha: e9da6185dccaaca286fafcbaa783a736de40402e
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
@@ -30,8 +30,8 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 
-- **預計交付**：交 LLY 的產業匹配、同窗口成本後差額與情境判斷，以及未達標或效益過小時的核准 QQQ／SMH 核心部位實驗。用絕對及同風險三基準交配置取捨。
-- **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 雙路驗收。前案 LLY 淨差一致但 108 個月皆無合格匹配，固定組年化較 ETF 各半高 0.89 點仍未過門檻。先處理歸因，再檢驗對核心配置有實質影響的方法。
+- **預計交付**：以美元連續帳裁定：逆波動交易帶與已核准個股的回撤改善，能否由更簡單的 QQQ、SMH 和現金組合複製。交兩種成本、分期、風險匹配與策略取捨。
+- **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 絕對與同風險三美股基準。前案美元逆波動加帶相對 ETF 各半年化僅多 0.42 點，但最大回撤少 13.09 點。最後一案下行配重落後固定比，尚待核對低回撤能否由簡單 ETF 配現金解釋。
 
 publication_status: PUBLISHED_NOT_ADMITTED
 status: PUBLISHED_NOT_ADMITTED
@@ -43,18 +43,20 @@ writer_stopped: false
 accepted_input_blob_sha: null
 research_executed: false
 ci: NOT_RUN
-input_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/INPUT.md
-task_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/TASK.md
-report_path: RESULTS/us-approved-sector-benchmark-position-longrun-20261120/REPORT.md
+input_path: RESULTS/us-approved-etf-frontier-value-20261120/INPUT.md
+task_path: RESULTS/us-approved-etf-frontier-value-20261120/TASK.md
+report_path: RESULTS/us-approved-etf-frontier-value-20261120/REPORT.md
 
 ## 發布與接手
 
-原 C_AIStock_11 接至本案研究檢查點。Roadmap Alignment PASS，依據見[前案](../us-approved-stock-etf-replacement-20261120/TASK.md)。核對固定 INPUT、STATE、TASK 及原生回合，按既有程序受理。
+Roadmap Alignment PASS。前案[結案紀錄](../us-approved-sector-benchmark-position-longrun-20261120/TASK.md)及原執行緒均已結束。由原 C_AIStock_11 核對固定 INPUT、STATE 與本 TASK 後受理。
 
 ## 驗收與研究
 
-先選一個預先定義、免費可重現、具同期上市與可用價格／公司行動證據的美國醫療類股 ETF 當研究基準（可用已有來源）；必要時再選一個同範圍合法替代或用共同可驗窗口。報告 ETF 內 LLY 的當時權重及賽道差，如持股資料缺漏，給界限並保留不能分辨處。只作研究對照，不加入核准持股。沿前案每次僅換月首 LLY 的 3%、其餘標的和規則相同；比較固定 LLY、醫療對照及原 QQQ／SMH 對照。先鎖定匹配及判定，列市場／產業風險、合格月及殘留差。分清是否重現當產業順風時整體獲利及 LLY 自身額外貢獻。保持原美元本金、下單前已知資訊、整股、歷史交割、收益／權益、雙成本（25／50 bps 佣金另加 10 bps 單邊滑價及規費），2017–2025、共同期間及 2022 重啟。交整帳 CAGR、MDD、終值與分期反轉。
+只使用美股、美元帳務及核准投資名單。重用 [固定名單長帳](../us-approved-long-history-core-comparison-20261120/REPORT.md) 與 [最近的核心配重比較](../us-approved-sector-benchmark-position-longrun-20261120/REPORT.md)。沿用原 USD 100,000、整股、配息和已審公司行動、交割及可用現金、單邊 25／50 bps 佣金另加原 10 bps 滑價與規費、相同現金利息假設。SPY 僅作基準，SPCX 依核准發行人可用歷史；加入可投資標的須由使用者另行決定。
 
-來源／配對仍不足、僅是產業效果、或即使留 LLY 整帳仍未過 v3.4 任一路，直接轉核准 QQQ／SMH 的核心部位。同一批已授權個股配置固定，流程先核與既有 63 日進出、波動縮放、固定比例與 ETF 輪動的實際不同。用原始帳定位最大回撤及落後 SMH 的歷史區段；在 2017–2021 凍結一條依當時下行共變及風險貢獻調整 QQQ／SMH 相對權重的無槓桿規則。目的是市場共同下跌且 SMH 風險占比升高才降低 SMH 權重，風險恢復依事前條件回補，保持股票總額或以同曝險方式對照，避免把多持現金當成擇時功勞。對照固定各半及同平均 SMH 曝險的靜態配置，控制額外換手，報雙成本、留出分期／已見後段、閒置資金、錯過上漲、回撤與回復日數；若初擬規則已等價，改用跨月固定 QQQ／SMH 比例的可達前緣做有限檢驗，報是否純權重已足以達標。沿 v3.4 比 SPY／QQQ／SMH 的絕對與同風險兩路；交可採為研究候選或排除的依據。SPCX 僅用合格同發行人歷史，維持核准名單；無需開放 2026 或新增可投資股票。
+核心問題是用兩檔 ETF 和現金是否就能以一樣的風險得到一樣的報酬。用 2017–2021 的資訊預先固定少量 QQQ／SMH 相對比例、可交易的 ETF／現金比例或既有同風險方法、相同的再平衡時鐘。以 QQQ／SMH 各半全投入、簡單 ETF 配現金、舊逆波動加 3 個百分點交易帶、舊共變異加帶做同帳比較；原固定核准個股疊加帳及月等權作參照。復用完全相同的舊逐日帳，僅補缺少的可交易比較；不能以事後全期回撤或波動反推持倉。把「減少市場曝險」與「從核准個股分散風險」拆開，報最大回撤發生時間、恢復日數、曝險、閒置現金、成本及相對 ETF 的淨差。沿先前已得的排除 LLY 結果檢查集中；可用預定的同風險 ETF 組改配相同資金量辨識其增量。列凍結名單的事後選擇限制。
 
-只用合法免費資料及既有研究權限。2017–2025 回測，2026 封存。僅原執行緒為本案主要 Writer，沿同單處理可回復錯誤及預定分支；正式策略、帳戶、排程、交易與付費均不在範圍。可寫本單研究程式、必要測試、報告與原程序的研究狀態。成果列可核來源 SHA、對應 CI、原生模型與停止證據。到達有數字可決定去留的檢查點，交與現行 spec 的差距及一個建議。
+裁定基於兩種成本的 2017–2025 長帳、2022–2025 承接與 2022 重啟、已見分段及 v3.4 的 SPY／QQQ／SMH 原始與同風險三基準。以原同風險允差與預先寫明的實質差檢驗，列實際風險誤差；若風險無重疊，給可比較範圍。簡單組合可複製時，交最簡美股研究基準並建議停止該複雜分支；只有複雜策略在匹配風險、提高成本及分期後仍有優勢，才列保留原因。交美元費後 CAGR、最大回撤、終值、必要時波動與尾部，以及一個下一步。
+
+研究期 2017–2025，2026 封存，僅用已有或免費合法資料。原執行緒單一 Writer 依同工單處理可回復錯誤、可行替代與負結果至上述檢查點。寫入限本 repo 本單研究程式、必要測試、研究產物與依原程序的狀態。禁止正式帳戶、排程、下單、付費或自動升階。交來源 SHA、實際測試、對應 CI、原生受理／實際模型／停止回執。
