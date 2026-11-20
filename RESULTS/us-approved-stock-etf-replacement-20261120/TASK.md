@@ -34,16 +34,16 @@ research_budget_twd: 0
 - **Roadmap 對應**：004 C2 核准名單的部位管理以及 v3.4 三基準雙路。前單固定個股年化改善 0.89 個百分點，63 日進出未改善；本單直接判斷個股在相近核心曝險下有無獨立貢獻。
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_STOCK_ETF_REPLACEMENT_WITH_LIMITATIONS
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
 input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
 research_executed: true
-ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
+ci: SUCCESS
 input_path: RESULTS/us-approved-stock-etf-replacement-20261120/INPUT.md
 task_path: RESULTS/us-approved-stock-etf-replacement-20261120/TASK.md
 report_path: RESULTS/us-approved-stock-etf-replacement-20261120/REPORT.md
@@ -75,10 +75,33 @@ admission_check_result: BLOCKED_NATIVE_CONFIG_MISMATCH
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1f8a3-7687-76a2-87ca-652ba81da0b7
 accepted_at_utc: 2026-11-20T11:08:14.399315+00:00
-completion_sha: null
+completion_sha: 55d26e103d0da3334528e9533f93c9d6ea7d62ff
 
 原 Desktop 執行緒本回合開始 2026-11-20T11:07:04.750Z，同回合配置讀回 gpt-6.2-sol／high，符合鎖定配置。沿正式已發布工單由原 C11 接手。
 
 ## 研究與本機驗收
 
 180 組帳完成，72 組復用、108 組新帳。276,300 筆 NAV、165,780 筆帳務與 42,444 筆模擬成交。LLY 的費後差均支持留股，108 個合資格長帳月全部超配對容差。其他四檔分期或窗口反轉，SPCX 無合格歷史。絕對及同風險三基準均未通過。2026 行情未讀。261 項本機測試通過。
+
+## 最終驗收
+
+completion_source_sha: 55d26e103d0da3334528e9533f93c9d6ea7d62ff
+ci_run_id: 44725812726
+ci_conclusion: success
+local_tests: 261_PASS
+comparison_accounts_verified: 180
+reused_accounts_verified: 72
+new_accounts_reconciled: 108
+daily_nav_rows_verified: 276300
+new_ledger_rows_verified: 165780
+new_simulated_fills_verified: 42444
+absolute_return_gate: NOT_MET
+matched_three_benchmark_gate: NOT_MET
+holdout_2026_opened: false
+broker_real_performance: UNKNOWN
+adoption_status: NOT_ESTABLISHED
+completed_at_utc: 2026-11-20T11:14:04.771871+00:00
+
+五檔替代均證據不足。LLY 的留股差方向一致，0/108 合資格月達標。VRT、ETN、BNTX、AMGN 結果跨分期或配置口徑反轉。維持 ETF 基準與固定個股研究對照。下一步僅提議檢驗合法產業 ETF 能否改善 LLY 曝險匹配。
+
+原 C11 釋放本工單 Writer。宿主最後回覆待完成。[GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44725812726)

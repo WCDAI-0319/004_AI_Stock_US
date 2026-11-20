@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-20 個股逐檔換回 ETF 結案
+
+原 C11 完成 180 組帳。LLY 的留股差各條件為正，QQQ／SMH 無法在 108 個合資格決策月配到其曝險。其餘四檔期間或口徑反轉。各檔證據不足，維持 ETF 研究基準及固定個股對照。研究提交 55d26e1 通過 261 項測試及 [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44725812726)，2026 未讀。 [報告](../RESULTS/us-approved-stock-etf-replacement-20261120/REPORT.md) · [STATE](../RESULTS/us-approved-stock-etf-replacement-20261120/STATE.md)
+
 ## 2026-11-20 核准個股部位逐檔換回 ETF 的比較
 
 已發布給 C_AIStock_11。交既有固定小額個股帳及逐檔換回 QQQ／SMH 的連續費後帳、匹配誤差、跨窗口與雙成本結果，按檔提出保留、可替代或證據不足的建議。 [固定 INPUT](../RESULTS/us-approved-stock-etf-replacement-20261120/INPUT.md) · [STATE](../RESULTS/us-approved-stock-etf-replacement-20261120/STATE.md) · [TASK](../RESULTS/us-approved-stock-etf-replacement-20261120/TASK.md)
