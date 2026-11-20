@@ -42,8 +42,8 @@ writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
 input_blob_sha: c63ab29f8108e9b89f1f0a23cddb89006b42074a
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-stock-etf-replacement-20261120/INPUT.md
 task_path: RESULTS/us-approved-stock-etf-replacement-20261120/TASK.md
 report_path: RESULTS/us-approved-stock-etf-replacement-20261120/REPORT.md
@@ -78,3 +78,7 @@ accepted_at_utc: 2026-11-20T11:08:14.399315+00:00
 completion_sha: null
 
 原 Desktop 執行緒本回合開始 2026-11-20T11:07:04.750Z，同回合配置讀回 gpt-6.2-sol／high，符合鎖定配置。沿正式已發布工單由原 C11 接手。
+
+## 研究與本機驗收
+
+180 組帳完成，72 組復用、108 組新帳。276,300 筆 NAV、165,780 筆帳務與 42,444 筆模擬成交。LLY 的費後差均支持留股，108 個合資格長帳月全部超配對容差。其他四檔分期或窗口反轉，SPCX 無合格歷史。絕對及同風險三基準均未通過。2026 行情未讀。261 項本機測試通過。
