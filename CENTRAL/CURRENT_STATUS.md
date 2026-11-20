@@ -1,5 +1,10 @@
 # 目前狀態
 
+## 2026-11-20 核准名單配置與三 ETF 同風險驗收結案
+
+原 C11 已完成三窗口與兩成本的 132 帳、逐日與 12／36 月滾動驗收。絕對報酬與穩健核心均未達採用標準。保留 LLY 的相關性加交易帶全期同風險通過，但後段及排除 LLY 壓力不穩健。256 項測試與來源 5a3455f 的 CI 44689952869 通過，2026 行情未讀。 [報告](../RESULTS/us-approved-core-etf-risk-parity-20261120/REPORT.md) · [固定 INPUT](../RESULTS/us-approved-core-etf-risk-parity-20261120/INPUT.md) · [TASK](../RESULTS/us-approved-core-etf-risk-parity-20261120/TASK.md) · [STATE](../RESULTS/us-approved-core-etf-risk-parity-20261120/STATE.md)
+
+
 ## 2026-11-20 固定名單長期驗證與 ETF 對照結案
 
 原 C11 同回合完成。2017 長帳、七檔共同帳、2022 重啟共 78 帳，兩成本及風險配對、逐檔歸因、排除壓力與美元匯率鍵均交付。逆波動加帶主成本 26.02%／−27.14%，ETF 各半 25.60%／−40.23%。三個候選去 LLY 後皆低於 ETF 各半年化，保留原逆波動研究對照。254 項測試與來源 4768773 的 CI 44625926577 通過。2026 行情未讀。 [報告](../RESULTS/us-approved-long-history-core-comparison-20261120/REPORT.md) · [固定 INPUT](../RESULTS/us-approved-long-history-core-comparison-20261120/INPUT.md) · [TASK](../RESULTS/us-approved-long-history-core-comparison-20261120/TASK.md) · [STATE](../RESULTS/us-approved-long-history-core-comparison-20261120/STATE.md)

@@ -33,15 +33,15 @@ research_budget_twd: 0
 - **Roadmap 對應**：004 C2 核准名單部位管理及 v3.4 三基準雙路驗收。前案已交固定 ETF 各半的事前風險配對與排除 LLY 的原始績效，未交三個單獨 ETF 的同風險完整帳，以及同風險下的排除 LLY 交叉。本單直接補上兩項證據，用以判定配置是否有可保留的費後增量。
 
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_THREE_ETF_RISK_PARITY_WITH_LIMITATIONS
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 5f465a2222fb9c4021295391f07d46612f36a991
 research_executed: true
-ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
+ci: SUCCESS
 input_path: RESULTS/us-approved-core-etf-risk-parity-20261120/INPUT.md
 task_path: RESULTS/us-approved-core-etf-risk-parity-20261120/TASK.md
 report_path: RESULTS/us-approved-core-etf-risk-parity-20261120/REPORT.md
@@ -56,10 +56,36 @@ input_blob_sha: 5f465a2222fb9c4021295391f07d46612f36a991
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a1f7aa-f471-76e2-8398-17abb30a9b9a
 accepted_at_utc: 2026-11-20T06:37:04.902122+00:00
-completion_sha: null
+completion_sha: 5a3455f595b9f34537083c5f16033a5bcc6bcffc
 
 Codex Desktop 當前原回合 inProgress，上一回合 01a1f5ce-5399-77d3-b216-aa6a29106130 completed。宿主 2026-11-20T06:35:38.509Z 啟動，06:35:39.233Z 的 turn_context 讀回 gpt-6.2-sol／high。原宿主查詢阻塞已由同一原執行緒的本回合證據解除，原 C11 單線寫入。
 
 ## 歷史研究實算
 
-三起算窗口、兩成本完整交 132 組帳，54 組原帳雜湊復用，78 組新帳。202,620 筆逐日 NAV、115,368 筆新增帳務列、23,800 筆新增模擬成交及 60,400 筆滾動觀察已驗。絕對報酬未通過。保留 LLY 的相關性加交易帶在全期、兩成本通過三個實現波動配對與報酬差；2024–2025 與排除 LLY 的 2022 重啟結果反轉，未達穩健核心採用門檻。配置比較收尾，保留簡單 ETF 與原有研究對照。2026 未讀。256 項本機測試通過，來源 CI 待驗。
+三起算窗口、兩成本完整交 132 組帳，54 組原帳雜湊復用，78 組新帳。202,620 筆逐日 NAV、115,368 筆新增帳務列、23,800 筆新增模擬成交及 60,400 筆滾動觀察已驗。絕對報酬未通過。保留 LLY 的相關性加交易帶在全期、兩成本通過三個實現波動配對與報酬差；2024–2025 與排除 LLY 的 2022 重啟結果反轉，未達穩健核心採用門檻。配置比較收尾，保留簡單 ETF 與原有研究對照。2026 未讀。256 項本機測試與來源 GitHub CI 通過。
+
+## 最終驗收與 Writer 釋放
+
+completion_source_sha: 5a3455f595b9f34537083c5f16033a5bcc6bcffc
+ci_run_id: 44689952869
+ci_conclusion: success
+local_tests: 256_PASS
+comparison_accounts_verified: 132
+reused_verified_accounts: 54
+new_accounts_reconciled: 78
+daily_nav_rows_verified: 202620
+new_account_rows_verified: 115368
+new_simulated_fills_verified: 23800
+rolling_observations_verified: 60400
+absolute_return_gate: NOT_MET
+robust_core_gate: NOT_MET
+holdout_2026_opened: false
+broker_real_performance: UNKNOWN
+adoption_status: NOT_ESTABLISHED
+completed_at_utc: 2026-11-20T06:45:30.794698+00:00
+
+原 C11 同回合以 gpt-6.2-sol／high 完成。保留 LLY 的相關性加交易帶在兩成本通過長帳全期同風險三基準，分期和排除 LLY 壓力不足以支持採用。配置比較結束，保留 ETF 及原候選研究對照。
+
+本收尾提交後釋放本任務 Writer。原回合宿主最後回覆待完成。
+
+[研究報告](../RESULTS/us-approved-core-etf-risk-parity-20261120/REPORT.md) · [CI 回執](../RESULTS/us-approved-core-etf-risk-parity-20261120/CI_RECEIPT.json) · [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44689952869)
