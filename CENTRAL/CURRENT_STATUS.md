@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-20 QQQ／SMH 核心與小額個股部位結案
+
+原 C11 完成三窗口、兩成本共 96 組費後帳。固定個股主成本長帳年化 26.49%，排除 LLY 為 26.05%，ETF 各半為 25.60%。2024–2025 原始分期反轉，四組配置均未達 v3.4 三基準採用門檻。ETF 各半留作研究基準，固定個股留作對照，63 日條件式停止推進。258 項測試及提交 1596d8e 的 [CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44700712969) 通過，2026 行情未讀。 [報告](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/REPORT.md) · [固定 INPUT](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/INPUT.md) · [TASK](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/TASK.md) · [STATE](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/STATE.md)
+
 ## 2026-11-20 核准名單配置與三 ETF 同風險驗收結案
 
 原 C11 已完成三窗口與兩成本的 132 帳、逐日與 12／36 月滾動驗收。絕對報酬與穩健核心均未達採用標準。保留 LLY 的相關性加交易帶全期同風險通過，但後段及排除 LLY 壓力不穩健。256 項測試與來源 5a3455f 的 CI 44689952869 通過，2026 行情未讀。 [報告](../RESULTS/us-approved-core-etf-risk-parity-20261120/REPORT.md) · [固定 INPUT](../RESULTS/us-approved-core-etf-risk-parity-20261120/INPUT.md) · [TASK](../RESULTS/us-approved-core-etf-risk-parity-20261120/TASK.md) · [STATE](../RESULTS/us-approved-core-etf-risk-parity-20261120/STATE.md)
