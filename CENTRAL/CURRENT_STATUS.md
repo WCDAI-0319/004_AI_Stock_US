@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-20 核准個股部位逐檔換回 ETF 的比較
+
+已發布給 C_AIStock_11。交既有固定小額個股帳及逐檔換回 QQQ／SMH 的連續費後帳、匹配誤差、跨窗口與雙成本結果，按檔提出保留、可替代或證據不足的建議。 [固定 INPUT](../RESULTS/us-approved-stock-etf-replacement-20261120/INPUT.md) · [STATE](../RESULTS/us-approved-stock-etf-replacement-20261120/STATE.md) · [TASK](../RESULTS/us-approved-stock-etf-replacement-20261120/TASK.md)
+
 ## 2026-11-20 QQQ／SMH 核心與小額個股部位結案
 
 原 C11 完成三窗口、兩成本共 96 組費後帳。固定個股主成本長帳年化 26.49%，排除 LLY 為 26.05%，ETF 各半為 25.60%。2024–2025 原始分期反轉，四組配置均未達 v3.4 三基準採用門檻。ETF 各半留作研究基準，固定個股留作對照，63 日條件式停止推進。258 項測試及提交 1596d8e 的 [CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44700712969) 通過，2026 行情未讀。 [報告](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/REPORT.md) · [固定 INPUT](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/INPUT.md) · [TASK](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/TASK.md) · [STATE](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/STATE.md)

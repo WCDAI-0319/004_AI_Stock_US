@@ -1,18 +1,18 @@
-# us-approved-etf-core-stock-sleeve-20261120｜QQQ／SMH 核心與核准個股部位的淨貢獻
+# us-approved-stock-etf-replacement-20261120｜核准個股部位逐檔換回 ETF 的比較
 
-task_id: us-approved-etf-core-stock-sleeve-20261120
+task_id: us-approved-stock-etf-replacement-20261120
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 8de0036b75d3a0d57787773a9d36327054f60892
-predecessor_task_id: us-approved-core-etf-risk-parity-20261120
-predecessor_state_blob_sha: 43489c1246eddb978468bb8a20187b4fa4424527
-predecessor_task_blob_sha: 16d28eb998b007923ead79ecc909d8a8d02203b5
+source_head_sha: e6edc508754e47ac99e375c204eddb466452c6c2
+predecessor_task_id: us-approved-etf-core-stock-sleeve-20261120
+predecessor_state_blob_sha: dd989908908ec9f9c42b4522a6e9fafae7002188
+predecessor_task_blob_sha: df76b2f9ae084a5b7d3518973601b40b252bbeec
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: 5f465a2222fb9c4021295391f07d46612f36a991
-publication_guard_central_state_blob_sha: 082fe3352cfd9af618dfc06db84343d240baa399
+publication_guard_central_input_blob_sha: ee5ef8c269ba8a7896e88ee2323e8cf0c7c5daaa
+publication_guard_central_state_blob_sha: c8c3cf850fab5f8d5a50c319039570f39bf180bf
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
@@ -22,70 +22,29 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: gpt-6.2-sol
-observed_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 
-- **預計交付**：交 ETF 核心、固定／有條件小額個股部位的連續費後帳，含等曝險、雙成本、LLY 在場／排除、三基準及分期，裁定是否保留個股部位。
-- **Roadmap 對應**：C2 核准名單的部位管理，以及 v3.4 絕對報酬／同風險雙路。前次全名單配置在分期及排除 LLY 後反轉，本單直接測個股對固定 ETF 核心的淨貢獻。
+- **預計交付**：交既有固定小額個股帳及逐檔換回 QQQ／SMH 的連續費後帳、匹配誤差、跨窗口與雙成本結果，按檔提出保留、可替代或證據不足的建議。
+- **Roadmap 對應**：004 C2 核准名單的部位管理以及 v3.4 三基準雙路。前單固定個股年化改善 0.89 個百分點，63 日進出未改善；本單直接判斷個股在相近核心曝險下有無獨立貢獻。
 
-publication_status: NATIVE_ACCEPTED
-status: COMPLETE_ETF_CORE_STOCK_SLEEVE_WITH_LIMITATIONS
-native_codex_started: true
-native_host_status: FINAL_RESPONSE_PENDING
-native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
-writer: C_AIStock_11
-writer_stopped: true
-accepted_input_blob_sha: ee5ef8c269ba8a7896e88ee2323e8cf0c7c5daaa
-research_executed: true
-ci: SUCCESS
-input_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/INPUT.md
-task_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/TASK.md
-report_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/REPORT.md
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-approved-stock-etf-replacement-20261120/INPUT.md
+task_path: RESULTS/us-approved-stock-etf-replacement-20261120/TASK.md
+report_path: RESULTS/us-approved-stock-etf-replacement-20261120/REPORT.md
 
 ## 發布與接手
 
-使用者於 2026-11-20 台北時間授權派工。Roadmap Alignment PASS，依上列驗收與[前案工單](../us-approved-core-etf-risk-parity-20261120/TASK.md)。復用唯一原 C_AIStock_11。遠端已證前案停止；原生查詢未回傳，等待本單實際接手。原執行緒先核 main、固定 INPUT blob、同名 TASK 與 STATE，再同步真實受理、記回合和實際模型。研究單發布與接手回執分開。
-
-## 原生受理
-
-input_blob_sha: ee5ef8c269ba8a7896e88ee2323e8cf0c7c5daaa
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a1f7fb-f1d0-7ea0-b8d1-b33f8b9a8011
-accepted_at_utc: 2026-11-20T08:05:24.786313+00:00
-completion_sha: 1596d8e1e0557a3e76dd8b01973b8501cbf00ea8
-
-Codex Desktop 同名原執行緒本回合 inProgress，前回合 01a1f7aa-f471-76e2-8398-17abb30a9b9a completed。宿主 2026-11-20T08:04:06.245Z 啟動，08:04:06.635Z 讀回 gpt-6.2-sol／high。原 C11 單線接手本工單。
-
-## 研究與本機驗收
-
-三窗口兩成本完成 96 組比較帳。24 組原始 ETF 帳雜湊復用，72 組新帳。147,360 筆逐日 NAV、110,520 筆新增帳務、20,122 筆模擬成交及 41,072 筆滾動觀察完成核對。固定個股主成本全期費後年化 26.49%，排除 LLY 為 26.05%，ETF 各半對照為 25.60%。原始長帳 2024–2025 分期反轉，四臂兩條 v3.4 路徑均未通過。固定留作研究對照，條件式停止推進。2026 未讀。258 項本機測試已通過，等待本次研究提交的 GitHub CI。
-
-## 最終驗收與 Writer 釋放
-
-completion_source_sha: 1596d8e1e0557a3e76dd8b01973b8501cbf00ea8
-ci_run_id: 44700712969
-ci_conclusion: success
-local_tests: 258_PASS
-comparison_accounts_verified: 96
-reused_verified_accounts: 24
-new_accounts_reconciled: 72
-daily_nav_rows_verified: 147360
-new_account_rows_verified: 110520
-new_simulated_fills_verified: 20122
-rolling_observations_verified: 41072
-absolute_return_gate: NOT_MET
-matched_three_benchmark_gate: NOT_MET
-robust_core_gate: NOT_MET
-holdout_2026_opened: false
-broker_real_performance: UNKNOWN
-adoption_status: NOT_ESTABLISHED
-completed_at_utc: 2026-11-20T08:14:07.046577+00:00
-
-原 C11 同回合交付。固定個股部位保留作對照，ETF 各半維持研究基準，63 日條件式停止推進。固定長帳風險配對與 SPY 的實現波動差超過 1 個百分點，兩個短窗落後風險配對 SMH。兩成本原始長帳的 2024–2025 分期均反轉。原始主成本固定部位日末最高 18.21%，事前 15% 為月首目標上限。
-
-本收尾提交後釋放本任務 Writer。原回合宿主最後回覆待完成。
-
-[研究報告](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/REPORT.md) · [CI 回執](../RESULTS/us-approved-etf-core-stock-sleeve-20261120/CI_RECEIPT.json) · [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44700712969)
+依 2026-11-20 使用者授權派原 C_AIStock_11 至明確 checkpoint。Roadmap Alignment PASS，前案範圍與終態見[原工單](../us-approved-etf-core-stock-sleeve-20261120/TASK.md)。先核本單固定 INPUT、STATE、TASK 和原執行緒受理回執，按 repo 程序接手。

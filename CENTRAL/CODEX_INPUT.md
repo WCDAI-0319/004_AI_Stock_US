@@ -1,18 +1,18 @@
-# us-approved-etf-core-stock-sleeve-20261120｜QQQ／SMH 核心與核准個股部位的淨貢獻
+# us-approved-stock-etf-replacement-20261120｜核准個股部位逐檔換回 ETF 的比較
 
-task_id: us-approved-etf-core-stock-sleeve-20261120
+task_id: us-approved-stock-etf-replacement-20261120
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 8de0036b75d3a0d57787773a9d36327054f60892
-predecessor_task_id: us-approved-core-etf-risk-parity-20261120
-predecessor_state_blob_sha: 43489c1246eddb978468bb8a20187b4fa4424527
-predecessor_task_blob_sha: 16d28eb998b007923ead79ecc909d8a8d02203b5
+source_head_sha: e6edc508754e47ac99e375c204eddb466452c6c2
+predecessor_task_id: us-approved-etf-core-stock-sleeve-20261120
+predecessor_state_blob_sha: dd989908908ec9f9c42b4522a6e9fafae7002188
+predecessor_task_blob_sha: df76b2f9ae084a5b7d3518973601b40b252bbeec
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: 5f465a2222fb9c4021295391f07d46612f36a991
-publication_guard_central_state_blob_sha: 082fe3352cfd9af618dfc06db84343d240baa399
+publication_guard_central_input_blob_sha: ee5ef8c269ba8a7896e88ee2323e8cf0c7c5daaa
+publication_guard_central_state_blob_sha: c8c3cf850fab5f8d5a50c319039570f39bf180bf
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
@@ -28,8 +28,8 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 
-- **預計交付**：交 ETF 核心、固定／有條件小額個股部位的連續費後帳，含等曝險、雙成本、LLY 在場／排除、三基準及分期，裁定是否保留個股部位。
-- **Roadmap 對應**：C2 核准名單的部位管理，以及 v3.4 絕對報酬／同風險雙路。前次全名單配置在分期及排除 LLY 後反轉，本單直接測個股對固定 ETF 核心的淨貢獻。
+- **預計交付**：交既有固定小額個股帳及逐檔換回 QQQ／SMH 的連續費後帳、匹配誤差、跨窗口與雙成本結果，按檔提出保留、可替代或證據不足的建議。
+- **Roadmap 對應**：004 C2 核准名單的部位管理以及 v3.4 三基準雙路。前單固定個股年化改善 0.89 個百分點，63 日進出未改善；本單直接判斷個股在相近核心曝險下有無獨立貢獻。
 
 publication_status: PUBLISHED_NOT_ADMITTED
 status: PUBLISHED_NOT_ADMITTED
@@ -41,18 +41,18 @@ writer_stopped: false
 accepted_input_blob_sha: null
 research_executed: false
 ci: NOT_RUN
-input_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/INPUT.md
-task_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/TASK.md
-report_path: RESULTS/us-approved-etf-core-stock-sleeve-20261120/REPORT.md
+input_path: RESULTS/us-approved-stock-etf-replacement-20261120/INPUT.md
+task_path: RESULTS/us-approved-stock-etf-replacement-20261120/TASK.md
+report_path: RESULTS/us-approved-stock-etf-replacement-20261120/REPORT.md
 
 ## 發布與接手
 
-使用者於 2026-11-20 台北時間授權派工。Roadmap Alignment PASS，依上列驗收與[前案工單](../us-approved-core-etf-risk-parity-20261120/TASK.md)。復用唯一原 C_AIStock_11。遠端已證前案停止；原生查詢未回傳，等待本單實際接手。原執行緒先核 main、固定 INPUT blob、同名 TASK 與 STATE，再同步真實受理、記回合和實際模型。研究單發布與接手回執分開。
+依 2026-11-20 使用者授權派原 C_AIStock_11 至明確 checkpoint。Roadmap Alignment PASS，前案範圍與終態見[原工單](../us-approved-etf-core-stock-sleeve-20261120/TASK.md)。先核本單固定 INPUT、STATE、TASK 和原執行緒受理回執，按 repo 程序接手。
 
-## 研究與驗收
+## 驗收與研究
 
-前案 [三 ETF 同風險完整帳](../us-approved-core-etf-risk-parity-20261120/REPORT.md) 已結案，保留 LLY 的整池配置優勢無法通過分期與排除壓力。本次把 QQQ／SMH 各半固定為核心，只回答小額個股部位的進出是否值得。既有核准清單為 QQQ、SMH、SPCX、LLY、ETN、VRT、BNTX、AMGN，沿用各檔當時的歷史資格、暖機和來源；SPCX 仍不能把同碼不同發行人拼接。無自動擴充名單。
+以之前逐日核帳的 QQQ／SMH 核心與固定個股（合資格檔每檔 3%、合計月初目標上限 15%）為起點。對 LLY、ETN、VRT、BNTX、AMGN 各只替換一檔，其餘個股和核心規則固定；SPCX 沒有該發行人合格歷史的區間維持不可測。各替換帳依該股的當時上市／暖機資格生效。預先凍結一個簡單的替代權重估計，在每次月首僅以前一個美股收盤前已完成的歷史資料，選可投資的 QQQ／SMH 長倉組合，替換相同名目個股部位。用固定 ETF 各半替換作對照，前案若同帳同窗可復用。風險配對同時看共同市場與半導體曝險，無槓桿／放空，不以事後最優權重解釋增量；超出可配範圍要給誤差並保留不可辨識。區分「整體組合少了該檔後的差」與單股帳上損益；逐檔差不能直接相加。
 
-在同一美元連續帳、同目標總曝險與買力下比較 ETF-only、固定小額等權個股、同上限但有條件進出個股。個股部位上限預設組合 15%，事前凍結精簡進出規則，未用的個股額度依同一核心權重回 ETF，原現金規則各臂一致。記實現曝險與事前風險匹配誤差。用相同規則交叉 LLY 在場／排除；排除只在研究帳，部位未使用金額回 ETF 並保留上限。復用合法歷史 2017–2025 與前案可比較窗口，分開披露共同窗、2022 重啟、分期與來源限制。沿用整股、歷史交割、盤前買力、企業行動、單邊 25／50 bps 加 10 bps 滑價，無新增付費資料或 FX 前置。
+同一美元本金與資金時鐘、單邊 25／50 bps 另加 10 bps 滑價及規費、盤前買力／交割及整股。2017–2025 長帳、前案歷史共同窗口、2022 重啟與分期逐一比；同起點的完整帳、CAGR、MDD、回復日數、集中度、換手、費用與實現曝險差，按不同成本和期間檢查是否翻轉。復用 ETF 原始／同風險三基準，不混兩種口徑。不可由事後單一明星倒推正式增減股；交各股研究分類與整體配置建議。可寫工單內研究證據、必要程式、測試與既有研究狀態入口。
 
-交全期及分期費後 CAGR、MDD、終值、回復時間、集中度、曝險、換手、成本和逐年／12、36 月滾動結果。保留同定義可復用的 SPY／QQQ／SMH 原始與事前同風險比較，依 v3.4 分兩路驗收。判斷個股是否有不靠 LLY 且結果跨期與雙成本可維持的增量；負結果用量化差距結案。可寫範圍為本工單目錄和必要隔離研究程式／測試、中央研究入口，原 C11 同單完成回執、實際模型、來源 SHA、測試、對應 CI 與停寫。2026 封存、正式策略與帳戶不動，普通 checkpoint 及可復原錯誤繼續。
+本單只用合法免費的 2017–2025 歷史研究資料，2026 封存。原 C_AIStock_11 為唯一 Writer。在同單處理可復原錯誤、負結果與所有獨立可行項目，做到本案明確的研究 checkpoint，在報告交原因、與目標差距和單一下一步建議。正式策略、帳戶、排程、股票名單與交易授權保持原設定。依原程序記錄受理、實際模型、成果提交、對應 CI 及停止事件。
