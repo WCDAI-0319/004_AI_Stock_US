@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：固定限幅月等權與 QQQ/SMH/現金對照，完成同曝險預算、同成本的降曝險與回補連續帳，量化費後回撤改善及 CAGR 代價，裁定保留固定或採取擇時。
 - **Roadmap 對應**：004 C2 核准名單內部位管理及 v3.4 SPY／QQQ／SMH 雙路。前案在 LLY 10% 共同目標上限下，同風險月等權優於兩種動態調權；已知 75% 五收盤回補方案在舊逆波動帳改善回撤但報酬折損，本單直接驗該規則在簡單配置的淨增量。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 4751597ea9f2835046c6d5aef8bdd8efd186cb07
 input_blob_sha: 4751597ea9f2835046c6d5aef8bdd8efd186cb07
 research_executed: false
 ci: NOT_RUN
@@ -61,3 +61,12 @@ Roadmap Alignment PASS。原 [結案工單](../us-approved-lly-cap-allocation-20
 沿既有 10 萬美元、2017–2025 長帳、2022–2025 承接及空倉重啟、既有子段，兩種單邊佣金 25／50 bps 並保留前案滑價規費、現金與交割時鐘。交費後年化、終值、回撤、波動、持股與現金比例、換手、最深回撤與回復，以及是否到達原 v3.4 絕對／同風險三基準條件。若只有持股較少帶來回撤改善，量化相同平均曝險的簡單方式所能達成的效果和差距；若動態具有跨窗、跨成本增量，交其費後收益與回撤權衡。
 
 沿原指定執行緒、原 Writer 和本單固定 INPUT 執行。依既有開發紀錄及 roadmap 自主解決可回復錯誤；第一組沒有勝出可沿本單明列替代路徑繼續，做到有明確候選，或交足以決定下一步的量化負結果。2017–2025 歷史研究，2026 封存。僅使用已有及合法免費資料。權限限本案研究、必要測試、成果與原單狀態，正式策略、正式帳本、排程、券商、交易與付費均不屬本案。交來源／結果 SHA、適用 CI、實際原生受理、模型配置及停止回執。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1fe87-51b9-73d0-948b-ec20c48403bf
+accepted_at_utc: 2026-11-21T14:36:08.826003+00:00
+completion_sha: null
+
+原 C11 本回合於 2026-11-21T14:34:03.599Z 開始，14:34:04.067Z 讀回 gpt-6.2-sol／high。前案原生回合已完成且 Writer 已釋放，原執行緒受理本單。
