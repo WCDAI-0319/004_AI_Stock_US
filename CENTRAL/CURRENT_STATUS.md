@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-21 同一 LLY 上限的配置結案
+
+原 C11 完成 144 組帳。10% 月首目標下，主成本同預算長帳年化為等權 18.83%、逆波動 18.11%、相關性 18.05%。動態未過穩健門檻，保留限幅等權及 ETF／現金對照，後續只研究總曝險與現金管理。研究提交 ef36f46 通過 270 項本機測試和 [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44898491839)。2026 未讀。 [報告](../RESULTS/us-approved-lly-cap-allocation-20261121/REPORT.md) · [STATE](../RESULTS/us-approved-lly-cap-allocation-20261121/STATE.md)
+
 ## 2026-11-21 同一 LLY 上限下的等權與動態配置
 
 已發布予原 C_AIStock_11，原生受理狀態以本單 [STATE](../RESULTS/us-approved-lly-cap-allocation-20261121/STATE.md) 與 [TASK](../RESULTS/us-approved-lly-cap-allocation-20261121/TASK.md) 為準。[固定 INPUT](../RESULTS/us-approved-lly-cap-allocation-20261121/INPUT.md)。
