@@ -1,0 +1,53 @@
+# us-lly-cap-equity-exposure-cash-20261121
+
+固定美股配置下的降曝險、回補與現金
+
+task_id: us-lly-cap-equity-exposure-cash-20261121
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 23e7f76cbd8f2f0642c62fdb3e8f52ff6be08dd7
+predecessor_task_id: us-approved-lly-cap-allocation-20261121
+predecessor_state_blob_sha: 296311eb8824dc63328d63849b2c3e5d89fb11e7
+predecessor_task_blob_sha: 1f35671d5b3ec29c9d99d77e596d75ca885644d0
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: dfb0bb5a0be9e6278d16876bfe5a38a31960e4a1
+publication_guard_central_state_blob_sha: 296311eb8824dc63328d63849b2c3e5d89fb11e7
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：固定限幅月等權與 QQQ/SMH/現金對照，完成同曝險預算、同成本的降曝險與回補連續帳，量化費後回撤改善及 CAGR 代價，裁定保留固定或採取擇時。
+- **Roadmap 對應**：004 C2 核准名單內部位管理及 v3.4 SPY／QQQ／SMH 雙路。前案在 LLY 10% 共同目標上限下，同風險月等權優於兩種動態調權；已知 75% 五收盤回補方案在舊逆波動帳改善回撤但報酬折損，本單直接驗該規則在簡單配置的淨增量。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+input_blob_sha: 4751597ea9f2835046c6d5aef8bdd8efd186cb07
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/INPUT.md
+task_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/TASK.md
+report_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/REPORT.md
+
+## 發布與接手
+
+Roadmap Alignment PASS。原 [結案工單](../us-approved-lly-cap-allocation-20261121/TASK.md) 已停止，已核對原生結束回執。原 C_AIStock_11 核對固定 INPUT／STATE／TASK 後受理。
