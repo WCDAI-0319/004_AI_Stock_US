@@ -42,8 +42,8 @@ writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: dfb0bb5a0be9e6278d16876bfe5a38a31960e4a1
 input_blob_sha: dfb0bb5a0be9e6278d16876bfe5a38a31960e4a1
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-approved-lly-cap-allocation-20261121/INPUT.md
 task_path: RESULTS/us-approved-lly-cap-allocation-20261121/TASK.md
 report_path: RESULTS/us-approved-lly-cap-allocation-20261121/REPORT.md
@@ -68,3 +68,7 @@ accepted_at_utc: 2026-11-21T11:13:24.451182+00:00
 completion_sha: null
 
 原 C11 本回合於 2026-11-21T11:12:00.769Z 啟動，11:12:01.185Z 讀回 gpt-6.2-sol／high。前案回合已結束且 Writer 已停止，沿原執行緒接手已發布工單。
+
+## 研究與本機驗收
+
+10% 月首目標上限按 2017–2021 的約束覆蓋凍結。144 組帳、112 復用及 32 新帳，核 235,080 筆 NAV、52,240 筆新帳務、2,496 筆月首決策及 15,190 筆模擬成交。長帳主成本同風險下，限幅等權年化 18.83%，高於限幅逆波動 18.11% 與限幅相關性 18.05%。動態未過穩健門檻，保留限幅等權與 ETF／現金作曝險研究比較。270 項本機測試通過，2026 未讀。
