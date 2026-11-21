@@ -24,8 +24,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -33,14 +33,14 @@ research_budget_twd: 0
 - **預計交付**：用相同 LLY 目標上限、總風險、期間與成本的完整美元帳，比較月等權、逆波動及相關性交易帶；若動態調權缺乏穩健增量，交 ETF 核心配現金的可驗證替代與前提調整建議。
 - **Roadmap 對應**：004 C2 核准名單部位管理與 v3.4 三個美股基準、絕對和風險相當雙路。前案交易帶對 ETF 的優勢受 LLY 影響，同風險月等權對相關性交易帶 19.74% 對 19.54% CAGR。本單以共同上限判斷動態配置的獨立價值。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: dfb0bb5a0be9e6278d16876bfe5a38a31960e4a1
 input_blob_sha: dfb0bb5a0be9e6278d16876bfe5a38a31960e4a1
 research_executed: false
 ci: NOT_RUN
@@ -51,3 +51,12 @@ report_path: RESULTS/us-approved-lly-cap-allocation-20261121/REPORT.md
 ## 發布與接手
 
 Roadmap Alignment PASS。前案[結案工單](../us-approved-etf-frontier-value-20261120/TASK.md)與原執行緒均已停止。原 C_AIStock_11 核對本單固定 INPUT、STATE、TASK，依原程序受理。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a1fdce-56ed-7231-a4ad-4bef7f1a0c39
+accepted_at_utc: 2026-11-21T11:13:24.451182+00:00
+completion_sha: null
+
+原 C11 本回合於 2026-11-21T11:12:00.769Z 啟動，11:12:01.185Z 讀回 gpt-6.2-sol／high。前案回合已結束且 Writer 已停止，沿原執行緒接手已發布工單。
