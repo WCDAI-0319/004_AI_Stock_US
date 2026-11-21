@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-21 同一 LLY 上限下的等權與動態配置
+
+已發布予原 C_AIStock_11，原生受理狀態以本單 [STATE](../RESULTS/us-approved-lly-cap-allocation-20261121/STATE.md) 與 [TASK](../RESULTS/us-approved-lly-cap-allocation-20261121/TASK.md) 為準。[固定 INPUT](../RESULTS/us-approved-lly-cap-allocation-20261121/INPUT.md)。
+
 ## 2026-11-20 ETF／現金與交易帶對照結案
 
 原 C11 完成 112 組帳。原始長帳滿倉各半最大回撤 −40.23%，各半配現金 −33.50%，逆波動加帶 −27.14%。現金只解釋部分差距。兩交易帶含 LLY 在雙成本與三窗同預算均領先可比簡單組，去 LLY 及 2024–2025 結果不支持穩健採納。ETF 各半維持研究基準。研究提交 c647a49 通過 267 項本機測試與 [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44747018839)，2026 行情未讀。 [報告](../RESULTS/us-approved-etf-frontier-value-20261120/REPORT.md) · [STATE](../RESULTS/us-approved-etf-frontier-value-20261120/STATE.md)

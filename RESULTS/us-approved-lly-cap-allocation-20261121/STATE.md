@@ -1,0 +1,53 @@
+# us-approved-lly-cap-allocation-20261121
+
+同一 LLY 上限下的等權與動態配置
+
+task_id: us-approved-lly-cap-allocation-20261121
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 3bf4b088c4f6afebfef6c2e329509f58defbb72b
+predecessor_task_id: us-approved-etf-frontier-value-20261120
+predecessor_state_blob_sha: 4c6561b2ce4f22800370ba4bc4c0bee197ee80cf
+predecessor_task_blob_sha: 69384e83d04afe2621b17f97041cc622f73aa232
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: b82c1e245da1f043f44bd4523e796414ad8c4afe
+publication_guard_central_state_blob_sha: 4c6561b2ce4f22800370ba4bc4c0bee197ee80cf
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：用相同 LLY 目標上限、總風險、期間與成本的完整美元帳，比較月等權、逆波動及相關性交易帶；若動態調權缺乏穩健增量，交 ETF 核心配現金的可驗證替代與前提調整建議。
+- **Roadmap 對應**：004 C2 核准名單部位管理與 v3.4 三個美股基準、絕對和風險相當雙路。前案交易帶對 ETF 的優勢受 LLY 影響，同風險月等權對相關性交易帶 19.74% 對 19.54% CAGR。本單以共同上限判斷動態配置的獨立價值。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+input_blob_sha: dfb0bb5a0be9e6278d16876bfe5a38a31960e4a1
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-approved-lly-cap-allocation-20261121/INPUT.md
+task_path: RESULTS/us-approved-lly-cap-allocation-20261121/TASK.md
+report_path: RESULTS/us-approved-lly-cap-allocation-20261121/REPORT.md
+
+## 發布與接手
+
+Roadmap Alignment PASS。前案[結案工單](../us-approved-etf-frontier-value-20261120/TASK.md)與原執行緒均已停止。原 C_AIStock_11 核對本單固定 INPUT、STATE、TASK，依原程序受理。
