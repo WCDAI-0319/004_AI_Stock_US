@@ -42,8 +42,8 @@ writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: 4751597ea9f2835046c6d5aef8bdd8efd186cb07
 input_blob_sha: 4751597ea9f2835046c6d5aef8bdd8efd186cb07
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/INPUT.md
 task_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/TASK.md
 report_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/REPORT.md
@@ -70,3 +70,7 @@ accepted_at_utc: 2026-11-21T14:36:08.826003+00:00
 completion_sha: null
 
 原 C11 本回合於 2026-11-21T14:34:03.599Z 開始，14:34:04.067Z 讀回 gpt-6.2-sol／high。前案原生回合已完成且 Writer 已釋放，原執行緒受理本單。
+
+## 研究與本機驗收
+
+96 組已核帳，40 復用、56 新。核 161,756 筆 NAV、96,456 筆新帳務、19,813 筆模擬成交。套用降曝險後主成本同預算等權年化 18.15%／MDD −19.41%，原固定 18.83%／−22.82%；ETF 對照亦出現回撤改善及年化折損。同平均曝險診斷未證穩健增量，保留固定組合。273 項本機測試通過，2026 未讀。
