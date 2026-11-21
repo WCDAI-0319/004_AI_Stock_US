@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-21 總股票曝險與現金結案
+
+原 C11 完成 96 組帳。主成本同預算基礎限幅等權年化／MDD 18.83%／−22.82%，加 75% 回補規則為 18.15%／−19.41%。同曝險比較無穩健擇時增量，固定等權及 ETF／現金續作研究對照。研究提交 c1c09e0 通過 273 項本機測試和 [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44915258650)，2026 未讀。 [報告](../RESULTS/us-lly-cap-equity-exposure-cash-20261121/REPORT.md) · [STATE](../RESULTS/us-lly-cap-equity-exposure-cash-20261121/STATE.md)
+
 ## 2026-11-21 固定美股配置下的降曝險、回補與現金
 
 已發布予原 C_AIStock_11，以本單 [STATE](../RESULTS/us-lly-cap-equity-exposure-cash-20261121/STATE.md) 與 [TASK](../RESULTS/us-lly-cap-equity-exposure-cash-20261121/TASK.md) 確認受理。 [固定 INPUT](../RESULTS/us-lly-cap-equity-exposure-cash-20261121/INPUT.md)
