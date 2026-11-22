@@ -1,0 +1,62 @@
+{
+  "section31_usd_per_million": "20.60",
+  "section31_source": "https://www.sec.gov/rules-regulations/fee-rate-advisories/2026-2",
+  "treasury_13_week": [
+    {
+      "auction": "2026-10-26",
+      "investment_pct": "4.149",
+      "cusip": "912797VU8",
+      "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261026_1.pdf"
+    },
+    {
+      "auction": "2026-11-02",
+      "investment_pct": "4.138",
+      "cusip": "912797VV6",
+      "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261102_1.pdf"
+    },
+    {
+      "auction": "2026-11-09",
+      "investment_pct": "4.159",
+      "cusip": "912797WB9",
+      "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261109_1.pdf"
+    },
+    {
+      "auction": "2026-11-16",
+      "investment_pct": "4.257",
+      "cusip": "912797TV9",
+      "source": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R_20261116_1.pdf"
+    }
+  ],
+  "dividends": [
+    {
+      "ticker": "ETN",
+      "ex": "2026-11-10",
+      "pay": "2026-11-27",
+      "gross_usd": "1.10",
+      "source": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-declares-quarterly-dividend-payable-November-26.html",
+      "ex_basis": "FINRA record-date convention"
+    },
+    {
+      "ticker": "LLY",
+      "ex": "2026-11-13",
+      "pay": "2026-12-10",
+      "gross_usd": "1.73",
+      "source": "https://investor.lilly.com/stock-information/dividends-splits",
+      "ex_basis": "issuer ex-date"
+    },
+    {
+      "ticker": "AMGN",
+      "ex": "2026-11-20",
+      "pay": "2026-12-11",
+      "gross_usd": "2.52",
+      "source": "https://investors.amgen.com/news-releases/news-release-details/amgen-announces-2026-fourth-quarter-dividend",
+      "ex_basis": "FINRA record-date convention"
+    }
+  ],
+  "finra_ex_date_source": "https://www.finra.org/sites/default/files/2024-02/Regulatory_Notice_24-04.pdf",
+  "calendars": {
+    "us_exchange": "https://www.nyse.com/publicdocs/nyse/ICE_NYSE_2026_Yearly_Trading_Calendar.pdf",
+    "us_clearing": "https://files.dtcc.com/download/assets/a9848/9a0314f6d24111f1afef42275106fa04",
+    "taiwan_bank_proxy": "https://www.tccc.gov.tw/Pic/Announcement/17502383201938%281%29.pdf"
+  }
+}
