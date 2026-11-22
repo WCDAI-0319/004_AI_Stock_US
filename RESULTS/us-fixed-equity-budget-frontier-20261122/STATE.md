@@ -1,0 +1,54 @@
+# us-fixed-equity-budget-frontier-20261122
+
+004｜固定股票預算與現金的風險報酬比較
+
+task_id: us-fixed-equity-budget-frontier-20261122
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: c8fc207865c50f245557e87a0db342a517dcb329
+predecessor_task_id: us-lly-cap-equity-exposure-cash-20261121
+predecessor_state_blob_sha: 10df70baaef6dd5eab3aaffba7fe14d5d70a1f66
+predecessor_task_blob_sha: 24adbf3ada05b3eb8766de4f28fcebdac7f1ec88
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 4751597ea9f2835046c6d5aef8bdd8efd186cb07
+publication_guard_central_state_blob_sha: 10df70baaef6dd5eab3aaffba7fe14d5d70a1f66
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+observed_main_model: UNKNOWN
+observed_main_effort: UNKNOWN
+research_window: 2017-2025
+holdout: 2026_SEALED
+research_budget_twd: 0
+
+- **預計交付**：用 2017–2021 事前固定總股票預算，以 25／50 bps 完成 2017–2025 及 2022–2025 連續美元帳。交限幅等權與 QQQ／SMH 配現金，在相近風險相對 SPY／QQQ／SMH 能多賺多少、哪些年度仍落後及配置主線去留。
+- **Roadmap 對應**：004 C2 核准名單內部位配置及 v3.4 絕對報酬／同風險雙路。前案限幅等權在共同預算下年化 18.83%，固定 ETF／現金為 15.21%，但未過三基準；動態曝險也未證穩健增量。本單直接驗事前固定股票額度下剩餘的風險報酬空間。
+
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: UNKNOWN
+native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
+writer: null
+writer_stopped: false
+accepted_input_blob_sha: null
+input_blob_sha: 5087f629b1793da8aa867261e543e63a8bc7b0d1
+research_executed: false
+ci: NOT_RUN
+input_path: RESULTS/us-fixed-equity-budget-frontier-20261122/INPUT.md
+task_path: RESULTS/us-fixed-equity-budget-frontier-20261122/TASK.md
+report_path: RESULTS/us-fixed-equity-budget-frontier-20261122/REPORT.md
+
+## 發布與接手
+
+Roadmap Alignment PASS。前案已證明既有擇時的風險報酬取捨與同曝險比較限制。本單在原 C2 比較跨期可重驗的固定總股票預算，直接核現行雙路。 [原工單](../us-lly-cap-equity-exposure-cash-20261121/TASK.md) 記錄 Writer 停止，已核同一原生回合完成事件及[來源 CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44915258650)。

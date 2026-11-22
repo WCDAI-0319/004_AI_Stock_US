@@ -1,21 +1,22 @@
-# us-lly-cap-equity-exposure-cash-20261121
+# us-fixed-equity-budget-frontier-20261122
 
-固定美股配置下的降曝險、回補與現金
+004｜固定股票預算與現金的風險報酬比較
 
-task_id: us-lly-cap-equity-exposure-cash-20261121
+task_id: us-fixed-equity-budget-frontier-20261122
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 23e7f76cbd8f2f0642c62fdb3e8f52ff6be08dd7
-predecessor_task_id: us-approved-lly-cap-allocation-20261121
-predecessor_state_blob_sha: 296311eb8824dc63328d63849b2c3e5d89fb11e7
-predecessor_task_blob_sha: 1f35671d5b3ec29c9d99d77e596d75ca885644d0
+source_head_sha: c8fc207865c50f245557e87a0db342a517dcb329
+predecessor_task_id: us-lly-cap-equity-exposure-cash-20261121
+predecessor_state_blob_sha: 10df70baaef6dd5eab3aaffba7fe14d5d70a1f66
+predecessor_task_blob_sha: 24adbf3ada05b3eb8766de4f28fcebdac7f1ec88
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: dfb0bb5a0be9e6278d16876bfe5a38a31960e4a1
-publication_guard_central_state_blob_sha: 296311eb8824dc63328d63849b2c3e5d89fb11e7
+publication_guard_central_input_blob_sha: 4751597ea9f2835046c6d5aef8bdd8efd186cb07
+publication_guard_central_state_blob_sha: 10df70baaef6dd5eab3aaffba7fe14d5d70a1f66
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
 runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
@@ -30,8 +31,8 @@ research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
 
-- **預計交付**：固定限幅月等權與 QQQ/SMH/現金對照，完成同曝險預算、同成本的降曝險與回補連續帳，量化費後回撤改善及 CAGR 代價，裁定保留固定或採取擇時。
-- **Roadmap 對應**：004 C2 核准名單內部位管理及 v3.4 SPY／QQQ／SMH 雙路。前案在 LLY 10% 共同目標上限下，同風險月等權優於兩種動態調權；已知 75% 五收盤回補方案在舊逆波動帳改善回撤但報酬折損，本單直接驗該規則在簡單配置的淨增量。
+- **預計交付**：用 2017–2021 事前固定總股票預算，以 25／50 bps 完成 2017–2025 及 2022–2025 連續美元帳。交限幅等權與 QQQ／SMH 配現金，在相近風險相對 SPY／QQQ／SMH 能多賺多少、哪些年度仍落後及配置主線去留。
+- **Roadmap 對應**：004 C2 核准名單內部位配置及 v3.4 絕對報酬／同風險雙路。前案限幅等權在共同預算下年化 18.83%，固定 ETF／現金為 15.21%，但未過三基準；動態曝險也未證穩健增量。本單直接驗事前固定股票額度下剩餘的風險報酬空間。
 
 publication_status: PUBLISHED_NOT_ADMITTED
 status: PUBLISHED_NOT_ADMITTED
@@ -43,20 +44,16 @@ writer_stopped: false
 accepted_input_blob_sha: null
 research_executed: false
 ci: NOT_RUN
-input_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/INPUT.md
-task_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/TASK.md
-report_path: RESULTS/us-lly-cap-equity-exposure-cash-20261121/REPORT.md
+input_path: RESULTS/us-fixed-equity-budget-frontier-20261122/INPUT.md
+task_path: RESULTS/us-fixed-equity-budget-frontier-20261122/TASK.md
+report_path: RESULTS/us-fixed-equity-budget-frontier-20261122/REPORT.md
 
-## 發布與接手
+## 研究範圍與驗收
 
-Roadmap Alignment PASS。原 [結案工單](../us-approved-lly-cap-allocation-20261121/TASK.md) 已停止，已核對原生結束回執。原 C_AIStock_11 核對固定 INPUT／STATE／TASK 後受理。
+1. **只改前案兩配置的總股票預算。** 復用 [LLY 限幅月等權](../us-approved-lly-cap-allocation-20261121/REPORT.md)、與 [前案 QQQ／SMH 30／70、75.93% 股票目標及現金](../us-lly-cap-equity-exposure-cash-20261121/REPORT.md)。同一組合的相對權重及 LLY 月首 10% 基礎上限沿舊設定，未可交易部位依原盤前規則處理。先用相同 75.93% 總股票額度做直接對照，優先復用同指紋原帳。保留完整原始配置、三個 ETF 各自長抱及原共同預算結果。使用者核准名單、上市身份、暖機資格及 SPCX 歷史缺口按既有來源；不改名單、調權或增添擇時。
 
-## 驗收與研究
+2. **用同一事前風險標準配對三個美股 ETF 基準。** 只看 2017–2021 確定每一配置的固定總股票額度，不以已見後段或最高收益選額度。沿用既有風險預算與實現波動容差，事前登錄固定額度及校準理由。如採既有研究風險界限，明列年化波動與最大回撤的校準值、2022–2025 實際偏差及可比性。用同引擎完整重放固定額度下的整股、未成交、交割、買力與費用，避免以事後線性縮放 NAV 當可交易帳。這次驗的是固定曝險，同曝險和同風險各有對照。若後段風險失配，交原定配置的實際結果及差距。
 
-復用 004 最新限幅月等權與前案 ETF／現金對照，固定使用者核准名單、可交易日期及來源；LLY 的 10% 是月首目標上限，實際權重漂移與未成交另列。同一組合內固定相對權重，只動整體股票預算與現金。第一組使用 10% 限幅月等權，第二組使用前案可重驗的 QQQ／SMH 與現金固定權重（先沿可比的 ETF 組合定義，留 SPY／QQQ／SMH 原三基準）。本次不新增個股、不繼續掃逆波動或相關性配重。
+3. **交兩窗、兩成本和一個明確取捨。** 依舊從 USD 100,000 起跑，2017–2025 長帳、2022–2025 承接與空倉重啟、子段 2022–2023／2024–2025。使用原單邊 25／50 bps 佣金、10 bps 滑價、規費及既有保守淨息／零息。交實際股票與現金占比、年化、終值、最大回撤／回復、波動、費用及逐年 SPY／QQQ／SMH 差距，量化單一標的貢獻。沿 [v3.4](../../RESEARCH_ROADMAP.md) 兩路驗收，明列是否有一個固定股票比例值得繼續當核心候選。若全期或後段沒有穩健優勢，交原配置的風險報酬取捨和具體差距，完成同單結案。
 
-直接驗前案已測「前收 SPY 200 日均線風控觸發時降到原股票目標的 75%，連續五個合格收盤後回補」在這兩個固定組合是否有用。核前案真實減碼、回補及交易時間規則，2017–21 固定同平均股票曝險的靜態比例，保留原無額外風控基準，列後段實際曝險匹配誤差；另外依既有 1 pp 實現波動容差作同風險比較，量出市場擇時本身的效果。報告危機少跌與反彈少賺、回補延遲、換手成本，並以保守淨息及零息驗現金的影響。先量出動態臂相對靜態擁有的可辨識淨增量，再決定是否需要在同單驗一項有明確資料支持的替代；無穩定增量可完成負結果並保留簡單固定配置作研究候選。
-
-沿既有 10 萬美元、2017–2025 長帳、2022–2025 承接及空倉重啟、既有子段，兩種單邊佣金 25／50 bps 並保留前案滑價規費、現金與交割時鐘。交費後年化、終值、回撤、波動、持股與現金比例、換手、最深回撤與回復，以及是否到達原 v3.4 絕對／同風險三基準條件。若只有持股較少帶來回撤改善，量化相同平均曝險的簡單方式所能達成的效果和差距；若動態具有跨窗、跨成本增量，交其費後收益與回撤權衡。
-
-沿原指定執行緒、原 Writer 和本單固定 INPUT 執行。依既有開發紀錄及 roadmap 自主解決可回復錯誤；第一組沒有勝出可沿本單明列替代路徑繼續，做到有明確候選，或交足以決定下一步的量化負結果。2017–2025 歷史研究，2026 封存。僅使用已有及合法免費資料。權限限本案研究、必要測試、成果與原單狀態，正式策略、正式帳本、排程、券商、交易與付費均不屬本案。交來源／結果 SHA、適用 CI、實際原生受理、模型配置及停止回執。
+本單為 004 有限歷史研究，沿原 C_AIStock_11 及原執行緒。固定 INPUT 後同步真實受理再開始；同單完成實算或可審核的局部限制、原生模型實際觀測、來源／結果 SHA、相關測試／CI 及停止證據。2026 封存，正式策略與帳戶、排程、券商、交易、付費及其他 repo 均超出範圍。
