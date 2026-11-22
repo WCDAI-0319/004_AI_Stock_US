@@ -1,20 +1,20 @@
-# us-gim-november-event-completion-20261122
+# us-simple-etf-core-risk-matched-20261122
 
-004｜補齊 11 月美股早警與回補事件
+004｜簡單 ETF 核心同風險費後比較
 
-task_id: us-gim-november-event-completion-20261122
+task_id: us-simple-etf-core-risk-matched-20261122
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 3e9f593377e6b62d2bd34d2568b185001d36828d
-predecessor_task_id: us-gim-early-warning-and-staged-reentry-20261122
-predecessor_state_blob_sha: 1b2e67dc3f3c40fab7c8a927641311c32e566aad
-predecessor_task_blob_sha: 8c8a83991bba795ff598027e9c9d4cfac4991e2a
+source_head_sha: 236e6ec4c10f1c20578bfba41b65b61ce13bb6e0
+predecessor_task_id: us-gim-november-event-completion-20261122
+predecessor_state_blob_sha: acfcd1004575777d02629cb9a29f7a3d55a81660
+predecessor_task_blob_sha: e0a4222b36db50eda354e2dedfa1a928145eb06a
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: f7741f68d08e2742396e99023a6409bbc560685a
-publication_guard_central_state_blob_sha: 1b2e67dc3f3c40fab7c8a927641311c32e566aad
+publication_guard_central_input_blob_sha: 7dda63c4c20f3657e9cf2718d25c8c09094dd25b
+publication_guard_central_state_blob_sha: acfcd1004575777d02629cb9a29f7a3d55a81660
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
@@ -26,24 +26,24 @@ requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
-research_window: 2017-2025 rules frozen; no historical rerun
-diagnostic_only: 2026-11-02..2026-11-20, after existing rule freeze
+research_window: 2017-2025
+holdout: 2026_SEALED
 research_budget_twd: 0
-input_path: RESULTS/us-gim-november-event-completion-20261122/INPUT.md
-task_path: RESULTS/us-gim-november-event-completion-20261122/TASK.md
-state_path: RESULTS/us-gim-november-event-completion-20261122/STATE.md
-report_path: RESULTS/us-gim-november-event-completion-20261122/REPORT.md
-user_authority: direct-user-20261122-dispatch-00234
+input_path: RESULTS/us-simple-etf-core-risk-matched-20261122/INPUT.md
+task_path: RESULTS/us-simple-etf-core-risk-matched-20261122/TASK.md
+state_path: RESULTS/us-simple-etf-core-risk-matched-20261122/STATE.md
+report_path: RESULTS/us-simple-etf-core-risk-matched-20261122/REPORT.md
+user_authority: direct-user-20261122-dispatch-00234-simple-etf-core
 
-- **預計交付**：沿凍結的原規則與候選補完 11/09–11/20 的有效價格、逐日預警、首可成交日、回補狀態和費後淨差。無法核實的欄位有明確日期與原因，並給出本案採納或止於歷史結果的建議。
-- **Roadmap 對應**：004 C2 核准池部位管理、v3.4 同風險比較。前案歷史增量未達採納門檻，11 月診斷只驗到初跌。本單直接釐清後半段能否在可執行時點避開後續回撤。
+- **預計交付**：建立簡單 ETF 核心＋現金的 2017–2025 同風險連續美元費後帳，對 SPY、QQQ、SMH 與最強既有配置同表，交費後增量、風險匹配偏差與主動配置是否值得保留的結論。
+- **Roadmap 對應**：004 C2 v3.4 美股核心兩路資格。前案固定額度的等權帳有 SPY 風險不匹配且 2024–2025 落後可比 SMH，歷史 ETF 輪動未取得資格。本單直接驗證更簡單核心的可交易配置與成本後差距。
 
 ## Roadmap Alignment PASS
 
-[原診斷](../us-gim-early-warning-and-staged-reentry-20261122/NOVEMBER_DIAGNOSTIC.md) 已證實初跌未避開，欠 11/09–11/20 同口徑價格和期末 NAV。沿同配置、同成本和同時序把未結診斷驗完。
+復用 [固定額度比較](../us-fixed-equity-budget-frontier-20261122/REPORT.md)、[ETF 輪動負結果](../us-c2-etf-core-selection-rotation-20261112/REPORT.md)、[v3.4 路線](../../RESEARCH_ROADMAP.md)。以簡單持有作實際完整帳與既有最強帳配對，回答哪些淨增量可重現，以及是否已有同風險核心準備資格。
 
 ## 工作與驗收
 
-1. 原 C_AIStock_11 以原執行緒接手。歷史規則固定在 `3da76336ede3a4209efedb61b9f2edfe9b672a21`，既有成果沿 `1ad7f65f23f31d75383046be7a92009ca723dc9a`。沿 11/02–11/06 已核資料，補 11/09–11/20 及所需暖機的正常盤開收盤、信用 HYG／IEF、SPY、九產業 ETF、VIX 與兩個既有配置的交易／持倉價格。優先既有合規快照及免費公源，來源不完整時可驗先前用過的 Kibot guest 原始日線，先證明重疊期及日線調整口徑和原決策相符，再接用；未可證時列為代理，不替原線補值。原始行情留在許可範圍及本機。
-2. 沿 `tools/diagnose_gim_november.py` 重現同一警報時鐘。僅在有效價格足夠時以 LLY 限幅月等權、QQQ30／SMH70＋現金的原帳口徑與原固定配置、原 200 日線風控、候選個別建事件帳。沿 25／50 bps＋10 bps 滑價及原規費，常規開盤模擬。列原可知時間、最早可執行開盤、主跌及後續回撤避開多少、回補何時發生及錯失反彈、費後期末差。11/20 收盤後才可執行或尚未回補的狀態留未結。
-3. 先交已可核實的日期，再標精確缺資料或未驗證的項目。以事件事實回答能否降低回撤及代價，無須重跑 2017–2025 或改規則。正式 2026 樣本外封存、不改核准清單、排程與帳本、不付費、不下單、不升版。附固定 INPUT、原 Writer 受理及實際模型回執、來源指紋、適用測試與 CI。
+1. 原 C_AIStock_11 沿同一執行緒，以既有核准股票型 ETF、可核現金收益及合規證據建立精簡、低換手基準。候選配比、過去資料可得的風險校準方法及允許偏差在看新結果前寫清楚，由 C11 依 v3.4 決定。優先比較簡單 ETF 持有＋現金與已驗最強固定配置，復用同口徑帳，避免重掃固定股票額度或既有輪動矩陣。
+2. 主表並列 SPY／QQQ／SMH 未縮放長抱、同風險可交易版本，及簡單核心與既有最強配置。2016 暖機、2017–2025 USD 100,000 連續帳，另報 2022–2025 承接與 2024–2025，既有 25／50 bps 費用情境加 10 bps 滑價與規費、整股、盤前買力、票數、交割、現金息。逐組交費後 CAGR、MDD、下跌尾部、回復、換手與匹配誤差，另列兩路資格與不能辨識之處。風險配不平或沒有穩健增量時，交簡單核心與精確差距，不把失配組當勝出。
+3. 既有公開及允許資料優先，2026 封存，無付費、交易、帳本、排程或正式策略切換。保存完整帳、驗收、CI、來源與真實原生回執。
