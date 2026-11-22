@@ -40,17 +40,44 @@ report_path: RESULTS/us-gim-early-warning-and-staged-reentry-20261122/REPORT.md
 
 input_blob_sha: f7741f68d08e2742396e99023a6409bbc560685a
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_EARLY_WARNING_WITH_DIAGNOSTIC_LIMITATIONS
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer: C_AIStock_11
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: f7741f68d08e2742396e99023a6409bbc560685a
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: SUCCESS
 
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a202b5-1e4c-7f80-9a0d-d38a941293c7
 accepted_at_utc: 2026-11-22T10:06:02.4082194+00:00
-completion_sha: null
+completion_sha: 1ad7f65f23f31d75383046be7a92009ca723dc9a
+
+## 研究驗收與 Writer 釋放
+
+completion_source_sha: 1ad7f65f23f31d75383046be7a92009ca723dc9a
+historical_freeze_sha: 3da76336ede3a4209efedb61b9f2edfe9b672a21
+historical_metrics_sha256: 2e473abe6f67691b25fb2be22e3f78675b162955e7a62bbfc0a6e8f0ab1cd090
+event_accounts_sha256: d97a4a84b283179590d4c8cc0aa05dfed6f070726ddca61c709c5ea58d0bc9ed
+november_diagnostic_receipt_sha256: 52f2f08b432d15a3b185900d39152545a0c59f66c6521e02fc1a5ff2e0ad7aeb
+ci_run_id: 45011873822
+historical_ci_run_id: 45011417271
+ci_conclusion: success
+local_tests: 279_PASS
+comparison_accounts_verified: 120
+daily_nav_rows_verified: 271440
+new_ledger_rows_verified: 208104
+new_simulated_fills_verified: 45685
+event_rows_verified: 512
+adoption_gate: NOT_MET
+holdout_2026_opened: false
+diagnostic_2026_opened: true
+diagnostic_2026_complete_signal_days: 5
+diagnostic_2026_vix_days: 15
+diagnostic_2026_nov20_nav: UNKNOWN
+broker_real_performance: UNKNOWN
+
+兩種成本未證提前減碼或分段回補的跨期穩健增量，保留原固定配置。11/02–11/06 的訊號已驗，11/09–11/20 缺同口徑價格；依工單以 UNKNOWN 保留後半段與 11/20 帳值。原 C11 停止本工單寫入並釋放鎖；此刻原生宿主仍在同一回合產出最後回覆。詳見本單報告與診斷，CI 見 GitHub Actions run 45011873822。
+completed_at_utc: 2026-11-22T10:20:26.7697698+00:00
