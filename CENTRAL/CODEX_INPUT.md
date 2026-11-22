@@ -1,21 +1,21 @@
-# us-core-existing-allocation-final-20261122
+# us-approved-universe-c2-materiality-next-20261122
 
-004｜既有配置最終驗收
+004｜核准名單內部位管理的費後增量驗收
 
-task_id: us-core-existing-allocation-final-20261122
+task_id: us-approved-universe-c2-materiality-next-20261122
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 task_type: research
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 5590c2b58ee4e76d8900db9037cbd5209d2bf793
-predecessor_task_id: us-simple-etf-core-risk-matched-20261122
-predecessor_state_blob_sha: 8df97cd2f952631cafef225ef571f72be5bd8c55
-predecessor_task_blob_sha: 0cc5686cdf697e5760121c5853544ed963c7f614
+source_head_sha: 3a584b88f7976c8b61ee8bb3797d610119db81d8
+predecessor_task_id: us-core-existing-allocation-final-20261122
+predecessor_state_blob_sha: 281cb7a8c8ce017a621b50d7b311c4c6232c8b28
+predecessor_task_blob_sha: 161afca23891055b2d48aecb6a3becd93a08d575
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: efe16cfe8cabb02034316ae46505a92e247bb2c1
-publication_guard_central_state_blob_sha: 8df97cd2f952631cafef225ef571f72be5bd8c55
+publication_guard_central_input_blob_sha: 24f327bccfbabdd879f5bfecf7e69a4d67245e1a
+publication_guard_central_state_blob_sha: 281cb7a8c8ce017a621b50d7b311c4c6232c8b28
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
@@ -26,21 +26,26 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-research_window: reuse 2017-2025 evidence
+research_window: 2017-2025
 holdout: 2026_SEALED
-input_path: RESULTS/us-core-existing-allocation-final-20261122/INPUT.md
-state_path: RESULTS/us-core-existing-allocation-final-20261122/STATE.md
-task_path: RESULTS/us-core-existing-allocation-final-20261122/TASK.md
-report_path: RESULTS/us-core-existing-allocation-final-20261122/REPORT.md
-user_authority: direct-user-20261122-final-dispatch-00234
+input_path: RESULTS/us-approved-universe-c2-materiality-next-20261122/INPUT.md
+state_path: RESULTS/us-approved-universe-c2-materiality-next-20261122/STATE.md
+task_path: RESULTS/us-approved-universe-c2-materiality-next-20261122/TASK.md
+report_path: RESULTS/us-approved-universe-c2-materiality-next-20261122/REPORT.md
+user_authority: direct-user-20261122-dispatch-next-002-004
+research_budget_twd: 0
 
-- **預計交付**：復用已核同風險、標準成本的完整帳，記錄使用者決定維持既有配置，簡單 ETF 核心只作研究對照，並列關鍵績效差及正式驗收證據。
-- **Roadmap 對應**：004 C2 v3.4 同風險核心配置驗收。前案已交 32 帳並確認未獲採納資格，本單直接記錄使用者最終取捨與既有對照證據，不更動階段或重新計算。
+- **預計交付**：在既有配置及同風險對照下，交完整費後帳與最強有證據的部位決策比較，按 C2 v3.4 判保留或是否有候選值得後續鎖定。
+- **Roadmap 對應**：004 C2 核准名單／部位管理和 v3.4 同風險驗收。配置取捨前案已決，本單用既有帳與必要差異檢驗持倉重疊造成的下行風險及同曝險時的可交易費後增量。
 
 ## Roadmap Alignment PASS
 
-復用[前案工單](../us-simple-etf-core-risk-matched-20261122/TASK.md)、既有比較與成果提交 ec2029b0a5104f8746ae7ed6d416f9aba729e73a，對應[原成果 CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/45027287340)。本單驗收交付定案。
+[既有配置定案](../us-core-existing-allocation-final-20261122/REPORT.md)及 [C2 主線](../../CENTRAL/ROADMAP.md) 支持保留固定對照。交完整帳、兩資格結論與材料性證據；用已核帳鎖原成本、相同風險與買力，收斂為一個有決策價值的問題。
 
 ## 工作與驗收
 
-沿原 C_AIStock_11 用前案 REPORT.md 與 METRICS.json 的標準成本已核數字完成驗收，寫明維持既有配置、簡單 ETF 核心保留研究對照與不升階，列原同風險費後主要差距。以使用者指令定案，保持原配置與既有研究紀錄；沒有新回放、費率、策略分支、帳本、排程、部署或 2026 研究。
+固定現行核准名單 QQQ、SMH、SPCX、LLY、ETN、VRT、BNTX、AMGN 和現有配置作對照，不把回顧性新股補入其上市前期間；無可驗歷史可交易資料者明列排除。既定配置未正式供職的資料以隔離研究代理呈現，不以私人帳戶或持倉回填。沿用 2016 暖機、2017–2025 同 USD 現金連續帳、原標準成本（單邊 25 bps 佣金、10 bps 滑價與適用規費）、原交易、買力與交割、SPY／QQQ／SMH 全報。2026 保持封存，獨立事件已曝光只登記背景，不讀新報酬。
+
+先復用現有配置、限幅等權、同風險 ETF、個股減碼／回補、曝險／現金和相依證據。聚焦現有核准持倉中多檔重疊時的下行風險，問是否有一個未被既有試驗回答、訊號在盤前可證的部位上限或持有處置，能在可比曝險下減少回撤或縮短回復，同時保有費後增量。先算受影響持倉、金額、日期、證據與既有結果的重疊。若確有一個材料性差異，原 Writer 可事前固定單一部位機制與風險規則，在同一期同帳只做必要配對，區分持股配置與純降股票曝險；若既有研究已涵蓋或無合法因果輸入，復用完整對照帳交可核的保留現配置結論，不為了新穎重跑已淘汰的 ETF、弱市早警、固定現金比例或費率分支。
+
+交既有配置與最強可核比較的原始和同風險完整帳、費後 CAGR／終值、回撤、回復時間、換手、現金、年度與承接期一致性，分開判兩條 C2→C3 資格。留必要資料與成本／成交身份及會翻轉結論的缺項。既有配置及排程不切換、名單不擴張、無付費、無券商寫入、不升階、不對 2026 重測。沿原 C_AIStock_11 單 Writer。新算才做對應核帳測試與 CI；復用既有結果時附原出處與精確 CI，記錄實際終態與停寫。
