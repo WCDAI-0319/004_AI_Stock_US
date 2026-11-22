@@ -35,11 +35,19 @@ report_path: RESULTS/us-core-existing-allocation-final-20261122/REPORT.md
 user_authority: direct-user-20261122-final-dispatch-00234
 
 input_blob_sha: 24f327bccfbabdd879f5bfecf7e69a4d67245e1a
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_STARTED
-native_handoff_status: PENDING_ORIGINAL_THREAD
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 24f327bccfbabdd879f5bfecf7e69a4d67245e1a
 ci: NOT_RUN
+
+writer: C_AIStock_11
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a2038e-c46c-71e1-a34f-46ccdd2f2fe8
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
+accepted_at_utc: 2026-11-22T14:01:16.5379148+00:00
+completion_sha: null
