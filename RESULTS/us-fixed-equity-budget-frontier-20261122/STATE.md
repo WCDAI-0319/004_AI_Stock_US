@@ -43,8 +43,8 @@ writer: C_AIStock_11
 writer_stopped: false
 accepted_input_blob_sha: 5087f629b1793da8aa867261e543e63a8bc7b0d1
 input_blob_sha: 5087f629b1793da8aa867261e543e63a8bc7b0d1
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: LOCAL_VERIFIED_PENDING_SOURCE_CI
 input_path: RESULTS/us-fixed-equity-budget-frontier-20261122/INPUT.md
 task_path: RESULTS/us-fixed-equity-budget-frontier-20261122/TASK.md
 report_path: RESULTS/us-fixed-equity-budget-frontier-20261122/REPORT.md
@@ -61,3 +61,7 @@ accepted_at_utc: 2026-11-22T04:28:05.462148+00:00
 completion_sha: null
 
 原 C11 本回合在 2026-11-22T04:26:28.230Z 啟動，04:26:28.672Z 讀回 gpt-6.2-sol／high。前案回合已結束，前案 Writer 已釋放，同一原執行緒接手本案。
+
+## 研究與本機驗收
+
+64 組帳，40 組復用、24 新帳。已核 104,480 筆 NAV、39,180 筆新帳務、4,880 筆模擬成交。75.93% 同股票額主成本長帳下限幅等權 21.68%／−26.36%，ETF／現金 21.13%／−33.23%。固定風險額度限幅長帳 23.73%／−28.70%，與 SPY 波動失配，2024–2025 落後可比 SMH。兩路均無穩健採用，保留研究對照。276 項本機測試通過。2026 未讀。
