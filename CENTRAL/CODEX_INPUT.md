@@ -1,20 +1,20 @@
-# us-fixed-equity-budget-frontier-20261122
+# us-gim-early-warning-and-staged-reentry-20261122
 
-004｜固定股票預算與現金的風險報酬比較
+004｜美股市場轉弱時提早減碼與分段回補
 
-task_id: us-fixed-equity-budget-frontier-20261122
+task_id: us-gim-early-warning-and-staged-reentry-20261122
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: c8fc207865c50f245557e87a0db342a517dcb329
-predecessor_task_id: us-lly-cap-equity-exposure-cash-20261121
-predecessor_state_blob_sha: 10df70baaef6dd5eab3aaffba7fe14d5d70a1f66
-predecessor_task_blob_sha: 24adbf3ada05b3eb8766de4f28fcebdac7f1ec88
+source_head_sha: bf361a4959c53f519a2f942c5aac478c865c7a03
+predecessor_task_id: us-fixed-equity-budget-frontier-20261122
+predecessor_state_blob_sha: bcfe88f9c0e322cc37770d1a3ea271cf8b05367f
+predecessor_task_blob_sha: ab3e2812dc739e5018f19c40b6da4223d09b8dad
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: 4751597ea9f2835046c6d5aef8bdd8efd186cb07
-publication_guard_central_state_blob_sha: 10df70baaef6dd5eab3aaffba7fe14d5d70a1f66
+publication_guard_central_input_blob_sha: 5087f629b1793da8aa867261e543e63a8bc7b0d1
+publication_guard_central_state_blob_sha: bcfe88f9c0e322cc37770d1a3ea271cf8b05367f
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
@@ -26,34 +26,20 @@ requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
 observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
 research_window: 2017-2025
-holdout: 2026_SEALED
+diagnostic_only: 2026-11-02..2026-11-20 after rule freeze, previously exposed
 research_budget_twd: 0
+input_path: RESULTS/us-gim-early-warning-and-staged-reentry-20261122/INPUT.md
+task_path: RESULTS/us-gim-early-warning-and-staged-reentry-20261122/TASK.md
+state_path: RESULTS/us-gim-early-warning-and-staged-reentry-20261122/STATE.md
+report_path: RESULTS/us-gim-early-warning-and-staged-reentry-20261122/REPORT.md
 
-- **預計交付**：用 2017–2021 事前固定總股票預算，以 25／50 bps 完成 2017–2025 及 2022–2025 連續美元帳。交限幅等權與 QQQ／SMH 配現金，在相近風險相對 SPY／QQQ／SMH 能多賺多少、哪些年度仍落後及配置主線去留。
-- **Roadmap 對應**：004 C2 核准名單內部位配置及 v3.4 絕對報酬／同風險雙路。前案限幅等權在共同預算下年化 18.83%，固定 ETF／現金為 15.21%，但未過三基準；動態曝險也未證穩健增量。本單直接驗事前固定股票額度下剩餘的風險報酬空間。
+- **預計交付**：驗證信用與市場廣度提早減碼、穩定後分段回補，在美股核准配置費後究竟保住多少錢。交兩配置全期及後段、各次撤出與錯失反彈、11 月事件時間線與單一取捨。
+- **Roadmap 對應**：004 C2 核准池部位管理、v3.4 同風險對照。前案固定預算已結束，前次 200 日線減碼回補降低回撤也付出報酬。本單驗證較早的警戒是否在同平均曝險下仍能改善。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
-writer_stopped: false
-accepted_input_blob_sha: null
-research_executed: false
-ci: NOT_RUN
-input_path: RESULTS/us-fixed-equity-budget-frontier-20261122/INPUT.md
-task_path: RESULTS/us-fixed-equity-budget-frontier-20261122/TASK.md
-report_path: RESULTS/us-fixed-equity-budget-frontier-20261122/REPORT.md
+## 工作與驗收
 
-## 研究範圍與驗收
-
-1. **只改前案兩配置的總股票預算。** 復用 [LLY 限幅月等權](../us-approved-lly-cap-allocation-20261121/REPORT.md)、與 [前案 QQQ／SMH 30／70、75.93% 股票目標及現金](../us-lly-cap-equity-exposure-cash-20261121/REPORT.md)。同一組合的相對權重及 LLY 月首 10% 基礎上限沿舊設定，未可交易部位依原盤前規則處理。先用相同 75.93% 總股票額度做直接對照，優先復用同指紋原帳。保留完整原始配置、三個 ETF 各自長抱及原共同預算結果。使用者核准名單、上市身份、暖機資格及 SPCX 歷史缺口按既有來源；不改名單、調權或增添擇時。
-
-2. **用同一事前風險標準配對三個美股 ETF 基準。** 只看 2017–2021 確定每一配置的固定總股票額度，不以已見後段或最高收益選額度。沿用既有風險預算與實現波動容差，事前登錄固定額度及校準理由。如採既有研究風險界限，明列年化波動與最大回撤的校準值、2022–2025 實際偏差及可比性。用同引擎完整重放固定額度下的整股、未成交、交割、買力與費用，避免以事後線性縮放 NAV 當可交易帳。這次驗的是固定曝險，同曝險和同風險各有對照。若後段風險失配，交原定配置的實際結果及差距。
-
-3. **交兩窗、兩成本和一個明確取捨。** 依舊從 USD 100,000 起跑，2017–2025 長帳、2022–2025 承接與空倉重啟、子段 2022–2023／2024–2025。使用原單邊 25／50 bps 佣金、10 bps 滑價、規費及既有保守淨息／零息。交實際股票與現金占比、年化、終值、最大回撤／回復、波動、費用及逐年 SPY／QQQ／SMH 差距，量化單一標的貢獻。沿 [v3.4](../../RESEARCH_ROADMAP.md) 兩路驗收，明列是否有一個固定股票比例值得繼續當核心候選。若全期或後段沒有穩健優勢，交原配置的風險報酬取捨和具體差距，完成同單結案。
-
-本單為 004 有限歷史研究，沿原 C_AIStock_11 及原執行緒。固定 INPUT 後同步真實受理再開始；同單完成實算或可審核的局部限制、原生模型實際觀測、來源／結果 SHA、相關測試／CI 及停止證據。2026 封存，正式策略與帳戶、排程、券商、交易、付費及其他 repo 均超出範圍。
+1. 依核准池既有 LLY 限幅月等權及 QQQ30／SMH70 配現金原帳，對齊本金、費用、利息、整股、可知買力、成交與同日曆。保持 25／50 bps 及既有滑價規費。復用固定預算前案和 SPY 200 日線／五收盤恢復的已驗結果。
+2. 以美國本地的信用壓力、產業廣度、VIX 及趨勢作有限條件比較：原規則、提前小幅撤出、分段恢復、兩者合用，和同平均股票比率的固定配置。沿既有樣本前段固定門檻、來源實際公布時間及缺值規則。不得估計當時尚未發布的信用數據。以 2017–2025 及 2022–2025 承接窗口評估；先凍結算法與對照，再看已曝光的 2026 年 11 月。基準沿用 SPY／QQQ／SMH，不加股票。
+3. 交每段首次可見、最早可成交、撤出比例、重返半倉／全倉日、避開跌幅、所失反彈、換手成本、淨值淨差、假警報及最差事件；費後期末、年化、最大回撤、恢復時間及等曝險對照齊備。以相同帳實算，不把重疊段的百分點相加。排除單一跌市才會勝的結果。
+4. 11 月逐日列出 11/02–11/20 當時發布的訊號與實際能成交的次一開盤，同列最早預警、是否錯過初跌、反彈及第二次下跌、結束時有無完成回補。未結事件按 11/20 市值分開報。不從本次結果反調歷史參數。免費公源若缺資料，保留未知，先交不受影響的比較。回報原 C11 實際模型、來源與結果 SHA、適用測試、CI 及原生受理／停止證據。正式帳本、排程、券商及部署不在本單範圍。

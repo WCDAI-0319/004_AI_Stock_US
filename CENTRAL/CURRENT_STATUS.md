@@ -1,5 +1,9 @@
 # 目前狀態
 
+## 2026-11-22 美股早警與分段回補
+
+已發布予原 C11，待原生受理。2017–2025 固定規則後，另核 11 月單次事件。[TASK](../RESULTS/us-gim-early-warning-and-staged-reentry-20261122/TASK.md) · [STATE](../RESULTS/us-gim-early-warning-and-staged-reentry-20261122/STATE.md)
+
 ## 2026-11-22 固定股票預算與現金結案
 
 原 C11 完成 64 組帳。75.93% 同額主成本等權年化／回撤 21.68%／−26.36%，ETF 21.13%／−33.23%。限幅固定風險年化 23.73%，長帳與 SPY 風險失配，2024–2025 輸可比 SMH。不升階，停止重找固定額度。來源 492202b 通過 276 項本機測試與 [GitHub CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44985568537)，2026 未讀。 [報告](../RESULTS/us-fixed-equity-budget-frontier-20261122/REPORT.md) · [STATE](../RESULTS/us-fixed-equity-budget-frontier-20261122/STATE.md)
