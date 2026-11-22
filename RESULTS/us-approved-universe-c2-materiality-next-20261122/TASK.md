@@ -37,12 +37,12 @@ research_budget_twd: 0
 
 input_blob_sha: bd3bca1a135cf5ae8bcc2e9c09d06e52e50263b3
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_HOLDINGS_OVERLAP_NO_ADOPTION
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
-writer_stopped: false
-ci: NOT_RUN
+writer_stopped: true
+ci: SUCCESS
 
 - **預計交付**：在既有配置及同風險對照下，交完整費後帳與最強有證據的部位決策比較，按 C2 v3.4 判保留或是否有候選值得後續鎖定。
 - **Roadmap 對應**：004 C2 核准名單／部位管理和 v3.4 同風險驗收。配置取捨前案已決，本單用既有帳與必要差異檢驗持倉重疊造成的下行風險及同曝險時的可交易費後增量。
@@ -66,4 +66,30 @@ accepted_input_blob_sha: bd3bca1a135cf5ae8bcc2e9c09d06e52e50263b3
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
 accepted_at_utc: 2026-11-22T15:56:00.7098164+00:00
-completion_sha: null
+completion_sha: 30690dbe48a47802802ccaa5899f305270bd5144
+
+## 核帳、驗收與 Writer 釋放
+
+completion_source_sha: 30690dbe48a47802802ccaa5899f305270bd5144
+methods_frozen_commit: 6f18e8c
+materiality_frozen_commit: 7b65f53
+ci_run_id: 45041523287
+local_tests: 286_PASS
+ci_conclusion: success
+research_executed: true
+comparison_accounts_verified: 15
+reused_accounts_verified: 12
+new_accounts_reconciled: 3
+daily_nav_rows_verified: 33930
+new_ledger_rows_verified: 6786
+new_simulated_fills_verified: 2076
+metrics_sha256_lf: caa5fce07202a04b01c04584f25f8f288f33f7d68b6b3b9a511d36876a0eb355
+materiality_sha256_lf: e2283b5f3976e7fe1ff9833096188088525b931619abf31da72410dd49688da1
+absolute_return_gate: NOT_MET
+same_risk_gate: NOT_MET
+position_increment: NOT_MET
+holdout_2026_opened: false
+broker_real_performance: UNKNOWN
+
+QQQ／SMH 共跌具材料性。30% 合計目標上限在近同實現曝險下減少該兩檔共跌毛損，但全期配置帳費後年化及最大回撤均退步。維持原配置及 C2。原 Writer 已釋放，原生宿主正在同一回合產出結案回覆。
+completed_at_utc: 2026-11-22T16:02:37.6012731+00:00
