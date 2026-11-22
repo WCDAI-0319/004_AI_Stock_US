@@ -1,21 +1,21 @@
-# us-approved-universe-c2-materiality-next-20261122
+# us-roadmap-c2-longrun-spec-20261123
 
-004｜核准名單內部位管理的費後增量驗收
+004｜C2 長期主線與依 SPEC 升階準備
 
-task_id: us-approved-universe-c2-materiality-next-20261122
+task_id: us-roadmap-c2-longrun-spec-20261123
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 task_type: research
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: 3a584b88f7976c8b61ee8bb3797d610119db81d8
-predecessor_task_id: us-core-existing-allocation-final-20261122
-predecessor_state_blob_sha: 281cb7a8c8ce017a621b50d7b311c4c6232c8b28
-predecessor_task_blob_sha: 161afca23891055b2d48aecb6a3becd93a08d575
+source_head_sha: 2321274566e2cb00b442d7a911300bac263e005c
+predecessor_task_id: us-approved-universe-c2-materiality-next-20261122
+predecessor_state_blob_sha: bbe109b429e9d3482a99580d9d81e223386d8165
+predecessor_task_blob_sha: 56a9408baf88936cb8ea1a1abdec5187126ed266
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: 24f327bccfbabdd879f5bfecf7e69a4d67245e1a
-publication_guard_central_state_blob_sha: 281cb7a8c8ce017a621b50d7b311c4c6232c8b28
+publication_guard_central_input_blob_sha: bd3bca1a135cf5ae8bcc2e9c09d06e52e50263b3
+publication_guard_central_state_blob_sha: bbe109b429e9d3482a99580d9d81e223386d8165
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
@@ -28,24 +28,27 @@ requested_main_model: gpt-6.2-sol
 requested_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
-input_path: RESULTS/us-approved-universe-c2-materiality-next-20261122/INPUT.md
-state_path: RESULTS/us-approved-universe-c2-materiality-next-20261122/STATE.md
-task_path: RESULTS/us-approved-universe-c2-materiality-next-20261122/TASK.md
-report_path: RESULTS/us-approved-universe-c2-materiality-next-20261122/REPORT.md
-user_authority: direct-user-20261122-dispatch-next-002-004
+input_path: RESULTS/us-roadmap-c2-longrun-spec-20261123/INPUT.md
+state_path: RESULTS/us-roadmap-c2-longrun-spec-20261123/STATE.md
+task_path: RESULTS/us-roadmap-c2-longrun-spec-20261123/TASK.md
+report_path: RESULTS/us-roadmap-c2-longrun-spec-20261123/REPORT.md
+user_authority: direct-user-20261123-long-roadmap-spec-mid-decisions
 research_budget_twd: 0
 
-- **預計交付**：在既有配置及同風險對照下，交完整費後帳與最強有證據的部位決策比較，按 C2 v3.4 判保留或是否有候選值得後續鎖定。
-- **Roadmap 對應**：004 C2 核准名單／部位管理和 v3.4 同風險驗收。配置取捨前案已決，本單用既有帳與必要差異檢驗持倉重疊造成的下行風險及同曝險時的可交易費後增量。
+- **預計交付**：依 SPEC 連續完成核准池 C2 研究，交最強可核完整帳、SPY／QQQ／SMH 原始與事前同風險對照、兩路升階判斷，以及合格者的 C3 穩健性／鎖定準備或可核停止證據。
+- **Roadmap 對應**：004 C2 v3.4 核准名單部位與交易管理，及合格候選的 C3 準備。前案重疊上限及 ETF 核心未過門檻。本單延續現有主線，直接以同風險與原始完整帳核可信候選、材料性與升階差距。
 
 ## Roadmap Alignment PASS
 
-[既有配置定案](../us-core-existing-allocation-final-20261122/REPORT.md)及 [C2 主線](../../CENTRAL/ROADMAP.md) 支持保留固定對照。交完整帳、兩資格結論與材料性證據；用已核帳鎖原成本、相同風險與買力，收斂為一個有決策價值的問題。
+[現行主線](../../CENTRAL/ROADMAP.md)、[雙資格](../../RESEARCH_ROADMAP.md)與[前案完整比較](../us-approved-universe-c2-materiality-next-20261122/REPORT.md)是固定基準。普通中途取捨沿同單依證據自主完成。
 
-## 工作與驗收
+## 一次委託的連續工作
 
-固定現行核准名單 QQQ、SMH、SPCX、LLY、ETN、VRT、BNTX、AMGN 和現有配置作對照，不把回顧性新股補入其上市前期間；無可驗歷史可交易資料者明列排除。既定配置未正式供職的資料以隔離研究代理呈現，不以私人帳戶或持倉回填。沿用 2016 暖機、2017–2025 同 USD 現金連續帳、原標準成本（單邊 25 bps 佣金、10 bps 滑價與適用規費）、原交易、買力與交割、SPY／QQQ／SMH 全報。2026 保持封存，獨立事件已曝光只登記背景，不讀新報酬。
+由原 C_AIStock_11 唯一 Writer 主責，沿現行 C2 v3.4 和核准池，接續原證據。交易標準基礎沿現有 2016 暖機、2017–2025 USD 100,000 連續現金帳、原標準單邊 25 bps 佣金加 10 bps 滑價及現有規費、盤前一批、每天 15 實際票、已確認買力、原交割、公司權益與實際可投資日期。保留既有配置作固定對照，研究名單限 QQQ、SMH、SPCX、LLY、ETN、VRT、BNTX、AMGN 中當時可依法交易且有合格來源者。名單有回顧偏差，不能按現今名單回填上市前資料。同步交 SPY／QQQ／SMH 原始及事前同風險三基準，封存 2026 結果。
 
-先復用現有配置、限幅等權、同風險 ETF、個股減碼／回補、曝險／現金和相依證據。聚焦現有核准持倉中多檔重疊時的下行風險，問是否有一個未被既有試驗回答、訊號在盤前可證的部位上限或持有處置，能在可比曝險下減少回撤或縮短回復，同時保有費後增量。先算受影響持倉、金額、日期、證據與既有結果的重疊。若確有一個材料性差異，原 Writer 可事前固定單一部位機制與風險規則，在同一期同帳只做必要配對，區分持股配置與純降股票曝險；若既有研究已涵蓋或無合法因果輸入，復用完整對照帳交可核的保留現配置結論，不為了新穎重跑已淘汰的 ETF、弱市早警、固定現金比例或費率分支。
+1. 復用既有原配置、ETF 核心、限幅等權、現金與防禦、QQQ／SMH 合計上限等完整帳。先核會限制決策的因果資料、可交易日期、未調整行情、股息及開盤口徑。依原 SPEC 固定對照和判準後，找仍有辨識力的 C2 方向，從核准名單的穩定核心及持有／進退場管理著手。候選使用真實可交易條件，優先查曝險、換手、收益與決策時點的材料性。
+2. C11 依 C2 v3.4 自主挑假說、參數及有價值的交互。每個可行分支交同資金、同成本完整帳及適當事前風險對照，分辨配置、進出場、選股／持有池和純降曝險。第一個負結果轉向下一條有證據支持的路徑，資料缺口先修會影響取捨之處或改走合法替代。既有淘汰結果直接復用，相同固定曝險、早警、ETF 權重和重疊上限不因調一點參數就重跑。任務沒有假說數量硬上限；以證據的新資訊與可改變決策性決定續跑或收斂。
+3. 把候選依兩條資格各自排序。絕對報酬要求費後 CAGR 嚴格勝三基準且符事前風險預算；配置優勢要求事前可實作的同風險費後淨報酬勝三基準。列全期、逐年、承接期、12／36 月滾動、尾部、回撤及回復、曝險、換手、成本、容量和逐筆模型成交，核強年、集中與關鍵來源缺口。候選過任一資格，直接做現有研究權限可做的 C3 準備驗證和可鎖定性，交候選、程式／資料／規則／評價指紋；由正式階段權限決定採納。沒過資格時繼續其他有材料性的研究，最終若無可信增量，交最接近的完整帳、差距和既有配置取捨。
+4. 可用現有權限整理 2026 封存清冊的資料身分、日期、雜湊、存取及已曝光範圍，與研究面板分隔，不評報酬也不用來選參。交正式 FREEZE 和一次 C4 驗收尚缺的條件，及後續 C5 紙上入口與實盤另授權界線。無合格候選、缺資料或尚未有正式權限時，保留實際狀態，先完成其他可做部分。
 
-交既有配置與最強可核比較的原始和同風險完整帳、費後 CAGR／終值、回撤、回復時間、換手、現金、年度與承接期一致性，分開判兩條 C2→C3 資格。留必要資料與成本／成交身份及會翻轉結論的缺項。既有配置及排程不切換、名單不擴張、無付費、無券商寫入、不升階、不對 2026 重測。沿原 C_AIStock_11 單 Writer。新算才做對應核帳測試與 CI；復用既有結果時附原出處與精確 CI，記錄實際終態與停寫。
+中間 checkpoint 在同 TASK 保存證據、採納／拒絕與選路理由，沿原名單與成本作基準。普通取捨可按 SPEC 決定，不逐輪等待。終點是已達當前可授權 Roadmap 交付、已驗現有條件下沒有增量，或具體外部阻塞；報告須列兩路門檻、完整最強帳和精確來源檢核。保持正式配置、排程和版本，無名單擴張、無付費、無券商操作、無 2026 策略結果解封。沿 CI、原生完工、Writer 停寫與遠端讀回留證。
