@@ -1,0 +1,23 @@
+{
+  "task_id": "us-gim-early-warning-and-staged-reentry-20261122",
+  "input_blob": "f7741f68d08e2742396e99023a6409bbc560685a",
+  "mapping_blob": "188a16eee8976e93b9408e96dff4bb3d81c5f348",
+  "requested": {
+    "profile": "SOL_62_HIGH",
+    "model": "gpt-6.2-sol",
+    "effort": "high"
+  },
+  "observed": {
+    "thread_id": "01a1ac22-3621-7291-ac3e-3f6bf34c5f8a",
+    "turn_id": "01a202b5-1e4c-7f80-9a0d-d38a941293c7",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "provider": "Codex Desktop local rollout",
+    "event": "turn_context",
+    "started_at": "2026-11-22T10:02:33.975Z",
+    "observed_at": "2026-11-22T10:05:29.831Z"
+  },
+  "verified_at": "2026-11-22T10:06:32.761268+00:00",
+  "host_log": "rollout-2026-11-05T23-47-08-01a1ac22-3621-7291-ac3e-3f6bf34c5f8a_01a1ac64-79a9-7d91-933d-b2366ceba92a.jsonl",
+  "resolver_commit": "026438ebf31566329c561306cbf84a627bb60046"
+}
