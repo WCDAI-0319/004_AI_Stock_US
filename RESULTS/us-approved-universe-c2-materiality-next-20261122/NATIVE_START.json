@@ -1,0 +1,23 @@
+{
+  "task_id": "us-approved-universe-c2-materiality-next-20261122",
+  "input_blob": "bd3bca1a135cf5ae8bcc2e9c09d06e52e50263b3",
+  "mapping_blob": "188a16eee8976e93b9408e96dff4bb3d81c5f348",
+  "requested": {
+    "profile": "SOL_62_HIGH",
+    "model": "gpt-6.2-sol",
+    "effort": "high"
+  },
+  "observed": {
+    "thread_id": "01a1ac22-3621-7291-ac3e-3f6bf34c5f8a",
+    "turn_id": "01a203f7-9e56-72e0-a738-c402540d2e0b",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "provider": "Codex Desktop local rollout",
+    "event": "turn_context",
+    "started_at": "2026-11-22T15:54:49.324Z",
+    "observed_at": "2026-11-22T15:54:49.424Z"
+  },
+  "verified_at": "2026-11-22T15:56:01.082404+00:00",
+  "host_log": "rollout-2026-11-05T23-47-08-01a1ac22-3621-7291-ac3e-3f6bf34c5f8a_01a1ac64-79a9-7d91-933d-b2366ceba92a.jsonl",
+  "resolver_commit": "fabeeba6c9d8a25665c83f1b3e30fe245ab871e7"
+}

@@ -36,12 +36,12 @@ user_authority: direct-user-20261122-dispatch-next-002-004
 research_budget_twd: 0
 
 input_blob_sha: bd3bca1a135cf5ae8bcc2e9c09d06e52e50263b3
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_ADMITTED
-native_handoff_status: PENDING
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer_stopped: false
 ci: NOT_RUN
 
 - **預計交付**：在既有配置及同風險對照下，交完整費後帳與最強有證據的部位決策比較，按 C2 v3.4 判保留或是否有候選值得後續鎖定。
@@ -58,3 +58,12 @@ ci: NOT_RUN
 先復用現有配置、限幅等權、同風險 ETF、個股減碼／回補、曝險／現金和相依證據。聚焦現有核准持倉中多檔重疊時的下行風險，問是否有一個未被既有試驗回答、訊號在盤前可證的部位上限或持有處置，能在可比曝險下減少回撤或縮短回復，同時保有費後增量。先算受影響持倉、金額、日期、證據與既有結果的重疊。若確有一個材料性差異，原 Writer 可事前固定單一部位機制與風險規則，在同一期同帳只做必要配對，區分持股配置與純降股票曝險；若既有研究已涵蓋或無合法因果輸入，復用完整對照帳交可核的保留現配置結論，不為了新穎重跑已淘汰的 ETF、弱市早警、固定現金比例或費率分支。
 
 交既有配置與最強可核比較的原始和同風險完整帳、費後 CAGR／終值、回撤、回復時間、換手、現金、年度與承接期一致性，分開判兩條 C2→C3 資格。留必要資料與成本／成交身份及會翻轉結論的缺項。既有配置及排程不切換、名單不擴張、無付費、無券商寫入、不升階、不對 2026 重測。沿原 C_AIStock_11 單 Writer。新算才做對應核帳測試與 CI；復用既有結果時附原出處與精確 CI，記錄實際終態與停寫。
+
+writer: C_AIStock_11
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a203f7-9e56-72e0-a738-c402540d2e0b
+accepted_input_blob_sha: bd3bca1a135cf5ae8bcc2e9c09d06e52e50263b3
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
+accepted_at_utc: 2026-11-22T15:56:00.7098164+00:00
+completion_sha: null
