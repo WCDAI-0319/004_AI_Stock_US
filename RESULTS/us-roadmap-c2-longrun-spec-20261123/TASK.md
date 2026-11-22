@@ -36,12 +36,12 @@ user_authority: direct-user-20261123-long-roadmap-spec-mid-decisions
 research_budget_twd: 0
 
 input_blob_sha: 0b4c39ad688c2effa38c2902a53c1f51316ae028
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_ADMITTED
-native_handoff_status: PENDING
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer_stopped: false
 ci: NOT_RUN
 
 - **預計交付**：依 SPEC 連續完成核准池 C2 研究，交最強可核完整帳、SPY／QQQ／SMH 原始與事前同風險對照、兩路升階判斷，以及合格者的 C3 穩健性／鎖定準備或可核停止證據。
@@ -61,3 +61,12 @@ ci: NOT_RUN
 4. 可用現有權限整理 2026 封存清冊的資料身分、日期、雜湊、存取及已曝光範圍，與研究面板分隔，不評報酬也不用來選參。交正式 FREEZE 和一次 C4 驗收尚缺的條件，及後續 C5 紙上入口與實盤另授權界線。無合格候選、缺資料或尚未有正式權限時，保留實際狀態，先完成其他可做部分。
 
 中間 checkpoint 在同 TASK 保存證據、採納／拒絕與選路理由，沿原名單與成本作基準。普通取捨可按 SPEC 決定，不逐輪等待。終點是已達當前可授權 Roadmap 交付、已驗現有條件下沒有增量，或具體外部阻塞；報告須列兩路門檻、完整最強帳和精確來源檢核。保持正式配置、排程和版本，無名單擴張、無付費、無券商操作、無 2026 策略結果解封。沿 CI、原生完工、Writer 停寫與遠端讀回留證。
+
+writer: C_AIStock_11
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a20421-8b29-7a21-9b2f-11e975a2fb98
+accepted_input_blob_sha: 0b4c39ad688c2effa38c2902a53c1f51316ae028
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
+accepted_at_utc: 2026-11-22T16:41:52.8941770+00:00
+completion_sha: null
