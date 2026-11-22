@@ -25,7 +25,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025 rules frozen; no historical rerun
 diagnostic_only: 2026-11-02..2026-11-20, after existing rule freeze
 research_budget_twd: 0
@@ -36,12 +37,18 @@ report_path: RESULTS/us-gim-november-event-completion-20261122/REPORT.md
 user_authority: direct-user-20261122-dispatch-00234
 
 input_blob_sha: 7dda63c4c20f3657e9cf2718d25c8c09094dd25b
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_STARTED
-native_handoff_status: PENDING_ORIGINAL_THREAD
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 7dda63c4c20f3657e9cf2718d25c8c09094dd25b
 research_executed: false
 ci: NOT_RUN
+
+writer: C_AIStock_11
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a202eb-ecce-7322-a8f3-a8932f718e25
+accepted_at_utc: 2026-11-22T11:03:20.4405696+00:00
+completion_sha: null
