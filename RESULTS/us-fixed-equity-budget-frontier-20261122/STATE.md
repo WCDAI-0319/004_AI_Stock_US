@@ -25,8 +25,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -34,14 +34,14 @@ research_budget_twd: 0
 - **預計交付**：用 2017–2021 事前固定總股票預算，以 25／50 bps 完成 2017–2025 及 2022–2025 連續美元帳。交限幅等權與 QQQ／SMH 配現金，在相近風險相對 SPY／QQQ／SMH 能多賺多少、哪些年度仍落後及配置主線去留。
 - **Roadmap 對應**：004 C2 核准名單內部位配置及 v3.4 絕對報酬／同風險雙路。前案限幅等權在共同預算下年化 18.83%，固定 ETF／現金為 15.21%，但未過三基準；動態曝險也未證穩健增量。本單直接驗事前固定股票額度下剩餘的風險報酬空間。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 5087f629b1793da8aa867261e543e63a8bc7b0d1
 input_blob_sha: 5087f629b1793da8aa867261e543e63a8bc7b0d1
 research_executed: false
 ci: NOT_RUN
@@ -52,3 +52,12 @@ report_path: RESULTS/us-fixed-equity-budget-frontier-20261122/REPORT.md
 ## 發布與接手
 
 Roadmap Alignment PASS。前案已證明既有擇時的風險報酬取捨與同曝險比較限制。本單在原 C2 比較跨期可重驗的固定總股票預算，直接核現行雙路。 [原工單](../us-lly-cap-equity-exposure-cash-20261121/TASK.md) 記錄 Writer 停止，已核同一原生回合完成事件及[來源 CI](https://github.com/WCDAI-0319/004_AI_Stock_US/actions/runs/44915258650)。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a20181-69df-7332-9425-bf03cc629dd7
+accepted_at_utc: 2026-11-22T04:28:05.462148+00:00
+completion_sha: null
+
+原 C11 本回合在 2026-11-22T04:26:28.230Z 啟動，04:26:28.672Z 讀回 gpt-6.2-sol／high。前案回合已結束，前案 Writer 已釋放，同一原執行緒接手本案。

@@ -25,8 +25,8 @@ recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
 requested_main_model: gpt-6.2-sol
 requested_main_effort: high
-observed_main_model: UNKNOWN
-observed_main_effort: UNKNOWN
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
 research_budget_twd: 0
@@ -34,14 +34,14 @@ research_budget_twd: 0
 - **預計交付**：用 2017–2021 事前固定總股票預算，以 25／50 bps 完成 2017–2025 及 2022–2025 連續美元帳。交限幅等權與 QQQ／SMH 配現金，在相近風險相對 SPY／QQQ／SMH 能多賺多少、哪些年度仍落後及配置主線去留。
 - **Roadmap 對應**：004 C2 核准名單內部位配置及 v3.4 絕對報酬／同風險雙路。前案限幅等權在共同預算下年化 18.83%，固定 ETF／現金為 15.21%，但未過三基準；動態曝險也未證穩健增量。本單直接驗事前固定股票額度下剩餘的風險報酬空間。
 
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: UNKNOWN
-native_handoff_status: PENDING_ORIGINAL_THREAD_RECEIPT
-writer: null
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer: C_AIStock_11
 writer_stopped: false
-accepted_input_blob_sha: null
+accepted_input_blob_sha: 5087f629b1793da8aa867261e543e63a8bc7b0d1
 input_blob_sha: 5087f629b1793da8aa867261e543e63a8bc7b0d1
 research_executed: false
 ci: NOT_RUN
@@ -62,3 +62,12 @@ Roadmap Alignment PASS。前案已證明既有擇時的風險報酬取捨與同�
 3. **交兩窗、兩成本和一個明確取捨。** 依舊從 USD 100,000 起跑，2017–2025 長帳、2022–2025 承接與空倉重啟、子段 2022–2023／2024–2025。使用原單邊 25／50 bps 佣金、10 bps 滑價、規費及既有保守淨息／零息。交實際股票與現金占比、年化、終值、最大回撤／回復、波動、費用及逐年 SPY／QQQ／SMH 差距，量化單一標的貢獻。沿 [v3.4](../../RESEARCH_ROADMAP.md) 兩路驗收，明列是否有一個固定股票比例值得繼續當核心候選。若全期或後段沒有穩健優勢，交原配置的風險報酬取捨和具體差距，完成同單結案。
 
 本單為 004 有限歷史研究，沿原 C_AIStock_11 及原執行緒。固定 INPUT 後同步真實受理再開始；同單完成實算或可審核的局部限制、原生模型實際觀測、來源／結果 SHA、相關測試／CI 及停止證據。2026 封存，正式策略與帳戶、排程、券商、交易、付費及其他 repo 均超出範圍。
+
+## 原生受理
+
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a20181-69df-7332-9425-bf03cc629dd7
+accepted_at_utc: 2026-11-22T04:28:05.462148+00:00
+completion_sha: null
+
+原 C11 本回合在 2026-11-22T04:26:28.230Z 啟動，04:26:28.672Z 讀回 gpt-6.2-sol／high。前案回合已結束，前案 Writer 已釋放，同一原執行緒接手本案。
