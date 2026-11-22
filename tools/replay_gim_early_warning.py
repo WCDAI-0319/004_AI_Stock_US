@@ -390,9 +390,9 @@ def main():
     fit = calibrate(obs)
     alerts = {d: warning(x, fit["credit"], fit["vix"]) for d, x in obs.items()}
     plans = policies(obs, original, alerts)
-    books = {s: {f: base_reviews(cap["costs"][COSTS[0]]["long"], front["costs"][COSTS[0]]["long"], s, f)
-                 for f in FAMILIES} for s in SCOPES}
-    frozen = {"signals": fit, "static": fit_controls(books, context, plans),
+    books = {c: {s: {f: base_reviews(cap["costs"][c]["long"], front["costs"][c]["long"], s, f)
+                     for f in FAMILIES} for s in SCOPES} for c in COSTS}
+    frozen = {"signals": fit, "static": {c: fit_controls(b, context, plans) for c, b in books.items()},
               "price_archive_sha256": ARCHIVE_SHA256, "vix_csv_sha256": vix_sha}
     if opt.calibrate_only:
         print(serialize(frozen).decode().strip())
@@ -410,13 +410,8 @@ def main():
         "target_factors": {arm: policy[d] for arm, policy in plans.items()}}) for d, row in obs.items()))
     costs = {}
     for cost in COSTS:
-        cap_cost, front_cost = cap["costs"][cost]["long"], front["costs"][cost]["long"]
-        for scope in SCOPES:
-            for family in FAMILIES:
-                if books[scope][family] != base_reviews(cap_cost, front_cost, scope, family):
-                    raise ValueError("cost changes base portfolio weights unexpectedly")
-        costs[cost] = play(cost, old["costs"][cost]["long"], books, (dates, panel, context), bank, curve,
-                           obs, original, alerts, plans, frozen["static"])
+        costs[cost] = play(cost, old["costs"][cost]["long"], books[cost], (dates, panel, context), bank, curve,
+                           obs, original, alerts, plans, frozen["static"][cost])
     selected_fixed = ("CAP_SAME", "ETF_ORIG", "CAP_RISK", "ETF_RISK")
     fixed_accounts = {c: {n: fixed["costs"][c]["long"]["accounts"][n]["modes"]["net"]["periods"]
                           for n in selected_fixed} for c in COSTS}
