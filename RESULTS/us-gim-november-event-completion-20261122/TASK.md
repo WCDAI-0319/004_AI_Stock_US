@@ -38,14 +38,14 @@ user_authority: direct-user-20261122-dispatch-00234
 
 input_blob_sha: 7dda63c4c20f3657e9cf2718d25c8c09094dd25b
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_NOVEMBER_DIAGNOSTIC_EVALUATION
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 7dda63c4c20f3657e9cf2718d25c8c09094dd25b
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: SUCCESS
 
 - **預計交付**：沿凍結的原規則與候選補完 11/09–11/20 的有效價格、逐日預警、首可成交日、回補狀態和費後淨差。無法核實的欄位有明確日期與原因，並給出本案採納或止於歷史結果的建議。
 - **Roadmap 對應**：004 C2 核准池部位管理、v3.4 同風險比較。前案歷史增量未達採納門檻，11 月診斷只驗到初跌。本單直接釐清後半段能否在可執行時點避開後續回撤。
@@ -58,4 +58,27 @@ writer: C_AIStock_11
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a202eb-ecce-7322-a8f3-a8932f718e25
 accepted_at_utc: 2026-11-22T11:03:20.4405696+00:00
-completion_sha: null
+completion_sha: bd4daa51b8697492591e77036b2da321e53a81b4
+
+## 驗收與 Writer 釋放
+
+completion_source_sha: bd4daa51b8697492591e77036b2da321e53a81b4
+historical_freeze_sha: 3da76336ede3a4209efedb61b9f2edfe9b672a21
+ci_run_id: 45016150175
+local_tests: 282_PASS
+ci_conclusion: success
+data_evaluation_sessions: 15
+data_evaluation_symbols: 19
+comparison_accounts_verified: 40
+daily_ledger_rows_verified: 600
+nonzero_simulated_fills_verified: 296
+event_ledger_sha256: 4ca94d6e673485876338eada624d41c7a509636ebe9858bb92ec92835732a283
+event_result_sha256: 441fd9e574d4cf2f50afcec4c595d9c4057fa45e1061229f31efa87f9842d1f0
+guest_prices: BOUNDED_INTERNAL_EVALUATION
+actual_broker_accounts: UNKNOWN
+adoption_gate: NOT_MET
+formal_holdout_opened: false
+holdout_2026_opened: false
+
+完整重建 11/02–11/20 的事件訊號與雙成本帳。原風控在 11/20 開盤部分成交，提前警報到當日收盤才出現。在 11/20 未結標記下，三候選相對舊規則都是 USD 0.00。無回補，保留先前歷史配置結論。真實持倉、成交、稅額未獲對帳，本單是原規則口徑的內部模擬事件。原 Writer 停止寫入並釋放任務鎖，原生同一回合仍在產出結案回覆。
+completed_at_utc: 2026-11-22T11:13:50.7029633+00:00
