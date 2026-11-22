@@ -36,11 +36,11 @@ user_authority: direct-user-20261122-final-dispatch-00234
 
 input_blob_sha: 24f327bccfbabdd879f5bfecf7e69a4d67245e1a
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_EXISTING_ALLOCATION_ACCEPTED
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: 24f327bccfbabdd879f5bfecf7e69a4d67245e1a
 ci: NOT_RUN
 
@@ -61,4 +61,19 @@ native_turn_id: 01a2038e-c46c-71e1-a34f-46ccdd2f2fe8
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
 accepted_at_utc: 2026-11-22T14:01:16.5379148+00:00
-completion_sha: null
+completion_sha: 59f85b0bf00c408d0e2530f11019a324f83496bd
+
+## 定案與 Writer 釋放
+
+completion_source_sha: 59f85b0bf00c408d0e2530f11019a324f83496bd
+evidence_source_sha: ec2029b0a5104f8746ae7ed6d416f9aba729e73a
+evidence_metrics_sha256_lf: 263766f8c0c502522c417eddcca24b96589bfd5c81092082eebd7f840346e636
+evidence_ci_run_id: 45027287340
+evidence_ci_conclusion: SUCCESS
+evidence_review_executed: true
+new_replay_executed: false
+holdout_2026_opened: false
+adoption_gate: NOT_MET
+
+依使用者決定維持既有配置，兩個簡單核心留作研究對照，維持 C2。本單引用前案標準成本同風險成果及原 CI；本單無新 CI。原 Writer 釋放鎖，原生同一回合正在產出結案回覆。
+completed_at_utc: 2026-11-22T14:02:17.2054566+00:00
