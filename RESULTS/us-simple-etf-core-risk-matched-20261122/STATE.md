@@ -38,17 +38,39 @@ user_authority: direct-user-20261122-dispatch-00234-simple-etf-core
 
 input_blob_sha: efe16cfe8cabb02034316ae46505a92e247bb2c1
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_SIMPLE_ETF_RISK_MATCHED_NO_ADOPTION
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
-writer_stopped: false
+writer_stopped: true
 accepted_input_blob_sha: efe16cfe8cabb02034316ae46505a92e247bb2c1
-research_executed: false
-ci: NOT_RUN
+research_executed: true
+ci: SUCCESS
 
 writer: C_AIStock_11
 native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
 native_turn_id: 01a20367-7eed-7952-9b3f-dcd164780ec1
 accepted_at_utc: 2026-11-22T13:18:29.4268718+00:00
-completion_sha: null
+completion_sha: ec2029b0a5104f8746ae7ed6d416f9aba729e73a
+
+## 驗收與 Writer 釋放
+
+completion_source_sha: ec2029b0a5104f8746ae7ed6d416f9aba729e73a
+methods_frozen_commit: 738315e
+ci_run_id: 45027287340
+local_tests: 284_PASS
+ci_conclusion: success
+comparison_accounts_verified: 32
+reused_accounts_verified: 14
+new_accounts_reconciled: 18
+daily_nav_rows_verified: 72384
+new_ledger_rows_verified: 40716
+new_simulated_fills_verified: 1522
+metrics_sha256_lf: 263766f8c0c502522c417eddcca24b96589bfd5c81092082eebd7f840346e636
+absolute_return_gate: NOT_MET
+same_risk_robust_adoption: NOT_MET
+holdout_2026_opened: false
+broker_real_performance: UNKNOWN
+
+SPY70／SMH30 年度同風險帳留作低換手研究對照。主成本全期費後年化 16.56%、最大回撤 −27.41%，落後同風險 SMH 1.11 個百分點與同法限幅等權 4.50 點。承接窗亦落後同風險 SMH 1.51 點，2024–2025 領先 2.05 點。兩成本均未取得兩路資格，維持 C2。原 Writer 釋放鎖，宿主仍在同一回合產出結案回覆。
+completed_at_utc: 2026-11-22T13:25:02.7273022+00:00
