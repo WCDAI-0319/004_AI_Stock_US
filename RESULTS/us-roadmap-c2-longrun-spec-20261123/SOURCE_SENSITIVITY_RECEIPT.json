@@ -1,0 +1,616 @@
+{
+  "accounts": {
+    "CAP_MATCH": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 642,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.256531682613925504296922617",
+          "mdd": "-0.2288143357374402960867876226",
+          "volatility": 0.1716294173141069
+        },
+        "2022-2023": {
+          "cagr": "0.112897180600363085951093686",
+          "mdd": "-0.2123287598211783131517241322",
+          "volatility": 0.1681343633756643
+        },
+        "2022-2025": {
+          "cagr": "0.153981298710993624881480640",
+          "mdd": "-0.2123287598211783131517241322",
+          "volatility": 0.15844897048127604
+        },
+        "2024-2025": {
+          "cagr": "0.196582093106146408525717732",
+          "mdd": "-0.1599688661900088053755174141",
+          "volatility": 0.14828967189024655
+        },
+        "full": {
+          "cagr": "0.209874311208491755932202621",
+          "mdd": "-0.2309851016156919838628389275",
+          "volatility": 0.1659005334501288
+        }
+      }
+    },
+    "CAP_ORIG": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 818,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.329388452018766750136472115",
+          "mdd": "-0.2857915464144726270436928012",
+          "volatility": 0.2259716774629033
+        },
+        "2022-2023": {
+          "cagr": "0.140419871558357461017949488",
+          "mdd": "-0.3086324680870927248889183887",
+          "volatility": 0.2539931311672529
+        },
+        "2022-2025": {
+          "cagr": "0.225621390516586416899205868",
+          "mdd": "-0.3086324680870927248889183887",
+          "volatility": 0.2542223141232174
+        },
+        "2024-2025": {
+          "cagr": "0.317188371015633478394951557",
+          "mdd": "-0.2762225520757085317665843637",
+          "volatility": 0.25462263375139726
+        },
+        "full": {
+          "cagr": "0.282227189843652070759020377",
+          "mdd": "-0.3319194035468986808457392798",
+          "volatility": 0.23886786465020382
+        }
+      }
+    },
+    "QQQ_MATCH": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 9,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.216017437766229414888385917",
+          "mdd": "-0.2348396674180273395196406154",
+          "volatility": 0.16759397835673165
+        },
+        "2022-2023": {
+          "cagr": "0.009900315411277763971007456",
+          "mdd": "-0.2777346905296874620412985295",
+          "volatility": 0.19422222292845215
+        },
+        "2022-2025": {
+          "cagr": "0.087278113680525820198277754",
+          "mdd": "-0.2777346905296874620412985295",
+          "volatility": 0.17134331963024618
+        },
+        "2024-2025": {
+          "cagr": "0.170584540323910124184474057",
+          "mdd": "-0.1561939538037118352983447923",
+          "volatility": 0.14502143769594078
+        },
+        "full": {
+          "cagr": "0.157018165519116718755347995",
+          "mdd": "-0.2797600736314014520951734131",
+          "volatility": 0.16926486998199933
+        }
+      }
+    },
+    "QQQ_ORIG": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 2,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.280301134240825077503013389",
+          "mdd": "-0.2843068719922889271317058618",
+          "volatility": 0.223480137285545
+        },
+        "2022-2023": {
+          "cagr": "0.022092914919485850543255112",
+          "mdd": "-0.3482987741115730201161272545",
+          "volatility": 0.26108084087482325
+        },
+        "2022-2025": {
+          "cagr": "0.121932647209954392192243899",
+          "mdd": "-0.3482987741115730201161272545",
+          "volatility": 0.2360763225737981
+        },
+        "2024-2025": {
+          "cagr": "0.231524890253926828248024318",
+          "mdd": "-0.2273508904436464830120035082",
+          "volatility": 0.20826981185844187
+        },
+        "full": {
+          "cagr": "0.207328104799338384465742005",
+          "mdd": "-0.3509906441659624647662232102",
+          "volatility": 0.22913521572125664
+        }
+      }
+    },
+    "QUARTERLY_RAW": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 293,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.316062817104345410823644301",
+          "mdd": "-0.2883412939108690227923487271",
+          "volatility": 0.23097735416103704
+        },
+        "2022-2023": {
+          "cagr": "0.142473158273815436997979902",
+          "mdd": "-0.3113523972879975471311611094",
+          "volatility": 0.2532781466072784
+        },
+        "2022-2025": {
+          "cagr": "0.235174625639661330028581141",
+          "mdd": "-0.3113523972879975471311611094",
+          "volatility": 0.25395359186284744
+        },
+        "2024-2025": {
+          "cagr": "0.335397987055749216041872063",
+          "mdd": "-0.2667478172963541647029764599",
+          "volatility": 0.2547827150221443
+        },
+        "full": {
+          "cagr": "0.279478371731398952673517845",
+          "mdd": "-0.3558227420883670614162993544",
+          "volatility": 0.24138735415285864
+        }
+      }
+    },
+    "QUARTERLY_SAME_EQUITY": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 228,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.247996132167241893964830129",
+          "mdd": "-0.2282416900643292450216419526",
+          "volatility": 0.17513671843047396
+        },
+        "2022-2023": {
+          "cagr": "0.119105642248633281700344791",
+          "mdd": "-0.2090208600654558603579910844",
+          "volatility": 0.16767966184250002
+        },
+        "2022-2025": {
+          "cagr": "0.162060047182200241161826726",
+          "mdd": "-0.2090208600654558603579910844",
+          "volatility": 0.15909644588100208
+        },
+        "2024-2025": {
+          "cagr": "0.206663162330014263918809746",
+          "mdd": "-0.1566450569531321998602856212",
+          "volatility": 0.15017497372003918
+        },
+        "full": {
+          "cagr": "0.209044470542854912361851897",
+          "mdd": "-0.2495126030046518438740419898",
+          "volatility": 0.1681924452356233
+        }
+      }
+    },
+    "SATELLITE_RAW": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 829,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.333613009880209099294967960",
+          "mdd": "-0.2857915464144726270436928012",
+          "volatility": 0.2334736701799192
+        },
+        "2022-2023": {
+          "cagr": "0.187750268397140813681907014",
+          "mdd": "-0.3120678947992141406431769601",
+          "volatility": 0.250317475890774
+        },
+        "2022-2025": {
+          "cagr": "0.224610507647679080103965577",
+          "mdd": "-0.3243051483784721881598886101",
+          "volatility": 0.26112163539593436
+        },
+        "2024-2025": {
+          "cagr": "0.262614655069621462933031440",
+          "mdd": "-0.3243051483784721881598886101",
+          "volatility": 0.27171013175140807
+        },
+        "full": {
+          "cagr": "0.284018340489209069836986765",
+          "mdd": "-0.3475620361184326385378221376",
+          "volatility": 0.24607287881771403
+        }
+      }
+    },
+    "SATELLITE_RISK_MATCH": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 617,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.254086467401443216599915171",
+          "mdd": "-0.2288143357374402960867876226",
+          "volatility": 0.17488983473538908
+        },
+        "2022-2023": {
+          "cagr": "0.163559102375156136991970433",
+          "mdd": "-0.1693167839521263000700276349",
+          "volatility": 0.14800027058775833
+        },
+        "2022-2025": {
+          "cagr": "0.161995043896539453930356588",
+          "mdd": "-0.1709749611104286759327372501",
+          "volatility": 0.1451219723219186
+        },
+        "2024-2025": {
+          "cagr": "0.160433087828466024907082185",
+          "mdd": "-0.1709749611104286759327372501",
+          "volatility": 0.14233898141381712
+        },
+        "full": {
+          "cagr": "0.212288699082730105337737069",
+          "mdd": "-0.2288143357374402960867876226",
+          "volatility": 0.16235037228911875
+        }
+      }
+    },
+    "SATELLITE_SAME_EQUITY": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 626,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.262926204862116414483436508",
+          "mdd": "-0.2288143357374402960867876226",
+          "volatility": 0.17776925440465804
+        },
+        "2022-2023": {
+          "cagr": "0.147902177125221978606284139",
+          "mdd": "-0.2053820883301940299712211474",
+          "volatility": 0.16736938923889508
+        },
+        "2022-2025": {
+          "cagr": "0.161967922410724348535404605",
+          "mdd": "-0.2053820883301940299712211474",
+          "volatility": 0.16353467312666203
+        },
+        "2024-2025": {
+          "cagr": "0.176206021398814957108915009",
+          "mdd": "-0.1936500559182656906908478195",
+          "volatility": 0.15977963249496235
+        },
+        "full": {
+          "cagr": "0.217015949590907416865792412",
+          "mdd": "-0.2364025075093052138633307269",
+          "volatility": 0.17158672620368648
+        }
+      }
+    },
+    "SMH_MATCH": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 9,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.212285885731313060365444122",
+          "mdd": "-0.1867433685949502808404830001",
+          "volatility": 0.16717277771652522
+        },
+        "2022-2023": {
+          "cagr": "0.075316611343812770302395877",
+          "mdd": "-0.2217667775904118178049293643",
+          "volatility": 0.1677459601874265
+        },
+        "2022-2025": {
+          "cagr": "0.132481066173501685353287268",
+          "mdd": "-0.2217667775904118178049293643",
+          "volatility": 0.16527858870015552
+        },
+        "2024-2025": {
+          "cagr": "0.192684416581946551769525034",
+          "mdd": "-0.1510190980763428389408151959",
+          "volatility": 0.1628813895358637
+        },
+        "full": {
+          "cagr": "0.176145374207728692283706032",
+          "mdd": "-0.2259711589934888456335558185",
+          "volatility": 0.16631247196278937
+        }
+      }
+    },
+    "SMH_ORIG": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 3,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.350708678919409167206068671",
+          "mdd": "-0.3375839278601375448842430548",
+          "volatility": 0.30579053912935805
+        },
+        "2022-2023": {
+          "cagr": "0.072998150769871299486402832",
+          "mdd": "-0.4513736306756843289994275759",
+          "volatility": 0.35936332934166715
+        },
+        "2022-2025": {
+          "cagr": "0.243365831690485037339105714",
+          "mdd": "-0.4513736306756843289994275759",
+          "volatility": 0.36284791688349405
+        },
+        "2024-2025": {
+          "cagr": "0.440784022140348796091344129",
+          "mdd": "-0.3572996745840086335824954952",
+          "volatility": 0.3664094450125512
+        },
+        "full": {
+          "cagr": "0.301901839724226011799809835",
+          "mdd": "-0.4531503573878741643483569512",
+          "volatility": 0.33223123434529894
+        }
+      }
+    },
+    "SPY_MATCH": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 5,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.180900468316391308637307059",
+          "mdd": "-0.3382364122389721592662031390",
+          "volatility": 0.19062424930043295
+        },
+        "2022-2023": {
+          "cagr": "0.003495818969528550557735677",
+          "mdd": "-0.2449695705136141914843170158",
+          "volatility": 0.18880030170841286
+        },
+        "2022-2025": {
+          "cagr": "0.102678113164903211075435171",
+          "mdd": "-0.2449695705136141914843170158",
+          "volatility": 0.17399385560494002
+        },
+        "2024-2025": {
+          "cagr": "0.211663265823564161960287940",
+          "mdd": "-0.1863458327330047091346591728",
+          "volatility": 0.15781683623882872
+        },
+        "full": {
+          "cagr": "0.145472349430925485219626440",
+          "mdd": "-0.3382364122389721592662031390",
+          "volatility": 0.18341013434414247
+        }
+      }
+    },
+    "SPY_ORIG": {
+      "cash_and_share_bridge": "PASS",
+      "fills": 2,
+      "metrics": {
+        "2017-2021": {
+          "cagr": "0.180900468316391308637307059",
+          "mdd": "-0.3382364122389721592662031390",
+          "volatility": 0.19062424930043295
+        },
+        "2022-2023": {
+          "cagr": "0.016214752730059735481605657",
+          "mdd": "-0.2449695705136141914843170158",
+          "volatility": 0.1941746574490983
+        },
+        "2022-2025": {
+          "cagr": "0.109941601584672020502600669",
+          "mdd": "-0.2449695705136141914843170158",
+          "volatility": 0.17720152509674278
+        },
+        "2024-2025": {
+          "cagr": "0.212313003347628915143010358",
+          "mdd": "-0.1870379031370618955736903491",
+          "volatility": 0.15847477252029646
+        },
+        "full": {
+          "cagr": "0.148819736326172683245139943",
+          "mdd": "-0.3382364122389721592662031390",
+          "volatility": 0.18476352795151663
+        }
+      }
+    }
+  },
+  "branches": {
+    "quarterly": {
+      "full": {
+        "absolute": {
+          "comparisons": {
+            "QQQ": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "0.072150266932060568207775840",
+              "complex_minus_simple_end_nav": "373920.5877166861810842438356",
+              "complex_minus_simple_mdd": "-0.0048320979224045966500761442",
+              "complex_minus_simple_vol": "0.01225213843160200",
+              "risk_comparable": false,
+              "simple_replicates": false
+            },
+            "SMH": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "-0.022423467992827059126291990",
+              "complex_minus_simple_end_nav": "-155534.5668211875624451095895",
+              "complex_minus_simple_mdd": "0.0973276152995071029320575968",
+              "complex_minus_simple_vol": "-0.09084388019244030",
+              "risk_comparable": false,
+              "simple_replicates": false
+            },
+            "SPY": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "0.130658635405226269428377902",
+              "complex_minus_simple_end_nav": "570408.3290042640509615753425",
+              "complex_minus_simple_mdd": "-0.0175863298493949021500962154",
+              "complex_minus_simple_vol": "0.05662382620134201",
+              "risk_comparable": false,
+              "simple_replicates": false
+            }
+          },
+          "inside_risk_budget": false,
+          "outperforms_all": false,
+          "pass": false
+        },
+        "same_risk": {
+          "all_realized_volatility_comparable": false,
+          "comparisons": {
+            "QQQ": {
+              "complex_edge": true,
+              "complex_minus_simple_cagr": "0.052026305023738193606503902",
+              "complex_minus_simple_end_nav": "180464.6922683422604829945206",
+              "complex_minus_simple_mdd": "0.0302474706267496082211314233",
+              "complex_minus_simple_vol": "-0.00107242474637603",
+              "risk_comparable": true,
+              "simple_replicates": false
+            },
+            "SMH": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "0.032899096335126220078145865",
+              "complex_minus_simple_end_nav": "121378.2354112373237417424657",
+              "complex_minus_simple_mdd": "-0.0235414440111629982404861713",
+              "complex_minus_simple_vol": "0.00187997327283393",
+              "risk_comparable": true,
+              "simple_replicates": false
+            },
+            "SPY": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "0.063572121111929427142225457",
+              "complex_minus_simple_end_nav": "212535.6473442231545478191781",
+              "complex_minus_simple_mdd": "0.0887238092343203153921611492",
+              "complex_minus_simple_vol": "-0.01521768910851917",
+              "risk_comparable": false,
+              "simple_replicates": false
+            }
+          },
+          "outperforms_all": true,
+          "pass": false
+        }
+      },
+      "qualifications": {
+        "2017-2021": {
+          "absolute": false,
+          "same_risk": false
+        },
+        "2022-2023": {
+          "absolute": false,
+          "same_risk": false
+        },
+        "2022-2025": {
+          "absolute": false,
+          "same_risk": false
+        },
+        "2024-2025": {
+          "absolute": false,
+          "same_risk": false
+        },
+        "full": {
+          "absolute": false,
+          "same_risk": false
+        }
+      },
+      "risk_account": "QUARTERLY_SAME_EQUITY"
+    },
+    "satellite": {
+      "full": {
+        "absolute": {
+          "comparisons": {
+            "QQQ": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "0.076690235689870685371244760",
+              "complex_minus_simple_end_nav": "403687.2568286156168496931507",
+              "complex_minus_simple_mdd": "0.0034286080475298262284010726",
+              "complex_minus_simple_vol": "0.01693766309645739",
+              "risk_comparable": false,
+              "simple_replicates": false
+            },
+            "SMH": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "-0.017883499235016941962823070",
+              "complex_minus_simple_end_nav": "-125767.8977092581266796602744",
+              "complex_minus_simple_mdd": "0.1055883212694415258105348136",
+              "complex_minus_simple_vol": "-0.08615835552758491",
+              "risk_comparable": false,
+              "simple_replicates": false
+            },
+            "SPY": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "0.135198604163036386591846822",
+              "complex_minus_simple_end_nav": "600174.9981161934867270246576",
+              "complex_minus_simple_mdd": "-0.0093256238794604792716189986",
+              "complex_minus_simple_vol": "0.06130935086619740",
+              "risk_comparable": false,
+              "simple_replicates": false
+            }
+          },
+          "inside_risk_budget": false,
+          "outperforms_all": false,
+          "pass": false
+        },
+        "same_risk": {
+          "all_realized_volatility_comparable": false,
+          "comparisons": {
+            "QQQ": {
+              "complex_edge": true,
+              "complex_minus_simple_cagr": "0.055270533563613386582389074",
+              "complex_minus_simple_end_nav": "193940.5889538595409075589042",
+              "complex_minus_simple_mdd": "0.0509457378939611560083857905",
+              "complex_minus_simple_vol": "-0.00691449769288058",
+              "risk_comparable": true,
+              "simple_replicates": false
+            },
+            "SMH": {
+              "complex_edge": true,
+              "complex_minus_simple_cagr": "0.036143324875001413054031037",
+              "complex_minus_simple_end_nav": "134854.1320967546041663068493",
+              "complex_minus_simple_mdd": "-0.0028431767439514504532318041",
+              "complex_minus_simple_vol": "-0.00396209967367062",
+              "risk_comparable": true,
+              "simple_replicates": false
+            },
+            "SPY": {
+              "complex_edge": false,
+              "complex_minus_simple_cagr": "0.066816349651804620118110629",
+              "complex_minus_simple_end_nav": "226011.5440297404349723835617",
+              "complex_minus_simple_mdd": "0.1094220765015318631794155164",
+              "complex_minus_simple_vol": "-0.02105976205502372",
+              "risk_comparable": false,
+              "simple_replicates": false
+            }
+          },
+          "outperforms_all": true,
+          "pass": false
+        }
+      },
+      "qualifications": {
+        "2017-2021": {
+          "absolute": false,
+          "same_risk": false
+        },
+        "2022-2023": {
+          "absolute": false,
+          "same_risk": false
+        },
+        "2022-2025": {
+          "absolute": false,
+          "same_risk": false
+        },
+        "2024-2025": {
+          "absolute": false,
+          "same_risk": false
+        },
+        "full": {
+          "absolute": false,
+          "same_risk": false
+        }
+      },
+      "risk_account": "SATELLITE_RISK_MATCH"
+    }
+  },
+  "disclosure": "All imported prices and daily replay artifacts stay in the local evaluation workspace.",
+  "historical_through": "2025-12-31",
+  "holdout_2026_opened": false,
+  "ledger": {
+    "file": "SOURCE_SENSITIVITY_LEDGER.jsonl.gz",
+    "fills": 4083,
+    "rows": 29406,
+    "sha256": "9389a0038711dd2e15633d0623390aad54e80c3f34b2325a3dccb36d9326f57e"
+  },
+  "metrics_sha256": "9cdc52271c5b237cfc873424e84e7c87c1a9f4aa13b64560b272a0fec09e40dd",
+  "nav": {
+    "file": "SOURCE_SENSITIVITY_NAV.csv.gz",
+    "rows": 29406,
+    "sha256": "439208a087fbd9dbfd1abe04e45962bded626d326c52a27091df5fa588da9e30"
+  },
+  "role": "EVALUATION_ONLY_NON_ADMITTED",
+  "source_evaluation_sha256": "dd35ba520a2b6f79d508c027eb7ed3ba7d784256df66e27c2952808aa98fcfaf"
+}
