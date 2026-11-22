@@ -1,0 +1,45 @@
+# us-core-existing-allocation-final-20261122
+
+004｜既有配置最終驗收
+
+task_id: us-core-existing-allocation-final-20261122
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+task_type: research
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: 5590c2b58ee4e76d8900db9037cbd5209d2bf793
+predecessor_task_id: us-simple-etf-core-risk-matched-20261122
+predecessor_state_blob_sha: 8df97cd2f952631cafef225ef571f72be5bd8c55
+predecessor_task_blob_sha: 0cc5686cdf697e5760121c5853544ed963c7f614
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: efe16cfe8cabb02034316ae46505a92e247bb2c1
+publication_guard_central_state_blob_sha: 8df97cd2f952631cafef225ef571f72be5bd8c55
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+research_window: reuse 2017-2025 evidence
+holdout: 2026_SEALED
+input_path: RESULTS/us-core-existing-allocation-final-20261122/INPUT.md
+state_path: RESULTS/us-core-existing-allocation-final-20261122/STATE.md
+task_path: RESULTS/us-core-existing-allocation-final-20261122/TASK.md
+report_path: RESULTS/us-core-existing-allocation-final-20261122/REPORT.md
+user_authority: direct-user-20261122-final-dispatch-00234
+
+input_blob_sha: 24f327bccfbabdd879f5bfecf7e69a4d67245e1a
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: NOT_STARTED
+native_handoff_status: PENDING_ORIGINAL_THREAD
+writer_stopped: false
+accepted_input_blob_sha: null
+ci: NOT_RUN
