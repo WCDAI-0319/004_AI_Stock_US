@@ -1,0 +1,45 @@
+# us-roadmap-c2-risk-feasibility-20261124
+
+004｜C2 同風險可比性與資料缺口續跑
+
+task_id: us-roadmap-c2-risk-feasibility-20261124
+repo: WCDAI-0319/004_AI_Stock_US
+target_branch: main
+task_type: research
+executor_intended: C_AIStock_11
+writer_intended: C_AIStock_11
+native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+source_head_sha: da0d8cb33f6c07ede274bd4d01c33fc3ec0ea427
+predecessor_task_id: us-roadmap-c2-longrun-spec-20261123
+predecessor_state_blob_sha: 90967a4bfc84725f4e9ef5063fe9c19ec08a10da
+predecessor_task_blob_sha: a7524d600f343c503061280eba6f9f200a0b4a93
+predecessor_writer_stopped: true
+publication_guard_central_input_blob_sha: 0b4c39ad688c2effa38c2902a53c1f51316ae028
+publication_guard_central_state_blob_sha: 90967a4bfc84725f4e9ef5063fe9c19ec08a10da
+roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
+detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
+spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
+dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
+runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+work_class: L3
+recommended_main_work_class: L3
+requested_main_profile: SOL_62_HIGH
+requested_main_model: gpt-6.2-sol
+requested_main_effort: high
+research_window: 2017-2025
+holdout: 2026_SEALED
+input_path: RESULTS/us-roadmap-c2-risk-feasibility-20261124/INPUT.md
+state_path: RESULTS/us-roadmap-c2-risk-feasibility-20261124/STATE.md
+task_path: RESULTS/us-roadmap-c2-risk-feasibility-20261124/TASK.md
+report_path: RESULTS/us-roadmap-c2-risk-feasibility-20261124/REPORT.md
+user_authority: direct-user-20261124-continue-roadmap-spec-autonomous
+research_budget_twd: 0
+
+input_blob_sha: fd99fa8be8c6b3977cf02578e486722aab0ba21b
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: NOT_ADMITTED
+native_handoff_status: PENDING
+writer_stopped: true
+ci: NOT_RUN
