@@ -1,0 +1,26 @@
+{
+  "task_id": "us-roadmap-c2-risk-feasibility-20261124",
+  "input_blob": "fd99fa8be8c6b3977cf02578e486722aab0ba21b",
+  "mapping_blob": "188a16eee8976e93b9408e96dff4bb3d81c5f348",
+  "requested": {
+    "profile": "SOL_62_HIGH",
+    "model": "gpt-6.2-sol",
+    "effort": "high"
+  },
+  "observed": {
+    "thread_id": "01a1ac22-3621-7291-ac3e-3f6bf34c5f8a",
+    "turn_id": "01a20c69-3f30-78b0-8ce4-39c765d2ce35",
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "provider": "Codex Desktop local rollout",
+    "event": "turn_context",
+    "started_at": "2026-11-24T07:15:53.801Z",
+    "observed_at": "2026-11-24T07:15:54.816Z"
+  },
+  "verified_at": "2026-11-24T07:16:50.952805+00:00",
+  "host_log": "rollout-2026-11-05T23-47-08-01a1ac22-3621-7291-ac3e-3f6bf34c5f8a_01a1ac64-79a9-7d91-933d-b2366ceba92a.jsonl",
+  "resolver_commit": "2cb8857f4e8ca46f66612bcfe071a951c0cacb09",
+  "publication_sha": "2cb8857f4e8ca46f66612bcfe071a951c0cacb09",
+  "predecessor_native_turn": "01a20421-8b29-7a21-9b2f-11e975a2fb98",
+  "predecessor_native_status": "completed"
+}

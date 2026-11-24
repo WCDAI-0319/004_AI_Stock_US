@@ -36,10 +36,19 @@ user_authority: direct-user-20261124-continue-roadmap-spec-autonomous
 research_budget_twd: 0
 
 input_blob_sha: fd99fa8be8c6b3977cf02578e486722aab0ba21b
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_ADMITTED
-native_handoff_status: PENDING
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer_stopped: false
 ci: NOT_RUN
+
+writer: C_AIStock_11
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a20c69-3f30-78b0-8ce4-39c765d2ce35
+accepted_input_blob_sha: fd99fa8be8c6b3977cf02578e486722aab0ba21b
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
+accepted_at_utc: 2026-11-24T07:16:50.550730+00:00
+completion_sha: null
