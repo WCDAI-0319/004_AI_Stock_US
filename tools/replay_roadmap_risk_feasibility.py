@@ -32,7 +32,7 @@ LOCAL = ROOT / "DATA/local" / TASK
 ZERO, ONE = D(0), D(1)
 CANDIDATES = ("CAP", "QUARTERLY", "SATELLITE")
 FAMILIES = (*CANDIDATES, *BENCHMARKS)
-CLOCKS = ("monthly", "weekly")
+CLOCKS = ("monthly", "weekly", "weekly-slow")
 CAPACITY_PRICE = (25, 10, D(".0001"))
 RAW_ACCOUNT = {"CAP": "CAP_ORIG", "QUARTERLY": "RAW", "SATELLITE": "RAW"}
 
@@ -50,7 +50,7 @@ def review_days(dates, sleeves, clock):
     last = None
     for day in dates:
         year, week, _ = day.isocalendar()
-        bucket = (year, week) if clock == "weekly" else (day.year, day.month)
+        bucket = (day.year, day.month) if clock == "monthly" else (year, week)
         if bucket != last:
             collected.add(day)
             last = bucket
