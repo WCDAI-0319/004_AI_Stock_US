@@ -1,0 +1,11 @@
+{
+  "url": "https://data.alpaca.markets/v2/stocks/bars?symbols=SPY&timeframe=1Day&start=2016-01-04T00%3A00%3A00Z&end=2016-01-04T12%3A00%3A00Z&adjustment=raw&asof=-&feed=sip&limit=100",
+  "retrieved_at_utc": "2026-11-24T07:25:43.140102+00:00",
+  "http_status": 401,
+  "authenticated": false,
+  "credential_pair_available": false,
+  "body_sha256": "9371176869a945e2958e43b349397210a1b72b83f11c67e02e0be1f950254ef2",
+  "bytes": 172,
+  "policy_url": "https://docs.alpaca.markets/us/docs/market-data-faq",
+  "raw_reference_url": "https://docs.alpaca.markets/us/reference/stockbarsingle-1"
+}
