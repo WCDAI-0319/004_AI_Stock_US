@@ -37,12 +37,12 @@ research_budget_twd: 0
 
 input_blob_sha: c9021ab8d4cd592dd68d56e65bf8262cd221e86c
 publication_status: NATIVE_ACCEPTED
-status: RUNNING
+status: COMPLETE_AAA_NO_INCREMENT
 native_codex_started: true
-native_host_status: ACTIVE_ORIGINAL_THREAD
+native_host_status: FINAL_RESPONSE_PENDING
 native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
-writer_stopped: false
-ci: NOT_RUN
+writer_stopped: true
+ci: SUCCESS
 
 - **預計交付**：在同一 004 GIM 現金帳覆蓋、費用和成交口徑下，交原規則與 AAA 兩日滿額回補的增量報酬、最大回撤、實際回補日數和採納結論。無觸發時以逐日決策、日帳和再現證據證明等價。
 - **Roadmap 對應**：C2 v3.4 核准名單的交易與部位管理，直接驗收回補延遲能否用新訊號降低並改善原完整帳。原 004 [分段回補](../us-gim-early-warning-and-staged-reentry-20261122/REPORT.md) 沒有得到穩健增量；本次直接驗不同訊號和完整帳。
@@ -65,4 +65,27 @@ accepted_input_blob_sha: c9021ab8d4cd592dd68d56e65bf8262cd221e86c
 observed_main_model: gpt-6.2-sol
 observed_main_effort: high
 accepted_at_utc: 2026-11-28T21:22:41.778725+00:00
-completion_sha: null
+completion_sha: 2de552c5d27ae8d6f40e340435944524de442277
+
+## 核帳、驗收與 Writer 釋放
+
+completion_source_sha: 2de552c5d27ae8d6f40e340435944524de442277
+ci_run_id: 46191813351
+local_tests: 292_PASS
+ci_conclusion: success
+research_executed: true
+comparison_accounts_verified: 8
+daily_nav_rows_verified: 18096
+simulated_fills_verified: 4282
+moody_paired_days: 2248
+moody_confirmations: 0
+ice_overlap_days: 525
+ice_overlap_confirmations: 0
+changed_target_days: 0
+replay_receipt_sha256_lf: e4244c458077aa307c92cd50e521b3debd4efc25531e5f8a8cd051a14a1db1b8
+source_check_sha256_lf: 28c501b1c617ea2c233a3f2a4242629ceab2fb98911b2d343084072d8262c1b1
+configuration_adopted: false
+holdout_2026_opened: false
+completed_at_utc: 2026-11-28T21:31:20.448108+00:00
+
+Moody’s Aaa 全期與可得 ICE AAA 重疊段均無兩日確認。八帳費後績效一致，維持原 GIM。原 C11 釋放研究 Writer，於同一回合回覆結案。
