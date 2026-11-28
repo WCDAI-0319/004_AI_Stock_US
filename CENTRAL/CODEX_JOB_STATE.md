@@ -1,26 +1,26 @@
-# us-roadmap-c2-risk-feasibility-20261124
+# us-gim-aaa-recovery-20261129
 
-004｜C2 同風險可比性與資料缺口續跑
+004｜GIM AAA 交叉滿額回補
 
-task_id: us-roadmap-c2-risk-feasibility-20261124
+task_id: us-gim-aaa-recovery-20261129
 repo: WCDAI-0319/004_AI_Stock_US
 target_branch: main
 task_type: research
 executor_intended: C_AIStock_11
 writer_intended: C_AIStock_11
 native_thread_id_to_reuse: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-source_head_sha: da0d8cb33f6c07ede274bd4d01c33fc3ec0ea427
-predecessor_task_id: us-roadmap-c2-longrun-spec-20261123
-predecessor_state_blob_sha: 90967a4bfc84725f4e9ef5063fe9c19ec08a10da
-predecessor_task_blob_sha: a7524d600f343c503061280eba6f9f200a0b4a93
+source_head_sha: 20d69e6228fd3ef6ec5ac01b7215726385ba1797
+predecessor_task_id: us-roadmap-c2-risk-feasibility-20261124
 predecessor_writer_stopped: true
-publication_guard_central_input_blob_sha: 0b4c39ad688c2effa38c2902a53c1f51316ae028
-publication_guard_central_state_blob_sha: 90967a4bfc84725f4e9ef5063fe9c19ec08a10da
 roadmap_reference_sha: 92bc00158eee8be0ca9833e11341fdac871f1d24
 detailed_roadmap_reference_sha: 300ae092fd5e674a7e552540c5c341d885dc1b19
 spec_reference_sha: f45a2e7dbfc0c6cbad1c9590ba0ae4c66e798757
 dispatch_contract_sha: 0f5a25e964af86e2f826a850b86c4fa331501a2f
 runtime_mapping_blob_sha: 188a16eee8976e93b9408e96dff4bb3d81c5f348
+predecessor_state_blob_sha: 2a4fe255c39318c1db400e80345962bb67af4b1d
+predecessor_task_blob_sha: 06f90e1d62ce8bfe954e3be8147f0ebeac9b2b54
+publication_guard_central_input_blob_sha: fd99fa8be8c6b3977cf02578e486722aab0ba21b
+publication_guard_central_state_blob_sha: 2a4fe255c39318c1db400e80345962bb67af4b1d
 work_class: L3
 recommended_main_work_class: L3
 requested_main_profile: SOL_62_HIGH
@@ -28,59 +28,18 @@ requested_main_model: gpt-6.2-sol
 requested_main_effort: high
 research_window: 2017-2025
 holdout: 2026_SEALED
-input_path: RESULTS/us-roadmap-c2-risk-feasibility-20261124/INPUT.md
-state_path: RESULTS/us-roadmap-c2-risk-feasibility-20261124/STATE.md
-task_path: RESULTS/us-roadmap-c2-risk-feasibility-20261124/TASK.md
-report_path: RESULTS/us-roadmap-c2-risk-feasibility-20261124/REPORT.md
-user_authority: direct-user-20261124-continue-roadmap-spec-autonomous
+input_path: RESULTS/us-gim-aaa-recovery-20261129/INPUT.md
+state_path: RESULTS/us-gim-aaa-recovery-20261129/STATE.md
+task_path: RESULTS/us-gim-aaa-recovery-20261129/TASK.md
+report_path: RESULTS/us-gim-aaa-recovery-20261129/REPORT.md
+user_authority: direct-user-20261129-correct-to-004-gim-aaa-recovery-trial
 research_budget_twd: 0
 
-input_blob_sha: fd99fa8be8c6b3977cf02578e486722aab0ba21b
-publication_status: NATIVE_ACCEPTED
-status: COMPLETE_C3_RESEARCH_PREP_FORMAL_LOCK_PENDING
-native_codex_started: true
-native_host_status: FINAL_RESPONSE_PENDING
-native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+input_blob_sha: c9021ab8d4cd592dd68d56e65bf8262cd221e86c
+publication_status: PUBLISHED_NOT_ADMITTED
+status: PUBLISHED_NOT_ADMITTED
+native_codex_started: false
+native_host_status: NOT_ADMITTED
+native_handoff_status: PENDING
 writer_stopped: true
-ci: SUCCESS
-
-writer: C_AIStock_11
-native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
-native_turn_id: 01a20c69-3f30-78b0-8ce4-39c765d2ce35
-accepted_input_blob_sha: fd99fa8be8c6b3977cf02578e486722aab0ba21b
-observed_main_model: gpt-6.2-sol
-observed_main_effort: high
-accepted_at_utc: 2026-11-24T07:16:50.550730+00:00
-completion_sha: bdfbd802f5ab246e56c4007ca38a23c7b1af6eef
-
-## 核帳、驗收與 Writer 釋放
-
-completion_source_sha: bdfbd802f5ab246e56c4007ca38a23c7b1af6eef
-methods_frozen_commit: 03f63885a537d58722aef238187c54c6d7bfae16
-attribution_frozen_commit: 9a04efcdf2149232c121626cfdaa0fe682b63399
-ci_run_id: 45348464359
-local_tests: 290_PASS
-ci_conclusion: success
-research_executed: true
-comparison_matrices_verified: 9
-run_labels_verified: 54
-run_books_distinct_after_equivalent_alias: 45
-daily_cash_and_share_ledger_rows_verified: 114594
-simulated_nonzero_fills_verified: 65900
-strategy_cost: 25c_10s
-replay_receipts_sha256_lf: ca5cb6a26bbaaaafbd679ed7e920fd8076e35435d728a43aea12e03b2399d83a
-c3_preparation_sha256_lf: c230ed2b5e67896002b58e02232478b964b54cda7a367f62eaf120536dc070d8
-source_identity_sha256_lf: 5948322e52201ba8d0cdda30f9d971f62b9728f40cc52754a4f5c8118799ee97
-absolute_return_gate: NOT_MET
-same_risk_gate: MET
-roadmap_stage: C2
-c3_research_preparation: COMPLETE_FORMAL_LOCK_PENDING
-research_candidate: CAP_WEEKLY_COMMON_RISK_21_126
-configuration_adopted: false
-holdout_2026_opened: false
-formal_seal_status: NOT_SEALED
-broker_real_performance: UNKNOWN
-
-每週 21／126 日共同風險的限幅等權及衛星在兩來源皆有全期同風險資格。季調與限幅等權為相同簿記路徑。限幅等權經緊容量、2022 重啟及集中度檢查後保存為 C3 研究候選，2024–2025 的優勢依賴 LLY。正式鎖定仍缺具名行情、公司權益、費稅和可用款證據。原 C11 已釋放研究 Writer，宿主於同一回合產出結案回覆。
-
-completed_at_utc: 2026-11-24T07:31:22.643647+00:00
+ci: NOT_RUN
