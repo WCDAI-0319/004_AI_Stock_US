@@ -36,12 +36,12 @@ user_authority: direct-user-20261129-correct-to-004-gim-aaa-recovery-trial
 research_budget_twd: 0
 
 input_blob_sha: c9021ab8d4cd592dd68d56e65bf8262cd221e86c
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_ADMITTED
-native_handoff_status: PENDING
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer_stopped: false
 ci: NOT_RUN
 
 - **預計交付**：在同一 004 GIM 現金帳覆蓋、費用和成交口徑下，交原規則與 AAA 兩日滿額回補的增量報酬、最大回撤、實際回補日數和採納結論。無觸發時以逐日決策、日帳和再現證據證明等價。
@@ -57,3 +57,12 @@ ci: NOT_RUN
 - 候選依使用者提供的公式，S&P 500 收盤乘 AAA 殖利率百分數值再除以 4000。連續兩個有效美股交易日小於或等於 1，下一可交易時點把原策略的風險倍率回到 1.00，未觸發沿原 GIM。1.00 回復原進攻預算，無槓桿或擅自支出現金儲備。不加其他確認指標。40 日、15% 仍待驗，只有主分支確有生效才有必要獨立測其增量。
 - Moody’s DAAA 代理與 ICE AAA effective yield 分列。核版本、實際覆蓋、缺值連續性和日收盤後可得時序。未知保留，不硬插 2009，不以 2026 行情回填或選參。完整 ICE 免費來源不可核時明記限制，代理另認。
 - 如失去的 2022／2024／2025 等可恢復機會沒有觸發，報真正零觸發路徑和所有缺段的識別範圍；不可把代理等價說成原 ICE 完整證明。先查逐日倍率和目標，再用原帳逐日對帳或增量重算，沿原 C11、驗收／CI、停寫及讀回。無正式修改、付費或實盤。
+
+writer: C_AIStock_11
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a22407-6105-7523-b206-9a9dfcc3bf99
+accepted_input_blob_sha: c9021ab8d4cd592dd68d56e65bf8262cd221e86c
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
+accepted_at_utc: 2026-11-28T21:22:41.778725+00:00
+completion_sha: null

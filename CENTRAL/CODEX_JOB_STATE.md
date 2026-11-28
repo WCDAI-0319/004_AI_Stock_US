@@ -36,10 +36,19 @@ user_authority: direct-user-20261129-correct-to-004-gim-aaa-recovery-trial
 research_budget_twd: 0
 
 input_blob_sha: c9021ab8d4cd592dd68d56e65bf8262cd221e86c
-publication_status: PUBLISHED_NOT_ADMITTED
-status: PUBLISHED_NOT_ADMITTED
-native_codex_started: false
-native_host_status: NOT_ADMITTED
-native_handoff_status: PENDING
-writer_stopped: true
+publication_status: NATIVE_ACCEPTED
+status: RUNNING
+native_codex_started: true
+native_host_status: ACTIVE_ORIGINAL_THREAD
+native_handoff_status: ORIGINAL_THREAD_DIRECT_RECEIPT
+writer_stopped: false
 ci: NOT_RUN
+
+writer: C_AIStock_11
+native_thread_id: 01a1ac22-3621-7291-ac3e-3f6bf34c5f8a
+native_turn_id: 01a22407-6105-7523-b206-9a9dfcc3bf99
+accepted_input_blob_sha: c9021ab8d4cd592dd68d56e65bf8262cd221e86c
+observed_main_model: gpt-6.2-sol
+observed_main_effort: high
+accepted_at_utc: 2026-11-28T21:22:41.776713+00:00
+completion_sha: null
